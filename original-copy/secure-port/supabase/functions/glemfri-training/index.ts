@@ -663,6 +663,29 @@ async function surveySubmit(user:string,body:any){
  if(error)throw error;
  return {ok:true};
 }
+// Progress is aggregated on the server, never inferred from local browser storage.
+async function progressSummary(user:string){
+ const [{data:cards,error:cardErr},{data:completed,error:sessionErr},{data:caseRuns,error:caseErr}]=await Promise.all([
+   db.from("secure_progress").select("kind,content_id,due_at,correct_count,wrong_count")
+     .eq("user_id",user).limit(5000),
+   db.from("secure_sessions").select("kind,selected_code,answer_code")
+     .eq("user_id",user).not("answered_at","is",null).limit(5000),
+   db.from("secure_case_runs").select("id")
+     .eq("user_id",user).not("finished_at","is",null).limit(2000)
+ ]);
+ if(cardErr||sessionErr||caseErr)throw cardErr||sessionErr||caseErr;
+ const now=Date.now(), modes:Record<string,{reviewed:number;due:number;correct:number;wrong:number}>={};
+ for(const card of cards||[]){
+   const kind=String(card.kind);
+   const entry=modes[kind] ||= {reviewed:0,due:0,correct:0,wrong:0};
+   entry.reviewed++;
+   if(Date.parse(card.due_at)<=now)entry.due++;
+   entry.correct+=Number(card.correct_count||0);
+   entry.wrong+=Number(card.wrong_count||0);
+ }
+ return {answered:(completed||[]).length,byMode:modes,
+   completedCases:(caseRuns||[]).length};
+}
 async function adminSurveys(){
  const {data,error}=await db.from("secure_surveys")
   .select("user_id,submitted_at,score,liked,improvements")
@@ -699,7 +722,7 @@ Deno.serve(async(req)=>{
   const actions=["status","next","answer","case_start","case_answer","case_next",
     "admin_users","admin_approve","admin_extend","admin_revoke",
     "admin_reports","admin_report_update","admin_usage","admin_content","admin_surveys",
-    "report_submit","survey_submit","catalog"];
+    "report_submit","survey_submit","catalog","progress_summary"];
   if(!actions.includes(action))return respond({error:"Ukjent handling"},400,origin);
   if(!await takeQuota(user.id,action))
     return respond({error:"Grense for forespørsler nådd"},429,origin);
@@ -725,6 +748,7 @@ Deno.serve(async(req)=>{
     else result={surveys:await adminSurveys()};
     return respond(result,"status" in result?result.status:200,origin);
   }
+  if(action==="progress_summary")return respond(await progressSummary(user.id),200,origin);
   if(action==="catalog"){
     const {data:entry,error:catalogErr}=await db.from("secure_catalog")
       .select("catalog").eq("catalog_key","sykdomslaere").single();
