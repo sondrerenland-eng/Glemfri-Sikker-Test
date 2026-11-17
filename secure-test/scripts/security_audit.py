@@ -6,7 +6,7 @@ import sys
 
 root = Path(__file__).resolve().parents[2]
 allowed = {
-    ".github/workflows/security-check.yml", ".gitignore", "DEPLOY.md", "README.md", "netlify.toml",
+    ".github/workflows/security-check.yml", ".github/workflows/drive-backup.yml", ".gitignore", "DEPLOY.md", "README.md", "netlify.toml",
     "secure-test/README.md",
     "secure-test/scripts/build_site.py", "secure-test/scripts/security_audit.py",
     "secure-test/site/index.html", "secure-test/site/app.js", "secure-test/site/style.css",
