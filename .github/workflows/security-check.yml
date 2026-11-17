@@ -1,0 +1,22 @@
+name: Check secure test build
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  security-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate public/client isolation and allowlisted repository
+        run: python3 secure-test/scripts/security_audit.py
+      - name: Validate Python build script
+        run: python3 -m py_compile secure-test/scripts/build_site.py secure-test/scripts/security_audit.py
+      - name: Validate browser JavaScript syntax
+        run: node --check --input-type=module < secure-test/site/app.js
