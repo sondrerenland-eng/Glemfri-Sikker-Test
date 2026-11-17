@@ -6,9 +6,7 @@ Use only the private repository **sondrerenland-eng/Glemfri-Sikker-Test**.
 2. Base directory: empty (repository root).
 3. Build command: `python3 secure-test/scripts/build_site.py`.
 4. Publish directory: `secure-test/dist`.
-5. Set environment variables in this **new Netlify site only**:
-   - `SUPABASE_URL`: `https://xeljauaqczmghlqjzfcq.supabase.co`
-   - `SUPABASE_PUBLISHABLE_KEY`: the **public** `sb_publishable_…` key from this new Supabase project.
+5. `SUPABASE_URL` and the **public** `SUPABASE_PUBLISHABLE_KEY` are already set in this repository's `netlify.toml`, so no Netlify environment setup is required. Do not add any secret/service-role keys.
 6. The build script rejects any other Supabase project URL and any server secret key.
 7. After deployment, find the new HTTPS Netlify URL. Set `secure_config.allowed_origin` in the **new Supabase project** to that exact origin, and **only then** approve specific test accounts in `secure_access`.
 8. Test sign-in, unavailable access, expired access, 429 throttling, server grading, EKG, fritekst and pasientkasus before inviting external users.
