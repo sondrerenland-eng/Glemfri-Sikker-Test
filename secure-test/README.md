@@ -97,3 +97,14 @@ Denne testversjonen har ytterligere beskyttelse:
 - Oppgavesesjoner og kasusøkter kan bare være aktive én om gangen innen sin kategori. Oppgaver utløper etter 15 minutter.
 - Nettklienten kan gjenoppta kasus som allerede var besvart før en sideoppfriskning.
 - En lovlig bruker kan fortsatt kopiere skjermbildet og innholdet i oppgaver vedkommende har tilgang til. Disse tiltakene gjør masseuthenting vanskeligere, ikke umulig.
+
+
+## Originalt innloggings- og adminoppsett (17.11.2026)
+
+- Registrering med navn, kallenavn og passord, uten at testeren oppgir e-post. Supabase Auth får en intern syntetisk e-post med dedikert testdomene.
+- Første registrering blir automatisk admin, beskyttet av transaksjonslås mot samtidig registrering. Senere konti venter på godkjenning.
+- Admin kan godkjenne i 7/14/21/30/60 dager, forlenge 7 dager og avslutte tilgang; oversikt over rapporter, bruk, undersøkelse og antall spørsmål.
+- Ingen adminrolle tildeles via brukerredigerbar metadata. All autorisasjon ligger i private secure_access og kontrollsjekkes for hver handling i Edge Function.
+- Før eier registrerer seg: ikke del den offentlige testadressen. Den første som faktisk registrerer seg får rollen.
+- Supabase Auth må være konfigurert med Confirm email OFF for syntetiske e-postadresser. Dette kan måtte gjøres manuelt i Supabase Dashboard.
+- Ekte e-post, komplette datasett og originalens sensitive funksjoner blir ikke overført til nettleseren.

@@ -42,7 +42,7 @@ jobs:
           mkdir -p deploy-supabase/functions/glemfri-training deploy-supabase/sql
           cp secure-test/supabase/functions/glemfri-training/index.ts deploy-supabase/functions/glemfri-training/index.ts
           i=1
-          for name in secure_learning secure_origin secure_progress secure_written secure_cases secure_case_runs secure_bulk_extraction_guard secure_single_active_session secure_exposure_lifetime_limit; do
+          for name in secure_learning secure_origin secure_progress secure_written secure_cases secure_case_runs secure_bulk_extraction_guard secure_single_active_session secure_exposure_lifetime_limit secure_nickname_admin; do
             n=$(printf '%02d' "$i")
             cp "secure-test/supabase/${name}.sql" "deploy-supabase/sql/${n}_${name}.sql"
             i=$((i+1))
@@ -64,7 +64,7 @@ jobs:
 
           Eksterne skal kun ha nettadressen til appen og personlige testkontoer.
           EOF
-          test "$(find deploy-supabase -type f | wc -l)" -eq 11
+          test "$(find deploy-supabase -type f | wc -l)" -eq 12
       - uses: actions/upload-artifact@v4
         with:
           name: Glemfri_Netlify_kun_publiseringsfiler
