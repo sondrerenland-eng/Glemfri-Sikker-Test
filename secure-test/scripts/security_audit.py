@@ -21,6 +21,7 @@ allowed = {
     "secure-test/supabase/secure_bulk_extraction_guard.sql",
     "secure-test/supabase/secure_single_active_session.sql",
     "secure-test/supabase/secure_exposure_lifetime_limit.sql",
+    "secure-test/supabase/secure_nickname_admin.sql",
 }
 tracked_raw = subprocess.check_output(["git", "ls-files", "-z"], cwd=root)
 tracked = {s.decode("utf-8") for s in tracked_raw.split(b"\0") if s}

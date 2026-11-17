@@ -525,6 +525,147 @@ async function nextCase(user:string,id:string) {
  return await caseCard(updated,c);
 }
 
+
+// Original-Glemfri's tester/admin workflow, implemented only on the isolated server.
+// No frontend has SQL privileges to modify accounts, access, reports, or content.
+const testerDays = new Set([7,14,21,30,60]);
+const safeUUID = (v:unknown) => typeof v==="string" && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(v);
+function testerState(access:any){
+ if(!access)return "pending";
+ if(access.revoked)return "revoked";
+ const until=Date.parse(String(access.approved_until));
+ if(access.is_admin && until>Date.now())return "admin";
+ if(until>Date.now())return "active";
+ return until<=new Date("1971-01-01").getTime()?"pending":"expired";
+}
+async function whoAmI(user:string,access:any){
+ const {data:p,error}=await db.from("secure_profiles")
+   .select("username,display_name").eq("user_id",user).maybeSingle();
+ if(error)throw error;
+ return {state:testerState(access),username:p?.username||"",displayName:p?.display_name||"",
+   approvedUntil:access?.approved_until||null,isAdmin:testerState(access)==="admin"};
+}
+async function adminList(){
+ const [{data:p,error:pe},{data:a,error:ae}]=await Promise.all([
+  db.from("secure_profiles").select("user_id,username,display_name,created_at")
+    .order("created_at",{ascending:false}).limit(200),
+  db.from("secure_access").select("user_id,approved_until,revoked,is_admin").limit(200),
+ ]);
+ if(pe||ae)throw pe||ae;
+ const map=new Map((a||[]).map(x=>[x.user_id,x]));
+ return (p||[]).map(x=>{
+  const v=map.get(x.user_id);
+  return {id:x.user_id,username:x.username,name:x.display_name,
+   createdAt:x.created_at,state:testerState(v),approvedUntil:v?.approved_until||null,
+   isAdmin:v?.is_admin===true};
+ });
+}
+async function manageTester(actingUser:string,action:string,body:any){
+ if(!safeUUID(body.userId)||actingUser===body.userId)
+  return {error:"Ugyldig bruker",status:400};
+ const id=String(body.userId);
+ const {data:account,error:ae}=await db.from("secure_access")
+   .select("user_id,approved_until,is_admin").eq("user_id",id).maybeSingle();
+ if(ae)throw ae;
+ if(!account)return {error:"Fant ikke testeren",status:404};
+ if(account.is_admin)return {error:"Administratorkonto kan ikke endres her",status:403};
+ let patch:any;
+ if(action==="admin_approve"){
+  if(!Number.isInteger(body.days)||!testerDays.has(body.days))
+   return {error:"Velg 7, 14, 21, 30 eller 60 dager",status:400};
+  patch={revoked:false,approved_until:new Date(Date.now()+body.days*86400000).toISOString()};
+ }else if(action==="admin_extend"){
+  const base=Math.max(Date.now(),Date.parse(account.approved_until)||0);
+  patch={revoked:false,approved_until:new Date(base+7*86400000).toISOString()};
+ }else if(action==="admin_revoke"){
+  patch={revoked:true,approved_until:new Date().toISOString()};
+ }else return {error:"Ukjent handling",status:400};
+ const {error:e}=await db.from("secure_access").update(patch)
+  .eq("user_id",id).eq("is_admin",false);
+ if(e)throw e;
+ return {ok:true};
+}
+async function adminReports(){
+ const {data,error}=await db.from("secure_reports")
+  .select("id,user_id,created_at,type,text_body,context,status,reply")
+  .order("created_at",{ascending:false}).limit(150);
+ if(error)throw error;
+ return data||[];
+}
+async function reportSubmit(user:string,body:any){
+ const type=String(body.type||"annet");
+ const text=typeof body.text==="string"?body.text.trim():"";
+ if(!["feil","faglig","forslag","annet"].includes(type)||text.length<5||text.length>2000)
+  return {error:"Rapporten må inneholde 5–2000 tegn",status:400};
+ const {count,error:ce}=await db.from("secure_reports")
+  .select("id",{head:true,count:"exact"}).eq("user_id",user);
+ if(ce)throw ce;
+ if((count||0)>=50)return {error:"Maksimalt 50 rapporter per bruker",status:429};
+ const context=body.context&&typeof body.context==="object"&&!Array.isArray(body.context)
+   ? {mode:String(body.context.mode||"").slice(0,40)}:{};
+ const {error}=await db.from("secure_reports")
+   .insert({user_id:user,type,text_body:text,context});
+ if(error)throw error;
+ return {ok:true};
+}
+async function reportUpdate(body:any){
+ if(!Number.isInteger(body.id)||body.id<1)return {error:"Ugyldig rapport",status:400};
+ if(!["ny","skal","lansert","avvist"].includes(body.status))
+  return {error:"Ugyldig status",status:400};
+ if(body.reply!==undefined && (typeof body.reply!=="string"||body.reply.length>500))
+  return {error:"Svaret er for langt",status:400};
+ const patch:any={status:body.status,updated_at:new Date().toISOString()};
+ if(body.reply!==undefined)patch.reply=body.reply;
+ const {data,error}=await db.from("secure_reports").update(patch)
+   .eq("id",body.id).select("id").maybeSingle();
+ if(error)throw error;
+ return data?{ok:true}:{error:"Rapporten ble ikke funnet",status:404};
+}
+async function adminUsage(){
+ const [{data:s,error:se},{data:c,error:ce},{data:p,error:pe}]=await Promise.all([
+  db.from("secure_sessions").select("user_id,answered_at").limit(5000),
+  db.from("secure_case_runs").select("user_id,finished_at").limit(2000),
+  db.from("secure_profiles").select("user_id,display_name,username").limit(200)
+ ]);
+ if(se||ce||pe)throw se||ce||pe;
+ const counters=new Map<string,{answers:number,completedCases:number}>();
+ const add=(id:string)=>{if(!counters.has(id))counters.set(id,{answers:0,completedCases:0});return counters.get(id)!;};
+ for(const x of s||[])if(x.answered_at)add(x.user_id).answers++;
+ for(const x of c||[])if(x.finished_at)add(x.user_id).completedCases++;
+ return (p||[]).map(x=>({id:x.user_id,name:x.display_name,username:x.username,
+  answers:counters.get(x.user_id)?.answers||0,
+  completedCases:counters.get(x.user_id)?.completedCases||0}));
+}
+async function adminContentStats(){
+ const tables=["secure_questions","secure_written","secure_cases"];
+ const result:any={};
+ for(const t of tables){
+  const {count,error}=await db.from(t).select("id",{head:true,count:"exact"});
+  if(error)throw error;
+  result[t]=count||0;
+ }
+ return result;
+}
+async function surveySubmit(user:string,body:any){
+ if(!Number.isInteger(body.score)||body.score<0||body.score>10)
+  return {error:"Velg en vurdering fra 0 til 10",status:400};
+ const liked=typeof body.liked==="string"?body.liked.trim():"";
+ const improvements=typeof body.improvements==="string"?body.improvements.trim():"";
+ if(liked.length>1000||improvements.length>1000)return {error:"Svaret er for langt",status:400};
+ const {error}=await db.from("secure_surveys").upsert({
+  user_id:user,score:body.score,liked,improvements,submitted_at:new Date().toISOString()
+ },{onConflict:"user_id"});
+ if(error)throw error;
+ return {ok:true};
+}
+async function adminSurveys(){
+ const {data,error}=await db.from("secure_surveys")
+  .select("user_id,submitted_at,score,liked,improvements")
+  .order("submitted_at",{ascending:false}).limit(150);
+ if(error)throw error;
+ return data||[];
+}
+
 Deno.serve(async(req)=>{
  const origin=req.headers.get("Origin")||"";
  const {data:cfg,error:cfgErr}=STATIC_ORIGIN
@@ -538,32 +679,66 @@ Deno.serve(async(req)=>{
  try{
   const bearer=req.headers.get("Authorization")||"";
   if(!bearer.startsWith("Bearer "))return respond({error:"Ingen sesjon"},401,origin);
-  const client=createClient(url,anon,{auth:{persistSession:false,autoRefreshToken:false}});
-  const {data:{user},error}=await client.auth.getUser(bearer.slice(7));
+  const authClient=createClient(url,anon,{auth:{persistSession:false,autoRefreshToken:false}});
+  const {data:{user},error}=await authClient.auth.getUser(bearer.slice(7));
   if(error||!user)return respond({error:"Ugyldig sesjon"},401,origin);
-  const {data:access,error:accessErr}=await db.from("secure_access").select("approved_until,revoked").eq("user_id",user.id).maybeSingle();
-  if(accessErr)throw accessErr;
-  if(!access||access.revoked||Date.parse(access.approved_until)<=Date.now())return respond({error:"Ingen godkjent tilgang"},403,origin);
   const declared=Number(req.headers.get("content-length")||0);
   if(declared>16000)return respond({error:"Forespørselen er for stor"},413,origin);
   const payload=await req.text();
   if(payload.length>16000)return respond({error:"Forespørselen er for stor"},413,origin);
   let body:any;
   try{body=JSON.parse(payload);}catch{return respond({error:"Ugyldig JSON"},400,origin);}
-  if(!body||typeof body!=="object")return respond({error:"Ugyldig forespørsel"},400,origin);
+  if(!body||typeof body!=="object"||Array.isArray(body))
+    return respond({error:"Ugyldig forespørsel"},400,origin);
   const action=body.action;
-  if(!["next","answer","case_start","case_answer","case_next"].includes(action))return respond({error:"Ukjent handling"},400,origin);
-  if(!await takeQuota(user.id,action))return respond({error:"Grense for forespørsler nådd"},429,origin);
+  const actions=["status","next","answer","case_start","case_answer","case_next",
+    "admin_users","admin_approve","admin_extend","admin_revoke",
+    "admin_reports","admin_report_update","admin_usage","admin_content","admin_surveys",
+    "report_submit","survey_submit"];
+  if(!actions.includes(action))return respond({error:"Ukjent handling"},400,origin);
+  if(!await takeQuota(user.id,action))
+    return respond({error:"Grense for forespørsler nådd"},429,origin);
+  const {data:access,error:accessErr}=await db.from("secure_access")
+    .select("user_id,approved_until,revoked,is_admin").eq("user_id",user.id).maybeSingle();
+  if(accessErr)throw accessErr;
+  if(action==="status")return respond(await whoAmI(user.id,access),200,origin);
+  const state=testerState(access);
+  if(state!=="active"&&state!=="admin")
+    return respond({error:state==="pending"?"Venter på godkjenning":state==="expired"?"Testperioden er utløpt":"Ingen godkjent tilgang"},403,origin);
+  const adminActions=new Set(["admin_users","admin_approve","admin_extend","admin_revoke",
+    "admin_reports","admin_report_update","admin_usage","admin_content","admin_surveys"]);
+  if(adminActions.has(action)){
+    if(state!=="admin")return respond({error:"Kun administrator har tilgang"},403,origin);
+    let result:any;
+    if(action==="admin_users")result={users:await adminList()};
+    else if(["admin_approve","admin_extend","admin_revoke"].includes(action))
+      result=await manageTester(user.id,action,body);
+    else if(action==="admin_reports")result={reports:await adminReports()};
+    else if(action==="admin_report_update")result=await reportUpdate(body);
+    else if(action==="admin_usage")result={usage:await adminUsage()};
+    else if(action==="admin_content")result={content:await adminContentStats()};
+    else result={surveys:await adminSurveys()};
+    return respond(result,"status" in result?result.status:200,origin);
+  }
+  if(action==="report_submit"){
+    const result=await reportSubmit(user.id,body);
+    return respond(result,"status" in result?result.status:200,origin);
+  }
+  if(action==="survey_submit"){
+    const result=await surveySubmit(user.id,body);
+    return respond(result,"status" in result?result.status:200,origin);
+  }
   if(action==="case_start"||action==="case_answer"||action==="case_next"){
-   const result=action==="case_start"?await startCase(user.id):
-     action==="case_answer"?await answerCase(user.id,String(body.run||""),body.answer):
-     await nextCase(user.id,String(body.run||""));
-   return respond(result,"status" in result?result.status:200,origin);
+    const result=action==="case_start"?await startCase(user.id):
+      action==="case_answer"?await answerCase(user.id,String(body.run||""),body.answer):
+      await nextCase(user.id,String(body.run||""));
+    return respond(result,"status" in result?result.status:200,origin);
   }
   if(action==="next"){
-   if(!["mc","drill-normal","drill-farma","ekg","written"].includes(body.mode))return respond({error:"Ugyldig kategori"},400,origin);
-   const result=await next(user.id,body.mode);
-   return respond(result,"status" in result?result.status:200,origin);
+    if(!["mc","drill-normal","drill-farma","ekg","written"].includes(body.mode))
+      return respond({error:"Ugyldig kategori"},400,origin);
+    const result=await next(user.id,body.mode);
+    return respond(result,"status" in result?result.status:200,origin);
   }
   const result=await answer(user.id,String(body.session||""),body.answer,body.text);
   return respond(result,"status" in result?result.status:200,origin);

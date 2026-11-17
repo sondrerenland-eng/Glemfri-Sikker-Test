@@ -34,3 +34,22 @@ textarea{display:block;width:100%;padding:12px;margin:10px 0 14px;border:1px sol
 #case-controls .controls button{flex:1}
 
 #ecg-area img{display:block;width:100%;height:auto;object-fit:contain;user-select:none;-webkit-user-drag:none}
+
+/* Original-Glemfri-inspired nickname registration and tester approval. */
+.auth-switch,.admin-shortcuts,.admin-tabs,.admin-actions,.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.auth-choice{flex:1;background:#e7f2eb;color:#17442d;min-height:46px}
+.auth-choice.selected,.admin-tabs .selected{background:var(--green);color:#fff}
+.small-note{font-size:13px;color:#547060}
+.admin-shortcuts .ghost{padding:10px 14px}
+.mini-panel{border:1px solid #d4e3d9;padding:16px;border-radius:14px;margin:14px 0;background:var(--card)}
+#admin-panel{margin-top:15px}
+.admin-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:7px;margin:16px 0}
+.admin-tabs button{font-size:14px;padding:11px 7px;background:#e5f1e8;color:#17462c}
+.admin-row{display:grid;gap:6px;margin:10px 0;padding:14px;border:1px solid #d7e5dc;border-radius:14px}
+.admin-row strong{font-size:16px}
+.admin-row small{color:#52715b;line-height:1.4}
+.admin-actions button{font-size:13px;padding:9px 11px}
+select{display:block;width:100%;max-width:330px;border:1px solid #b5c6bc;border-radius:10px;padding:10px;font:inherit;background:var(--card);color:var(--text)}
+#register button[type=submit],#login button[type=submit]{min-width:130px}
+@media(max-width:500px){.admin-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.admin-shortcuts{gap:6px}.admin-shortcuts button{font-size:13px}}
+@media(prefers-color-scheme:dark){.auth-choice,.admin-tabs button{background:#294d39;color:#d8f5e1}.admin-row,.mini-panel{border-color:#425a46}.admin-row small,.small-note{color:#b1cbbb}}
