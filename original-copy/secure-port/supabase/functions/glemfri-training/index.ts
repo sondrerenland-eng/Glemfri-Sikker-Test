@@ -212,7 +212,7 @@ async function activeQuestion(user:string,mode:string){
  return null;
 }
 
-async function next(user:string,mode:string){
+async function next(user:string,mode:string,topics:string[]|null=null){
  const old=await activeQuestion(user,mode);
  if(old)return old;
  let prompt:string,options:string[],codes:string[],right:string,expl:string,qid:string|null=null,wave:string|undefined,contentRef:string|null=null;
@@ -238,7 +238,9 @@ async function next(user:string,mode:string){
   options=codes.map(x=>rhythms[x][0]);prompt="Hvilken rytme vises på EKG-strimmelen?";
   expl=rhythms[right][1];wave=await renderEcgPng(right);
  }else{
-  const {count,error:e}=await db.from("secure_questions").select("id",{head:true,count:"exact"}).eq("kind",mode);
+  let countQuery=db.from("secure_questions").select("id",{head:true,count:"exact"}).eq("kind",mode);
+  if(topics)countQuery=countQuery.in("topic",topics);
+  const {count,error:e}=await countQuery;
   if(e)throw e;
   if(!count)return {error:"Ingen oppgaver er importert",status:404};
   // All scheduling and question selection happens server-side.
@@ -249,8 +251,10 @@ async function next(user:string,mode:string){
   const dueId=due?.length?due[rand(Math.min(20,due.length))].content_id:null;
   let q:any=null,e2:any=null;
   if(dueId) {
-    const result=await db.from("secure_questions")
-      .select("id,prompt,options,correct_code,explanation").eq("kind",mode).eq("id",dueId).maybeSingle();
+    let dueQuery=db.from("secure_questions")
+      .select("id,prompt,options,correct_code,explanation").eq("kind",mode).eq("id",dueId);
+    if(topics)dueQuery=dueQuery.in("topic",topics);
+    const result=await dueQuery.maybeSingle();
     if(result.error)throw result.error;
     q=result.data;
   }
@@ -262,9 +266,10 @@ async function next(user:string,mode:string){
     const exclude=new Set((recent||[]).map(x=>x.question_id));
     for(let attempt=0;attempt<8;attempt++){
       const offset=rand(count);
-      const result=await db.from("secure_questions")
-        .select("id,prompt,options,correct_code,explanation").eq("kind",mode)
-        .order("id").range(offset,offset).maybeSingle();
+      let pickQuery=db.from("secure_questions")
+        .select("id,prompt,options,correct_code,explanation").eq("kind",mode);
+      if(topics)pickQuery=pickQuery.in("topic",topics);
+      const result=await pickQuery.order("id").range(offset,offset).maybeSingle();
       if(result.error)throw result.error;
       if(result.data) {q=result.data;if(!exclude.has(q.id))break;}
     }
@@ -745,7 +750,20 @@ Deno.serve(async(req)=>{
   if(action==="next"){
     if(!["mc","drill-normal","drill-farma","ekg","written"].includes(body.mode))
       return respond({error:"Ugyldig kategori"},400,origin);
-    const result=await next(user.id,body.mode);
+    const topics=body.topics;
+    if(topics!==undefined){
+      if(body.mode!=="mc"||!Array.isArray(topics)||!topics.length||topics.length>20||
+         topics.some((t:unknown)=>typeof t!=="string"||!/^[a-z]{2,20}$/.test(t))||
+         new Set(topics).size!==topics.length)
+        return respond({error:"Ugyldig temavalg"},400,origin);
+      const {data:cat,error:catErr}=await db.from("secure_catalog")
+        .select("catalog").eq("catalog_key","sykdomslaere").single();
+      if(catErr||!cat)throw catErr||Error("Missing topic catalog");
+      const allowedTopics=new Set((cat.catalog?.topics||[]).map((t:{id:string})=>t.id));
+      if(!topics.every((t:string)=>allowedTopics.has(t)))
+        return respond({error:"Ugyldig temavalg"},400,origin);
+    }
+    const result=await next(user.id,body.mode,topics||null);
     return respond(result,"status" in result?result.status:200,origin);
   }
   const result=await answer(user.id,String(body.session||""),body.answer,body.text);
