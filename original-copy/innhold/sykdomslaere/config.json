@@ -1,0 +1,233 @@
+{
+  "title": "Glemfri",
+  "appName": "Sykdomslære",
+  "brand": "Glemfri",
+  "subtitle": "Paramedisin",
+  "storageKey": "sykdomslaere-bpa301-v2",
+  "groups": [
+    {
+      "id": "301",
+      "name": "BPA301-2 Sykdomslære",
+      "default": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "patologi",
+      "group": "301",
+      "name": "Patologi",
+      "read": "Sykdom og behandling kap. 1–4 og 7 (svulster s. 116–120)",
+      "short": "Patologi"
+    },
+    {
+      "id": "sirk",
+      "group": "301",
+      "name": "Sirkulasjonsforstyrrelser og sjokk",
+      "read": "Sykdom og behandling kap. 5 (s. 78–99)",
+      "short": "Sirkulasjon og sjokk"
+    },
+    {
+      "id": "vaeske",
+      "group": "301",
+      "name": "Syre-base, væske og elektrolytter",
+      "read": "Sykdom og behandling kap. 27 (s. 546–567) og kap. 13",
+      "short": "Syre-base og væske"
+    },
+    {
+      "id": "infeksjon",
+      "group": "301",
+      "name": "Infeksjonssykdommer",
+      "read": "Sykdom og behandling kap. 4 (s. 50–73) · Mikrober, helse og sykdom kap. 5–10 og 12",
+      "short": "Infeksjoner"
+    },
+    {
+      "id": "immunrevma",
+      "group": "301",
+      "name": "Immunologi og revmatisme",
+      "read": "Sykdom og behandling kap. 4 (s. 55–56) · revmatoid artritt s. 469–471",
+      "short": "Immunologi og revma"
+    },
+    {
+      "id": "blod",
+      "group": "301",
+      "name": "Blodsykdommer",
+      "read": "Sykdom og behandling s. 198–200 (anemi) og kap. 29",
+      "short": "Blodsykdommer"
+    },
+    {
+      "id": "hjerte",
+      "group": "301",
+      "name": "Hjerte og kar",
+      "read": "Sykdom og behandling kap. 8–9 (hjertesvikt s. 167–171) og akutt koronarsyndrom",
+      "short": "Hjerte og kar"
+    },
+    {
+      "id": "lunge",
+      "group": "301",
+      "name": "Respirasjonssystemet",
+      "read": "Sykdom og behandling kap. 11 (astma s. 208–215, KOLS s. 228–233)",
+      "short": "Lunger og luftveier"
+    },
+    {
+      "id": "endo",
+      "group": "301",
+      "name": "Endokrinologi og diabetes",
+      "read": "Sykdom og behandling s. 382–396 (binyre og diabetes)",
+      "short": "Endokrinologi"
+    },
+    {
+      "id": "ford",
+      "group": "301",
+      "name": "Fordøyelse og ernæring",
+      "read": "Sykdom og behandling kap. 12 (GØRS s. 253, ileus s. 271–272)",
+      "short": "Fordøyelse"
+    },
+    {
+      "id": "nyre",
+      "group": "301",
+      "name": "Nyrer, urinveier og mannlige kjønnsorganer",
+      "read": "Sykdom og behandling kap. 13 (nyrestein s. 304, nyresvikt s. 309–311) og kap. 22",
+      "short": "Nyrer og urinveier"
+    },
+    {
+      "id": "nevro",
+      "group": "301",
+      "name": "Nevrologiske lidelser",
+      "read": "Sykdom og behandling kap. 14 (s. 320–334) · Sykdomslære (Jacobsen) s. 531–549",
+      "short": "Nevrologi"
+    },
+    {
+      "id": "bevegelse",
+      "group": "301",
+      "name": "Bevegelsesapparatet",
+      "read": "Sykdom og behandling s. 476–488 (osteomyelitt, brudd)",
+      "short": "Skjelett og ledd"
+    },
+    {
+      "id": "hud",
+      "group": "301",
+      "name": "Hud og sår",
+      "read": "Sykdom og behandling kap. 24 (urticaria s. 516–518)",
+      "short": "Hud og sår"
+    },
+    {
+      "id": "onh",
+      "group": "301",
+      "name": "Øye, øre, nese og hals",
+      "read": "Sykdom og behandling s. 347 (netthinneløsning) og s. 362 (epiglottitt, laryngitt)",
+      "short": "Øye og ØNH"
+    },
+    {
+      "id": "kvinne",
+      "group": "301",
+      "name": "Obstetrikk, gynekologi og bryst",
+      "read": "Sykdom og behandling s. 427–432",
+      "short": "Kvinnehelse og fødsel"
+    },
+    {
+      "id": "barn",
+      "group": "301",
+      "name": "Barnesykdommer",
+      "read": "Barnesykdommer: luftveisinfeksjoner (krupp, epiglottitt), feberkramper, dehydrering og sepsis hos barn",
+      "short": "Barnesykdommer"
+    },
+    {
+      "id": "geriatri",
+      "group": "301",
+      "name": "Geriatri",
+      "read": "Geriatri – en medisinsk lærebok · akutt funksjonssvikt s. 514–515 · delirium s. 526",
+      "short": "Geriatri"
+    },
+    {
+      "id": "farma",
+      "group": "301",
+      "name": "Legemidler",
+      "read": "Legemidlene til hvert tema: virkning, indikasjon, viktigste bivirkninger og antidot",
+      "short": "Legemidler"
+    },
+    {
+      "id": "normal",
+      "group": "301",
+      "name": "Normalverdier",
+      "read": "Normalverdier for vitale tegn, blodgass, elektrolytter og vanlige blodprøver",
+      "short": "Normalverdier"
+    }
+  ],
+  "exams": [
+    {
+      "code": "SL-H25",
+      "label": "Høst 2025 · 1",
+      "file": "Sykdomslære eksamen høst 25"
+    },
+    {
+      "code": "301-H25",
+      "label": "Høst 2025 · 2",
+      "file": "Eksamen BPA301 høst 25"
+    },
+    {
+      "code": "401-V26",
+      "label": "Vår 2026 · 1",
+      "file": "Eksamen BPA401 vår 26"
+    },
+    {
+      "code": "401-V26s",
+      "label": "Vår 2026 · 2",
+      "file": "BPA401 eksamen med sensur 2 vår 26"
+    },
+    {
+      "code": "K-V26",
+      "label": "Vår 2026 · konte",
+      "file": "Eksamen sykdomslære vår 26 konte"
+    },
+    {
+      "code": "301-H26",
+      "label": "Høst 2026",
+      "file": "BPA301 eksamen høst 26 v3"
+    }
+  ],
+  "themes": {
+    "vaeskebalanse": "Væske- og natriumregulering (ADH, RAAS, ANP)",
+    "kalium": "Hypo- og hyperkalemi",
+    "nyresvikt": "Nyresvikt: prerenal, renal, postrenal – akutt og kronisk",
+    "acidose": "Metabolsk acidose",
+    "tumor": "Benign vs malign tumor",
+    "infarkt": "Hjerteinfarkt og akutt koronarsyndrom",
+    "hjertesvikt": "Hjertesvikt",
+    "astma": "Astma",
+    "kols": "KOLS",
+    "gerd": "Refluks (GERD/GØRS)",
+    "infeksjon": "Bakterier vs virus",
+    "eldre": "Akutt funksjonssvikt og atypisk sykdom hos eldre",
+    "delirium": "Delirium",
+    "barneluftveier": "Luftveisinfeksjoner hos barn (laryngitt, epiglottitt)",
+    "anemi": "Anemi og jernmangel",
+    "diabetes": "Diabetes type 1 og 2, ketoacidose, senkomplikasjoner",
+    "hjerneslag": "Hjerneslag, TIA og utfall (afasi, apraksi, neglekt)",
+    "parkinson": "Parkinsons sykdom og levodopa",
+    "ra": "Revmatoid artritt og artrose",
+    "fodsel": "Fødselens tre faser"
+  },
+  "studySources": [
+    {
+      "code": "SP",
+      "label": "Studiespørsmål"
+    },
+    {
+      "code": "QZ",
+      "label": "Quiz og case"
+    },
+    {
+      "code": "PS",
+      "label": "Patologioppgaver"
+    },
+    {
+      "code": "FV",
+      "label": "Forelesning Førsvoll"
+    }
+  ],
+  "features": {
+    "ecg": true
+  },
+  "noBookRefs": true,
+  "mixMocks": true
+}
