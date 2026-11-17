@@ -1,0 +1,331 @@
+{
+  "_om": "Standardmenyene for klinisk nivå (steg for steg og fritt). Menyene er like i alle kasus, så de avslører ikke svaret. Kasusene i caser.txt fyller inn funn (K) og merker tiltak (TT). Det som ikke er fylt inn, får standardteksten her. {RF}, {SpO2}, {P}, {BT}, {KFT}, {BS} og {T} hentes fra M-linjen. Tekst etter | brukes når verdien mangler. To tekster etter hverandre: voksen og barn.",
+  "groups": {
+    "A": "Luftvei",
+    "B": "Pust",
+    "C": "Sirkulasjon",
+    "D": "Bevissthet",
+    "E": "Eksponering",
+    "S": "Spør",
+    "V": "Videre"
+  },
+  "exam": {
+    "A": [
+      [
+        "Snakker eller gråter?",
+        "Snakker i hele setninger.",
+        "Gråter og prater som vanlig for alderen."
+      ],
+      [
+        "Lyder fra luftveien",
+        "Ingen unormale lyder fra luftveien."
+      ],
+      [
+        "Se i munn og svelg",
+        "Fri munnhule. Ingen fremmedlegemer, oppkast eller hevelse."
+      ],
+      [
+        "Sikling og svelging",
+        "Svelger normalt og sikler ikke."
+      ],
+      [
+        "Lukt fra munnen",
+        "Ingen spesiell lukt."
+      ]
+    ],
+    "B": [
+      [
+        "Respirasjonsfrekvens",
+        "{RF} per minutt."
+      ],
+      [
+        "Metning",
+        "{SpO2} % på romluft."
+      ],
+      [
+        "Pustearbeid",
+        "Puster uanstrengt. Ingen inndragninger eller bruk av hjelpemuskulatur."
+      ],
+      [
+        "Lytt på lungene",
+        "Like pustelyder på begge sider. Ingen bilyder."
+      ],
+      [
+        "Perkuter thorax",
+        "Lik og normal perkusjonslyd på begge sider."
+      ]
+    ],
+    "C": [
+      [
+        "Puls",
+        "{P} per minutt, regelmessig."
+      ],
+      [
+        "Blodtrykk",
+        "{BT}.|Ikke målt.",
+        "{BT}.|Ikke målt. Hos små barn sier puls, hud og kapillærfylning mer om sirkulasjonen."
+      ],
+      [
+        "Kapillærfylning",
+        "{KFT} sekunder.|Under 2 sekunder."
+      ],
+      [
+        "Hud: farge og temperatur",
+        "Varm og tørr, med normal farge."
+      ],
+      [
+        "12-avlednings EKG",
+        "{EKG}"
+      ]
+    ],
+    "D": [
+      [
+        "Bevissthet (AVPU/GCS)",
+        "{GCS}"
+      ],
+      [
+        "Pupiller",
+        "Like store og reagerer på lys."
+      ],
+      [
+        "Blodsukker",
+        "{BS} mmol/l.|5,8 mmol/l."
+      ],
+      [
+        "Ansikt, arm, tale",
+        "Ingen skjevhet i ansiktet, ingen armsvikt og ingen utydelig tale.",
+        "Beveger armer og bein som vanlig. Ingen skjevhet i ansiktet."
+      ],
+      [
+        "Nakkestivhet",
+        "Ingen nakkestivhet."
+      ]
+    ],
+    "E": [
+      [
+        "Temperatur",
+        "{T} °C.|36,8 °C."
+      ],
+      [
+        "Hud og utslett",
+        "Ingen utslett, petekkier eller trykksår."
+      ],
+      [
+        "Undersøk hele kroppen",
+        "Ingen skader, hevelser eller feilstillinger."
+      ],
+      [
+        "Mage, urin og avføring",
+        "Myk og uøm mage. Ingen spesielle funn."
+      ]
+    ],
+    "S": [
+      [
+        "Hva har skjedd?",
+        ""
+      ],
+      [
+        "Symptomer og plager",
+        "Ingen andre plager."
+      ],
+      [
+        "Allergier",
+        "Ingen kjente allergier."
+      ],
+      [
+        "Faste medisiner",
+        "Ingen faste medisiner."
+      ],
+      [
+        "Tidligere sykdommer",
+        "Tidligere frisk."
+      ],
+      [
+        "Siste måltid",
+        "Har spist og drukket som vanlig."
+      ]
+    ]
+  },
+  "tiltak": {
+    "A": [
+      [
+        "Hodeleie og kjeveløft",
+        "unødvendig",
+        "Pasienten holder luftveien åpen selv."
+      ],
+      [
+        "Sug munn og svelg",
+        "unødvendig",
+        "Munnhulen er fri."
+      ],
+      [
+        "Svelgtube",
+        "skadelig",
+        "Pasienten er våken eller har brekningsrefleks. Svelgtube gir brekninger og oppkast."
+      ],
+      [
+        "Stabilt sideleie",
+        "unødvendig",
+        "Pasienten er våken og holder luftveien fri selv."
+      ],
+      [
+        "Adrenalin i muskel",
+        "unødvendig",
+        "Ingen tegn til anafylaksi."
+      ],
+      [
+        "Adrenalin på forstøver",
+        "unødvendig",
+        "Brukes ved alvorlig krupp. Ikke aktuelt her."
+      ]
+    ],
+    "B": [
+      [
+        "Oksygen",
+        "",
+        ""
+      ],
+      [
+        "Sittende stilling",
+        "unødvendig",
+        "Pasienten kan sitte eller ligge slik det er best."
+      ],
+      [
+        "Luftveisutvidende på forstøver",
+        "unødvendig",
+        "Ingen tegn til trange bronkier."
+      ],
+      [
+        "CPAP",
+        "unødvendig",
+        "Ikke aktuelt for denne pasienten."
+      ],
+      [
+        "Bag og maske",
+        "unødvendig",
+        "Pasienten puster selv tilstrekkelig."
+      ]
+    ],
+    "C": [
+      [
+        "Koble til monitor",
+        "nyttig",
+        "Overvåking er riktig hos akutt syke pasienter."
+      ],
+      [
+        "Venekanyle",
+        "nyttig",
+        "Gir tilgang til legemidler og væske hvis pasienten blir dårligere."
+      ],
+      [
+        "Væske intravenøst",
+        "unødvendig",
+        "Ingen tegn til sjokk eller væsketap."
+      ],
+      [
+        "Ryggleie med bena hevet",
+        "unødvendig",
+        "Blodtrykket er ikke lavt."
+      ],
+      [
+        "Acetylsalisylsyre",
+        "unødvendig",
+        "Ingen tegn til hjerteinfarkt."
+      ],
+      [
+        "Nitroglyserin",
+        "unødvendig",
+        "Ingen brystsmerter eller lungeødem."
+      ],
+      [
+        "Furosemid",
+        "unødvendig",
+        "Ingen tegn til væske i lungene."
+      ]
+    ],
+    "D": [
+      [
+        "Glukose i munnen",
+        "unødvendig",
+        "Blodsukkeret er ikke lavt."
+      ],
+      [
+        "Glukose intravenøst",
+        "unødvendig",
+        "Blodsukkeret er ikke lavt."
+      ],
+      [
+        "Glukagon i muskel",
+        "unødvendig",
+        "Blodsukkeret er ikke lavt."
+      ],
+      [
+        "Ingenting å spise eller drikke",
+        "unødvendig",
+        "Ikke nødvendig å holde pasienten fastende nå."
+      ]
+    ],
+    "E": [
+      [
+        "Hold pasienten varm",
+        "unødvendig",
+        "Ikke nødvendig nå."
+      ],
+      [
+        "Kle av og avkjøl",
+        "unødvendig",
+        "Ingen høy feber eller overoppheting."
+      ],
+      [
+        "Smertelindring",
+        "unødvendig",
+        "Ingen sterke smerter."
+      ],
+      [
+        "Febernedsettende",
+        "unødvendig",
+        "Ingen høy feber som trenger behandling nå."
+      ],
+      [
+        "Antibiotika",
+        "unødvendig",
+        "Ingen tegn til alvorlig bakteriell infeksjon."
+      ]
+    ],
+    "V": [
+      [
+        "Forhåndsvarsle sykehuset",
+        "",
+        ""
+      ],
+      [
+        "Send EKG og varsle PCI-senter",
+        "unødvendig",
+        "EKG viser ikke hjerteinfarkt med ST-heving."
+      ],
+      [
+        "Varsle hjerneslagsteamet",
+        "unødvendig",
+        "Ingen tegn til hjerneslag."
+      ],
+      [
+        "Rask transport, behandle underveis",
+        "",
+        ""
+      ],
+      [
+        "Behandle ferdig på stedet først",
+        "",
+        ""
+      ]
+    ]
+  },
+  "n": {
+    "A": 2,
+    "B": 2,
+    "C": 3,
+    "D": 2,
+    "E": 2,
+    "V": 2
+  }
+}

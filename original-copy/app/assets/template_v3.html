@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>__TITLE__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Hvit, klinisk flate. Eneste ornament er den gul/grønne battenburg-stripen fra ambulanser.
+     Triagefargene viser mestring: grønn = mestret, gul = på vei, rød = feil sist. */
+  --bg:#ffffff; --surface:#f4f7f5; --ink:#0d1813; --muted:#5b6a62; --line:#e1e8e4;
+  --brand:#0a6b45; --brand-dark:#07533a; --brand-soft:#e3f1ea; --hivis:#ffd21f; --hivis-soft:#fff7cf;
+  --ok:#14874f; --ok-bg:#e8f5ee; --warn:#c27a00; --warn-bg:#fdf3dc; --bad:#c6362c; --bad-bg:#fcebe9; --new:#cfd7d2;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:400 17px/1.5 var(--body);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top)}
+button,input,textarea{font:inherit;color:inherit}
+button{-webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+h1,h2,h3{margin:0}
+.stripe{height:12px;background:conic-gradient(var(--brand) 25%,var(--hivis) 0 50%,var(--brand) 0 75%,var(--hivis) 0) 0 0/24px 12px}
+.app{max-width:640px;margin:0 auto;padding:0 16px calc(104px + env(safe-area-inset-bottom))}
+.app.full{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+.top{padding:18px 0 14px}
+.appname{font:700 34px/0.95 var(--display);letter-spacing:.04em;text-transform:uppercase}
+.subrow{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:6px}
+.sub{font:500 14px/1.3 var(--body);color:var(--muted);min-width:0}
+.sync{flex:none;font:600 12px/1 var(--body);color:var(--muted);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--new);display:inline-block}
+.dot.on{background:var(--ok)}
+.eyebrow{font:700 14px/1 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:28px 0 8px;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:28px}
+.links{display:flex;align-items:center}
+.link{font:600 14px/1 var(--body);letter-spacing:0;text-transform:none;color:var(--brand);background:none;border:0;padding:0 8px;min-height:40px}
+.card{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
+.muted{color:var(--muted)}
+.small{font-size:14px;line-height:1.4}
+.num{font-variant-numeric:tabular-nums}
+.note{font:400 13px/1.45 var(--body);color:var(--muted);margin:10px 2px 0}
+.tbar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--new)}
+.tbar.mini{height:6px;border-radius:4px;margin-top:8px}
+.tbar span{display:block;height:100%}
+.g{background:var(--ok)}.y{background:var(--warn)}.r{background:var(--bad)}.n{background:var(--new)}
+.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.legend div{font:500 13px/1.25 var(--body);color:var(--muted)}
+.legend b{display:block;font:700 22px/1.1 var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;vertical-align:1px}
+.statusline{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;gap:10px}
+.statusline h2,.cardtitle{font:700 20px/1.1 var(--display);letter-spacing:.03em;text-transform:uppercase}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:14px;border:1px solid var(--line);background:#fff;font:600 17px/1.2 var(--body);padding:10px 18px;text-align:center}
+.btn:disabled{opacity:.45;cursor:default}
+.btn-primary{background:var(--brand);border-color:var(--brand);color:#fff;min-height:60px;flex-direction:column;gap:3px}
+.btn-primary small{font:500 13px/1.2 var(--body);opacity:.9}
+.btn-primary:not(:disabled):active{background:var(--brand-dark)}
+.btn-danger{border-color:var(--bad);color:var(--bad)}
+.btn-ghost{border:0;background:none;color:var(--brand);min-height:44px}
+.row{display:flex;gap:10px}
+.row>*{flex:1}
+.stack{display:grid;gap:10px}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.seg button{flex:1;border:0;background:#fff;min-height:44px;font:600 15px/1.15 var(--body);color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 4px}
+.seg button small{font:500 12px/1.1 var(--body);opacity:.8}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.seg button+button{border-left:1px solid var(--line)}
+.setting{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.setting+.setting{border-top:1px solid var(--line)}
+.setting .t{font:600 16px/1.25 var(--body)}
+.setting .d{font:400 13px/1.35 var(--body);color:var(--muted);margin-top:2px}
+.switch{width:52px;height:32px;border-radius:16px;border:0;background:var(--new);position:relative;flex:none;transition:background .15s}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+.switch[aria-checked="true"]{background:var(--brand)}
+.switch[aria-checked="true"]::after{transform:translateX(20px)}
+.list{border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
+.li{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 14px;width:100%;border:0;background:none;text-align:left;min-height:60px}
+.li+.li{border-top:1px solid var(--line)}
+.name{display:block;font:600 16px/1.25 var(--body)}
+.meta{display:block;font:400 13px/1.3 var(--body);color:var(--muted);margin-top:3px}
+.li.topic{grid-template-columns:1fr auto;gap:8px;padding:0 14px 0 0}
+.pick{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;border:0;background:none;text-align:left;padding:12px 0 12px 14px;width:100%;min-height:66px}
+.check{width:26px;height:26px;border-radius:8px;border:2px solid #b9c4be;display:grid;place-items:center;background:#fff;flex:none}
+.check svg{opacity:0}
+[aria-checked="true"] .check{background:var(--brand);border-color:var(--brand)}
+[aria-checked="true"] .check svg{opacity:1}
+.play{border:1px solid var(--line);background:#fff;border-radius:10px;min-width:52px;min-height:40px;font:600 14px/1 var(--body);color:var(--brand);padding:0 12px;display:inline-grid;place-items:center}
+.dots{display:flex;gap:4px;margin-top:6px}
+.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1.5px solid #b9c4be}
+.dots i.on{background:var(--brand);border-color:var(--brand)}
+.count{font:700 18px/1 var(--display);color:var(--brand);white-space:nowrap;min-width:30px}
+.li.more{grid-template-columns:1fr;text-align:center;color:var(--brand);font:600 15px/1.2 var(--body);min-height:50px}
+.sdot{width:12px;height:12px;border-radius:50%;background:var(--new);display:block}
+.sdot.s0{background:var(--bad)}.sdot.s1{background:var(--warn)}.sdot.s2{background:var(--ok)}
+
+/* hjem */
+.hero{border-radius:18px;padding:16px;background:var(--hivis-soft);border:1px solid #f0d873;display:flex;align-items:center;gap:16px}
+.hero .big{font:700 56px/0.9 var(--display);font-variant-numeric:tabular-nums;color:var(--ink)}
+.hero .lbl{font:700 17px/1.15 var(--display);letter-spacing:.04em;text-transform:uppercase}
+.hero .when{font:500 14px/1.3 var(--body);color:#5c4a00;margin-top:3px}
+.hero input{border:1px solid #e3c955;border-radius:10px;padding:8px 10px;background:#fff;min-height:44px}
+.daily{border:2px solid var(--brand);border-radius:18px;padding:16px;background:#fff;margin-top:14px}
+.daily .stats{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+.pill{font:600 13px/1 var(--body);padding:7px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.pill.hl{background:var(--brand-soft);border-color:#bfe0cf;color:var(--brand-dark)}
+.prog{height:10px;border-radius:5px;background:var(--surface);overflow:hidden;border:1px solid var(--line)}
+.prog>div{height:100%;background:conic-gradient(var(--brand) 25%,var(--hivis) 0 50%,var(--brand) 0 75%,var(--hivis) 0) 0 0/16px 8px;transition:width .25s ease}
+.goalline{display:flex;justify-content:space-between;font:600 14px/1.3 var(--body);color:var(--muted);margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{border:1px solid var(--line);border-radius:16px;background:#fff;padding:14px;text-align:left;min-height:96px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.tile .tt,.tile .td{display:block}
+.tile .tt{font:700 18px/1.1 var(--display);letter-spacing:.02em;text-transform:uppercase}
+.tile .td{font:500 13px/1.3 var(--body);color:var(--muted)}
+.tile svg{width:26px;height:26px;color:var(--brand)}
+.resume{display:flex;align-items:center;justify-content:space-between;gap:12px}
+
+/* quiz */
+.qtop{position:sticky;top:0;z-index:5;background:#fff;margin:0 -16px;padding:10px 16px 12px;border-bottom:1px solid var(--line)}
+.qtop .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.qtop .x{border:1px solid var(--line);background:#fff;border-radius:10px;min-height:40px;padding:0 14px;font:600 15px var(--body)}
+.qtop .pos{font:700 18px/1 var(--display);letter-spacing:.04em;text-transform:uppercase;text-align:center}
+.qtop .score{font:600 14px var(--body);color:var(--muted);min-width:64px;text-align:right}
+.timer{font:700 22px/1 var(--display);font-variant-numeric:tabular-nums;color:var(--bad)}
+.qcard{padding:18px 0 6px}
+.qcard.enter{animation:rise .22s ease-out}
+@keyframes rise{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:none}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{font:600 12px/1 var(--body);padding:6px 9px;border-radius:999px;background:var(--surface);color:var(--muted);border:1px solid var(--line)}
+.chip.exam{background:#fffbe6;border-color:#f0d873;color:#574600}
+.chip.study{background:#edf6f1;border-color:#c5e2d2;color:var(--brand-dark)}
+.chip.st-rod{background:var(--bad-bg);border-color:#f2c4bf;color:var(--bad)}
+.chip.st-gul{background:var(--warn-bg);border-color:#f1d9a1;color:#875800}
+.chip.st-gronn{background:var(--ok-bg);border-color:#b9e0ca;color:var(--ok)}
+.qtext{font:600 21px/1.35 var(--body);margin:2px 0 18px;text-wrap:pretty}
+.opts{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.opt{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:center;width:100%;min-height:64px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;text-align:left;font:500 17px/1.35 var(--body)}
+.opt .lt{width:32px;height:32px;border-radius:9px;background:var(--surface);display:grid;place-items:center;font:700 17px/1 var(--display)}
+.opt:not(:disabled):active{border-color:var(--brand);background:var(--surface)}
+.opt.correct{border-color:var(--ok);background:var(--ok-bg)}
+.opt.correct .lt{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.opt.wrong .lt{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.opt:disabled{cursor:default;color:var(--ink)}
+.fb{margin-top:16px;border-radius:14px;padding:14px 16px;background:var(--surface);border-left:5px solid var(--ok);scroll-margin-bottom:120px}
+.fb.bad{border-left-color:var(--bad)}
+.fb h3{font:700 20px/1.2 var(--display);letter-spacing:.03em;text-transform:uppercase;margin-bottom:6px}
+.fb.ok h3{color:var(--ok)}.fb.bad h3{color:var(--bad)}
+.fb .chosen{font:500 14px/1.4 var(--body);color:var(--muted);margin:0 0 8px}
+.fb .expl{font:500 17px/1.5 var(--body);margin:0 0 8px}
+.husk{margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:var(--hivis-soft);border-left:4px solid var(--hivis);font:600 15px/1.4 var(--body)}
+.husk b{font:700 13px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;margin-right:6px;color:#5c4a00}
+.morebtn{background:none;border:0;padding:8px 0;color:var(--brand);font:600 14px/1 var(--body);min-height:40px}
+.moretext{font:400 15px/1.5 var(--body);color:#2b3a33;margin:0 0 6px}
+.fb .ref{font-size:13px;color:var(--muted);margin:8px 0 0}
+.fbfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.reportlink{background:none;border:0;color:var(--muted);font:500 13px/1 var(--body);padding:10px 0;min-height:40px;text-decoration:underline;text-underline-offset:3px}
+.nextbar{position:sticky;bottom:0;padding:16px 0 calc(10px + env(safe-area-inset-bottom));background:linear-gradient(rgba(255,255,255,0),#fff 30%)}
+
+/* resultat */
+.bignum{font:700 72px/0.9 var(--display);font-variant-numeric:tabular-nums}
+.bignum small{font-size:34px;color:var(--muted)}
+.miss{padding:12px 14px}
+.miss+.miss{border-top:1px solid var(--line)}
+.miss .q{font:600 15px/1.35 var(--body)}
+.miss .a{font:500 14px/1.4 var(--body);color:var(--ok);margin-top:4px}
+
+/* eksamen */
+.steps{display:flex;gap:6px;margin-top:2px}
+.steps span{flex:1;height:5px;border-radius:3px;background:var(--line)}
+.steps span.on{background:var(--brand)}
+.steplbl{font:600 13px/1.2 var(--body);color:var(--muted);margin-top:6px;text-align:center}
+.task{font:600 19px/1.45 var(--body);margin:6px 0 14px;text-wrap:pretty}
+textarea{width:100%;min-height:150px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:400 16px/1.45 var(--body);resize:vertical;background:#fff}
+.checks{display:grid;gap:8px}
+.checkrow{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;text-align:left;width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff;font:500 16px/1.45 var(--body)}
+.checkrow[aria-checked="true"]{border-color:var(--ok);background:var(--ok-bg)}
+.checkrow .flag{display:block;font:600 12px/1.2 var(--body);color:var(--bad);margin-top:4px}
+.scorebar{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 6px;font:600 15px/1.2 var(--body)}
+.claudebox{border:1px solid #c5e2d2;background:#f3faf6;border-radius:14px;padding:12px 14px;margin:0 0 14px}
+.claudebox h3{font:700 16px/1.2 var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--brand-dark);margin-bottom:6px}
+.claudebox ul{margin:6px 0 0;padding-left:20px}
+.yours{white-space:pre-wrap;font:400 15px/1.45 var(--body);background:var(--surface);border-radius:12px;padding:10px 12px;margin:0 0 12px}
+.casetext{font:500 17px/1.5 var(--body);background:var(--surface);border-radius:14px;padding:14px 16px;margin:4px 0 14px;white-space:pre-line}
+
+/* les */
+.chiprow{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;margin:0 -16px;padding-left:16px;padding-right:16px;scrollbar-width:none}
+.chiprow::-webkit-scrollbar{display:none}
+.chipbtn{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font:600 14px/1 var(--body);color:var(--muted);min-height:38px}
+.chipbtn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.search{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;min-height:46px;background:#fff}
+.lesitem{padding:14px}
+.lesitem+.lesitem{border-top:1px solid var(--line)}
+.lesitem .q{font:600 16px/1.4 var(--body)}
+.lesitem .a{font:600 15px/1.4 var(--body);color:var(--ok);margin-top:6px}
+.lesitem .e{font:400 15px/1.5 var(--body);margin-top:6px}
+.lesitem ul{margin:6px 0 0;padding-left:20px;font-size:15px}
+
+/* fremgang */
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:12px}
+.kpi b{display:block;font:700 30px/1 var(--display);font-variant-numeric:tabular-nums;margin-bottom:4px}
+.kpi span{display:block;font:500 13px/1.3 var(--body);color:var(--muted)}
+.chart{display:grid;grid-template-columns:repeat(14,1fr);gap:5px;align-items:end;height:120px;margin-top:4px}
+.chart .col{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.chart .col i{display:block}
+.chart .col i:first-child{border-radius:3px 3px 0 0}
+.chart .col i.w{background:#f0b3ad}
+.chart .col i.c{background:var(--ok)}
+.chart .col.empty::after{content:"";display:block;height:3px;border-radius:2px;background:var(--line)}
+.chartx{display:grid;grid-template-columns:repeat(14,1fr);gap:5px;margin-top:6px;font:600 11px/1 var(--body);color:var(--muted);text-align:center}
+.chartx .today{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.weak{border:1px solid var(--line);border-left:5px solid var(--bad);border-radius:14px;padding:14px;background:#fff}
+.weak+.weak{margin-top:10px}
+.weak h3{font:700 18px/1.25 var(--body)}
+.weak .why{font:500 14px/1.4 var(--body);color:var(--muted);margin:4px 0 8px}
+.weak .read{font:500 14px/1.45 var(--body);background:var(--surface);border-radius:10px;padding:10px 12px;margin:8px 0}
+.weak .missq{font:400 14px/1.4 var(--body);margin:6px 0 0;padding-left:12px;border-left:2px solid var(--line)}
+.acc{font:700 19px/1 var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
+.acc.low{color:var(--bad)}.acc.mid{color:#875800}.acc.high{color:var(--ok)}.acc.none{color:var(--muted)}
+.empty-state{padding:18px;text-align:center;color:var(--muted)}
+
+/* ark (dialog) */
+.scrim{position:fixed;inset:0;background:rgba(13,24,19,.35);z-index:30}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:31;background:#fff;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-width:640px;margin:0 auto;box-shadow:0 -8px 30px rgba(13,24,19,.18);max-height:88vh;overflow:auto}
+.sheet h2{font:700 22px/1.1 var(--display);letter-spacing:.03em;text-transform:uppercase;margin-bottom:8px}
+.opts2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.opts2 button{min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font:600 15px var(--body)}
+.opts2 button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft);color:var(--brand-dark)}
+
+/* fanelinje */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar .in{max-width:640px;margin:0 auto;display:flex;padding:6px 4px 4px}
+.tabbar button{flex:1;border:0;background:none;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:600 12px/1 var(--body);color:var(--muted)}
+.tabbar .ic{width:56px;height:30px;border-radius:15px;display:grid;place-items:center;transition:background .15s}
+.tabbar button[aria-current="page"]{color:var(--brand-dark)}
+.tabbar button[aria-current="page"] .ic{background:var(--brand-soft)}
+.tabbar svg{width:24px;height:24px}
+.hidden{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stripe" aria-hidden="true"></div>
+<main class="app" id="app"></main>
+<div id="sheetroot"></div>
+<nav class="tabbar" id="tabbar" aria-label="Hovedmeny">
+  <div class="in">
+    <button type="button" data-tab="hjem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg></span>Hjem</button>
+    <button type="button" data-tab="flervalg"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h5"/><path d="m13.5 16 2 2 3.5-4"/></svg></span>Flervalg</button>
+    <button type="button" data-tab="eksamen"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h4"/></svg></span>Eksamen</button>
+    <button type="button" data-tab="fremgang"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M11 20V5M17 20v-6M2 20h20"/></svg></span>Fremgang</button>
+  </div>
+</nav>
+<script id="deck-data" type="application/json">__DECK_DATA__</script>
+<script src="deck.js"></script>
+<script>
+(function () {
+"use strict";
+let DATA = window.DECK || null;
+if (!DATA) { try { const t = document.getElementById("deck-data").textContent; if (t && t.trim()[0] === "{") DATA = JSON.parse(t); } catch (e) {} }
+if (!DATA) { document.getElementById("app").innerHTML = '<p style="padding:24px">Fant ikke spørsmålene (deck.js mangler).</p>'; return; }
+
+const TOPICS = DATA.topics, TOP = Object.fromEntries(TOPICS.map(t => [t.id, t]));
+const EXAMS = DATA.exams, EXAM = Object.fromEntries(EXAMS.map(e => [e.code, e])), NEX = EXAMS.length;
+const STUDY = Object.fromEntries((DATA.studySources || []).map(e => [e.code, e]));
+const THEMES = DATA.themes, THEME = Object.fromEntries(THEMES.map(t => [t.id, t]));
+const MC = DATA.mc, EX = DATA.ex, CASES = DATA.cases || [];
+const MCID = Object.fromEntries(MC.map(q => [q.id, q])), EXID = Object.fromEntries(EX.map(c => [c.id, c])), CASEID = Object.fromEntries(CASES.map(c => [c.id, c]));
+const LETTERS = ["A", "B", "C", "D", "E"], DAY = 864e5, MIN = 6e4;
+const INTERVAL = [0, 1, 3, 7, 14, 30];             // dager til neste repetisjon for boks 0–5
+const REDUCE = window.matchMedia ? matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+
+// ---------- avledede data ----------
+function taskId(d) { return String(d || "").split(" (")[0].trim(); }
+function weightOf(d) { const m = String(d || "").match(/\((\d+(?:[.,]\d+)?)\s*(?:p\b|%|poeng)/i); return m ? parseFloat(m[1].replace(",", ".")) : null; }
+function orderOf(d) { const s = String(d || ""); const del = s.match(/Del\s*(\d+)/i), o = s.match(/oppg\.?\s*(\d+)/i), k = s.match(/kortsvar\s*(\d+)/i); return (del ? +del[1] * 100 : 0) + (o ? +o[1] : k ? 500 + +k[1] : 999); }
+const TASKMC = {};
+for (const q of MC) {
+  let w = 0, km = null, kn = 0;
+  if (q.s && q.s.length) w = q.s.length > 1 ? 1 : 0.75;
+  if (q.sp && q.sp.length) w = Math.max(w, 0.55);
+  for (const k of (q.k || [])) { const n = THEME[k] ? THEME[k].exams.length : 0; if (n > kn) { kn = n; km = k; } w = Math.max(w, n >= 3 ? 1 : n === 2 ? 0.8 : 0.5); }
+  q.w = w; q.km = km;
+  for (const s of (q.s || [])) (TASKMC[s.c + "|" + taskId(s.d)] = TASKMC[s.c + "|" + taskId(s.d)] || []).push(q.id);
+}
+const EXSET = {};
+for (const c of EX) {
+  c.nDocs = new Set((c.s || []).map(s => s.c)).size;
+  let imp = c.nDocs; for (const k of (c.k || [])) if (THEME[k]) imp = Math.max(imp, THEME[k].exams.length); c.imp = imp;
+  const warm = new Set();
+  for (const s of (c.s || [])) {
+    (TASKMC[s.c + "|" + taskId(s.d)] || []).forEach(id => warm.add(id));
+    (EXSET[s.c] = EXSET[s.c] || []).push({ id: c.id, ord: orderOf(s.d), w: weightOf(s.d), d: s.d });
+  }
+  c.warm = [...warm].slice(0, 3);
+}
+for (const code in EXSET) {
+  const arr = EXSET[code].sort((a, b) => a.ord - b.ord);
+  const known = arr.map(x => x.w).filter(x => x); const def = known.length ? Math.min(...known) : 1;
+  arr.forEach(x => { if (!x.w) x.w = def; });
+}
+const short = q => q.q.length <= 120 && [q.a].concat(q.d).every(o => o.length <= 50);
+const LYN = { normal: MC.filter(q => q.t === "normal"), farma: MC.filter(q => q.t === "farma" && short(q)) };
+const LYNNAME = { normal: "Normalverdier", farma: "Legemidler" };
+
+// ---------- tilstand ----------
+const KEY = DATA.storageKey;
+const blank = () => ({ v: 3, u: 0, z: 0, mc: {}, ex: {}, days: {}, sel: null, size: 20, focus: true, deck: "alle", examDate: null, goal: 20, mock: {}, lyn: {}, cases: {} });
+let S = blank(), localOK = true;
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(blank(), JSON.parse(raw)); } catch (e) { localOK = false; }
+migrate();
+function migrate() {
+  for (const id in S.mc) { const s = S.mc[id]; if (s && s.b != null && !s.due) S.mc[id] = Object.assign({}, s, { due: (s.l || 0) + INTERVAL[Math.max(0, s.b)] * DAY + (s.b === 0 ? 10 * MIN : 0) }); }
+  for (const id in S.ex) { const s = S.ex[id]; if (s && s.k != null && !s.due) S.ex[id] = Object.assign({}, s, { due: (s.l || 0) + [1, 3, 10][s.k] * DAY }); }
+}
+let view = "hjem", R = null, OP = null, PV = null, CS = null, LES = { t: "alle", q: "", lim: 40 }, EXV = "oppgaver", EXF = "alle";
+let fromTab = "hjem", statsConfirm = false, allThemes = false, animIdx = -1, sheet = null, lynTimer = null, lynWait = null, pvTimer = null;
+const cloud = { ref: null, db: null, sample: null, state: "connecting", inflight: false, dirty: false, timer: null, fails: 0 };
+
+function saveLocal() { try { localStorage.setItem(KEY, JSON.stringify(S)); localOK = true; } catch (e) { localOK = false; } }
+function touch() { S.u = Date.now(); saveLocal(); scheduleCloud(); }
+function saveRound() { try { if (R && R.mode !== "lyn" && R.idx < R.items.length && view === "quiz") localStorage.setItem(KEY + "-round", JSON.stringify(R)); } catch (e) {} }
+function loadRound() { try { const r = JSON.parse(localStorage.getItem(KEY + "-round") || "null"); if (r && r.items && r.items.every(it => MCID[it.id]) && r.idx < r.items.length) return r; } catch (e) {} return null; }
+function clearRound() { try { localStorage.removeItem(KEY + "-round"); } catch (e) {} }
+function dayKey(d) { const x = d || new Date(); return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function pct(x) { return Math.round(x * 100) + " %"; }
+function accClass(a) { return a === null ? "none" : a < 0.6 ? "low" : a < 0.85 ? "mid" : "high"; }
+function scrollTop() { window.scrollTo(0, 0); }
+function mmss(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+
+function stat(id) { const s = S.mc[id]; if (!s || s.b == null) return "ny"; if (s.b === 0) return "rod"; return s.b >= 3 ? "gronn" : "gul"; }
+function isDue(id, now) { const s = S.mc[id]; return !!s && s.b != null && (now || Date.now()) >= (s.due || 0); }
+const STATUS_LABEL = { ny: "Ny", rod: "Feil sist", gul: "På vei", gronn: "Mestret" };
+function selected() { return S.sel === null ? TOPICS.map(t => t.id) : S.sel.filter(id => TOP[id]); }
+function srcLabel(s) { const e = EXAM[s.c] || STUDY[s.c]; return (e ? e.label : s.c) + (s.d ? " · " + s.d : ""); }
+function tally(qs) {
+  const t = { n: qs.length, g: 0, y: 0, r: 0, ny: 0, right: 0, wrong: 0 };
+  for (const q of qs) { const st = stat(q.id); if (st === "gronn") t.g++; else if (st === "gul") t.y++; else if (st === "rod") t.r++; else t.ny++; const s = S.mc[q.id]; if (s) { t.right += s.r || 0; t.wrong += s.w || 0; } }
+  t.acc = (t.right + t.wrong) ? t.right / (t.right + t.wrong) : null; return t;
+}
+function tbar(t, mini) { const n = Math.max(1, t.n); return `<span class="tbar${mini ? " mini" : ""}" aria-hidden="true"><span class="g" style="width:${100 * t.g / n}%"></span><span class="y" style="width:${100 * t.y / n}%"></span><span class="r" style="width:${100 * t.r / n}%"></span></span>`; }
+function todayCount() { return (S.days[dayKey()] || [0, 0])[0]; }
+function streak() { let n = 0; const d = new Date(); if (!(S.days[dayKey(d)] || [0])[0]) d.setDate(d.getDate() - 1); while ((S.days[dayKey(d)] || [0])[0] > 0) { n++; d.setDate(d.getDate() - 1); } return n; }
+function daysLeft() { if (!S.examDate) return null; const [y, m, d] = S.examDate.split("-").map(Number); const t = new Date(y, m - 1, d), now = new Date(); now.setHours(0, 0, 0, 0); return Math.round((t - now) / DAY); }
+
+// ---------- repetisjon ----------
+function recordMc(id, ok) {
+  const now = Date.now();
+  const s = Object.assign({ b: null, r: 0, w: 0, l: 0, due: 0 }, S.mc[id] || {});
+  if (ok) {
+    s.r++;
+    if (s.b == null || s.b === 0 || now >= (s.due || 0) - 3600e3) s.b = Math.min((s.b || 0) + 1, 5);   // tidlig repetisjon gir ikke opprykk
+    s.due = now + INTERVAL[s.b] * DAY;
+  } else { s.w++; s.b = 0; s.due = now + 10 * MIN; }
+  s.l = now; S.mc[id] = s;
+  const d = dayKey(), dd = (S.days[d] || [0, 0]).slice(); dd[0]++; if (ok) dd[1]++; S.days[d] = dd;
+}
+function recordEx(id, frac, miss) {
+  const now = Date.now(), prev = S.ex[id] || {};
+  const k = frac >= 0.8 ? 2 : frac >= 0.4 ? 1 : 0;
+  S.ex[id] = { k, l: now, n: (prev.n || 0) + 1, p: Math.round(frac * 100), miss, due: now + [1, 3, 10][k] * DAY };
+}
+function exStat(id) { const s = S.ex[id]; return !s ? -1 : s.k; }
+
+// ---------- runder ----------
+function makeItem(q, rep) { return { id: q.id, o: shuffle([{ t: q.a, c: 1 }].concat(q.d.map(t => ({ t, c: 0 })))), ch: null, rep: !!rep }; }
+function poolFor(src) {
+  if (src.type === "reds") return MC.filter(q => stat(q.id) === "rod");
+  if (src.type === "due") return MC.filter(q => isDue(q.id));
+  if (src.type === "topic") return MC.filter(q => q.t === src.id);
+  if (src.type === "theme") return MC.filter(q => (q.k || []).includes(src.id));
+  if (src.type === "ids") return (src.ids || []).map(id => MCID[id]).filter(Boolean);
+  const s = new Set(selected()); return MC.filter(q => s.has(q.t));
+}
+function labelFor(src) {
+  return src.type === "reds" ? "Repeter feil" : src.type === "due" ? "Forfalte repetisjoner" : src.type === "topic" ? (TOP[src.id] || {}).name || ""
+    : src.type === "theme" ? (THEME[src.id] || {}).label || "" : src.type === "ids" ? (src.label || "Feil fra forrige runde") : src.type === "daily" ? "Dagens økt" : "";
+}
+function pickRound(pool, size) {
+  const now = Date.now();
+  return pool.map(q => {
+    const s = S.mc[q.id]; let p;
+    if (!s || s.b == null) p = 1.0;
+    else if (now >= (s.due || 0)) p = s.b * 0.15;
+    else p = 2.5 + s.b * 0.5 + (now - (s.l || 0) < 20 * MIN ? 1.2 : 0);
+    if (S.focus) p -= 1.1 * q.w;
+    return { q, k: p + Math.random() };
+  }).sort((a, b) => a.k - b.k).slice(0, Math.min(size, pool.length)).map(x => x.q);
+}
+function newRound(qs, src, mode) { return { mode: mode || "normal", items: shuffle(qs.slice()).map(q => makeItem(q)), idx: 0, n1: 0, ok1: 0, wrong: [], topics: {}, src, label: labelFor(src) }; }
+function startRound(src, size) {
+  const pool = poolFor(src); if (!pool.length) return;
+  stopTimers(); R = newRound(pickRound(pool, size || S.size), src); animIdx = -1; go("quiz"); saveRound();
+}
+function dailyPlan() {
+  const now = Date.now();
+  const due = MC.filter(q => isDue(q.id, now)).sort((a, b) => (S.mc[a.id].b - S.mc[b.id].b) || (S.mc[a.id].due - S.mc[b.id].due));
+  const fresh = MC.filter(q => !S.mc[q.id] || S.mc[q.id].b == null).map(q => ({ q, k: -q.w + Math.random() * 0.4 })).sort((a, b) => a.k - b.k).map(x => x.q);
+  const nDue = Math.min(due.length, 12);
+  const items = due.slice(0, nDue).concat(fresh.slice(0, Math.max(0, 15 - nDue)));
+  return { due: due.length, nDue, nNew: items.length - nDue, items, card: nextCard() };
+}
+function nextCard(excl) {
+  const now = Date.now();
+  const cards = EX.filter(c => c.id !== excl);
+  const due = cards.filter(c => S.ex[c.id] && now >= (S.ex[c.id].due || 0)).sort((a, b) => S.ex[a.id].k - S.ex[b.id].k || b.imp - a.imp);
+  if (due.length) return due[0];
+  const fresh = cards.filter(c => !S.ex[c.id]).map(c => ({ c, k: -c.imp + Math.random() })).sort((a, b) => a.k - b.k);
+  return fresh.length ? fresh[0].c : null;
+}
+function startDaily() { const p = dailyPlan(); if (!p.items.length) return; stopTimers(); R = newRound(p.items, { type: "daily" }); animIdx = -1; go("quiz"); saveRound(); }
+function answer(i) {
+  const it = R && R.items[R.idx]; if (!it || it.ch !== null || !it.o[i]) return;
+  it.st0 = stat(it.id); it.ch = i;
+  const ok = !!it.o[i].c, q = MCID[it.id];
+  recordMc(it.id, ok);
+  if (!it.rep) { R.n1++; if (ok) R.ok1++; else R.wrong.push(it.id); const tp = R.topics[q.t] || [0, 0]; tp[0]++; if (ok) tp[1]++; R.topics[q.t] = tp; }
+  if (R.mode === "lyn") { touch(); render(); clearTimeout(lynWait); lynWait = setTimeout(nextQ, ok ? 700 : 1800); return; }
+  if (!ok && !it.rep) R.items.splice(Math.min(R.items.length, R.idx + 4), 0, makeItem(q, true));
+  touch(); saveRound(); render();
+  const fb = document.getElementById("fb");
+  if (fb && fb.scrollIntoView) fb.scrollIntoView({ block: "nearest", behavior: REDUCE.matches ? "auto" : "smooth" });
+  const nb = document.getElementById("nextbtn"); if (nb) { try { nb.focus({ preventScroll: true }); } catch (e) {} }
+}
+function nextQ() {
+  if (!R) return; clearTimeout(lynWait);
+  if (R.mode === "lyn") {
+    if (Date.now() >= R.endAt) return finishLyn();
+    R.idx++; if (R.idx >= R.items.length) { R.items = R.items.concat(shuffle(LYN[R.kind].slice()).map(q => makeItem(q))); }
+    render(); return;
+  }
+  if (R.idx < R.items.length - 1) { R.idx++; saveRound(); render(); scrollTop(); }
+  else { clearRound(); go("result"); }
+}
+function startLyn(kind) {
+  if (!LYN[kind] || !LYN[kind].length) return;
+  stopTimers(); R = newRound(LYN[kind], { type: "lyn", id: kind }, "lyn"); R.kind = kind; R.label = "Lynrunde: " + LYNNAME[kind].toLowerCase(); R.endAt = Date.now() + 60e3;
+  animIdx = -1; go("quiz");
+  lynTimer = setInterval(() => { const el = document.getElementById("timer"); const left = R ? R.endAt - Date.now() : 0; if (el) el.textContent = mmss(left); if (left <= 0) finishLyn(); }, 250);
+}
+function finishLyn() { if (!R || R.mode !== "lyn") return; stopTimers(); const prev = S.lyn[R.kind] || 0; R.record = R.ok1 > prev; if (R.ok1 > prev) { S.lyn = Object.assign({}, S.lyn, { [R.kind]: R.ok1 }); touch(); } go("result"); }
+function stopTimers() { clearInterval(lynTimer); lynTimer = null; clearTimeout(lynWait); clearInterval(pvTimer); pvTimer = null; }
+
+// ---------- eksamensoppgaver ----------
+function startTask(id, mock) {
+  const c = EXID[id]; if (!c) return;
+  const warm = mock ? [] : c.warm.map(x => MCID[x]).filter(Boolean).map(q => makeItem(q));
+  OP = { id, step: warm.length ? "warm" : "svar", warm, wi: 0, text: "", checked: [], fb: null, busy: false, mock: !!mock, err: "" };
+  go(mock ? "prove" : "oppgave");
+}
+function finishTask() {
+  const c = EXID[OP.id], n = c.p.length, got = OP.checked.length, frac = n ? got / n : 0;
+  const miss = c.p.map((_, i) => i).filter(i => !OP.checked.includes(i));
+  recordEx(OP.id, frac, miss); touch();
+  if (OP.mock && PV) { PV.res[OP.id] = frac; PV.idx++; OP = null; if (PV.idx >= PV.ids.length) finishMock(); else startTask(PV.ids[PV.idx], true); return; }
+  OP.step = "ferdig"; OP.frac = frac; render(); scrollTop();
+}
+function startMock(code) {
+  const set = EXSET[code]; if (!set || !set.length) return;
+  stopTimers(); PV = { code, ids: set.map(x => x.id), w: Object.fromEntries(set.map(x => [x.id, x.w])), idx: 0, start: Date.now(), res: {}, done: false };
+  startTask(PV.ids[0], true);
+  pvTimer = setInterval(() => { const el = document.getElementById("pvtime"); if (el && PV) el.textContent = mmss(Date.now() - PV.start); }, 1000);
+}
+function finishMock() {
+  stopTimers();
+  let sw = 0, sp = 0; for (const id of PV.ids) { sw += PV.w[id]; sp += PV.w[id] * (PV.res[id] || 0); }
+  PV.pct = sw ? sp / sw : 0; PV.t = Date.now() - PV.start; PV.done = true;
+  const list = (S.mock[PV.code] || []).concat([{ d: dayKey(), ts: Date.now(), pct: Math.round(PV.pct * 100), t: Math.round(PV.t / 1000) }]).slice(-10);
+  S.mock = Object.assign({}, S.mock, { [PV.code]: list }); touch(); go("prove"); scrollTop();
+}
+async function askClaude() {
+  const c = EXID[OP.id]; if (!cloud.sample || OP.busy) return;
+  OP.busy = true; OP.err = ""; render();
+  const prompt = "Du er sensor i emnet " + (DATA.subtitle || DATA.title) + ". Vurder studentens svar på eksamensoppgaven mot punktene fra sensorveiledningen. Vær vennlig, enkel og konkret, og skriv på norsk bokmål.\n\nOppgave:\n" + c.q +
+    "\n\nPunkter fra sensorveiledningen (nummerert):\n" + c.p.map((p, i) => (i + 1) + ". " + p).join("\n") +
+    "\n\nStudentens svar:\n" + OP.text +
+    '\n\nSvar bare med JSON på denne formen: {"dekket":[numrene på punktene studenten har fått med],"mangler":["kort om det viktigste som mangler"],"feil":["faglige feil i svaret, tom liste hvis ingen"],"tilbakemelding":"2–3 enkle og konkrete setninger","prosent":tall fra 0 til 100}';
+  let val = null;
+  try {
+    if (typeof cloud.sample.json === "function") { try { val = await cloud.sample.json(prompt, { modelTier: "default" }); } catch (e) { if (e && (e.code === "not_granted" || e.code === "rate_limited")) throw e; } }
+    if (!val || typeof val !== "object") { const r = await cloud.sample(prompt, { modelTier: "default" }); const m = String(r && r.text || "").match(/\{[\s\S]*\}/); val = m ? JSON.parse(m[0]) : null; }
+    if (!val) throw { code: "parse" };
+    OP.fb = val;
+    const covered = (val.dekket || []).map(n => +n - 1).filter(i => i >= 0 && i < c.p.length);
+    OP.checked = [...new Set(covered)]; OP.step = "sjekk";
+  } catch (e) {
+    if (e && e.code === "not_granted") { cloud.sample = null; OP.err = "Claude-tilbakemelding er ikke tilgjengelig her."; }
+    else if (e && e.code === "rate_limited") OP.err = "Claude har mye å gjøre akkurat nå. Prøv igjen om litt.";
+    else OP.err = "Fikk ikke svar fra Claude. Du kan krysse av selv.";
+  }
+  OP.busy = false; render();
+}
+
+// ---------- caser ----------
+function startCase(id) {
+  const c = CASEID[id]; if (!c) return;
+  CS = { id, phase: "intro", idx: 0, ok: 0, items: c.steps.map(st => ({ st, o: shuffle([{ t: st.a, c: 1 }].concat(st.d.map(t => ({ t, c: 0 })))), ch: null })) };
+  go("case");
+}
+function caseAnswer(i) {
+  const it = CS.items[CS.idx]; if (!it || it.ch !== null) return;
+  it.ch = i; if (it.o[i].c) CS.ok++; render();
+  const fb = document.getElementById("fb"); if (fb && fb.scrollIntoView) fb.scrollIntoView({ block: "nearest", behavior: REDUCE.matches ? "auto" : "smooth" });
+}
+function caseNext() {
+  if (CS.idx < CS.items.length - 1) { CS.idx++; render(); scrollTop(); return; }
+  CS.phase = "end"; const prev = S.cases[CS.id] || {};
+  S.cases[CS.id] = { best: Math.max(prev.best || 0, CS.ok), n: (prev.n || 0) + 1, l: Date.now(), of: CS.items.length };
+  touch(); render(); scrollTop();
+}
+
+// ---------- navigasjon ----------
+const TABS = ["hjem", "flervalg", "eksamen", "fremgang"];
+const FULL = ["quiz", "oppgave", "prove", "case"];
+function go(v) { if (TABS.includes(view) && !TABS.includes(v)) fromTab = view; view = v; if (TABS.includes(v)) { try { history.replaceState(null, "", "#" + v); } catch (e) {} } render(); scrollTop(); }
+function tabOf(v) { return TABS.includes(v) ? v : fromTab; }
+
+function render() {
+  let html;
+  if (view === "quiz" && R) html = vQuiz();
+  else if (view === "result" && R) html = vResult();
+  else if (view === "oppgave" && OP) html = vTask();
+  else if (view === "prove" && (OP || PV)) html = vMock();
+  else if (view === "case" && CS) html = vCase();
+  else if (view === "les") html = vLes();
+  else if (view === "flervalg") html = vFlervalg();
+  else if (view === "eksamen") html = vEksamen();
+  else if (view === "fremgang") html = vStats();
+  else { view = "hjem"; html = vHjem(); }
+  const app = document.getElementById("app");
+  app.innerHTML = html;
+  const full = FULL.includes(view);
+  app.classList.toggle("full", full);
+  document.getElementById("tabbar").classList.toggle("hidden", full);
+  const cur = tabOf(view);
+  document.querySelectorAll(".tabbar button").forEach(b => { if (b.dataset.tab === cur) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
+  renderSheet();
+}
+function syncInner() { const on = cloud.state === "cloud"; const txt = on ? "Lagret på kontoen" : cloud.state === "connecting" ? "Kobler til" : (localOK ? "Lagret på enheten" : "Lagres ikke"); return `<span class="dot${on ? " on" : ""}"></span>${txt}`; }
+function whereText() { if (cloud.state === "cloud") return "Fremgangen lagres på Claude-kontoen din og følger deg mellom Claude-appen og Safari."; if (localOK) return "Fremgangen lagres på denne enheten. Åpner du appen et annet sted, starter du på nytt der."; return "Fremgangen kan ikke lagres i denne visningen."; }
+function paintSync() { const el = document.getElementById("sync"); if (el) el.innerHTML = syncInner(); const n = document.getElementById("where"); if (n) n.textContent = whereText(); }
+function header(sub) { return `<header class="top"><div class="appname">${esc(DATA.appName)}</div><div class="subrow"><span class="sub">${esc(sub || DATA.subtitle)}</span><span class="sync" id="sync">${syncInner()}</span></div></header>`; }
+const CHECK = `<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5 5.5 10.5 11.5 3.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ICON = {
+  bolt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',
+  pill: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="m9.5 8.5 5 7"/></svg>',
+  amb: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V8a1 1 0 0 1 1-1h10v10"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/><path d="M8 9.5v4M6 11.5h4"/></svg>',
+  book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M8 7h7"/></svg>'
+};
+
+// ---------- hjem ----------
+function vHjem() {
+  const plan = dailyPlan(), done = todayCount(), goal = S.goal || 20, st = streak(), dl = daysLeft();
+  const saved = loadRound();
+  let h = header();
+  if (dl === null) h += `<section class="hero"><div style="flex:1"><div class="lbl">Når er eksamen?</div><div class="when">Sett datoen, så får du nedtelling.</div></div><div class="stack" style="gap:6px"><input type="date" id="examdate" aria-label="Eksamensdato"><button type="button" class="btn" data-act="setdate" style="min-height:44px">Lagre</button></div></section>`;
+  else h += `<section class="hero"><div class="big num">${dl > 0 ? dl : dl === 0 ? "0" : "–"}</div><div style="flex:1"><div class="lbl">${dl > 1 ? "dager til eksamen" : dl === 1 ? "dag til eksamen" : dl === 0 ? "Eksamen er i dag" : "Eksamen er over"}</div><div class="when">${esc(new Date(S.examDate + "T12:00").toLocaleDateString("nb-NO", { weekday: "long", day: "numeric", month: "long" }))}</div></div><button type="button" class="link" data-act="cleardate">Endre</button></section>`;
+  const goalPct = Math.min(1, done / goal);
+  h += `<section class="daily" aria-label="Dagens økt"><div class="statusline" style="margin:0"><h2 class="cardtitle">Dagens økt</h2><span class="small muted num">${st ? st + (st === 1 ? " dag" : " dager") + " på rad" : "Start en ny rekke i dag"}</span></div>
+    <div class="stats"><span class="pill${plan.nDue ? " hl" : ""}">${plan.nDue} repetisjoner</span><span class="pill">${plan.nNew} nye eksamensnære</span>${plan.card ? '<span class="pill">1 eksamensoppgave</span>' : ""}</div>
+    <div class="prog" role="progressbar" aria-label="Dagens mål" aria-valuemin="0" aria-valuemax="${goal}" aria-valuenow="${Math.min(done, goal)}"><div style="width:${100 * goalPct}%"></div></div>
+    <div class="goalline num"><span>${done} av ${goal} svar i dag</span><span>${goalPct >= 1 ? "Mål nådd" : (goal - done) + " igjen"}</span></div>
+    <div class="stack" style="margin-top:12px"><button type="button" class="btn btn-primary" data-act="daily" ${plan.items.length ? "" : "disabled"}>${goalPct >= 1 ? "Ta en runde til" : "Start dagens økt"}<small>${plan.items.length} spørsmål · ca. ${Math.max(5, Math.round(plan.items.length * 0.6))} min</small></button>
+    ${plan.card ? `<button type="button" class="btn" data-act="task" data-id="${esc(plan.card.id)}">Dagens eksamensoppgave</button>` : ""}</div></section>`;
+  if (saved) h += `<section class="card resume" style="margin-top:14px"><div><div class="name">Fortsett der du slapp</div><div class="meta num">${esc(saved.label || "Flervalg")} · spørsmål ${saved.idx + 1} av ${saved.items.length}</div></div><button type="button" class="play" data-act="resume">Fortsett</button></section>`;
+  const weak = weakestTheme();
+  if (weak) h += `<div class="eyebrow">Ukas svakeste gjenganger</div><div class="list"><button type="button" class="li" data-act="theme" data-id="${esc(weak.th.id)}"><span class="count num">${weak.th.exams.length}/${NEX}</span><span><span class="name">${esc(weak.th.label)}</span><span class="meta">${weak.acc === null ? "Ikke øvd ennå – går igjen på " + weak.th.exams.length + " eksamener" : pct(weak.acc) + " riktig · går igjen på " + weak.th.exams.length + " eksamener"}</span></span><span class="play" aria-hidden="true">Øv</span></button></div>`;
+  h += `<div class="eyebrow">Mer å øve på</div><div class="tiles">
+    <button type="button" class="tile" data-act="lyn" data-k="normal" ${LYN.normal.length ? "" : "disabled"}>${ICON.bolt}<span><span class="tt">Lynrunde</span><span class="td">Normalverdier · 60 sek${S.lyn.normal ? " · rekord " + S.lyn.normal : ""}</span></span></button>
+    <button type="button" class="tile" data-act="lyn" data-k="farma" ${LYN.farma.length ? "" : "disabled"}>${ICON.pill}<span><span class="tt">Lynrunde</span><span class="td">Legemidler · 60 sek${S.lyn.farma ? " · rekord " + S.lyn.farma : ""}</span></span></button>
+    <button type="button" class="tile" data-act="exv" data-k="caser">${ICON.amb}<span><span class="tt">Case-trener</span><span class="td">${CASES.length} caser steg for steg</span></span></button>
+    <button type="button" class="tile" data-act="les">${ICON.book}<span><span class="tt">Les-modus</span><span class="td">Alle spørsmål med svar</span></span></button></div>`;
+  h += `<p class="note" style="margin-top:22px">${MC.length} flervalg, ${EX.length} eksamensoppgaver og ${CASES.length} caser. Ved tvil gjelder pensum. Oppdatert ${esc(DATA.built)}.</p><p class="note">På iPhone: åpne siden i Safari, trykk Del og velg «Legg til på Hjem-skjerm».</p>`;
+  return h;
+}
+function weakestTheme() {
+  const th = THEMES.filter(t => t.exams.length >= 2 && t.nMc > 0).map(t => Object.assign({ th: t }, tally(MC.filter(q => (q.k || []).includes(t.id)))));
+  const tried = th.filter(x => x.right + x.wrong >= 3).map(x => Object.assign(x, { sc: (x.right + 1) / (x.right + x.wrong + 2) })).sort((a, b) => a.sc - b.sc);
+  if (tried.length && tried[0].sc < 0.85) return tried[0];
+  const untried = th.filter(x => x.right + x.wrong === 0).sort((a, b) => b.th.exams.length - a.th.exams.length);
+  return untried[0] || tried[0] || null;
+}
+
+// ---------- flervalg ----------
+function themeRow(t) {
+  const qs = MC.filter(q => (q.k || []).includes(t.id)), tt = tally(qs);
+  return `<button type="button" class="li" data-act="theme" data-id="${esc(t.id)}"><span class="count num">${t.exams.length}/${NEX}</span><span><span class="name">${esc(t.label)}</span><span class="dots" aria-hidden="true">${EXAMS.map(e => `<i class="${t.exams.includes(e.code) ? "on" : ""}"></i>`).join("")}</span><span class="meta num">${qs.length} spørsmål${tt.acc !== null ? " · " + pct(tt.acc) + " riktig" : ""}</span></span><span class="play" aria-hidden="true">Øv</span></button>`;
+}
+function vFlervalg() {
+  const sel = selected(), selSet = new Set(sel), pool = MC.filter(q => selSet.has(q.t)), all = tally(MC);
+  const reds = MC.filter(q => stat(q.id) === "rod").length, due = MC.filter(q => isDue(q.id)).length;
+  const themes = THEMES.filter(t => t.exams.length >= 2 && t.nMc > 0).sort((a, b) => b.exams.length - a.exams.length || a.label.localeCompare(b.label, "nb"));
+  const cut = Math.max(themes.filter(t => t.exams.length >= 3).length, Math.min(6, themes.length)), shown = allThemes ? themes : themes.slice(0, cut);
+  let h = header("Flervalg");
+  h += `<section class="card" aria-label="Status"><div class="statusline"><h2>Status</h2><span class="small muted num">${all.g} av ${all.n} mestret</span></div>${tbar(all)}<div class="legend"><div><b>${all.g}</b><i class="g"></i>Mestret</div><div><b>${all.y}</b><i class="y"></i>På vei</div><div><b>${all.r}</b><i class="r"></i>Feil sist</div><div><b>${all.ny}</b><i class="n"></i>Ikke sett</div></div></section>`;
+  h += `<div class="stack" style="margin-top:14px"><button type="button" class="btn btn-primary" data-act="start" ${pool.length ? "" : "disabled"}>Start flervalg<small>${Math.min(S.size, pool.length)} spørsmål · ${sel.length === TOPICS.length ? "alle tema" : sel.length + " av " + TOPICS.length + " tema"}${S.focus ? " · eksamensfokus" : ""}</small></button>
+    <div class="row"><button type="button" class="btn" data-act="due" ${due ? "" : "disabled"}>Forfalt (${due})</button><button type="button" class="btn" data-act="reds" ${reds ? "" : "disabled"}>Feil sist (${reds})</button></div></div>`;
+  h += `<div class="card" style="margin-top:14px;padding:4px 16px"><div class="setting"><div><div class="t">Eksamensfokus</div><div class="d">Spørsmål som ligner tidligere eksamensoppgaver kommer oftere</div></div><button type="button" class="switch" role="switch" aria-checked="${S.focus}" aria-label="Eksamensfokus" data-act="focus"></button></div>
+    <div class="setting"><div class="t">Spørsmål per runde</div><div class="seg" style="width:168px">${[10, 20, 40].map(n => `<button type="button" data-act="size" data-n="${n}" aria-pressed="${S.size === n}">${n}</button>`).join("")}</div></div>
+    <div class="setting"><div class="t">Dagens mål (svar)</div><div class="seg" style="width:168px">${[10, 20, 40].map(n => `<button type="button" data-act="goal" data-n="${n}" aria-pressed="${(S.goal || 20) === n}">${n}</button>`).join("")}</div></div></div>`;
+  if (themes.length) { h += `<div class="eyebrow">Gjengangere på eksamen</div><div class="list">` + shown.map(themeRow).join(""); if (themes.length > cut) h += `<button type="button" class="li more" data-act="morethemes">${allThemes ? "Vis færre" : "Vis alle " + themes.length + " gjengangere"}</button>`; h += `</div><p class="note">Prikkene viser hvilke av de ${NEX} eksamenene temaet var med på: ${EXAMS.map(e => esc(e.label)).join(" · ")}.</p>`; }
+  h += `<div class="eyebrow">Tema<span class="links"><button type="button" class="link" data-act="all">Velg alle</button><button type="button" class="link" data-act="none">Fjern alle</button></span></div><div class="list">` + TOPICS.map(t => {
+    const qs = MC.filter(q => q.t === t.id); if (!qs.length) return ""; const tt = tally(qs), on = selSet.has(t.id);
+    return `<div class="li topic"><button type="button" class="pick" role="checkbox" aria-checked="${on}" data-act="toggle" data-id="${esc(t.id)}"><span class="check" aria-hidden="true">${CHECK}</span><span><span class="name">${esc(t.name)}</span><span class="meta num">${qs.length} spørsmål${tt.acc !== null ? " · " + pct(tt.acc) + " riktig" : ""}${tt.r ? " · " + tt.r + " feil sist" : ""}</span>${tbar(tt, true)}</span></button><button type="button" class="play" data-act="topic" data-id="${esc(t.id)}" aria-label="Øv bare på ${esc(t.name)}">Øv</button></div>`;
+  }).join("") + `</div><p class="note">Avkryssede tema brukes i «Start flervalg». «Øv» gir en runde med bare det temaet. Les alle svarene i <button type="button" class="link" data-act="les" style="padding:0;min-height:0">les-modus</button>.</p>`;
+  return h;
+}
+
+// ---------- quiz ----------
+function fbBlock(q, ok, chosen, ci, rep, idAttr) {
+  let h = `<div class="fb ${ok ? "ok" : "bad"}" ${idAttr ? 'id="fb"' : ""} role="status"><h3>${ok ? "Riktig!" : "Feil – riktig svar er " + LETTERS[ci]}</h3>`;
+  if (!ok && chosen) h += `<p class="chosen">Du valgte: ${esc(chosen)}</p>`;
+  h += `<p class="expl">${esc(q.e)}</p>`;
+  if (q.h) h += `<div class="husk"><b>Husk</b>${esc(q.h)}</div>`;
+  if (q.m) h += `<details><summary class="morebtn">Vis mer</summary><p class="moretext">${esc(q.m)}</p></details>`;
+  if (q.r) h += `<p class="ref">Pensum: ${esc(q.r)} (sidetall fra sensorveiledningen)</p>`;
+  if (q.s && q.s.length > 1) h += `<p class="ref">Også gitt: ${q.s.slice(1).map(s => esc(srcLabel(s))).join(" · ")}</p>`;
+  if (rep) h += `<p class="ref">Spørsmålet kommer tilbake senere i runden.</p>`;
+  h += `<div class="fbfoot"><span></span><button type="button" class="reportlink" data-act="report" data-id="${esc(q.id)}">Rapporter feil</button></div></div>`;
+  return h;
+}
+function chipsFor(q, st, rep) {
+  let c = `<span class="chip">${esc(TOP[q.t] ? TOP[q.t].name : q.t)}</span><span class="chip st-${st}">${STATUS_LABEL[st]}</span>`;
+  if (q.s && q.s.length) c += `<span class="chip exam">Eksamen: ${esc(srcLabel(q.s[0]))}${q.s.length > 1 ? " +" + (q.s.length - 1) : ""}</span>`;
+  else if (q.km && THEME[q.km] && THEME[q.km].exams.length >= 2) c += `<span class="chip exam">Gjenganger: ${THEME[q.km].exams.length} av ${NEX} eksamener</span>`;
+  if (q.sp && q.sp.length && !(q.s && q.s.length)) c += `<span class="chip study">${esc(srcLabel(q.sp[0]))}</span>`;
+  if (rep) c += `<span class="chip">Nytt forsøk</span>`;
+  return c;
+}
+function optsHtml(it, act) {
+  const answered = it.ch !== null;
+  return `<ol class="opts">` + it.o.map((o, i) => { let cls = "opt"; if (answered) cls += o.c ? " correct" : i === it.ch ? " wrong" : " dim"; return `<li><button type="button" class="${cls}" data-act="${act}" data-i="${i}" ${answered ? "disabled" : ""}><span class="lt">${LETTERS[i]}</span><span>${esc(o.t)}</span></button></li>`; }).join("") + `</ol>`;
+}
+function vQuiz() {
+  const it = R.items[R.idx];
+  if (!it || !MCID[it.id]) { if (R.mode === "lyn") { finishLyn(); return vResult(); } view = "result"; return vResult(); }
+  const q = MCID[it.id], answered = it.ch !== null, ok = answered && !!it.o[it.ch].c, lyn = R.mode === "lyn";
+  const total = R.items.length, done = R.items.filter(x => x.ch !== null).length, st = answered ? (it.st0 || "ny") : stat(q.id);
+  const enter = animIdx !== R.idx; animIdx = R.idx;
+  let h = `<div class="qtop"><div class="bar"><button type="button" class="x" data-act="quit">Avslutt</button>`;
+  h += lyn ? `<span class="pos">${esc(LYNNAME[R.kind])}</span><span class="timer num" id="timer">${mmss(R.endAt - Date.now())}</span></div><div class="small muted num" style="text-align:center">${R.ok1} riktige</div></div>`
+    : `<span class="pos num">Spørsmål ${R.idx + 1} av ${total}</span><span class="score num">${R.ok1} riktige</span></div><div class="prog" role="progressbar" aria-label="Fremdrift i runden" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${done}"><div style="width:${100 * done / total}%"></div></div></div>`;
+  h += `<article class="qcard${enter ? " enter" : ""}"><div class="chips">${lyn ? `<span class="chip">${esc(TOP[q.t] ? TOP[q.t].name : q.t)}</span>` : chipsFor(q, st, it.rep)}</div><h1 class="qtext">${esc(q.q)}</h1>${optsHtml(it, "ans")}`;
+  if (answered) {
+    const ci = it.o.findIndex(o => o.c);
+    if (lyn) h += `<div class="fb ${ok ? "ok" : "bad"}" id="fb" role="status"><h3>${ok ? "Riktig!" : "Riktig svar: " + LETTERS[ci]}</h3>${ok ? "" : `<p class="expl">${esc(q.h || q.e)}</p>`}</div>`;
+    else h += fbBlock(q, ok, ok ? "" : it.o[it.ch].t, ci, !ok && !it.rep, true);
+  }
+  h += `</article>`;
+  if (!lyn) h += `<div class="nextbar"><button type="button" class="btn btn-primary" id="nextbtn" data-act="next" ${answered ? "" : "disabled"} style="min-height:56px">${R.idx < total - 1 ? "Neste" : "Se resultat"}</button></div>`;
+  else if (answered) h += `<div class="nextbar"><button type="button" class="btn btn-primary" id="nextbtn" data-act="next" style="min-height:56px">Neste</button></div>`;
+  return h;
+}
+function vResult() {
+  const n = R.n1, ok = R.ok1, lyn = R.mode === "lyn";
+  let h = header(lyn ? R.label : "Runde ferdig" + (R.label ? " · " + R.label : ""));
+  if (lyn) h += `<section class="card"><div class="bignum num">${ok}<small> riktige</small></div><p class="small muted" style="margin:8px 0 0">${n} svar på 60 sekunder${R.record ? " · ny rekord!" : S.lyn[R.kind] ? " · rekorden din er " + S.lyn[R.kind] : ""}</p></section>`;
+  else {
+    h += `<section class="card"><div class="bignum num">${ok}<small>/${n}</small></div><p class="small muted" style="margin:8px 0 0">${n ? pct(ok / n) + " riktig på første forsøk" : "Ingen spørsmål besvart"}</p>`;
+    const tps = Object.entries(R.topics);
+    if (tps.length > 1) h += `<div style="margin-top:12px">` + tps.sort((a, b) => a[1][1] / a[1][0] - b[1][1] / b[1][0]).map(([t, v]) => `<div class="setting" style="padding:9px 0"><span class="small">${esc(TOP[t] ? TOP[t].name : t)}</span><span class="acc num ${accClass(v[1] / v[0])}">${v[1]}/${v[0]}</span></div>`).join("") + `</div>`;
+    h += `</section>`;
+  }
+  const card = R.src && R.src.type === "daily" ? nextCard() : null;
+  h += `<div class="stack" style="margin-top:14px">`;
+  if (card) h += `<button type="button" class="btn btn-primary" data-act="task" data-id="${esc(card.id)}">Ta dagens eksamensoppgave<small>${esc(card.q.slice(0, 70))}${card.q.length > 70 ? "…" : ""}</small></button>`;
+  if (R.wrong.length && !lyn) h += `<button type="button" class="btn${card ? "" : " btn-primary"}" data-act="redo">Øv på feilene (${R.wrong.length})</button>`;
+  h += lyn ? `<div class="row"><button type="button" class="btn" data-act="lyn" data-k="${R.kind}">Prøv igjen</button><button type="button" class="btn" data-tab="hjem">Til start</button></div>`
+    : `<div class="row"><button type="button" class="btn" data-act="again">Ny runde</button><button type="button" class="btn" data-tab="${tabOf("result")}">Ferdig</button></div>`;
+  h += `</div>`;
+  if (R.wrong.length) h += `<div class="eyebrow">Dette bommet du på</div><div class="list">` + R.wrong.map(id => { const q = MCID[id]; return q ? `<div class="miss"><div class="q">${esc(q.q)}</div><div class="a">Riktig: ${esc(q.a)}</div>${q.h ? `<div class="small muted" style="margin-top:4px">Husk: ${esc(q.h)}</div>` : ""}</div>` : ""; }).join("") + `</div>`;
+  return h;
+}
+
+// ---------- eksamen-fanen ----------
+function cardRow(c) {
+  const s = S.ex[c.id], cls = s ? "s" + s.k : "";
+  const src = (c.s || [])[0], label = src ? srcLabel(src) : (c.sp || [])[0] ? srcLabel(c.sp[0]) : "";
+  return `<button type="button" class="li" data-act="task" data-id="${esc(c.id)}"><span class="sdot ${cls}" aria-hidden="true"></span><span><span class="name" style="font-weight:600">${esc(c.q.length > 110 ? c.q.slice(0, 108) + "…" : c.q)}</span><span class="meta">${esc(label)}${s ? " · sist " + s.p + " %" : ""}${c.nDocs >= 2 ? " · gitt " + c.nDocs + " ganger" : ""}</span></span><span class="play" aria-hidden="true">Øv</span></button>`;
+}
+function vEksamen() {
+  let h = header("Eksamen");
+  h += `<div class="seg" style="margin-bottom:14px">${[["oppgaver", "Oppgaver", EX.length], ["prove", "Prøveeksamen", Object.keys(EXSET).length], ["caser", "Caser", CASES.length]].map(([k, l, n]) => `<button type="button" data-act="exv" data-k="${k}" aria-pressed="${EXV === k}">${l}<small>${n}</small></button>`).join("")}</div>`;
+  if (EXV === "prove") {
+    h += `<p class="small muted" style="margin:0 0 10px">Ta en hel eksamen på tid. For hver oppgave tenker eller skriver du svaret, og krysser av punktene fra sensorveiledningen. Til slutt får du et anslag i prosent, vektet etter poengene.</p><div class="list">` + EXAMS.filter(e => EXSET[e.code]).map(e => {
+      const hist = S.mock[e.code] || [], last = hist[hist.length - 1], best = hist.reduce((m, x) => Math.max(m, x.pct), 0);
+      return `<button type="button" class="li" data-act="mock" data-k="${esc(e.code)}"><span class="count num">${EXSET[e.code].length}</span><span><span class="name">${esc(e.label)}</span><span class="meta num">${EXSET[e.code].length} oppgaver${last ? " · sist " + last.pct + " % · best " + best + " %" : " · ikke tatt"}</span></span><span class="play" aria-hidden="true">Start</span></button>`;
+    }).join("") + `</div>`;
+    return h;
+  }
+  if (EXV === "caser") {
+    h += `<p class="small muted" style="margin:0 0 10px">Pasientcaser i trinn, slik du møter dem på jobb og på eksamen: vurder, velg tiltak og få forklaring underveis.</p><div class="list">` + CASES.map(c => { const s = S.cases[c.id]; return `<button type="button" class="li" data-act="case" data-id="${esc(c.id)}"><span class="sdot ${s ? (s.best >= s.of ? "s2" : s.best >= s.of / 2 ? "s1" : "s0") : ""}" aria-hidden="true"></span><span><span class="name">${esc(c.title)}</span><span class="meta num">${c.steps.length} trinn${s ? " · best " + s.best + " av " + c.steps.length : ""}${c.t && TOP[c.t] ? " · " + esc(TOP[c.t].name) : ""}</span></span><span class="play" aria-hidden="true">Start</span></button>`; }).join("") + `</div>`;
+    return h;
+  }
+  const sel = new Set(selected());
+  const filt = { alle: EX, gjengangere: EX.filter(c => c.imp >= 2), valgte: EX.filter(c => sel.has(c.t)), ikke: EX.filter(c => S.ex[c.id] && S.ex[c.id].k === 0) };
+  const next = nextCard();
+  h += `<div class="stack" style="margin-bottom:14px"><button type="button" class="btn btn-primary" data-act="task" data-id="${esc(next ? next.id : "")}" ${next ? "" : "disabled"}>Neste anbefalte oppgave<small>Oppvarming · tenk eller skriv · kryss av punktene</small></button></div>`;
+  h += `<div class="chiprow">${[["alle", "Alle"], ["gjengangere", "Gjengangere"], ["valgte", "Valgte tema"], ["ikke", "Kunne ikke"]].map(([k, l]) => `<button type="button" class="chipbtn" data-act="exf" data-k="${k}" aria-pressed="${EXF === k}">${l} (${filt[k].length})</button>`).join("")}</div>`;
+  const list = filt[EXF] || EX;
+  if (!list.length) return h + `<section class="card empty-state">Ingen oppgaver her ennå.</section>`;
+  const order = list.slice().sort((a, b) => (exStat(a.id) - exStat(b.id)) || b.imp - a.imp);
+  h += `<div class="list">${order.map(cardRow).join("")}</div><p class="note">Rød = under 40 % av punktene sist, gul = 40–79 %, grønn = 80 % eller mer.</p>`;
+  return h;
+}
+function taskSteps(c) { const steps = [c.warm.length && !OP.mock ? "Oppvarming" : null, "Svar", "Sjekk"].filter(Boolean); const cur = OP.step === "warm" ? 0 : OP.step === "svar" ? steps.length - 2 : steps.length - 1; return `<div class="steps" aria-hidden="true">${steps.map((s, i) => `<span class="${i <= cur ? "on" : ""}"></span>`).join("")}</div><div class="steplbl">${steps.map((s, i) => i === cur ? "<b>" + s + "</b>" : s).join(" · ")}</div>`; }
+function taskBody(c) {
+  let h = "";
+  const srcChips = (c.s || []).map(s => `<span class="chip exam">${esc(srcLabel(s))}</span>`).join("") + (c.sp || []).map(s => `<span class="chip study">${esc(srcLabel(s))}</span>`).join("");
+  if (OP.step === "warm") {
+    const it = OP.warm[OP.wi], q = MCID[it.id], answered = it.ch !== null;
+    h += `<p class="small muted" style="margin:14px 0 6px">Oppvarming ${OP.wi + 1} av ${OP.warm.length} – flervalg fra samme eksamensoppgave</p><h1 class="qtext">${esc(q.q)}</h1>${optsHtml(it, "warmans")}`;
+    if (answered) { const ci = it.o.findIndex(o => o.c), ok = !!it.o[it.ch].c; h += fbBlock(q, ok, ok ? "" : it.o[it.ch].t, ci, false, true); }
+    h += `<div class="nextbar"><button type="button" class="btn btn-primary" id="nextbtn" data-act="warmnext" ${answered ? "" : "disabled"} style="min-height:56px">${OP.wi < OP.warm.length - 1 ? "Neste" : "Til eksamensoppgaven"}</button><button type="button" class="btn btn-ghost" data-act="skipwarm">Hopp over oppvarmingen</button></div>`;
+    return h;
+  }
+  if (OP.step === "svar") {
+    h += `<div class="chips" style="margin-top:14px">${srcChips}</div><h1 class="task">${esc(c.q)}</h1>`;
+    h += `<div class="stack"><button type="button" class="btn btn-primary" data-act="tosjekk">Jeg har tenkt gjennom svaret<small>Raskest: se punktene og kryss av det du hadde med</small></button></div>`;
+    h += `<div class="eyebrow" style="margin-top:22px">Eller skriv stikkord</div><textarea id="svartekst" placeholder="Skriv stikkord eller et kort svar. Du kan også bruke diktering på tastaturet.">${esc(OP.text)}</textarea>`;
+    h += `<div class="stack" style="margin-top:10px"><button type="button" class="btn" data-act="tosjekk" data-w="1">Sjekk mot sensorveiledningen</button>${cloud.sample ? `<button type="button" class="btn" data-act="claude" ${OP.busy ? "disabled" : ""}>${OP.busy ? "Claude leser svaret ditt …" : "Få tilbakemelding fra Claude"}</button>` : ""}</div>`;
+    if (OP.err) h += `<p class="note" style="color:var(--bad)">${esc(OP.err)}</p>`;
+    return h;
+  }
+  if (OP.step === "sjekk") {
+    const prev = S.ex[c.id], missPrev = new Set(prev && prev.miss || []);
+    h += `<p class="small" style="margin:14px 0 10px;font-weight:600">${esc(c.q)}</p>`;
+    if (OP.fb) {
+      const f = OP.fb;
+      h += `<div class="claudebox"><h3>Claude sier${typeof f.prosent === "number" ? " · ca. " + Math.round(f.prosent) + " %" : ""}</h3><p style="margin:0">${esc(f.tilbakemelding || "")}</p>${(f.mangler || []).length ? `<div class="small" style="margin-top:8px;font-weight:600">Mangler:</div><ul class="small">${f.mangler.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${(f.feil || []).length ? `<div class="small" style="margin-top:8px;font-weight:600;color:var(--bad)">Faglige feil:</div><ul class="small">${f.feil.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<p class="note" style="margin:8px 0 0">Claude har krysset av punktene under. Juster gjerne selv.</p></div>`;
+    }
+    if (OP.text) h += `<details style="margin-bottom:10px"><summary class="morebtn">Vis svaret ditt</summary><div class="yours">${esc(OP.text)}</div></details>`;
+    h += `<div class="eyebrow" style="margin-top:6px">Hvilke punkter hadde du med?</div><div class="checks">` + c.p.map((p, i) => `<button type="button" class="checkrow" role="checkbox" aria-checked="${OP.checked.includes(i)}" data-act="tick" data-i="${i}"><span class="check" aria-hidden="true">${CHECK}</span><span>${esc(p)}${missPrev.has(i) ? '<span class="flag">Bommet sist</span>' : ""}</span></button>`).join("") + `</div>`;
+    h += `<div class="scorebar num"><span>${OP.checked.length} av ${c.p.length} punkter</span><span class="acc ${accClass(OP.checked.length / c.p.length)}">${pct(OP.checked.length / c.p.length)}</span></div>`;
+    h += `<div class="nextbar"><button type="button" class="btn btn-primary" id="nextbtn" data-act="taskdone" style="min-height:56px">${OP.mock ? (PV && PV.idx < PV.ids.length - 1 ? "Lagre og neste oppgave" : "Lagre og se resultatet") : "Lagre resultat"}</button></div>`;
+    return h;
+  }
+  const f = OP.frac || 0, nxt = nextCard(c.id);
+  h += `<section class="card" style="margin-top:16px"><div class="bignum num">${Math.round(f * 100)}<small> %</small></div><p class="small muted" style="margin:8px 0 0">${f >= 0.8 ? "Sterkt! Oppgaven kommer tilbake om 10 dager." : f >= 0.4 ? "På god vei. Oppgaven kommer tilbake om 3 dager, med punktene du bommet på markert." : "Denne må du lese på. Den kommer tilbake i morgen, med punktene du bommet på markert."}</p>${c.k && c.k.length ? "" : ""}${TOP[c.t] && TOP[c.t].read ? `<div class="weak" style="margin-top:12px;border-left-color:var(--brand)"><div class="small"><b>Les:</b> ${esc(TOP[c.t].read)}</div></div>` : ""}</section>`;
+  h += `<div class="stack" style="margin-top:14px">${nxt ? `<button type="button" class="btn btn-primary" data-act="task" data-id="${esc(nxt.id)}">Neste oppgave</button>` : ""}<button type="button" class="btn" data-act="tasklist">Til oversikten</button></div>`;
+  return h;
+}
+function vTask() {
+  const c = EXID[OP.id];
+  return `<div class="qtop"><div class="bar"><button type="button" class="x" data-act="taskquit">Avslutt</button><span class="pos">Eksamensoppgave</span><span class="score"></span></div>${taskSteps(c)}</div>` + taskBody(c);
+}
+function vMock() {
+  if (PV && PV.done) {
+    const e = EXAM[PV.code];
+    let h = header("Prøveeksamen · " + (e ? e.label : PV.code));
+    h += `<section class="card"><div class="bignum num">${Math.round(PV.pct * 100)}<small> %</small></div><p class="small muted" style="margin:8px 0 0">Anslag vektet etter poeng · tid brukt ${mmss(PV.t)}</p></section><div class="eyebrow">Oppgave for oppgave</div><div class="list">` +
+      PV.ids.map(id => { const c = EXID[id], f = PV.res[id] || 0; return `<button type="button" class="li" data-act="task" data-id="${esc(id)}"><span class="acc num ${accClass(f)}" style="min-width:52px">${Math.round(f * 100)} %</span><span><span class="name" style="font-weight:600">${esc(c.q.length > 90 ? c.q.slice(0, 88) + "…" : c.q)}</span><span class="meta">vekt ${PV.w[id]}</span></span><span class="play" aria-hidden="true">Øv</span></button>`; }).join("") + `</div>`;
+    h += `<div class="stack" style="margin-top:14px"><button type="button" class="btn" data-act="mockdone">Til Eksamen</button></div>`;
+    return h;
+  }
+  const c = EXID[OP.id];
+  return `<div class="qtop"><div class="bar"><button type="button" class="x" data-act="mockquit">Avbryt</button><span class="pos num">Oppgave ${PV.idx + 1} av ${PV.ids.length}</span><span class="timer num" id="pvtime" style="color:var(--ink)">${mmss(Date.now() - PV.start)}</span></div><div class="prog"><div style="width:${100 * PV.idx / PV.ids.length}%"></div></div></div>` + taskBody(c);
+}
+
+// ---------- case ----------
+function vCase() {
+  const c = CASEID[CS.id];
+  let h = `<div class="qtop"><div class="bar"><button type="button" class="x" data-act="casequit">Avslutt</button><span class="pos">Case</span><span class="score num">${CS.phase === "intro" ? "" : (CS.idx + 1) + "/" + CS.items.length}</span></div><div class="prog"><div style="width:${CS.phase === "intro" ? 0 : 100 * (CS.idx + (CS.phase === "end" ? 1 : 0)) / CS.items.length}%"></div></div></div>`;
+  if (CS.phase === "intro") return h + `<h1 class="qtext" style="margin-top:18px">${esc(c.title)}</h1><div class="casetext">${esc(c.intro)}</div><div class="nextbar"><button type="button" class="btn btn-primary" data-act="casego" style="min-height:56px">Start casen</button></div>`;
+  if (CS.phase === "end") return h + `<section class="card" style="margin-top:16px"><div class="bignum num">${CS.ok}<small>/${CS.items.length}</small></div><p class="small muted" style="margin:8px 0 0">${CS.ok === CS.items.length ? "Alle vurderinger riktige." : "Les forklaringene igjen for trinnene du bommet på."}</p></section><div class="stack" style="margin-top:14px"><button type="button" class="btn btn-primary" data-act="case" data-id="${esc(c.id)}">Ta casen på nytt</button><button type="button" class="btn" data-act="casequit">Til casene</button></div>`;
+  const it = CS.items[CS.idx], st = it.st, answered = it.ch !== null;
+  h += `<article class="qcard">${st.s ? `<div class="casetext">${esc(st.s)}</div>` : ""}<h1 class="qtext">${esc(st.q)}</h1>${optsHtml(it, "caseans")}`;
+  if (answered) { const ci = it.o.findIndex(o => o.c), ok = !!it.o[it.ch].c; h += `<div class="fb ${ok ? "ok" : "bad"}" id="fb" role="status"><h3>${ok ? "Riktig!" : "Feil – riktig svar er " + LETTERS[ci]}</h3>${ok ? "" : `<p class="chosen">Du valgte: ${esc(it.o[it.ch].t)}</p>`}<p class="expl">${esc(st.e)}</p>${st.h ? `<div class="husk"><b>Husk</b>${esc(st.h)}</div>` : ""}</div>`; }
+  h += `</article><div class="nextbar"><button type="button" class="btn btn-primary" id="nextbtn" data-act="casenext" ${answered ? "" : "disabled"} style="min-height:56px">${CS.idx < CS.items.length - 1 ? "Neste trinn" : "Avslutt casen"}</button></div>`;
+  return h;
+}
+
+// ---------- les-modus ----------
+function lesList() {
+  const q = LES.q.trim().toLowerCase();
+  const mcs = MC.filter(x => (LES.t === "alle" || x.t === LES.t) && (!q || (x.q + " " + x.a + " " + x.e + " " + (x.h || "")).toLowerCase().includes(q)));
+  const exs = EX.filter(x => (LES.t === "alle" || x.t === LES.t) && (!q || (x.q + " " + x.p.join(" ")).toLowerCase().includes(q)));
+  let h = `<p class="small muted num" style="margin:4px 0 8px">${mcs.length} flervalg${exs.length ? " · " + exs.length + " eksamensoppgaver" : ""}</p>`;
+  if (!mcs.length && !exs.length) return h + `<section class="card empty-state">Ingen treff.</section>`;
+  if (mcs.length) h += `<div class="list">` + mcs.slice(0, LES.lim).map(x => `<div class="lesitem"><div class="q">${esc(x.q)}</div><div class="a">✓ ${esc(x.a)}</div><div class="e">${esc(x.e)}</div>${x.h ? `<div class="husk"><b>Husk</b>${esc(x.h)}</div>` : ""}<div class="fbfoot"><span class="small muted">${esc(TOP[x.t] ? TOP[x.t].name : "")}</span><button type="button" class="reportlink" data-act="report" data-id="${esc(x.id)}">Rapporter feil</button></div></div>`).join("") + `</div>`;
+  if (mcs.length > LES.lim) h += `<div class="stack" style="margin-top:10px"><button type="button" class="btn" data-act="lesmore">Vis flere (${mcs.length - LES.lim} igjen)</button></div>`;
+  if (exs.length) h += `<div class="eyebrow">Eksamensoppgaver</div><div class="list">` + exs.slice(0, 30).map(x => `<div class="lesitem"><div class="q">${esc(x.q)}</div><ul>${x.p.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`).join("") + `</div>`;
+  return h;
+}
+function vLes() {
+  let h = header("Les-modus · spørsmål med svar og forklaring");
+  h += `<div class="chiprow">${[["alle", "Alle"]].concat(TOPICS.filter(t => MC.some(q => q.t === t.id)).map(t => [t.id, t.name])).map(([k, l]) => `<button type="button" class="chipbtn" data-act="lest" data-k="${esc(k)}" aria-pressed="${LES.t === k}">${esc(l)}</button>`).join("")}</div>`;
+  h += `<input type="search" class="search" id="lessearch" placeholder="Søk, for eksempel «kalium» eller «sepsis»" value="${esc(LES.q)}" aria-label="Søk i spørsmålene"><div id="leslist">${lesList()}</div>`;
+  return h;
+}
+
+// ---------- fremgang ----------
+function vStats() {
+  const all = tally(MC), answered = all.right + all.wrong;
+  let h = header("Fremgang og hva du bør lese på");
+  h += `<div class="kpis"><div class="kpi"><b>${answered}</b><span>svar totalt</span></div><div class="kpi"><b>${all.acc === null ? "–" : pct(all.acc)}</b><span>riktige svar</span></div><div class="kpi"><b>${streak()}</b><span>dager på rad</span></div></div>`;
+  const days = [], now = new Date();
+  for (let i = 13; i >= 0; i--) { const d = new Date(now); d.setDate(now.getDate() - i); days.push(d); }
+  const vals = days.map(d => S.days[dayKey(d)] || [0, 0]), max = Math.max(10, ...vals.map(v => v[0])), wk = ["S", "M", "T", "O", "T", "F", "L"];
+  h += `<div class="eyebrow">Siste 14 dager<span class="small" style="letter-spacing:0;text-transform:none;font:500 13px var(--body)">grønt = riktig</span></div><section class="card"><div class="chart" role="img" aria-label="Antall svar per dag de siste 14 dagene">` + vals.map((v, i) => { const t = dayKey(days[i]); if (!v[0]) return `<div class="col empty" title="${t}: ingen svar"></div>`; const hw = 100 * (v[0] - v[1]) / max, hc = 100 * v[1] / max; return `<div class="col" title="${t}: ${v[1]} av ${v[0]} riktig">${hw > 0 ? `<i class="w" style="height:${hw}%"></i>` : ""}${hc > 0 ? `<i class="c" style="height:${hc}%"></i>` : ""}</div>`; }).join("") + `</div><div class="chartx">${days.map((d, i) => `<span class="${i === 13 ? "today" : ""}"${i === 13 ? ' title="I dag"' : ""}>${wk[d.getDay()]}</span>`).join("")}</div><p class="small muted num" style="margin:10px 0 0">Øvd ${vals.filter(v => v[0]).length} av de siste 14 dagene · ${vals.reduce((a, v) => a + v[0], 0)} svar · ${all.g} av ${all.n} mestret</p></section>`;
+  const ts = TOPICS.map(t => { const qs = MC.filter(q => q.t === t.id); return Object.assign({ t, qs }, tally(qs)); }).filter(x => x.n);
+  const weak = ts.filter(x => x.right + x.wrong >= 4).map(x => Object.assign(x, { sc: (x.right + 1) / (x.right + x.wrong + 2) })).filter(x => x.sc < 0.85).sort((a, b) => a.sc - b.sc || b.r - a.r).slice(0, 3);
+  h += `<div class="eyebrow">Les på dette nå</div>`;
+  if (answered < 15) h += `<section class="card empty-state">Svar på minst 15 spørsmål, så får du forslag til hva du bør lese på.</section>`;
+  else if (!weak.length) h += `<section class="card empty-state">Ingen svake tema akkurat nå. Ta gjengangerne eller tema du ikke har startet på.</section>`;
+  else h += weak.map(x => { const miss = x.qs.filter(q => S.mc[q.id] && S.mc[q.id].w).sort((a, b) => (S.mc[b.id].w - S.mc[a.id].w) || (S.mc[b.id].l - S.mc[a.id].l)).slice(0, 2); return `<section class="weak"><div class="setting" style="padding:0"><h3>${esc(x.t.name)}</h3><span class="acc low num">${pct(x.acc)}</span></div><div class="why num">${x.right} av ${x.right + x.wrong} riktige svar · ${x.r} spørsmål feil sist</div>${x.t.read ? `<div class="read"><b>Les:</b> ${esc(x.t.read)}</div>` : ""}${miss.length ? `<div class="small muted" style="margin-top:6px">Du bommer særlig på:</div>` + miss.map(q => `<div class="missq">${esc(q.q)}</div>`).join("") : ""}<div class="row" style="margin-top:12px"><button type="button" class="btn" data-act="topic" data-id="${esc(x.t.id)}" style="min-height:46px">Øv på temaet</button><button type="button" class="btn" data-act="les" data-k="${esc(x.t.id)}" style="min-height:46px">Les svarene</button></div></section>`; }).join("");
+  const mocks = EXAMS.filter(e => (S.mock[e.code] || []).length);
+  if (mocks.length) h += `<div class="eyebrow">Prøveeksamener</div><div class="list">` + mocks.map(e => { const l = S.mock[e.code], last = l[l.length - 1], best = l.reduce((m, x) => Math.max(m, x.pct), 0); return `<button type="button" class="li" data-act="mock" data-k="${esc(e.code)}"><span class="acc num ${accClass(last.pct / 100)}" style="min-width:52px">${last.pct} %</span><span><span class="name">${esc(e.label)}</span><span class="meta num">best ${best} % · tatt ${l.length} ${l.length === 1 ? "gang" : "ganger"}</span></span><span class="play" aria-hidden="true">Igjen</span></button>`; }).join("") + `</div>`;
+  const ex = [0, 0, 0]; let seen = 0; for (const c of EX) { const s = S.ex[c.id]; if (s) { ex[s.k]++; seen++; } }
+  h += `<div class="eyebrow">Eksamensoppgaver</div><section class="card"><div class="legend" style="margin:0"><div><b>${ex[2]}</b><i class="g"></i>80 % +</div><div><b>${ex[1]}</b><i class="y"></i>40–79 %</div><div><b>${ex[0]}</b><i class="r"></i>Under 40 %</div><div><b>${EX.length - seen}</b><i class="n"></i>Ikke tatt</div></div></section>`;
+  const th = THEMES.filter(t => t.exams.length >= 2 && t.nMc > 0).map(t => Object.assign({ th: t }, tally(MC.filter(q => (q.k || []).includes(t.id)))));
+  th.sort((a, b) => (a.acc === null) - (b.acc === null) || (a.acc || 0) - (b.acc || 0) || b.th.exams.length - a.th.exams.length);
+  if (th.length) h += `<div class="eyebrow">Gjengangere: din treffsikkerhet</div><div class="list">` + th.map(x => `<button type="button" class="li" data-act="theme" data-id="${esc(x.th.id)}"><span class="count num">${x.th.exams.length}/${NEX}</span><span><span class="name">${esc(x.th.label)}</span><span class="meta num">${x.right + x.wrong ? x.right + " av " + (x.right + x.wrong) + " riktige svar" : "Ikke øvd ennå"}</span></span><span class="acc num ${accClass(x.acc)}">${x.acc === null ? "–" : pct(x.acc)}</span></button>`).join("") + `</div>`;
+  const order = ts.slice().sort((a, b) => (a.acc === null ? 2 : a.acc) - (b.acc === null ? 2 : b.acc));
+  h += `<div class="eyebrow">Alle tema</div><div class="list">` + order.map(x => `<button type="button" class="li" data-act="topic" data-id="${esc(x.t.id)}"><span class="acc num ${accClass(x.acc)}" style="min-width:54px">${x.acc === null ? "–" : pct(x.acc)}</span><span><span class="name">${esc(x.t.name)}</span><span class="meta num">${x.right + x.wrong ? x.g + " mestret · " + x.r + " feil sist · " + x.ny + " ikke sett" : "Ikke startet · " + x.n + " spørsmål"}</span>${tbar(x, true)}</span><span class="play" aria-hidden="true">Øv</span></button>`).join("") + `</div>`;
+  const lyn = Object.keys(LYN).filter(k => LYN[k].length);
+  if (lyn.length || CASES.length) h += `<div class="eyebrow">Lynrunder og caser</div><section class="card small">${lyn.map(k => `<div class="setting" style="padding:8px 0"><span>Lynrunde ${esc(LYNNAME[k].toLowerCase())}</span><b class="num">${S.lyn[k] ? "rekord " + S.lyn[k] : "ikke tatt"}</b></div>`).join("")}${CASES.length ? `<div class="setting" style="padding:8px 0"><span>Caser fullført</span><b class="num">${Object.keys(S.cases).filter(id => CASEID[id]).length} av ${CASES.length}</b></div>` : ""}</section>`;
+  h += `<p class="note" id="where" style="margin-top:22px">${whereText()}</p>`;
+  h += statsConfirm ? `<div class="card" style="margin-top:12px"><p style="margin:0 0 4px;font-weight:600">Slette all fremgang?</p><p class="small muted" style="margin:0">Alle svar, statuser, prøveeksamener og rekorder nullstilles. Dette kan ikke angres.</p><div class="row" style="margin-top:12px"><button type="button" class="btn" data-act="reset-no">Avbryt</button><button type="button" class="btn btn-danger" data-act="reset-yes">Slett fremgang</button></div></div>`
+    : `<button type="button" class="btn" data-act="reset" style="margin-top:12px;color:var(--muted)">Nullstill fremgang</button>`;
+  return h;
+}
+
+// ---------- rapporter feil (ark) ----------
+function renderSheet() {
+  const root = document.getElementById("sheetroot");
+  if (!sheet) { root.innerHTML = ""; return; }
+  const q = MCID[sheet.id];
+  if (sheet.sent) { root.innerHTML = `<div class="scrim" data-act="sheetclose"></div><div class="sheet" role="dialog" aria-modal="true" aria-label="Rapporter feil"><h2>Takk!</h2><p class="small" style="margin:0 0 14px">${esc(sheet.sent)}</p><button type="button" class="btn btn-primary" data-act="sheetclose">Lukk</button></div>`; return; }
+  root.innerHTML = `<div class="scrim" data-act="sheetclose"></div><div class="sheet" role="dialog" aria-modal="true" aria-label="Rapporter feil"><h2>Rapporter feil</h2><p class="small muted" style="margin:0">${esc(q ? q.q : "")}</p>
+    <div class="opts2">${["Feil fasit", "Uklar forklaring", "Skrivefeil", "Annet"].map(t => `<button type="button" data-act="reptype" data-k="${t}" aria-pressed="${sheet.type === t}">${t}</button>`).join("")}</div>
+    <textarea id="reptext" style="min-height:90px" placeholder="Hva er feil? (valgfritt)">${esc(sheet.text || "")}</textarea>
+    <div class="row" style="margin-top:12px"><button type="button" class="btn" data-act="sheetclose">Avbryt</button><button type="button" class="btn btn-primary" style="min-height:52px" data-act="repsend" ${sheet.type ? "" : "disabled"}>Send</button></div></div>`;
+}
+async function sendReport() {
+  const ta = document.getElementById("reptext"); if (ta) sheet.text = ta.value;
+  const q = MCID[sheet.id] || {};
+  const rec = { qid: sheet.id, q: q.q || "", type: sheet.type, text: (sheet.text || "").slice(0, 1000), at: Date.now() };
+  try {
+    if (!cloud.db) throw new Error("ingen db");
+    await cloud.db.collection("rapporter").add(rec);
+    sheet.sent = "Rapporten er sendt. Claude kan lese den neste gang du ber om å rette spørsmålene.";
+  } catch (e) {
+    try { const k = KEY + "-rapporter", l = JSON.parse(localStorage.getItem(k) || "[]"); l.push(rec); localStorage.setItem(k, JSON.stringify(l)); } catch (x) {}
+    sheet.sent = "Rapporten er lagret på denne enheten. Nevn den for Claude når du vil ha spørsmålene rettet.";
+  }
+  renderSheet();
+}
+
+// ---------- hendelser ----------
+document.addEventListener("click", ev => {
+  const el = ev.target.closest("[data-act],[data-tab]"); if (!el || el.disabled) return;
+  const act = el.dataset.act || "tab";
+  switch (act) {
+    case "tab": stopTimers(); statsConfirm = false; go(el.dataset.tab); break;
+    case "daily": startDaily(); break;
+    case "resume": { const r = loadRound(); if (r) { R = r; animIdx = -1; go("quiz"); } break; }
+    case "setdate": { const v = (document.getElementById("examdate") || {}).value; if (v) { S.examDate = v; touch(); render(); } break; }
+    case "cleardate": S.examDate = null; touch(); render(); break;
+    case "start": startRound({ type: "sel" }); break;
+    case "reds": startRound({ type: "reds" }); break;
+    case "due": startRound({ type: "due" }); break;
+    case "topic": startRound({ type: "topic", id: el.dataset.id }); break;
+    case "theme": startRound({ type: "theme", id: el.dataset.id }); break;
+    case "redo": startRound({ type: "ids", ids: R.wrong.slice() }, R.wrong.length); break;
+    case "again": startRound(R && R.src && !["ids", "daily", "lyn"].includes(R.src.type) ? R.src : { type: "sel" }); break;
+    case "toggle": { const id = el.dataset.id; let sel = selected(); sel = sel.includes(id) ? sel.filter(x => x !== id) : sel.concat(id); S.sel = sel.length === TOPICS.length ? null : sel; touch(); render(); break; }
+    case "all": S.sel = null; touch(); render(); break;
+    case "none": S.sel = []; touch(); render(); break;
+    case "focus": S.focus = !S.focus; touch(); render(); break;
+    case "size": S.size = +el.dataset.n; touch(); render(); break;
+    case "goal": S.goal = +el.dataset.n; touch(); render(); break;
+    case "morethemes": allThemes = !allThemes; render(); break;
+    case "ans": answer(+el.dataset.i); break;
+    case "next": nextQ(); break;
+    case "quit": if (R && R.mode === "lyn") { finishLyn(); break; } stopTimers(); if (R && R.n1) { clearRound(); go("result"); } else { R = null; clearRound(); go("hjem"); } break;
+    case "lyn": startLyn(el.dataset.k); break;
+    case "les": LES = { t: el.dataset.k || "alle", q: "", lim: 40 }; go("les"); break;
+    case "lest": LES.t = el.dataset.k; LES.lim = 40; render(); break;
+    case "lesmore": LES.lim += 60; { const l = document.getElementById("leslist"); if (l) l.innerHTML = lesList(); } break;
+    case "exv": EXV = el.dataset.k; go("eksamen"); break;
+    case "exf": EXF = el.dataset.k; render(); break;
+    case "task": if (el.dataset.id) { stopTimers(); PV = null; startTask(el.dataset.id, false); } break;
+    case "warmans": { const it = OP.warm[OP.wi]; if (it.ch === null) { it.ch = +el.dataset.i; recordMc(it.id, !!it.o[it.ch].c); touch(); render(); const fb = document.getElementById("fb"); if (fb && fb.scrollIntoView) fb.scrollIntoView({ block: "nearest" }); } break; }
+    case "warmnext": if (OP.wi < OP.warm.length - 1) OP.wi++; else OP.step = "svar"; render(); scrollTop(); break;
+    case "skipwarm": OP.step = "svar"; render(); scrollTop(); break;
+    case "tosjekk": { const ta = document.getElementById("svartekst"); if (ta) OP.text = ta.value.trim(); OP.step = "sjekk"; render(); scrollTop(); break; }
+    case "claude": { const ta = document.getElementById("svartekst"); if (ta) OP.text = ta.value.trim(); if (OP.text.length < 15) { OP.err = "Skriv litt mer først, så Claude har noe å vurdere."; render(); break; } askClaude(); break; }
+    case "tick": { const i = +el.dataset.i; OP.checked = OP.checked.includes(i) ? OP.checked.filter(x => x !== i) : OP.checked.concat(i); render(); break; }
+    case "taskdone": finishTask(); break;
+    case "taskquit": OP = null; go("eksamen"); break;
+    case "tasklist": OP = null; EXV = "oppgaver"; go("eksamen"); break;
+    case "mock": startMock(el.dataset.k); break;
+    case "mockquit": stopTimers(); OP = null; PV = null; EXV = "prove"; go("eksamen"); break;
+    case "mockdone": PV = null; OP = null; EXV = "prove"; go("eksamen"); break;
+    case "case": startCase(el.dataset.id); break;
+    case "casego": CS.phase = "q"; render(); scrollTop(); break;
+    case "caseans": caseAnswer(+el.dataset.i); break;
+    case "casenext": caseNext(); break;
+    case "casequit": CS = null; EXV = "caser"; go("eksamen"); break;
+    case "report": sheet = { id: el.dataset.id, type: null, text: "" }; renderSheet(); break;
+    case "reptype": { const ta = document.getElementById("reptext"); if (ta) sheet.text = ta.value; sheet.type = el.dataset.k; renderSheet(); break; }
+    case "repsend": sendReport(); break;
+    case "sheetclose": sheet = null; renderSheet(); break;
+    case "reset": statsConfirm = true; render(); break;
+    case "reset-no": statsConfirm = false; render(); break;
+    case "reset-yes": { const keep = { sel: S.sel, size: S.size, focus: S.focus, deck: S.deck, examDate: S.examDate, goal: S.goal }; S = Object.assign(blank(), keep, { z: Date.now() }); statsConfirm = false; R = null; clearRound(); touch(); render(); break; }
+  }
+});
+document.addEventListener("input", ev => {
+  if (ev.target && ev.target.id === "lessearch") { LES.q = ev.target.value; LES.lim = 40; const l = document.getElementById("leslist"); if (l) l.innerHTML = lesList(); }
+  if (ev.target && ev.target.id === "svartekst" && OP) OP.text = ev.target.value;
+});
+document.addEventListener("keydown", ev => {
+  if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+  const tag = ev.target && ev.target.tagName; if (tag === "TEXTAREA" || tag === "INPUT") return;
+  const k = (ev.key || "").toLowerCase(), onButton = !!(ev.target && ev.target.closest && ev.target.closest("button"));
+  if (k === "escape" && sheet) { sheet = null; renderSheet(); return; }
+  if (view === "quiz" && R) {
+    const it = R.items[R.idx]; if (!it) return;
+    if (it.ch === null) { const idx = k.length === 1 ? Math.max("1234".indexOf(k), "abcd".indexOf(k)) : -1; if (idx >= 0 && idx < it.o.length) { ev.preventDefault(); answer(idx); } }
+    else if ((k === "enter" && !onButton) || k === "arrowright") { ev.preventDefault(); nextQ(); }
+  }
+});
+window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (TABS.includes(h) && h !== view && !FULL.includes(view)) { view = h; render(); } });
+
+// ---------- synk mot kontoen ----------
+function merge(a, b) {
+  if (!b || typeof b !== "object") return a;
+  const out = blank(); out.z = Math.max(a.z || 0, b.z || 0);
+  const mm = (x, y) => { const o = {}; for (const src of [x || {}, y || {}]) for (const k in src) { const v = src[k]; if (!v || typeof v !== "object" || (v.l || 0) < out.z) continue; if (!o[k] || (v.l || 0) > (o[k].l || 0)) o[k] = v; } return o; };
+  out.mc = mm(a.mc, b.mc); out.ex = mm(a.ex, b.ex); out.cases = mm(a.cases, b.cases);
+  const zDay = out.z ? dayKey(new Date(out.z)) : "";
+  for (const src of [a.days || {}, b.days || {}]) for (const d in src) { const v = src[d]; if (!Array.isArray(v) || d < zDay) continue; if (!out.days[d] || v[0] > out.days[d][0]) out.days[d] = v; }
+  const codes = new Set(Object.keys(a.mock || {}).concat(Object.keys(b.mock || {})));
+  for (const c of codes) { const seen = {}; const l = []; for (const e of ((a.mock || {})[c] || []).concat((b.mock || {})[c] || [])) { if (!e || (e.ts || 0) < out.z) continue; const key = e.ts + "|" + e.pct; if (!seen[key]) { seen[key] = 1; l.push(e); } } if (l.length) out.mock[c] = l.sort((x, y) => (x.ts || 0) - (y.ts || 0)).slice(-10); }
+  for (const src of [a.lyn || {}, b.lyn || {}]) for (const k in src) if (out.z === 0 || (a.z === b.z)) out.lyn[k] = Math.max(out.lyn[k] || 0, +src[k] || 0);
+  const newer = (b.u || 0) > (a.u || 0) ? b : a;
+  out.sel = Array.isArray(newer.sel) ? newer.sel : null; out.size = [10, 20, 40].includes(newer.size) ? newer.size : 20; out.focus = newer.focus !== false;
+  out.deck = newer.deck || "alle"; out.examDate = newer.examDate || null; out.goal = [10, 20, 40].includes(newer.goal) ? newer.goal : 20;
+  out.u = Math.max(a.u || 0, b.u || 0);
+  return out;
+}
+function setSync(st) { cloud.state = st; paintSync(); }
+function clone(x) { return JSON.parse(JSON.stringify(x)); }
+function canon(x) { if (Array.isArray(x)) return "[" + x.map(canon).join(",") + "]"; if (x && typeof x === "object") return "{" + Object.keys(x).sort().map(k => JSON.stringify(k) + ":" + canon(x[k])).join(",") + "}"; return JSON.stringify(x === undefined ? null : x); }
+function scheduleCloud(delay) { if (!cloud.ref) return; clearTimeout(cloud.timer); cloud.timer = setTimeout(syncCloud, delay === undefined ? 3000 : delay); }
+// Les, flett og skriv bare når noe faktisk er nytt (én skriving om gangen per dokument).
+async function syncCloud() {
+  cloud.timer = null; if (!cloud.ref) return;
+  if (cloud.inflight) { cloud.dirty = true; return; }
+  cloud.inflight = true; cloud.dirty = false; let retryIn = 0;
+  try {
+    const snap = await cloud.ref.get();
+    const remote = snap && snap.exists ? clone(snap.data()) : null;
+    if (remote) { const before = canon(S); S = merge(S, remote); migrate(); if (canon(S) !== before) { saveLocal(); if (!FULL.includes(view)) render(); } }
+    if (!remote || canon(clone(S)) !== canon(remote)) await cloud.ref.set(clone(S));
+    cloud.fails = 0; if (cloud.state !== "cloud") setSync("cloud");
+  } catch (e) {
+    const code = e && e.code, known = ["invalid_argument", "resource_exhausted", "quota_exceeded", "revoked", "not_granted", "capability_disabled", "capability_removed", "transform_error"];
+    if ((code === "unavailable" || !known.includes(code)) && cloud.fails < 1) { cloud.fails++; retryIn = 1200 + Math.random() * 2000; }
+    else if (code === "resource_exhausted" && cloud.fails < 3) { cloud.fails++; retryIn = 30000; }
+    else { cloud.ref = null; setSync("local"); }
+  } finally { cloud.inflight = false; if (cloud.ref && (retryIn || cloud.dirty)) scheduleCloud(retryIn || 2500); }
+}
+async function connectCloud(tries) {
+  tries = tries || 0; const c = window.claude;
+  if (!c || typeof c.use !== "function") { if (tries < 6) setTimeout(() => connectCloud(tries + 1), 800); else setSync("local"); return; }
+  c.use("sample").then(s => { cloud.sample = s || null; if (view === "oppgave" || view === "prove") render(); }).catch(() => {});
+  const giveUp = setTimeout(() => { if (cloud.state === "connecting") setSync("local"); }, 10000);
+  try {
+    const db = await c.use("db"), user = await c.use("user");
+    if (!db || !user || typeof user.id !== "function") throw { code: "not_granted" };
+    const uid = await user.id(); if (!uid) throw { code: "no_user" };
+    cloud.db = db; cloud.ref = db.doc("data/users/" + uid + "/progress");
+    await syncCloud();
+  } catch (e) { cloud.ref = null; setSync("local"); } finally { clearTimeout(giveUp); }
+}
+document.addEventListener("visibilitychange", () => { if (!cloud.ref) return; if (document.visibilityState === "hidden") { if (cloud.timer) { clearTimeout(cloud.timer); syncCloud(); } } else scheduleCloud(0); });
+
+// ---------- oppstart ----------
+function boot(snap) {
+  if (snap && snap.view) {
+    view = snap.view; R = snap.R || null; OP = snap.OP || null; PV = snap.PV || null; CS = snap.CS || null; LES = snap.LES || LES; EXV = snap.EXV || EXV; fromTab = snap.fromTab || fromTab;
+    if (R) { R.items = (R.items || []).filter(it => MCID[it.id]); R.idx = Math.min(R.idx || 0, Math.max(0, R.items.length - 1)); if (R.mode === "lyn") { R = null; if (view === "quiz") view = "hjem"; } }
+    if (OP && !EXID[OP.id]) OP = null; if (CS && !CASEID[CS.id]) CS = null;
+    if ((view === "quiz" || view === "result") && !R) view = "hjem"; if (view === "oppgave" && !OP) view = "eksamen"; if (view === "prove" && !PV) view = "eksamen"; if (view === "case" && !CS) view = "eksamen";
+  } else { const h = location.hash.slice(1); if (TABS.includes(h)) view = h; }
+  render(); connectCloud(0);
+}
+const hot = window.claude && window.claude.hot;
+try { if (hot && typeof hot.snapshot === "function") hot.snapshot(() => JSON.parse(JSON.stringify({ view, R, OP, PV, CS, LES, EXV, fromTab }))); } catch (e) {}
+if (hot && typeof hot.ready === "function") hot.ready(boot); else boot((hot && hot.data) || {});
+})();
+</script>
+</body>
+</html>
