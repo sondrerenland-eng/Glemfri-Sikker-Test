@@ -1,4 +1,4 @@
-name: Export secure test source for Drive backup
+name: Export deploy-only Netlify and Supabase packages
 on:
   push:
     branches: [main]
@@ -7,9 +7,6 @@ on:
       - ".github/workflows/security-check.yml"
       - "secure-test/**"
       - "netlify.toml"
-      - "README.md"
-      - "DEPLOY.md"
-      - ".gitignore"
   workflow_dispatch:
 
 permissions:
@@ -21,23 +18,64 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - name: Create clean source snapshot
-        shell: bash
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate source has no original app content
+        run: python3 secure-test/scripts/security_audit.py
+      - name: Build the Netlify-only five-file package
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, tomllib
+          from pathlib import Path
+          with open("netlify.toml","rb") as f:
+              cfg=tomllib.load(f)
+          env=os.environ.copy()
+          env.update(cfg["build"]["environment"])
+          subprocess.check_call(["python3","secure-test/scripts/build_site.py"],env=env)
+          names={p.name for p in Path("secure-test/dist").iterdir()}
+          assert names=={"index.html","app.js","style.css","config.js","_headers"},names
+          PY
+      - name: Assemble Supabase server-only package
         run: |
           set -euo pipefail
-          mkdir -p export
-          git archive --format=tar HEAD | tar -xf - -C export
-          printf 'Repository: sondrerenland-eng/Glemfri-Sikker-Test\nCommit: %s\n' "$GITHUB_SHA" > export/SNAPSHOT-REVISION.txt
-          if find export -type f | grep -Eq '/(\.env|deck\.json|deck\.js|\.pem|\.key)$'; then
-            echo "FAIL: potential sensitive file in snapshot" >&2
-            exit 1
-          fi
-          cd export
-          find . -type f ! -name SHA256SUMS.txt -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+          mkdir -p deploy-supabase/functions/glemfri-training deploy-supabase/sql
+          cp secure-test/supabase/functions/glemfri-training/index.ts deploy-supabase/functions/glemfri-training/index.ts
+          i=1
+          for name in secure_learning secure_origin secure_progress secure_written secure_cases secure_case_runs secure_bulk_extraction_guard secure_single_active_session secure_exposure_lifetime_limit; do
+            n=$(printf '%02d' "$i")
+            cp "secure-test/supabase/${name}.sql" "deploy-supabase/sql/${n}_${name}.sql"
+            i=$((i+1))
+          done
+          cat > deploy-supabase/LES_MEG.txt <<'EOF'
+          GLEMFRI SIKKER TEST – SUPABASE
+          Eget prosjekt: xeljauaqczmghlqjzfcq (IKKE original-Glemfri).
+
+          Kildekode: functions/glemfri-training/index.ts
+          Eksisterende testprosjekt har funksjonen deployet; disse filene er
+          en separat deploy-/gjenopprettingspakke, ikke en databasebackup.
+
+          Ved helt NY Supabase-instans: kjør SQL-filene i sql/ i nummerrekkefolge.
+          Deretter importer eget faginnhold til private tabeller, og distribuer
+          Edge Function 'glemfri-training' med verify_jwt=true.
+          Bruk bare Supabases servermiljovariabler for hemmelige nokler.
+          Tillatt nettside ligger i private secure_config.allowed_origin.
+          Ingen komplette oppgavedata eller brukerdata er med i denne pakken.
+
+          Eksterne skal kun ha nettadressen til appen og personlige testkontoer.
+          EOF
+          test "$(find deploy-supabase -type f | wc -l)" -eq 11
       - uses: actions/upload-artifact@v4
         with:
-          name: glemfri-sikker-test-source
-          path: export/
+          name: Glemfri_Netlify_kun_publiseringsfiler
+          path: secure-test/dist/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Glemfri_Supabase_kun_server_og_SQL
+          path: deploy-supabase/
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 7
