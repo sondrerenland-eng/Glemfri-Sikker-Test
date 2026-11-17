@@ -44,27 +44,20 @@ $("logout").addEventListener("click",async()=>{
 });
 auth.auth.onAuthStateChange((_event,session)=>renderAuth(session?.user||null));
 auth.auth.getUser().then(({data})=>renderAuth(data?.user||null)).catch(()=>renderAuth(null));
-function plot(svgPath) {
+// The ECG image is fully generated on the server. No waveform geometry is delivered.
+function plot(imageData) {
  const area=$("ecg-area");area.replaceChildren();area.classList.add("hidden");
- if(!svgPath)return;
- // Strictly allow commands emitted by the server's waveform generator.
- if(typeof svgPath!=="string"||!/^[ML0-9.\s]+$/.test(svgPath))throw Error("Ugyldig EKG-data");
- const ns="http://www.w3.org/2000/svg";
- const svg=document.createElementNS(ns,"svg");svg.setAttribute("viewBox","0 0 150 26");svg.setAttribute("role","img");
- svg.setAttribute("aria-label","Simulert EKG-strimmel, 6 sekunder, avledning II");
- const background=document.createElementNS(ns,"rect");
- background.setAttribute("width","150");background.setAttribute("height","26");
- background.setAttribute("fill","#fff7f3");svg.appendChild(background);
- for(let x=0;x<=150;x+=5){const line=document.createElementNS(ns,"line");
-  for(const [k,v] of Object.entries({x1:String(x),y1:"0",x2:String(x),y2:"26",stroke:"#efc6be","stroke-width":"0.12"}))
-   line.setAttribute(k,v);svg.appendChild(line);}
- for(let y=0;y<=26;y+=5){const line=document.createElementNS(ns,"line");
-  for(const [k,v] of Object.entries({x1:"0",y1:String(y),x2:"150",y2:String(y),stroke:"#efc6be","stroke-width":"0.12"}))
-   line.setAttribute(k,v);svg.appendChild(line);}
- const path=document.createElementNS(ns,"path");path.setAttribute("d",svgPath);
- path.setAttribute("stroke","#111");path.setAttribute("stroke-width",".32");
- path.setAttribute("fill","none");path.setAttribute("stroke-linejoin","round");
- svg.appendChild(path);area.appendChild(svg);area.classList.remove("hidden");
+ if(!imageData)return;
+ if(typeof imageData!=="string"||imageData.length>250000||
+    !/^data:image\/png;base64,[A-Za-z0-9+/]+={0,2}$/.test(imageData))
+   throw Error("Ugyldig EKG-bilde fra server");
+ const image=document.createElement("img");
+ image.src=imageData;
+ image.alt="Simulert EKG-strimmel, 6 sekunder, avledning II";
+ image.decoding="async";
+ image.draggable=false;
+ area.appendChild(image);
+ area.classList.remove("hidden");
 }
 async function next() {
  if(!mode||busy)return;busy=true;message("");$("next").disabled=true;

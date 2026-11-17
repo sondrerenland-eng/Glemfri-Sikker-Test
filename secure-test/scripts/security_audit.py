@@ -9,6 +9,7 @@ allowed = {
     ".github/workflows/security-check.yml", ".github/workflows/drive-backup.yml", ".gitignore", "DEPLOY.md", "README.md", "netlify.toml",
     "secure-test/README.md",
     "secure-test/scripts/build_site.py", "secure-test/scripts/security_audit.py",
+    "secure-test/scripts/test_ecg_png.mjs",
     "secure-test/site/index.html", "secure-test/site/app.js", "secure-test/site/style.css",
     "secure-test/supabase/functions/glemfri-training/index.ts",
     "secure-test/supabase/secure_learning.sql",

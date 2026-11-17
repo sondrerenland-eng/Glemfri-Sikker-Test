@@ -106,11 +106,75 @@ function ecgData(id, seed, dur, rate) {
 }
 function ecgD(v, i0, i1, y0, h) { let d = ""; for (let i = i0; i <= i1; i++) d += (i > i0 ? "L" : "M") + ((i - i0) * 25 / ECGFS).toFixed(2) + " " + Math.max(0.3, Math.min(h - 0.3, y0 - v[i] * 10)).toFixed(2); return d; }
 
-function waveform(id:string):string {
- if(!rhythms[id])throw Error("Invalid rhythm");
+// PNG encoding is private to the Edge Function. Only pixels reach the browser.
+// Browser users may save a shown image, but receive neither waveform data nor simulation logic.
+function pngU32(n) {
+ const out=new Uint8Array(4);new DataView(out.buffer).setUint32(0,n>>>0,false);return out;
+}
+function pngConcat(parts) {
+ const len=parts.reduce((sum,x)=>sum+x.length,0),out=new Uint8Array(len);let off=0;
+ for(const part of parts){out.set(part,off);off+=part.length;}return out;
+}
+function pngCrc(bytes) {
+ let crc=0xffffffff;
+ for(const v of bytes){
+   crc^=v;
+   for(let j=0;j<8;j++)crc=(crc&1)?(0xedb88320^(crc>>>1)):(crc>>>1);
+ }
+ return (crc^0xffffffff)>>>0;
+}
+function pngChunk(name,payload) {
+ const id=new TextEncoder().encode(name);
+ const body=pngConcat([id,payload]);
+ return pngConcat([pngU32(payload.length),body,pngU32(pngCrc(body))]);
+}
+async function encodePngRGBA(width,height,rgba) {
+ if(!Number.isInteger(width)||!Number.isInteger(height)||width<1||height<1||
+    width>1600||height>900||rgba.length!==width*height*4)throw Error("Invalid PNG dimensions");
+ const lineSize=width*4,scanlines=new Uint8Array(height*(lineSize+1));
+ for(let y=0;y<height;y++)scanlines.set(rgba.subarray(y*lineSize,(y+1)*lineSize),y*(lineSize+1)+1);
+ const compressed=new Uint8Array(await new Response(
+   new Blob([scanlines]).stream().pipeThrough(new CompressionStream("deflate"))
+ ).arrayBuffer());
+ const ihdr=pngConcat([pngU32(width),pngU32(height),new Uint8Array([8,6,0,0,0])]);
+ return pngConcat([
+   new Uint8Array([137,80,78,71,13,10,26,10]),
+   pngChunk("IHDR",ihdr),pngChunk("IDAT",compressed),pngChunk("IEND",new Uint8Array(0))
+ ]);
+}
+async function renderEcgPng(id) {
+ if(!rhythms[id]&&id!=="stemi")throw Error("Unsupported ECG rhythm");
  const seed=crypto.getRandomValues(new Uint32Array(1))[0];
- const strip=ecgData(id,seed,6);
- return ecgD(strip.v,0,6*ECGFS,ECGY0,ECGH);
+ const values=ecgData(id,seed,6).v;
+ const w=900,h=156,rgba=new Uint8Array(w*h*4);
+ // A fixed ECG grid and the generated rhythm are both composed server-side.
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+   const i=(y*w+x)*4,minor=x%30===0||y%30===0,major=x%150===0||y%150===0;
+   rgba[i]=major?231:minor?246:255;
+   rgba[i+1]=major?179:minor?220:249;
+   rgba[i+2]=major?179:minor?220:246;
+   rgba[i+3]=255;
+ }
+ const ink=(x,y)=>{if(x<0||x>=w||y<0||y>=h)return;const i=(y*w+x)*4;
+   rgba[i]=23;rgba[i+1]=33;rgba[i+2]=30;rgba[i+3]=255;};
+ const line=(x0,y0,x1,y1)=>{
+   const count=Math.max(1,Math.ceil(Math.max(Math.abs(x1-x0),Math.abs(y1-y0))*1.5));
+   for(let j=0;j<=count;j++){
+     const t=j/count,x=Math.round(x0+(x1-x0)*t),y=Math.round(y0+(y1-y0)*t);
+     ink(x,y);ink(x,y-1);
+   }
+ };
+ let lastX=0,lastY=Math.round(ECGY0*6);
+ for(let i=0;i<values.length;i++){
+   const x=Math.round(i*(w-1)/(values.length-1));
+   const y=Math.round(Math.max(.3,Math.min(ECGH-.3,ECGY0-values[i]*10))*6);
+   if(i)line(lastX,lastY,x,y);lastX=x;lastY=y;
+ }
+ const bytes=await encodePngRGBA(w,h,rgba);
+ let base64="";
+ for(let i=0;i<bytes.length;i+=8192)
+   base64+=String.fromCharCode(...bytes.subarray(i,i+8192));
+ return "data:image/png;base64,"+btoa(base64);
 }
 async function takeQuota(user:string,action:string){
  const now=new Date().toISOString();
@@ -172,7 +236,7 @@ async function next(user:string,mode:string){
   right=repetition&&rhythms[repetition]?repetition:rhythmKeys[rand(rhythmKeys.length)];
   codes=shuffle([right,...shuffle(rhythmKeys.filter(x=>x!==right)).slice(0,3)]);
   options=codes.map(x=>rhythms[x][0]);prompt="Hvilken rytme vises på EKG-strimmelen?";
-  expl=rhythms[right][1];wave=waveform(right);
+  expl=rhythms[right][1];wave=await renderEcgPng(right);
  }else{
   const {count,error:e}=await db.from("secure_questions").select("id",{head:true,count:"exact"}).eq("kind",mode);
   if(e)throw e;
@@ -299,7 +363,7 @@ function orderOfOptions(runId:string,index:number,optionCount:number):number[]{
  return Array.from({length:optionCount},(_x,i)=>i)
    .sort((a,b)=>hash(runId+":"+index+":"+a)-hash(runId+":"+index+":"+b));
 }
-function caseCard(run:any,c:any) {
+async function caseCard(run:any,c:any) {
  const data=caseModel(c);
  const fields=data.steps[run.step_index]?.fields;
  if(!fields)throw Error("Unknown case step");
@@ -312,9 +376,7 @@ function caseCard(run:any,c:any) {
  const mt=monitor.match(/(?:^|[·\s])EKG\s+([a-z0-9]+)/i);
  let wave:string|undefined;
  if(mt&&mt[1]&&((mt[1]==="stemi")||rhythms[mt[1]])){
-   const seed=crypto.getRandomValues(new Uint32Array(1))[0];
-   const E=ecgData(mt[1],seed,6);
-   wave=ecgD(E.v,0,6*ECGFS,ECGY0,ECGH);
+   wave=await renderEcgPng(mt[1]);
  }
  return {
    run:run.id,case_title:c.title,case_mode:type,
@@ -347,7 +409,7 @@ async function startCase(user:string) {
    if(Date.now()-Date.parse(active.created_at)<2*60*60*1000){
      const resumed=await loadCaseRun(user,active.id);
      if("error" in resumed)return resumed;
-     return caseCard(resumed.run,resumed.c);
+     return await caseCard(resumed.run,resumed.c);
    }
    const {error:expireErr}=await db.from("secure_case_runs")
      .update({abandoned_at:new Date().toISOString()}).eq("id",active.id)
@@ -375,12 +437,12 @@ async function startCase(user:string) {
      if(other){
        const resumed=await loadCaseRun(user,other.id);
        if("error" in resumed)return resumed;
-       return caseCard(resumed.run,resumed.c);
+       return await caseCard(resumed.run,resumed.c);
      }
    }
    throw re;
  }
- return caseCard(run,one);
+ return await caseCard(run,one);
 }
 async function answerCase(user:string,id:string,input:unknown) {
  const loaded=await loadCaseRun(user,id);
@@ -448,7 +510,7 @@ async function nextCase(user:string,id:string) {
    .eq("id",run.id).eq("user_id",user).eq("step_index",run.step_index)
    .not("answered_at","is",null).select("*").maybeSingle();
  if(e)throw e;if(!updated)return {error:"Kasusøkten er allerede flyttet videre",status:409};
- return caseCard(updated,c);
+ return await caseCard(updated,c);
 }
 
 Deno.serve(async(req)=>{
