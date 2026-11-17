@@ -1,0 +1,60 @@
+## 1 Hva kjennetegner
+E: Barn med atopisk eksem har arvelig tørr hud med en svak barriere. Huden slipper inn irriterende stoffer og blir rød og kløende, typisk i albuebøyer og knehaser. Mange har også astma eller høysnue.
+H: Atopisk eksem: tørr og kløende hud i bøyene hos barn.
+## 2 Hva er
+E: Eksem oppstår når huden blir irritert eller reagerer allergisk. Noen er født med en svak hudbarriere, andre får eksem av mye såpe og vann eller av allergi mot for eksempel nikkel.
+H: Eksem: arv, irritanter og allergener.
+## 3 Hva er
+E: Fuktighetskrem hver dag reparerer hudbarrieren. Unngå det som utløser eksemet, og bruk steroidkrem i perioder når eksemet blusser opp.
+H: Fukt hver dag, unngå triggere, steroidkrem ved oppbluss.
+## 4 Hvilken type
+E: Ved nikkelallergi er det T-celler, ikke antistoffer, som reagerer. T-cellene trenger tid på å samles, så eksemet kommer først 1–3 døgn etter kontakt. Det kalles en forsinket type IV-reaksjon.
+H: Forsinket reaksjon med T-celler = type IV.
+## 5 Hva er
+E: Ved psoriasis driver T-celler en betennelse i huden som får hudcellene til å dele seg altfor raskt. Normalt tar fornyelsen uker, ved psoriasis bare dager, så cellene hoper seg opp som tykke skjell.
+H: Psoriasis = huden fornyer seg for fort.
+## 6 Hvordan ser
+E: Fordi hudcellene hoper seg opp, blir det tykke, røde flekker med skarp kant og sølvhvite skjell, ofte på albuer, knær og i hodebunnen.
+H: Røde plakk med sølvhvite skjell = psoriasis.
+## 7 Hva kan
+E: Psoriasis har sterk arvelig komponent, men oppbluss utløses ofte av noe i livet: infeksjoner (særlig halsbetennelse), stress, skader i huden og noen medisiner.
+H: Psoriasis blusser opp av infeksjon, stress og hudskader.
+## 8 Hva er
+E: Ved elveblest slipper mastceller i huden ut histamin. Små blodårer lekker væske, og det blir hevede, kløende vabler som kommer og går, hver i under et døgn.
+H: Elveblest = histamin i huden, vabler som kommer og går.
+## 9 Hva kan
+E: Elveblest kan utløses av allergi mot mat, medisiner eller insektstikk, men også av kulde, trykk og infeksjoner. Ved langvarig elveblest finner man ofte ingen ytre årsak.
+H: Elveblest har mange utløsere, ikke bare allergi.
+## 10 Hvilket funn
+E: Elveblest alene sitter i huden. Når reaksjonen også rammer luftveiene (tungpust, hevelse i munn og svelg) eller sirkulasjonen (blodtrykksfall), er det anafylaksi, og pasienten trenger adrenalin.
+H: Elveblest + problem med pust eller sirkulasjon = anafylaksi.
+## 11 Hvilke trekk
+E: En føflekk som er asymmetrisk, har ujevn kant, flere farger, er stor eller endrer seg, kan være melanom. Huskeregelen ABCDE gjør det lett å sjekke.
+H: ABCDE: asymmetri, kant, farge, diameter og endring.
+## 12 Hva er
+E: Basalcellekarsinom er den vanligste hudkreften og kommer på hud som har fått mye sol. Den vokser sakte og spiser seg innover lokalt, men sprer seg nesten aldri.
+H: Basalcelle = vanligst og sprer seg sjelden. Melanom = farligst.
+## 13 Hva er
+E: Rosen er en streptokokkinfeksjon i de øverste hudlagene. Huden blir knallrød og hoven med skarp kant, og pasienten får ofte høy feber. Penicillin virker godt.
+H: Rød hud med skarp kant + feber = rosen. Penicillin.
+## 14 Hva er
+E: Brennkopper er en overfladisk bakteriell hudinfeksjon som smitter lett, særlig blant barn. Typisk er sår med gule, honningaktige skorper, ofte rundt munn og nese.
+H: Gule skorper rundt munnen hos barn: brennkopper.
+## 15 Hva er
+E: Etter vannkopper gjemmer viruset seg i en nerveknute resten av livet. Det kan våkne igjen når immunforsvaret svekkes, og gir da smertefulle blærer i et belte langs én nerve, på én side av kroppen.
+H: Helvetesild = vannkoppeviruset våkner, langs én nerve.
+## 16 Hvem er
+E: Når noen ligger eller sitter lenge uten å bevege seg, klemmes huden mellom beinet og underlaget, og blodet kommer ikke fram. Eldre, underernærte og immobile får lettest trykksår, særlig over hofter, korsrygg og hæler.
+H: Trykksår: immobile pasienter, over beinutspring. Snu ofte.
+## 17 Hva er
+E: Skabbmidden graver små ganger i huden, ofte mellom fingrene og ved håndleddene. Kroppen reagerer med intens kløe som er verst om natten. Den smitter ved hudkontakt, så hele husstanden behandles.
+H: Kløe verst om natten + ganger mellom fingrene = skabb.
+## 18 Hva kjennetegner
+E: Venøse sår skyldes at blodet stuver i beina, så de sitter ved ankelen med hevelse rundt. Arterielle sår skyldes for lite blod inn, så de sitter lengst ut på føtter og tær, og huden er kald og blek.
+H: Venøst: ankel og ødem, kompresjon. Arterielt: tær, ikke kompresjon.
+## 19 Hvorfor får
+E: Diabetes skader nervene i føttene, så pasienten ikke kjenner gnagsår eller småskader. Dårligere blodsirkulasjon gjør at sårene gror sakte og lett blir infisert.
+H: Diabetiker: sjekk føttene hver dag.
+## 20 Hvordan ser
+E: Ved en dyp brannskade er hele huden ødelagt, også nerveendene. Derfor ser huden hvit eller læraktig ut og gjør lite vondt. Overfladiske skader er røde og svært smertefulle.
+H: Hvit, læraktig og nesten smertefri = dyp brannskade.

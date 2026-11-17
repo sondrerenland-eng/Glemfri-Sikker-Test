@@ -1,0 +1,638 @@
+@topic kvinne
+## - | SP tema 12 | -
+Q: Hva er riktig om klamydia?
+V: Hvorfor er klamydia en viktig kjønnssykdom å teste for?
+A: Den vanligste kjønnssykdommen med bakterier; ofte uten symptomer, men kan gi salpingitt og barnløshet
+D: En virusinfeksjon som gir smertefulle blemmer på kjønnsorganene, og som ikke kan kureres helt
+D: En soppinfeksjon som oppstår etter antibiotika og gir hvit, klumpete utflod
+D: En parasittinfeksjon som gir skummende og illeluktende utflod og kløe
+D: Fordi den alltid gir høy feber og må behandles på sykehus
+E: Klamydia er den vanligste bakterielle kjønnssykdommen og gir ofte ingen symptomer. Ubehandlet kan den gi betennelse i egglederne, arr og nedsatt fruktbarhet.
+H: Klamydia er ofte stille, men kan gi barnløshet.
+M: Klamydia påvises med PCR av urin- eller vaginalprøve og behandles med antibiotika (doksysyklin). Partner må testes, og det skal gjøres smitteoppsporing.
+
+## - | SP tema 12 | -
+Q: Hva er det første tegnet på syfilis?
+V: Hvordan viser primær syfilis seg?
+A: Et smertefritt sår der smitten kom inn
+D: Kløende, hvit og klumpete utflod
+D: Grupperte, smertefulle blemmer
+D: Vorteaktige utvekster på kjønnsorganene
+D: Gulsott og leversvikt
+E: Det første tegnet på syfilis er et smertefritt sår der bakterien kom inn, for eksempel på kjønnsorganene. Fordi det ikke gjør vondt, blir det lett oversett.
+H: Syfilis starter med et smertefritt sår.
+M: Syfilis skyldes bakterien Treponema pallidum. Ubehandlet går den videre til et sekundært stadium med utslett og senere et tertiært stadium med skader på hjerte og nervesystem. Behandlingen er penicillin.
+
+## - | SP tema 12 | -
+Q: Hvilken utflod passer med vaginal soppinfeksjon (candida)?
+V: Hvordan ser utfloden ut ved soppinfeksjon i skjeden?
+A: Hvit, klumpete utflod med kløe og svie
+D: Grønngul, skummende og illeluktende utflod
+D: Tynn, grå utflod som lukter fisk
+D: Blodig utflod etter samleie
+D: Ingen utflod, bare smerter ved vannlating
+E: Soppinfeksjon i skjeden gir hvit, klumpete utflod som ligner kesam, med kløe og svie.
+H: Hvit, klumpete utflod + kløe = sopp.
+M: Trichomonas gir skummende, illeluktende utflod, bakteriell vaginose gir tynn, grå utflod med fiskelukt, og blødning etter samleie kan være tegn på livmorhalskreft og må utredes.
+
+## - | SP tema 12 | -
+Q: Hvorfor tilbys HPV-vaksine i barnevaksinasjonsprogrammet?
+V: Hva beskytter HPV-vaksinen mot?
+A: For å forebygge livmorhalskreft, andre HPV-relaterte kreftformer og kjønnsvorter
+D: For å forebygge klamydia og gonoré hos ungdom
+D: For å forebygge brystkreft og eggstokkreft hos kvinner med arvelig risiko i familien
+D: For å forebygge eggstokkreft etter overgangsalderen
+D: Hiv og hepatitt C
+E: HPV smitter seksuelt og kan gi livmorhalskreft og andre kreftformer. Vaksinen virker best før man er smittet, så den gis til jenter og gutter i 7. klasse.
+H: HPV-vaksine i 7. klasse, før seksuell debut.
+
+## - | SP tema 12 | -
+Q: Hva er myomer?
+V: Hva er myomer, og hvilke plager kan de gi?
+A: Godartede svulster i livmorens muskulatur som kan gi kraftige blødninger
+D: Ondartede svulster som utgår fra eggstokkene etter overgangsalderen
+D: Væskefylte cyster i brystkjertelen
+D: Betennelse i egglederne som kommer etter en ubehandlet klamydiainfeksjon
+D: Svulster i brystet som alltid er ondartede
+E: Myomer er godartede muskelknuter i livmorveggen. De vokser med østrogen og kan gi kraftige menstruasjonsblødninger og trykkplager.
+H: Myom = godartet muskelknute i livmoren.
+M: Myomer er østrogenavhengige og skrumper etter overgangsalderen. De kan gi trykkplager, smerter og nedsatt fruktbarhet. Behandlingen er hormoner, embolisering eller kirurgi.
+
+## - | SP tema 12 | -
+Q: Hva er hovedårsaken til livmorhalskreft?
+V: Hvilken infeksjon står bak nesten alle tilfeller av livmorhalskreft?
+A: Vedvarende infeksjon med høyrisiko-HPV
+D: Klamydiainfeksjon i ung alder
+D: Bruk av østrogen i overgangsalderen
+D: Arvelig mutasjon i BRCA-genene
+D: Herpes simplex type 2
+E: Nesten all livmorhalskreft skyldes en langvarig infeksjon med høyrisiko-HPV, som over år forandrer cellene i livmorhalsen. Celleprøver fanger opp forstadiene.
+H: Livmorhalskreft = vedvarende HPV-infeksjon.
+M: Livmorhalsprogrammet med celleprøve og HPV-test oppdager forstadier som kan behandles. Symptomer kan være blødning etter samleie og utflod.
+
+## - | SP tema 12 | -
+Q: Hvorfor har eggstokkreft ofte dårlig prognose?
+V: Hvorfor oppdages eggstokkreft ofte sent?
+A: Den gir vage symptomer og oppdages ofte først når den har spredt seg i bukhulen
+D: Den svarer dårlig på både kirurgi og cellegift og behandles derfor med stråling
+D: Den rammer først og fremst unge kvinner og har et svært raskt forløp
+D: Den sprer seg til hjernen tidlig, før den gir andre symptomer
+D: Fordi den bare kan påvises ved obduksjon
+E: Eggstokkene ligger dypt i bekkenet, og kreften gir lenge bare vage plager som oppblåst mage. Den oppdages derfor ofte først når den har spredt seg i bukhulen.
+H: Eggstokkreft: vage symptomer, oppdages sent.
+M: Symptomer kan være oppblåst mage, økende bukomfang, tidlig metthet og vannlatingsplager. Arvelige BRCA-mutasjoner øker risikoen.
+
+## - | SP tema 12 | -
+Q: Hva skal blødning etter overgangsalderen alltid utredes for?
+V: Hvilken sykdom må utelukkes når en kvinne blør fra skjeden etter overgangsalderen?
+A: Livmorkreft (endometriecancer)
+D: Svangerskap utenfor livmoren
+D: Klamydiainfeksjon
+D: Hormonmangel som behandles med jern
+D: Endometriose
+E: Etter overgangsalderen skal det ikke komme blødninger. Blødning da kan være det første tegnet på kreft i livmorslimhinnen og skal alltid undersøkes.
+H: Blødning etter overgangsalderen: utred for livmorkreft.
+M: Postmenopausal blødning er det viktigste tidlige symptomet på livmorkreft. Overvekt, østrogen uten gestagen og diabetes øker risikoen. Prognosen er god når kreften oppdages tidlig.
+
+## - | SP tema 12 | -
+Q: Hva er endometriose?
+V: Hva skjer ved endometriose?
+A: Livmorslimhinne som vokser utenfor livmoren og gir smerter knyttet til menstruasjonen
+D: Fortykket livmorslimhinne hos kvinner etter overgangsalderen
+D: Infeksjon i livmorslimhinnen i dagene etter en fødsel, som gir feber og illeluktende utflod
+D: Cyster i eggstokkene på grunn av høyt nivå av mannlig hormon
+D: Livmoren vokser ut gjennom skjeden
+E: Ved endometriose vokser vev som ligner livmorslimhinne, utenfor livmoren. Det blør og blir betent ved hver menstruasjon, så det gir sterke smerter og kan gi nedsatt fruktbarhet.
+H: Endometriose: kraftige menssmerter og nedsatt fruktbarhet.
+M: Endometriose gir sterke menstruasjonssmerter, smerter ved samleie og nedsatt fruktbarhet. Behandlingen er smertestillende, hormoner og kirurgi.
+
+## - | SP tema 12 | -
+Q: Hva kjennetegner polycystisk ovariesyndrom (PCOS)?
+V: Hvilke trekk passer med polycystisk ovariesyndrom?
+A: Uregelmessig eggløsning, økt mannlig hormon med akne og hårvekst og ofte insulinresistens
+D: Sterke menstruasjonssmerter fordi livmorslimhinne vokser i bukhulen og på eggstokkene
+D: For tidlig overgangsalder før 30 års alder
+D: Godartede svulster i livmorens muskulatur
+D: Kraftige blødninger fordi det mangler blodplater
+E: Ved PCOS er det for mye mannlig hormon og ofte insulinresistens. Det gir uregelmessig eggløsning og menstruasjon, akne og økt hårvekst.
+H: PCOS: uregelmessig mens, akne og økt hårvekst.
+M: Behandlingen er vektreduksjon, p-piller, metformin og eventuelt stimulering av eggløsning ved barneønske. PCOS er en vanlig årsak til nedsatt fruktbarhet.
+
+## - | SP tema 12 | -
+Q: Hvilken risiko gir hormonbehandling med østrogen i overgangsalderen?
+V: Hvilke risikoer må vurderes før østrogenbehandling i overgangsalderen?
+A: Økt risiko for blodpropp, hjerneslag og brystkreft
+D: Økt risiko for beinskjørhet og brudd i hofte og håndledd
+D: Økt risiko for tykktarmskreft
+D: Økt risiko for diabetes type 1
+D: Økt risiko for nyrestein
+E: Østrogen lindrer plagene i overgangsalderen, men øker risikoen for blodpropp, hjerneslag og brystkreft. Derfor brukes lavest mulig dose i kortest mulig tid.
+H: Østrogenbehandling: risiko for blodpropp, slag og brystkreft.
+M: Østrogen lindrer hetetokter og beskytter mot osteoporose. Kvinner med livmor trenger også gestagen for å beskytte livmorslimhinnen. Lokal østrogen (østriol) mot tørre slimhinner gir lite systemisk effekt.
+
+## - | SP tema 12 | -
+Q: Hva er genitalt framfall (descensus)?
+V: Hva skjer ved genitalt framfall?
+A: Livmor, blære eller endetarm siger ned i skjeden fordi bekkenbunnen er svak
+D: En godartet svulst som vokser ut av livmorhalsen og ned i skjeden
+D: Livmorslimhinne som vokser i bukhulen
+D: En medfødt misdannelse der skjeden mangler helt eller delvis
+D: Eggstokkene vokser ut i lysken
+E: Når bekkenbunnen er svak, ofte etter fødsler og med alderen, kan livmor, blære eller endetarm sige ned i skjeden. Det gir tyngdefølelse og en kul i skjeden.
+H: Svak bekkenbunn → organene siger ned.
+M: Risikofaktorer er fødsler, høy alder, overvekt og kronisk hoste. Det gir tyngdefølelse, kul i skjeden og vannlatings- eller avføringsproblemer. Behandlingen er bekkenbunnstrening, ring (pessar) eller operasjon.
+
+## - | SP tema 12 | -
+Q: Hvordan virker kombinerte p-piller med østrogen og gestagen?
+V: Hvorfor beskytter p-piller med østrogen og gestagen mot graviditet?
+A: De hemmer eggløsningen
+D: De dreper sædcellene i skjeden
+D: De gjør livmorslimhinnen tykkere
+D: De virker bare hvis de tas før samleie
+D: De gjør egget for stort til å bli befruktet
+E: Østrogen og gestagen i p-pillen demper hormonsignalene fra hjernen, så det ikke blir eggløsning. Uten egg blir det ingen graviditet.
+H: P-piller hindrer eggløsningen.
+M: Gestagen gjør i tillegg slimet i livmorhalsen tykt. Kombinerte hormoner finnes som pille, plaster og ring. Østrogen øker risikoen for venøs blodpropp.
+
+## - | SP tema 12 | -
+Q: Hvordan virker angrepillen (nødprevensjon)?
+V: Hvordan virker nødprevensjon (angrepille), og når bør den tas?
+A: Den utsetter eller hindrer eggløsningen og bør tas så raskt som mulig
+D: Den avbryter et svangerskap som allerede er etablert i livmoren
+D: Den må tas daglig i sju dager etter samleiet for å virke sikkert
+D: Den virker bare hvis den tas før samleiet
+D: Den virker best hvis den tas en uke etter samleiet
+E: Angrepillen utsetter eggløsningen, så sædcellene dør før egget kommer. Den virker best jo tidligere den tas.
+H: Angrepille: så tidlig som mulig.
+M: Levonorgestrel virker innen 72 timer og ulipristal innen 120 timer, men jo tidligere, jo bedre. Kobberspiral er den mest effektive nødprevensjonen.
+
+## - | SP tema 13 | -
+Q: Hva er riktig behandling av bakteriell mastitt hos en ammende kvinne?
+V: Hvordan behandles brystbetennelse med bakterier hos en som ammer?
+A: Fortsette å amme eller tømme brystet, og antibiotika mot stafylokokker
+D: Slutte å amme straks og tømme brystet med pumpe for å beskytte barnet mot bakteriene
+D: Kun kalde omslag, siden antibiotika ikke kan gis til ammende
+D: Operasjon som førstevalg for å fjerne betent vev
+D: Amming bare fra det friske brystet, og ingen behandling av det syke
+E: Mastitt skyldes oftest gule stafylokokker som kommer inn via sår på brystvorten. Brystet må tømmes, så mor skal fortsette å amme, og hun får antibiotika som virker på stafylokokker.
+H: Mastitt: fortsett å amme og gi antibiotika.
+M: Mastitt skyldes oftest gule stafylokokker som kommer inn via sår på brystvorten. Brystet blir rødt, varmt og ømt, og mor får feber. En abscess kan måtte dreneres.
+
+## - | SP tema 13 | -
+Q: Hvilken faktor gir økt risiko for brystkreft?
+V: Hvilken arvelig faktor øker risikoen for brystkreft mest?
+A: Arvelige mutasjoner i BRCA1- eller BRCA2-genet
+D: Amming av hvert barn i mer enn ett år
+D: Mange fødsler i ung alder, før 25 år
+D: Regelmessig fysisk aktivitet
+D: Blodtype A
+E: BRCA1 og BRCA2 er gener som vanligvis reparerer skader i arvestoffet. Har kvinnen arvet en feil i ett av dem, øker risikoen for bryst- og eggstokkreft mye.
+H: BRCA-mutasjon gir høy risiko for brystkreft.
+M: Andre risikofaktorer er høy alder, tidlig første menstruasjon, sen overgangsalder, hormonbehandling, alkohol og overvekt. Amming, mange fødsler og fysisk aktivitet beskytter. Omtrent 1 % av brystkrefttilfellene rammer menn.
+
+## - | SP tema 14 | -
+Q: Hva er den vanligste årsaken til spontanabort i første trimester?
+V: Hvorfor ender mange tidlige svangerskap i spontanabort?
+A: Kromosomfeil hos fosteret
+D: Tungt fysisk arbeid
+D: Psykisk stress
+D: Samleie i svangerskapet
+D: Fordi mor trener
+E: De fleste tidlige spontanaborter skyldes at fosteret har en kromosomfeil som gjør at det ikke kan utvikle seg normalt. Det er sjelden noe mor har gjort.
+H: Tidlig spontanabort: oftest kromosomfeil hos fosteret.
+M: Rundt 10–20 % av kjente svangerskap ender med spontanabort, de fleste før uke 12. Risikoen øker med mors alder.
+
+## - | SP tema 14 | -
+Q: Hvilke symptomer gir ekstrauterin graviditet?
+V: Hvilke symptomer gir et svangerskap utenfor livmoren?
+A: Ensidige magesmerter og blødning tidlig i svangerskapet, og sjokk hvis egglederen sprekker
+D: Kraftig kvalme og oppkast gjennom hele svangerskapet, med vekttap og dehydrering
+D: Høyt blodtrykk, hodepine og protein i urinen etter uke 20 i svangerskapet
+D: Smertefri blødning i siste del av svangerskapet
+D: Kløe og hvit utflod
+E: Når egget fester seg i egglederen, får kvinnen smerter på én side nederst i magen og blødning tidlig i svangerskapet. Sprekker egglederen, blør det inn i magen, og hun kan gå i sjokk.
+H: Tidlig graviditet + ensidige smerter + blødning: tenk ekstrauterin.
+M: Egget har festet seg utenfor livmoren, oftest i egglederen. Tidligere salpingitt øker risikoen. En sprukket eggleder gir livstruende indre blødning og krever akutt operasjon.
+
+## - | SP tema 14 | -
+Q: Hva er cervixinsuffisiens?
+V: Hva skjer ved cervixinsuffisiens?
+A: Livmorhalsen åpner seg for tidlig uten rier, med risiko for sen abort eller for tidlig fødsel
+D: Livmorhalsen er for trang til at barnet kan passere ved fødselen
+D: Morkaken ligger over livmorhalsen og gir smertefri blødning i siste trimester av svangerskapet
+D: Livmoren trekker seg ikke sammen etter fødselen
+D: Livmorhalsen er tett av en slimpropp
+E: Ved cervixinsuffisiens er livmorhalsen for svak og åpner seg for tidlig uten rier. Det kan gi sen abort eller for tidlig fødsel. En sutur rundt livmorhalsen kan holde den lukket.
+H: Cervixinsuffisiens = livmorhalsen åpner seg for tidlig.
+M: Tilstanden kan behandles med en sutur rundt livmorhalsen (cerclage) eller progesteron. Morkake foran livmorhalsen er placenta praevia, slapp livmor etter fødselen er uterusatoni.
+
+## - | SP tema 14 | -
+Q: I hvilken periode av svangerskapet er fosteret mest utsatt for misdannelser fra legemidler?
+V: Når i svangerskapet kan legemidler lettest gi misdannelser?
+A: I første trimester, når organene dannes
+D: I andre trimester, når fosteret vokser mest
+D: I den siste måneden før fødselen
+D: Like mye gjennom hele svangerskapet
+D: Rett før fødselen, når barnet snur seg
+E: Organene dannes i de første ukene av svangerskapet. Legemidler som påvirker utviklingen, gjør derfor mest skade i første trimester, ofte før kvinnen vet at hun er gravid.
+H: Første trimester: organene dannes, mest sårbart.
+M: Organdannelsen skjer særlig 3–8 uker etter befruktning. Senere kan legemidler påvirke vekst og funksjon, for eksempel kan NSAID i tredje trimester gi for tidlig lukking av ductus arteriosus.
+
+## - | SP tema 14 | -
+ID: kvinne-9ac3310
+Q: En ammende mor må bruke et legemiddel. Hvorfor er det som regel tryggere for barnet nå enn det ville vært i svangerskapet?
+V: Hvorfor kan de fleste mødre bruke legemidler mens de ammer?
+A: Bare en liten del av legemidlet går over i morsmelken, og barnet tar opp bare en del av dette
+D: Morsmelken bryter ned alle legemidler før barnet drikker den
+D: Barn som ammes, har ferdig utviklet lever og nyrer og bryter ned legemidler like raskt som voksne
+D: Legemidler går ikke over i morsmelken i det hele tatt
+D: Fordi barnet er immunt mot legemidler
+E: Bare en liten del av legemidlet mor tar, går over i melken, og barnet tar bare opp en del av det igjen. Til fosteret går legemidlet derimot rett over via morkaken.
+H: Amming: barnet får bare en liten del av dosen.
+M: For de fleste legemidler kan mor amme. Noen bør unngås, for eksempel cellegift, litium og enkelte opioider i høye doser. Nyfødte og premature er mest sårbare.
+
+## - | SP tema 14 | -
+Q: Hvilket legemiddel kan hjelpe kvinner som har dårlig utdriving av morsmelken?
+V: Hvilket hormon kan gis som nesespray for å hjelpe melken å renne ved amming?
+A: Oksytocin nesespray
+D: Østrogentabletter
+D: Kabergolin
+D: Furosemid
+D: Insulin
+E: Oksytocin er hormonet som får melken til å renne (utdrivningsrefleksen). Som nesespray kan det hjelpe mødre som har melk, men der melken ikke kommer ut.
+H: Oksytocin får melken til å renne.
+M: Oksytocin utløser utdrivingsrefleksen. Kabergolin hemmer melkeproduksjonen og brukes når mor ikke skal amme. Østrogen kan redusere melkeproduksjonen.
+
+## - | SP tema 14 | -
+Q: Hvilken infeksjon tidlig i svangerskapet gir høy risiko for fosterskader som hjertefeil, katarakt og døvhet?
+V: Hvilken virusinfeksjon hos mor i første trimester kan gi døvhet, katarakt og hjertefeil hos barnet?
+A: Røde hunder (rubella)
+D: Vanlig forkjølelse
+D: Sesonginfluensa
+D: Norovirus
+D: Herpes simplex på leppen
+E: Røde hunder (rubella) tidlig i svangerskapet kan gi alvorlige fosterskader som hjertefeil, grå stær og døvhet. MMR-vaksinen beskytter.
+H: Røde hunder tidlig i svangerskapet: skader hjerte, øyne og ører.
+M: Også cytomegalovirus, vannkopper og parvovirus kan skade fosteret. Vaksine mot røde hunder (MMR) beskytter. Hos hiv-positive gravide reduserer antiviral behandling, ev. keisersnitt og at mor ikke ammer, smitterisikoen til under 1 %.
+
+## - | SP tema 14 | -
+Q: Hvorfor må kvinner med alvorlig preeklampsi følges tett også etter fødselen?
+V: Hvorfor er de første dagene etter fødselen fortsatt farlige ved alvorlig preeklampsi?
+A: Høyt blodtrykk, kramper (eklampsi) og andre komplikasjoner kan oppstå i dagene etter fødselen
+D: Fordi barnet alltid får preeklampsi etter fødselen
+D: Fordi mor alltid utvikler diabetes type 1 i barseltiden
+D: Fordi preeklampsi først kan behandles med legemidler etter at barnet er født og ammingen er etablert
+D: Fordi blodtrykket alltid blir for lavt etter fødselen
+E: Preeklampsi går ikke bort i det øyeblikket barnet er født. Høyt blodtrykk og kramper kan komme i dagene etter, så kvinnen må overvåkes tett.
+H: Preeklampsi kan bli verre etter fødselen.
+M: Blodtrykk, urinproduksjon, symptomer som hodepine og synsforstyrrelser og blodprøver følges. Kvinner som har hatt preeklampsi har økt risiko for hjerte- og karsykdom senere i livet.
+
+@topic blod
+## - | SP tema 15; SP tema 14 | -
+Q: Hva er DIC (disseminert intravaskulær koagulasjon)?
+V: Hva skjer i blodet ved DIC?
+A: Ukontrollert aktivering av koagulasjonen som bruker opp blodplater og koagulasjonsfaktorer
+D: Arvelig mangel på koagulasjonsfaktor VIII hos gutter, med blødninger i ledd og muskler
+D: For høyt antall blodplater etter at milten er fjernet
+D: Blodpropp i en dyp vene i leggen etter lang flyreise eller immobilisering
+D: Blodplatene klumper seg bare i lungene
+E: Ved DIC settes koagulasjonen i gang overalt i blodårene. Det blir mange små propper, og blodplater og koagulasjonsfaktorer brukes opp, så pasienten blør samtidig.
+H: DIC: propper overalt og blødning samtidig.
+M: DIC gir både små tromber og blødninger. Det utløses av sepsis, alvorlige skader, fødselskomplikasjoner som morkakeløsning og kreft. Behandlingen er å behandle årsaken og gi blodprodukter.
+
+## - | SP tema 15 | -
+ID: blod-93874e5
+Q: Hvilke påvirkninger kan føre til at beinmargen svikter?
+V: Hvilke årsaker kan gi beinmargssvikt?
+A: Cellegift, strålebehandling og enkelte legemidler og kjemikalier
+D: Høyt inntak av jern og vitamin C over flere år
+D: Fysisk trening med høy intensitet og lite hvile mellom øktene
+D: Lavt inntak av natrium over lang tid
+D: Mye kaffe og lite søvn
+E: Beinmargen er en fabrikk med celler som deler seg raskt. Cellegift, stråling og noen legemidler og kjemikalier rammer celler som deler seg, og kan skade fabrikken.
+H: Cellegift og stråling kan skade beinmargen.
+M: Beinmargssvikt gir anemi, infeksjoner (få nøytrofile) og blødninger (få blodplater). Andre årsaker er leukemi og spredning av kreft til beinmargen.
+
+## - | SP tema 15 | -
+Q: Hva skiller akutt leukemi fra kronisk leukemi?
+V: Hvordan skiller akutt og kronisk leukemi seg fra hverandre?
+A: Ved akutt leukemi hoper umodne celler seg raskt opp, mens kronisk leukemi har mer modne celler og utvikler seg langsomt
+D: Akutt leukemi rammer bare barn og unge, mens kronisk leukemi bare rammer kvinner over 60 år
+D: Akutt leukemi skyldes virus, mens kronisk leukemi skyldes mangel på jern
+D: Akutt leukemi gir aldri infeksjoner, mens kronisk leukemi alltid gir blødninger
+D: Kronisk leukemi går alltid over til akutt leukemi etter ett år
+E: Ved akutt leukemi hoper umodne celler seg raskt opp, og pasienten blir syk i løpet av få uker. Ved kronisk leukemi er cellene mer modne, og sykdommen utvikler seg sakte, ofte over år uten plager.
+H: Akutt = umodne celler, raskt. Kronisk = modne celler, sakte.
+M: Akutt leukemi gir raskt anemi, infeksjoner og blødninger og krever intensiv cellegiftbehandling, som rutinemessig gir alvorlig nøytropeni. Kronisk leukemi kan være uten symptomer i flere år.
+
+## - | SP tema 15 | -
+Q: Hvilke funn er typiske ved myelomatose?
+V: Hva kjennetegner myelomatose?
+A: Skjelettsmerter, anemi, høyt kalsium og nyresvikt, med M-komponent i blodet
+D: Forstørrede, ømme lymfeknuter etter en forkjølelse
+D: Høyt antall røde blodceller, rødlig hudfarge og kløe etter varm dusj
+D: Blødninger i ledd og muskler hos unge gutter
+D: Mangel på blodplater og petekkier hos barn etter en virusinfeksjon
+E: Myelomatose er kreft i plasmacellene i beinmargen. De ødelegger skjelettet (smerter og høyt kalsium), fortrenger blodcellene (anemi) og lager et protein (M-komponent) som kan skade nyrene.
+H: Myelomatose: skjelettsmerter, anemi, høyt kalsium og nyresvikt.
+M: Myelomatose er kreft i plasmaceller i beinmargen. Diagnosen stilles med påvisning av M-komponent, beinmargsprøve og bildediagnostikk av skjelettet. Behandlingen er cellegift og eventuelt høydosebehandling med stamcellestøtte.
+
+## anemi | SP tema 15 | -
+Q: Hva er riktig råd ved bruk av jerntabletter?
+V: Hvordan bør jerntabletter tas for at jernet skal tas best opp?
+A: Ta dem på tom mage, gjerne med C-vitamin, og ikke sammen med melk eller te
+D: Ta dem sammen med melk, fordi det beskytter magen og øker opptaket
+D: Ta dem bare når man føler seg sliten, og hopp over dem ellers
+D: Ta dem alltid sammen med kalktabletter om kvelden
+D: Sammen med kaffe til frokost
+E: Jern tas best opp på tom mage, og C-vitamin hjelper opptaket. Melk, te og kaffe hemmer opptaket. Svart avføring er en ufarlig bivirkning.
+H: Jern: tom mage, med C-vitamin, ikke med melk eller te.
+M: Bivirkninger er kvalme, magesmerter, forstoppelse og svart avføring (ufarlig). Intravenøst jern gir risiko for allergiske reaksjoner og brukes når tabletter ikke virker eller ikke tåles.
+
+## - | SP tema 15 | -
+Q: Hvilket kromosom bærer defekten ved hemofili A og B?
+V: Hvorfor rammer hemofili nesten bare gutter?
+A: X-kromosomet, derfor rammes nesten bare gutter
+D: Y-kromosomet, derfor rammes bare gutter
+D: Kromosom 21, derfor rammes begge kjønn
+D: Mitokondrie-DNA, derfor arves det bare fra mor
+D: Fordi testosteron hemmer koagulasjonen
+E: Genene for faktor VIII og IX sitter på X-kromosomet. Gutter har bare ett X, så ett sykt gen er nok. Jenter har et friskt X i reserve og blir oftest bare bærere.
+H: Hemofili: X-bundet, rammer nesten bare gutter.
+M: Hemofili gir blødninger i ledd og muskler og langvarig blødning etter skader. Behandlingen er faktorkonsentrat (faktor VIII ved A, faktor IX ved B).
+
+## - | SP tema 15 | -
+Q: Hva er typisk for von Willebrands sykdom?
+V: Hva kjennetegner von Willebrands sykdom?
+A: Blødning fra slimhinner, som neseblod og kraftig menstruasjon; arves autosomalt dominant
+D: Alvorlige leddblødninger hos gutter allerede i småbarnsalder, og den arves X-bundet recessivt
+D: Gjentatte blodpropper i ung alder, og den skyldes p-piller
+D: Mangel på blodplater etter virusinfeksjoner hos barn
+D: Mangel på vitamin K hos nyfødte
+E: Von Willebrand-faktoren hjelper blodplatene å feste seg. Mangler den, blør det særlig fra slimhinner: neseblod, tannkjøtt og kraftig menstruasjon. Genet sitter ikke på X-kromosomet, så begge kjønn rammes.
+H: Von Willebrand: slimhinneblødninger hos begge kjønn.
+M: Autosomalt dominant betyr at ett sykt gen fra én av foreldrene er nok, og at begge kjønn rammes like ofte. Von Willebrands sykdom er den vanligste arvelige blødersykdommen.
+
+## - | SP tema 15 | -
+Q: Hvilke legemidler bør kvinner med trombofili unngå?
+V: Hvilken hormonbehandling bør en kvinne med arvelig økt blodproppfare unngå?
+A: Østrogenholdige p-piller og østrogenbehandling i overgangsalderen
+D: Paracetamol og ibuprofen mot smerter
+D: Antibiotika mot urinveisinfeksjon
+D: Antihistaminer og kortison-nesespray mot allergi
+D: Kobberspiral
+E: Kvinner med trombofili har allerede blod som lettere danner propper. Østrogen øker koagulasjonen enda mer, så kombinasjonen gir høy risiko for blodpropp.
+H: Trombofili: unngå østrogen.
+M: Trombofili (for eksempel faktor V Leiden) gir økt tendens til venøse blodpropper. Ved blodpropp behandles pasienten med antikoagulasjon, og i risikosituasjoner gis forebyggende behandling.
+
+## - | SP tema 15 | -
+Q: Hvem skal rutinemessig få vitamin K?
+V: Hvilken gruppe gis rutinemessig vitamin K i Norge?
+A: Alle nyfødte, for å forebygge blødningssykdom hos nyfødte
+D: Alle gravide i første trimester av svangerskapet
+D: Alle som bruker paracetamol fast
+D: Alle eldre over 80 år som bruker blodfortynnende
+D: Alle som får antibiotika
+E: Nyfødte har lite vitamin K, fordi lite går over morkaken og morsmelken inneholder lite. Uten vitamin K kan de få farlige blødninger, så alle nyfødte får det.
+H: Alle nyfødte får vitamin K.
+M: Nyfødte har lite vitamin K, fordi lite går over placenta og morsmelken inneholder lite. Folsyre anbefales til kvinner som planlegger graviditet for å forebygge nevralrørsdefekter.
+
+@topic immunrevma
+## - | SP tema 16 | -
+Q: Hvordan virker allopurinol, som brukes for å forebygge urinsyregikt?
+V: Hva er virkningsmekanismen til allopurinol?
+A: Det hemmer dannelsen av urinsyre
+D: Det øker utskillelsen av urinsyre via tarmen
+D: Det demper betennelsen i et akutt anfall
+D: Det løser opp krystallene som sitter i leddet
+D: Det blokkerer smertesignalene fra leddet
+E: Allopurinol bremser enzymet som lager urinsyre, så nivået i blodet synker over tid og nye anfall forebygges. Det startes ikke midt i et akutt anfall.
+H: Allopurinol forebygger, men behandler ikke et akutt anfall.
+M: Allopurinol hemmer enzymet xantinoksidase. Et akutt anfall behandles med NSAID, kolkisin eller kortison, og allopurinol startes ikke midt i et anfall.
+
+## - | SP tema 16 | -
+Q: Hva kjennetegner fibromyalgi?
+V: Hvilken beskrivelse passer med fibromyalgi?
+A: Langvarige, utbredte muskelsmerter, tretthet og søvnproblemer uten påvisbar betennelse
+D: Betennelse i små ledd i hender og føtter, med hevelse, morgenstivhet og ødeleggelse av leddene
+D: Høy SR og stivhet i skuldre og hofter hos eldre
+D: Urinsyrekrystaller som avleires i ledd og hud
+D: Bakteriell infeksjon i musklene som behandles med antibiotika
+E: Fibromyalgi gir langvarige smerter i muskler over store deler av kroppen, tretthet og dårlig søvn, men uten tegn til betennelse eller skade. Aktivitet og mestring hjelper mer enn medisiner.
+H: Fibromyalgi: utbredte smerter uten betennelse.
+M: Behandlingen er fysisk aktivitet, mestring og kognitiv tilnærming, og legemidler har begrenset effekt. Tilstanden har stor samfunnsmessig betydning gjennom sykefravær og uføretrygd.
+
+## - | SP tema 16 | -
+Q: Hva er reaktiv artritt?
+V: En ung mann får vondt i kneet og ankelen tre uker etter en kraftig tarminfeksjon. Hva er mest sannsynlig?
+A: Leddbetennelse som oppstår noen uker etter en infeksjon i tarm eller urinveier
+D: Kronisk leddbetennelse som rammer personer med psoriasis i huden og neglene
+D: Bakterier som formerer seg inne i leddet og gir puss
+D: Slitasje i leddene hos idrettsutøvere
+D: Urinsyregikt utløst av dehydrering
+E: Noen uker etter en tarm- eller urinveisinfeksjon kan immunforsvaret gi betennelse i leddene, oftest store ledd i beina. Det går som regel over av seg selv.
+H: Leddbetennelse noen uker etter infeksjon = reaktiv artritt.
+M: Reaktiv artritt rammer ofte store ledd i beina og går som regel over i løpet av måneder. Behandlingen er NSAID. Psoriasisartritt er en kronisk leddbetennelse hos personer med psoriasis.
+
+## - | SP tema 16 | -
+Q: Hva er den mest fryktede komplikasjonen til giktfeber (febris rheumatica)?
+V: Hvilken senskade gjør giktfeber farlig?
+A: Varig skade på hjerteklaffene
+D: Varig blindhet på begge øyne
+D: Nyrestein
+D: Brudd i leddene etter små fall
+D: Varig lammelse i bena
+E: Ved giktfeber angriper immunforsvaret kroppens eget vev noen uker etter en streptokokk-halsbetennelse. Det farligste er at hjerteklaffene kan få varige skader.
+H: Giktfeber kan skade hjerteklaffene varig.
+M: Giktfeber er en immunreaksjon noen uker etter en halsbetennelse med streptokokker gruppe A. Den behandles med penicillin og betennelsesdempende legemidler og er sjelden i Norge i dag.
+
+## - | SP tema 16 | -
+Q: Hva er typisk for Sjøgrens syndrom?
+V: Hva kjennetegner Sjøgrens syndrom?
+A: Tørre øyne og tørr munn, oftest hos kvinner, på grunn av autoimmun betennelse i kjertler
+D: Smertefulle hevelser i fingerleddene hos unge menn etter en tarminfeksjon
+D: Rødt utslett over nese og kinn etter soleksponering, med leddsmerter og feber
+D: Gradvis stivhet i ryggen hos unge menn
+D: Kronisk betennelse i tykktarmen med blodig diaré
+E: Ved Sjøgrens syndrom angriper immunforsvaret kjertlene som lager tårer og spytt. Øynene og munnen blir tørre. Det rammer oftest kvinner.
+H: Sjøgren: tørre øyne og tørr munn.
+M: Diagnosen stilles med antistoffer, tåreprøve og eventuelt vevsprøve fra leppen. Behandlingen er kunstige tårer og spyttstimulering.
+
+## - | SP tema 16 | -
+Q: Hva er sarkoidose?
+V: Hva kjennetegner sarkoidose?
+A: En betennelsessykdom med små knuter (granulomer), oftest i lungene og lymfeknutene i brysthulen
+D: En smittsom bakterieinfeksjon i lungene som krever luftsmitteisolering og lang antibiotikakur
+D: En ondartet svulst i lymfeknutene hos eldre
+D: En allergisk reaksjon på muggsopp i boligen
+D: En arvelig sykdom der slimet i lungene blir seigt
+E: Ved sarkoidose danner immunforsvaret små knuter (granulomer), oftest i lungene og lymfeknutene i brystet. Mange blir friske av seg selv.
+H: Sarkoidose = granulomer i lunger og lymfeknuter.
+M: Den akutte formen (Löfgrens syndrom) med feber, leddsmerter og røde knuter på leggene har god prognose. Ved behov behandles sarkoidose med kortison.
+
+## ra | SP tema 16 | -
+Q: Hva er viktig å vite om metotreksat ved revmatoid artritt?
+V: Hvordan doseres metotreksat ved revmatoid artritt, og hva gis i tillegg?
+A: Det tas én gang i uken, og folsyre gis for å redusere bivirkninger
+D: Det tas hver dag inntil leddsmertene har forsvunnet, deretter ved behov
+D: Det virker bare i akutte anfall og tas ved behov
+D: Det kan kombineres fritt med alkohol og graviditet
+D: Det tas to ganger daglig sammen med jerntilskudd
+E: Metotreksat mot revmatisme tas én gang i uken, ikke daglig. Daglig inntak ved en feil har gitt dødsfall. Folsyre gis for å dempe bivirkningene.
+H: Metotreksat: én gang i uken, med folsyre.
+M: Metotreksat er en folsyreantagonist som demper immunsystemet (DMARD). Forveksling av ukentlig og daglig dose har gitt dødsfall. Blodprøver følges, og legemidlet er fosterskadelig.
+
+## - | SP tema 16 | -
+Q: Når på døgnet bør systemiske glukokortikoider som prednisolon vanligvis tas?
+V: Hvilket tidspunkt er best for en daglig dose prednisolon?
+A: Om morgenen, fordi det følger kroppens naturlige kortisolrytme
+D: Om kvelden, fordi de virker best mens man sover
+D: Midt på natten, for å hindre stivhet om morgenen
+D: Tidspunktet har ingen betydning for effekt og bivirkninger
+D: Rett før leggetid, sammen med sovemedisin
+E: Kroppen lager mest kortisol om morgenen. Når prednisolon tas om morgenen, følger det den naturlige rytmen, hemmer binyrene minst og gir færre søvnproblemer.
+H: Kortisontabletter tas om morgenen.
+M: Morgendosering etterligner døgnrytmen, gir minst hemming av binyrene og færre søvnproblemer. Ved langvarig bruk forebygges osteoporose, og blodsukker, blodtrykk og infeksjoner følges.
+
+## - | SP tema 16; QZ spm. 5 | -
+Q: Hva må pasienter som bruker immunsupprimerende legemidler være særlig oppmerksomme på?
+V: Hvilke forholdsregler gjelder for pasienter som bruker immunsupprimerende legemidler?
+A: Økt risiko for alvorlige infeksjoner, og at levende vaksiner kan være kontraindisert
+D: Økt risiko for høyt blodsukker etter hvert måltid og for tidlig utvikling av diabetes
+D: At legemidlene må tas sammen med melk for å virke
+D: At de ikke kan bruke paracetamol mot smerter fordi det svekker immunforsvaret ytterligere
+D: De må unngå all fysisk aktivitet
+E: Immundempende medisiner svekker forsvaret, så infeksjoner kan bli alvorlige og gi få symptomer. Feber kan være eneste tegn. Levende vaksiner kan gi sykdom og må ofte unngås.
+H: Immunsupprimert + feber: kontakt lege raskt.
+M: Feber kan være eneste tegn på alvorlig infeksjon hos immunsupprimerte, og de skal ha lav terskel for å kontakte lege. Langvarig behandling gir også økt risiko for enkelte kreftformer.
+
+@topic onh
+## - | SP tema 17 | -
+Q: Hva kjennetegner bakteriell konjunktivitt sammenlignet med allergisk?
+V: Hvordan skiller du bakteriell og allergisk øyekatarr?
+A: Gult pussekret og klistrete øyelokk, mens allergisk gir kløe og klar, rennende væske
+D: Sterke smerter, synstap og lysskyhet, mens allergisk konjunktivitt gir mye gult puss
+D: Utstående øyne og dobbeltsyn, mens allergisk gir blødning i øyet
+D: Ingen symptomer, mens allergisk alltid gir feber
+D: Bakteriell gir alltid blod i øyet, allergisk gir puss
+E: Bakterier gir gult puss som limer øyelokkene sammen om morgenen. Allergi gir kløe og klar, rennende væske, ofte i begge øyne.
+H: Puss = bakterier. Kløe og klar væske = allergi.
+M: Viral konjunktivitt er svært smittsom, så håndhygiene og eget håndkle er viktig. Smerter og nedsatt syn tyder på mer alvorlige tilstander som akutt glaukom eller hornhinnebetennelse.
+
+## - | SP tema 17 | -
+Q: Hva er katarakt (grå stær)?
+V: Hva skjer i øyet ved grå stær (katarakt)?
+A: Uklar øyelinse som gir tåkesyn og blending, og som behandles med operasjon
+D: Økt trykk inne i øyet som gradvis skader synsnerven og gir innskrenket synsfelt
+D: Løsning av netthinnen med skygge for synsfeltet
+D: Infeksjon i hornhinnen etter bruk av kontaktlinser, som behandles med øyedråper
+D: Hornhinnen blir tørr og sprekker
+E: Ved grå stær blir linsen i øyet grumsete, som et dugget vindu. Synet blir tåkete, og pasienten blendes lett. Linsen byttes ut med en kunstig linse ved en operasjon.
+H: Grå stær = uklar linse. Operasjon hjelper.
+M: Katarakt er vanligst hos eldre og ved diabetes og langvarig kortisonbruk. Operasjonen er en av de vanligste i Norge og gir som regel god synsbedring.
+
+## - | SP tema 17 | -
+Q: Hvor lenge kan en åpnet flaske med vanlige øyedråper med konserveringsmiddel brukes?
+V: Hvor lenge er en åpnet flaske med konserverte øyedråper holdbar?
+A: Vanligvis inntil fire uker etter åpning
+D: Inntil ett år etter åpning
+D: Bare den dagen flasken åpnes
+D: Til flasken er tom, uansett hvor lang tid det tar
+D: Inntil seks måneder etter åpning
+E: Hver gang flasken åpnes, kan bakterier komme inn. Konserveringsmiddelet holder dem i sjakk en stund, så flasken brukes vanligvis i inntil fire uker.
+H: Åpnede øyedråper: vanligvis inntil fire uker.
+M: Øyedråper kan forurenses av bakterier. Endosepipetter uten konserveringsmiddel brukes én gang. Ved flere typer dråper ventes det noen minutter mellom dem, og salve tas sist.
+
+## astma | SP tema 17 | -
+Q: Hvilke pasienter må være forsiktige med øyedråper med betablokker (timolol) mot glaukom?
+V: Hvilke pasienter tåler dårlig timolol-øyedråper?
+A: Pasienter med astma, KOLS eller langsom puls
+D: Pasienter med høyt blodtrykk som bruker andre blodtrykksmedisiner
+D: Pasienter med diabetes type 2
+D: Pasienter med migrene
+D: Pasienter med eksem
+E: Øyedråpene renner ned i tårekanalen og tas opp i blodet. Betablokkeren kan da senke pulsen og trekke sammen luftveiene. Trykk i den indre øyekroken etter drypping reduserer opptaket.
+H: Timolol-dråper: forsiktig ved astma, KOLS og lav puls.
+
+## - | SP tema 17 | -
+Q: Hvilken bivirkning gir pilokarpin øyedråper?
+V: Hvilken bivirkning merker pasienten ofte av pilokarpin-øyedråper?
+A: Små pupiller som gir dårlig syn i mørket
+D: Store pupiller og økt lysfølsomhet
+D: Tørre og røde øyne
+D: Økt trykk i øyet
+D: Gulfarget syn
+E: Pilokarpin trekker sammen pupillen. Det hjelper væsken ut av øyet ved grønn stær, men en liten pupill slipper inn lite lys, så det blir vanskelig å se i mørket.
+H: Pilokarpin: små pupiller og dårlig mørkesyn.
+M: Pilokarpin trekker sammen pupillen og bedrer avløpet av kammervann ved glaukom. Pasienten bør være forsiktig med bilkjøring i mørket.
+
+## - | SP tema 17 | -
+ID: onh-2890447
+Q: Hvilken behandling er kontraindisert når herpes simplex sitter i eller rundt øyet?
+V: Hvilken behandling kan forverre en herpesinfeksjon i øyet?
+A: Kortisonholdige øyedråper eller øyesalve
+D: Aciklovir øyesalve fem ganger daglig
+D: Kunstige tårer uten konserveringsmiddel
+D: Paracetamol tabletter
+D: Kalde omslag
+E: Kortison demper immunforsvaret lokalt, og da kan herpesviruset formere seg fritt og skade hornhinnen alvorlig. Herpes i øyet skal behandles med antivirale midler hos øyelege.
+H: Herpes i øyet: aldri kortisondråper.
+
+## - | SP tema 18 | -
+Q: Hva er forskjellen på konduktivt og sensorinevralt hørselstap?
+V: Hvordan skiller du konduktivt fra sensorinevralt hørselstap?
+A: Konduktivt skyldes hindret lydledning i ytre øre eller mellomøre; sensorinevralt skyldes skade i indre øre eller hørselsnerven
+D: Konduktivt skyldes skade i hørselsnerven og hjernestammen, mens sensorinevralt skyldes ørevoks og væske i mellomøret
+D: Konduktivt rammer bare barn; sensorinevralt rammer bare eldre
+D: Konduktivt er alltid medfødt; sensorinevralt er alltid forårsaket av støy
+D: Konduktivt gir øresus, mens sensorinevralt aldri gir øresus
+E: Ved konduktivt hørselstap kommer ikke lyden fram til det indre øret, for eksempel på grunn av ørevoks eller væske. Ved sensorinevralt hørselstap er det indre øret eller hørselsnerven skadet, som ved aldershørsel og støyskade.
+H: Konduktivt = lydledningen. Sensorinevralt = indre øre eller nerve.
+
+## - | SP tema 18 | -
+Q: Hvilke symptomer kjennetegner Ménières sykdom?
+V: Hvilken beskrivelse passer med Ménières sykdom?
+A: Anfall med kraftig svimmelhet, øresus, trykkfølelse og nedsatt hørsel på ett øre
+D: Langsomt, likt hørselstap på begge ører hos eldre
+D: Øresmerter og feber hos små barn
+D: Svimmelhet i noen sekunder ved raske hodebevegelser, særlig når pasienten legger seg eller snur seg i sengen
+D: Svimmelhet bare når man reiser seg raskt
+E: Ved Ménières sykdom stiger væsketrykket i det indre øret. Det gir anfall av kraftig svimmelhet, øresus, trykkfølelse og nedsatt hørsel på ett øre.
+H: Svimmelhet + øresus + dårligere hørsel på ett øre = Ménière.
+M: Ménières sykdom skyldes økt væsketrykk i det indre øret. Behandlingen er saltfattig kost, betahistin og kvalmestillende ved anfall. Kortvarig svimmelhet ved hodebevegelser passer med krystallsyke (BPPV).
+
+## - | SP tema 18 | -
+Q: Hvilket symptom bør gi mistanke om strupekreft?
+V: Hvilket symptom skal utredes med tanke på kreft i strupehodet?
+A: Heshet som varer mer enn tre uker, særlig hos en røyker
+D: Rennende nese i to uker etter forkjølelse
+D: Sår hals med feber og hovne mandler i tre dager
+D: Snorking om natten etter alkohol
+D: Halsbrann etter store måltider
+E: Heshet som varer over tre uker, særlig hos en røyker, kan være kreft i strupehodet og skal undersøkes. Tidlig oppdaget har strupekreft god prognose.
+H: Heshet over tre uker hos røyker: undersøk strupen.
+M: Røyking og alkohol er de viktigste risikofaktorene. Kreft i munnhulen kan vise seg som sår som ikke gror eller hvite og røde flekker. Tidlig oppdaget strupekreft har god prognose.
+
+## - | SP tema 18 | -
+Q: Hvordan bør hostedempende opioider som kodein brukes ved plagsom tørrhoste?
+V: Når gir hostedempende kodein mest nytte?
+A: Som tablett eller mikstur om kvelden, slik at nattesøvnen blir bedre
+D: Som injeksjon hver fjerde time gjennom hele døgnet til hosten er borte
+D: Som nesespray morgen og kveld
+D: Som fast behandling ved hoste med mye slim
+D: Midt på dagen sammen med alkohol
+E: Kodein demper hosterefleksen. Brukt om kvelden mot tørrhoste gir det bedre nattesøvn. Ved hoste med mye slim bør hosten ikke dempes, fordi slimet må opp.
+H: Hostedemper mot tørrhoste om kvelden, ikke ved mye slim.
+M: Å dempe hoste med mye slim kan hindre at sekretet kommer opp. Opioider gir sløvhet og forstoppelse, og kodein skal ikke gis til barn under 12 år.
+
+## - | SP tema 18 | -
+Q: Hva er viktig å informere om ved bruk av kortison-nesespray mot allergi?
+V: Hva bør pasienten vite om kortison-nesespray mot pollenallergi?
+A: Den må brukes regelmessig, og full effekt kommer etter noen dager
+D: Den virker med en gang og brukes bare ved behov
+D: Den gir avhengighet på samme måte som avsvellende nesespray
+D: Den skal bare brukes når man har feber
+D: Den skal brukes høyst tre dager om gangen
+E: Kortison-nesespray demper betennelsen i nesen gradvis, så full effekt kommer først etter noen dager. Den må brukes fast gjennom allergisesongen for å virke.
+H: Kortisonspray: brukes fast, effekt etter noen dager.
+M: Bivirkninger er tørrhet og neseblødning. Avsvellende nesespray (xylometazolin) bør ikke brukes mer enn ca. ti dager, fordi slimhinnen kan bli avhengig og hovne opp igjen.

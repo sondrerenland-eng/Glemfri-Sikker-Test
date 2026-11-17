@@ -1,0 +1,84 @@
+## 1 Hvordan virker
+E: Betablokkere blokkerer adrenalinets virkning på hjertet. Pulsen går ned, og hjertet slår mindre kraftig, så det trenger mindre oksygen. Ikke-selektive midler kan også trekke sammen luftveiene hos astmatikere.
+H: Betablokker = lavere puls. Navnene slutter på -olol.
+## 2 Hvilken bivirkning
+E: ACE-hemmere stopper også nedbrytningen av stoffet bradykinin. Bradykinin hoper seg opp og irriterer luftveiene, så noen får en plagsom tørrhoste.
+H: ACE-hemmer (-pril) + tørrhoste: bytt til -sartan.
+## 3 Hva er
+E: Amlodipin får arteriene til å slappe av og utvide seg. Det gir rødme og hodepine, og trykket i de små blodårene i beina øker, så det blir hevelse rundt anklene.
+H: Kalsiumblokker: ankelødem, rødme og hodepine.
+## 4 Hvordan virker
+E: Furosemid virker i Henles sløyfe, der nyrene tar tilbake mye salt. Når saltet ikke tas tilbake, følger vann med ut i urinen, og pasienten tisser mye. Kalium forsvinner også.
+H: Furosemid: mye urin og lavt kalium.
+## 5 Hvilket vanndrivende
+E: Spironolakton blokkerer aldosteron, som vanligvis sender kalium ut i urinen. Da holdes kalium tilbake og kan stige for høyt, særlig sammen med ACE-hemmer eller ved nyresvikt.
+H: Spironolakton er kaliumsparende: fare for høyt kalium.
+## 6 Hvordan virker
+E: Acetylsalisylsyre slår av et enzym (COX) i blodplatene for resten av platenes levetid, så de klumper seg dårligere. Det forebygger nye propper i hjertet og hjernen.
+H: ASA gjør blodplatene mindre klebrige i 7–10 dager.
+## 7 Hvordan virker
+E: Leveren trenger vitamin K for å lage flere av koagulasjonsfaktorene. Warfarin motvirker vitamin K, så blodet levrer seg saktere. Effekten måles med INR.
+H: Warfarin = anti-vitamin K. Følges med INR. Motgift: vitamin K.
+## 8 Hvordan virker
+E: Lavmolekylært heparin forsterker kroppens egen brems på koagulasjonen (antitrombin). Det gis som sprøyte under huden for å hindre og behandle blodpropper.
+H: Dalteparin: sprøyte under huden mot blodpropp.
+## 9 Hvordan virker
+E: Trombolytiske midler aktiverer kroppens egen proppløser (plasmin), som klipper opp fibrinnettet i proppen. Det kan åpne en tett åre, men øker faren for blødning.
+H: Trombolyse løser opp propper, men gir blødningsfare.
+## 10 Hvordan virker
+E: NSAIDs hemmer COX-enzymene som lager prostaglandiner. Prostaglandiner gir smerte, feber og betennelse, men beskytter også magesekken og nyrene. Derfor kan NSAIDs gi magesår og nyreskade.
+H: NSAIDs: mindre smerte og betennelse, men fare for mage og nyrer.
+## 11 Hvilke pasienter
+E: NSAIDs reduserer blodstrømmen til nyrene, får kroppen til å holde på væske og svekker beskyttelsen i magesekken. Pasienter med nyresvikt, hjertesvikt eller magesår kan derfor bli verre.
+H: Unngå NSAIDs ved nyresvikt, hjertesvikt og magesår.
+## 12 Hvilken alvorlig
+E: Ved overdose lager leveren et giftig stoff av paracetamol, og det skader levercellene. Pasienten kan virke frisk de første timene, men acetylcystein må gis tidlig for å beskytte leveren.
+H: Paracetamoloverdose: leverskade. Motgift: acetylcystein.
+## 13 Hvilken bivirkning
+E: Opioider demper pustesenteret i hjernen, så pasienten puster saktere og grunnere. I verste fall stopper pusten. Sammen med alkohol eller benzodiazepiner er risikoen større.
+H: Opioider: følg med på pusten.
+## 14 Hva er
+E: Nalokson setter seg på de samme reseptorene som opioidene og dytter dem bort, så pusten kommer tilbake. Virkningen kan gå over før opioidet er borte, så pasienten må overvåkes.
+H: Nalokson = motgift mot opioider. Kort virketid.
+## 15 Hvordan virker
+E: Benzodiazepiner forsterker hjernens bremsestoff GABA. Det gir ro og søvn og stopper kramper. Flumazenil er motgiften, men brukes sjelden.
+H: Benzodiazepin forsterker GABA. Motgift: flumazenil.
+## 16 Hvordan virker
+E: Salbutamol stimulerer beta2-reseptorer i musklene rundt bronkiene, så de slapper av og luftveiene åpner seg. Bivirkninger er høy puls og skjelving.
+H: Salbutamol: beta2 → åpne luftveier.
+## 17 Hva er
+E: Adrenalin trekker sammen de vide blodårene, åpner luftveiene, demper hevelsen og styrker hjertet, alt på én gang. Derfor er adrenalin i muskelen førstevalg. Antihistamin og kortison er bare tillegg.
+H: Anafylaksi: adrenalin i muskel, gjentas ved behov.
+## 18 Hvordan virker
+E: Nitroglyserin utvider først og fremst venene, så mindre blod strømmer tilbake til hjertet. Hjertet får mindre å gjøre og trenger mindre oksygen, og brystsmerten letter.
+H: Nitro gir hjertet mindre å gjøre. Ikke ved lavt blodtrykk.
+## 19 Hvordan virker
+E: Statiner bremser leverens produksjon av kolesterol, så LDL i blodet faller. Det gir mindre avleiringer i blodårene og færre infarkter og slag.
+H: Statin = lavere LDL. Vanlig bivirkning: muskelsmerter.
+## 20 Hvordan virker
+E: Protonpumpehemmere slår av pumpene i magesekken som lager syre. Mindre syre gjør at sår kan gro og refluks blir mindre plagsom.
+H: Protonpumpehemmere skrur ned syren i magesekken.
+## 21 Hvilket antibiotikum
+E: Penicillin virker godt mot streptokokker og pneumokokker, som er vanlige årsaker til luftveisinfeksjoner og rosen. Det rammer få andre bakterier, så det gir lite resistens.
+H: I Norge: smalspektret penicillin først.
+## 22 Hvordan virker
+E: Bakterier har en cellevegg som holder dem sammen. Penicillin hindrer at veggen bygges riktig, så bakterien sprekker og dør.
+H: Penicillin ødelegger bakteriens cellevegg.
+## 23 Hvilke bivirkninger
+E: Kortison demper betennelse og immunforsvar kraftig. Over tid gir det skjørt skjelett, høyt blodsukker og økt infeksjonsfare, og behandlingen må trappes ned gradvis.
+H: Langvarig kortison: skjøre bein, høyt sukker og infeksjoner.
+## 24 Hvordan virker
+E: Antihistaminer blokkerer histaminets virkning i hud og slimhinner, så kløe, elveblest og høysnue blir bedre. De virker for sakte og svakt til å stoppe anafylaksi.
+H: Antihistamin hjelper mot kløe, men stopper ikke anafylaksi.
+## 25 Hva betyr
+E: Halveringstiden er tiden det tar før halvparten av legemidlet er borte fra blodet. Etter 4–5 halveringstider er det nesten borte.
+H: 4–5 halveringstider = nesten alt borte.
+## 26 Hva er
+E: Det som svelges, går fra tarmen rett til leveren før det når resten av kroppen. Leveren kan bryte ned mye av legemidlet på veien. Nitroglyserin gis derfor under tunga for å gå utenom leveren.
+H: Under tunga går legemidlet utenom leveren.
+## 27 Hvorfor gis
+E: Glukagon får leveren til å frigjøre sukker fra lagrene sine (glykogen). Det kan gis i muskelen når du ikke får lagt venekanyle. Det virker dårlig hvis lagrene er tomme, for eksempel ved alkoholpåvirkning eller underernæring.
+H: Glukagon tømmer leverens sukkerlager.
+## 28 Hva er
+E: Ved kjent penicillinallergi velger man et antibiotikum fra en annen gruppe, som et makrolid (for eksempel erytromycin) eller klindamycin, ut fra hvilken bakterie som er sannsynlig.
+H: Penicillinallergi: makrolid eller klindamycin.

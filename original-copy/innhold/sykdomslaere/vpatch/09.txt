@@ -1,0 +1,217 @@
+## nyre-9859787
+V: Hvilke prøver forteller mest om hvor godt nyrene fungerer?
+D+: CRP og leukocytter
+
+## nyre-25567cf
+V: Hvilke situasjoner gjør at en pasient med akutt nyresvikt trenger dialyse?
+D+: Når pasienten har lett høyt blodtrykk
+
+## nyre-e738e5d
+V: Hva tyder på at en urinveisinfeksjon har nådd nyrene?
+D+: Uklar og illeluktende urin som eneste funn
+
+## nyre-528642f
+V: Hvilke funn passer med akutt glomerulonefritt?
+D+: Feber og frysninger med bankeømhet over nyrene
+
+## nyre-5d5e5b3
+V: Hvilke funn passer med nefrotisk syndrom?
+D+: Kraftige kolikksmerter og blod i urinen
+
+## nyre-688f2ec
+V: Hvilken pasient bør utredes for blærekreft?
+D+: En ung mann med svie og utflod fra urinrøret
+
+## nyre-4684f1a
+V: Hva er typisk for prostatakreft?
+D+: Den gir alltid høy feber og frysninger
+
+## nyre-ccae1aa
+V: Hva må mistenkes når en tenåringsgutt får brå, sterk smerte i pungen?
+D+: Lyskebrokk som trygt kan vente til neste dag
+
+## nyre-a22523e
+V: Hva er den anatomiske grunnen til at kvinner får flere blærebetennelser enn menn?
+D+: Kvinner har lengre urinrør enn menn
+
+## nyre-4dd00c3
+V: Hvilken urinprøve gir mest pålitelig svar ved mistanke om blærebetennelse?
+D+: Den siste dråpen etter at blæren er tømt helt
+
+## nyre-4dc5afb
+V: Hvilket legemiddel kan forebygge nye blærebetennelser hos kvinner som får dem ofte?
+D+: Omeprazol
+
+## nyre-c4160e4
+V: Hvordan forebygger du kateterassosiert urinveisinfeksjon?
+D+: Å la kateteret ligge lengst mulig for å unngå nye innleggelser
+
+## nyre-19e9e89
+V: Hvilke antibiotikagrupper skal man unngå i svangerskapet?
+
+## nyre-36e3108
+V: Hvorfor lekker urin når en kvinne hoster, nyser eller løfter?
+D+: Fordi blæren er full av stein
+
+## nyre-8e4ab88
+V: Hvilken legemiddelgruppe hjelper ved plutselig, sterk vannlatingstrang (urgeinkontinens)?
+D+: Sovemedisin om kvelden
+
+## nyre-f189d21
+V: Hvorfor gir nyrekreft ofte symptomer først sent?
+D+: Fordi den bare vokser hos barn
+
+## nyre-c04614e
+V: Hvilket symptom bør få deg til å tenke på blærekreft?
+D+: Ufrivillig urinlekkasje når man ler
+
+## nyre-c182f42
+V: Hvilken aldersgruppe får Wilms tumor (nefroblastom)?
+D+: Ungdom i puberteten
+
+## nyre-43f37a0
+V: Hvordan arter et anfall med nyrestein seg?
+D+: Konstant, svak murring i korsryggen i flere måneder
+
+## nyre-8b6a394
+V: Hvilke sykdommer fører oftest til at nyrene svikter helt?
+D+: Urinveisinfeksjoner hos unge kvinner
+
+## nyre-dea5cfe
+V: Hvordan skiller hemodialyse og peritonealdialyse seg fra hverandre?
+D+: Begge foregår gjennom en fistel i armen
+
+## nyre-869eaf6
+V: Hva gir oftest betennelse i urinrøret hos unge menn?
+D+: For mye kaffe
+
+## nyre-06c1e2c
+V: Hvordan skiller du epididymitt fra testikkeltorsjon?
+D+: Torsjon gir alltid feber, mens epididymitt aldri gir smerter
+
+## nyre-beac4fc
+V: Hva kjennetegner varicocele?
+D+: En svulst i bitestikkelen
+
+## nyre-8604e76
+V: Hvilke bivirkninger er vanligst etter at prostata er fjernet?
+D+: Tørr munn og forstoppelse
+
+## nyre-cea696d
+V: Når i livet får menn oftest testikkelkreft?
+D+: Gutter i tiårsalderen
+
+## nyre-88cc2e2
+V: Hva er viktig å huske når du har vasket rundt urinkateteret hos en eldre mann?
+D+: At kateterposen henges høyere enn blæren
+
+## nyre-75bc27a
+V: Hva kjennetegner priapisme?
+D+: For tidlig sædavgang
+
+## nevro-4591b99
+V: Hva skjer i nervesystemet ved ALS?
+D+: Følenervene i hender og føtter skades av høyt blodsukker
+
+## nevro-5b00e90
+V: Hvilke plager blir viktigst å følge opp når ALS har kommet langt?
+D+: Hudutslett og kløe
+
+## nevro-f4a6909
+V: Hva gjør du når en person får et generalisert krampeanfall?
+D+: Gir pasienten noe å drikke midt i anfallet
+
+## nevro-f1d9c99
+V: Hva bør du mistenke ved en plutselig, eksplosiv hodepine som pasienten kaller den verste noensinne?
+D+: Hodepine av for lite søvn
+
+## nevro-86d1548
+V: Hva er hensikten med CT før proppløsende behandling ved hjerneslag?
+D+: Å se om pasienten har hatt hjerneslag tidligere
+
+## nevro-5ce0dc0
+V: Hvem får oftest multippel sklerose, og hvilke undersøkelser brukes for å stille diagnosen?
+D+: Oftest ungdom under 15 år; diagnosen stilles med røntgen av ryggen
+
+## nevro-89b842a
+V: Hvilke legemidler velges ofte først hos unge med Parkinsons sykdom?
+D+: Antiepileptika mot skjelvingen
+
+## nevro-568f129
+V: Hvordan gir polioviruset lammelser?
+D+: Det skader musklene direkte gjennom en bakterie
+
+## nevro-3139d7f
+V: Hvilke symptomer kan komme noen uker etter et flåttbitt ved nevroborreliose?
+D+: Høy feber og blødning fra tannkjøttet
+
+## nevro-fba9176
+V: En pasient med demens ser dyr i rommet, har svingende våkenhet og stiv gange. Hvilken demenstype passer?
+D+: Alkoholutløst demens
+
+## nevro-ae44a62
+V: Hvilken demensform starter ofte med at personen blir hemningsløs og endrer personlighet?
+
+## nevro-29af9bc
+V: Hva er laveste og høyeste mulige poengsum på GCS?
+D+: Fra 5 til 25 poeng
+
+## nevro-0def4b5
+V: Hvorfor er GCS 8 eller lavere et alarmsignal?
+D+: Fordi pasienten da alltid har høyt blodsukker
+
+## nevro-9aa1bbd
+V: Hva er viktigst å følge med på hos en pasient med hodeskade?
+D+: Hvor mye pasienten blør fra nesen
+
+## nevro-dd2dda7
+V: Hva er typisk for en hjernerystelse?
+D+: Varig lammelse i den ene kroppshalvdelen
+
+## nevro-005e2c2
+V: Hvilket forløp passer med epiduralt hematom?
+D+: Hodepine som har vart i mange år uten forverring
+
+## nevro-c1596fe
+V: Hvorfor blir kronisk subduralt hematom hos eldre ofte oversett?
+D+: Fordi det alltid gir høy feber som forveksles med infeksjon
+
+## nevro-94e8297
+V: Hvorfor stabiliseres nakken hos pasienter med alvorlige skader?
+D+: For å hindre at pasienten fryser under transporten
+
+## nevro-3af2aa0
+V: Når og hvorfor tas triptaner ved migrene?
+D+: Etter at hodepinen har gått over, for å hindre nye anfall
+
+## nevro-08ac58a
+V: Hva kjennetegner migrene med aura?
+D+: At pasienten besvimer før hodepinen kommer
+
+## nevro-143e831
+V: Hvilken behandling får pasienter med hydrocephalus og økt trykk i hodet?
+D+: Hvile i mørkt rom og smertestillende
+
+## nevro-5c255ac
+V: Hvilken sykdom er den vanligste årsaken til nerveskader i føttene (polynevropati)?
+D+: Astma
+
+## nevro-88ea8af
+V: Hvilket tilskudd forebygger ryggmargsbrokk og andre nevralrørsdefekter hos fosteret?
+D+: Omega-3 fra uke 30 i svangerskapet
+
+## nevro-74822d2
+V: Hvilke symptomer passer med myasthenia gravis?
+D+: Plutselig lammelse i den ene ansiktshalvdelen
+
+## nevro-6c715d5
+V: Hvorfor kan også en godartet svulst i hjernen være farlig?
+D+: Fordi den alltid gir høy feber
+
+## nevro-34167b3
+V: Når etter siste drink kommer delirium tremens vanligvis?
+D+: Etter noen timer, mens pasienten fortsatt er beruset
+
+## nevro-c6e0b69
+V: Hva skal vurderes før en pasient med hjerneslag får mat eller drikke?
+D+: Blodtrykket i begge armer

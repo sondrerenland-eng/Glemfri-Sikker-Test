@@ -1,0 +1,159 @@
+## ford-a6d8c7d
+V: Hva forårsaker de fleste magesår?
+D+: For mye magesyre fordi man spiser for sjelden
+
+## ford-e15966e
+V: En pasient som bruker ibuprofen, har fått svart og klissete avføring. Hva tyder det på?
+D+: For lite fiber i kosten
+
+## ford-6725475
+V: Hvordan oppfører en pasient med perforert magesår seg typisk?
+D+: Pasienten vrir seg rundt og finner ingen ro
+
+## ford-c2442ba
+V: Hvor sitter smertene ved et gallesteinsanfall, og hva utløser dem ofte?
+D+: Smerter nede til høyre i buken etter trening
+
+## ford-721eff9
+V: Hva utløser oftest akutt betennelse i bukspyttkjertelen?
+D+: Høyt blodsukker og insulinbehandling
+
+## ford-e86def8
+V: Hvordan utvikler smertene seg typisk ved appendisitt?
+D+: Smerter i hele buken som kommer og går hvert femte minutt hos et spedbarn
+
+## ford-2be711c
+V: Hvilken pasient passer best med divertikulitt?
+D+: Ung kvinne med smerter i hele buken etter eggløsning
+
+## ford-c386490
+V: Hva skjer i tarmen ved cøliaki?
+D+: Tarmen tåler ikke melkesukker etter en infeksjon
+
+## ford-42dd8a3
+V: Hvilke symptomer hos en 70-åring bør utredes med tanke på tykktarmskreft?
+D+: Kortvarig oppblåsthet etter å ha spist bønner
+
+## ford-b178d02
+V: Hva gjør at huden og øyehvitene blir gule ved gulsott?
+D+: For mye kolesterol i huden
+
+## ford-7cf049d
+V: Hvilke tegn tyder på at en eldre pasient er underernært?
+D+: Sterk tørste og hyppig vannlating
+
+## ford-e69d059
+V: Hva betyr det at pasienten kaster opp noe som ligner kaffegrut?
+D+: At pasienten har drukket mye kaffe
+
+## ford-0bfdcf2
+V: Hva er den hyppigste kilden til blødning i spiserør, magesekk eller tolvfingertarm?
+D+: Rifter i spiserøret etter kraftig oppkast (Mallory-Weiss)
+
+## ford-cc0879f
+V: Hvilke legemidler øker risikoen for blødende magesår mest?
+D+: Betablokkere og kalsiumblokkere
+
+## ford-d7190c7
+V: Hvorfor kan en pasient med skrumplever få åreknuter i spiserøret?
+D+: Fordi magesyre etser hull i venene i spiserøret
+
+## ford-fb857d9
+V: Hvilket symptom gjør at mange med kreft i spiserøret oppsøker lege?
+D+: Hoste med grønt oppspytt
+
+## ford-364dc57
+V: Hvilke plager bør få deg til å mistenke magekreft?
+D+: Kraftig kløe i hele kroppen etter dusj
+
+## ford-a2712a3
+V: Hva menes med et perforert magesår?
+D+: Et magesår som har spredt seg til leveren
+
+## ford-fbf41ef
+V: Hvilket symptom passer best med ulcerøs kolitt?
+D+: Fet, lys avføring som flyter
+
+## ford-4ad270d
+V: Hva kjennetegner toksisk megakolon?
+D+: En stor, godartet svulst i tykktarmen
+
+## ford-7da2831
+V: Hvilket spedbarn passer best med pylorusstenose?
+D+: Et barn på åtte måneder som kaster opp etter å ha begynt med fast føde
+
+## ford-4840b35
+V: Hvorfor er appendisitt vanskeligere å skille fra andre tilstander hos unge kvinner?
+D+: Fordi kvinner har mindre smertesans i buken
+
+## ford-9bf240f
+V: Hvordan bør helsepersonell rengjøre hendene etter kontakt med en pasient med norovirus?
+D+: Bare bruke hansker, uten håndhygiene etterpå
+
+## ford-0e9c924
+V: Hva er den viktigste risikofaktoren for diaré med Clostridioides difficile?
+D+: Mye fiber i kosten
+
+## ford-22f5fd4
+V: Hvor oppstår metastaser fra tykktarmskreft hyppigst?
+D+: I skjelettet
+
+## ford-edbb846
+V: Hvorfor får mange i Norge divertikler i tykktarmen?
+D+: Fordi kald mat gjør tarmveggen skjør
+
+## ford-8d92213
+V: Hva er forskjellen på mekanisk og paralytisk ileus?
+D+: Paralytisk ileus skyldes alltid en svulst
+
+## ford-13bb53b
+V: Hvorfor er strangulasjonsileus ekstra farlig?
+D+: Fordi den alltid gir blodig oppkast
+
+## ford-4eb1153
+V: Hva betyr det at et brokk er inkarserert, og hvorfor haster det?
+D+: At brokket er smertefritt og kan presses tilbake
+
+## ford-ff18882
+V: Hvilken hepatitt er en typisk risiko på reise til land med dårlig hygiene, og hva beskytter?
+D+: Hepatitt D, som smitter via fluer; insektmiddel beskytter
+
+## ford-b95d05e
+V: Hvor høy er smitterisikoen for hepatitt B ved et stikkuhell, sammenlignet med hiv og hepatitt C, hvis du ikke er vaksinert?
+D+: Omtrent 0,03 %, lavere enn for hiv
+
+## ford-d0a463a
+V: Hvordan beskyttes en nyfødt når mor har smittebærende hepatitt B?
+D+: Barnet skal ikke ammes de første to årene
+
+## ford-431da57
+V: Hva tyder på at en pasient med gallestein har fått betent galleblære?
+D+: At smerten forsvinner av seg selv etter en time
+
+## ford-e871090
+V: Hva gir obstruktiv gulsott?
+D+: For lite bilirubin i blodet
+
+## ford-c705c0c
+V: Hvordan oppdages kreft i bukspyttkjertelens hode ofte?
+D+: Ved kraftig blodig diaré
+
+## ford-0398c8a
+V: Hvilke følger kan kronisk pankreatitt gi?
+D+: Økt produksjon av fordøyelsesenzymer og vektøkning
+
+## ford-49657bc
+V: Hvorfor må en sterkt underernært pasient få næring gradvis?
+D+: Fordi magesekken sprekker hvis den fylles raskt
+
+## ford-df86da2
+V: Hvorfor velger man sondeernæring fremfor intravenøs ernæring når tarmen virker?
+D+: Fordi intravenøs ernæring alltid gir lavt blodsukker
+
+## ford-0b812e8
+V: Hvilke tre forhold sjekker man for å finne pasienter i ernæringsmessig risiko?
+D+: Hemoglobin, jern og ferritin
+
+## ford-59921b3
+V: Hvordan demper loperamid diaré?
+D+: Det fyller tarmen med fiber

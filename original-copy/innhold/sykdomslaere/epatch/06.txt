@@ -1,0 +1,51 @@
+## 1 Hva er
+E: Tenk deg en lekk slange: først trekker karet seg sammen, så legger blodplatene seg som en plugg, så forsterkes pluggen med fibrintråder som et nett. Når karet er reparert, løses proppen opp igjen (fibrinolyse).
+H: Klem, plugg, fibrinnett, rydd opp.
+## 2 Hvorfor kan
+E: Ved DIC settes koagulasjonen i gang overalt i små blodårer. Det gir mange små propper, men samtidig brukes blodplater og koagulasjonsfaktorer opp, så det ikke er noe igjen til å stoppe blødninger.
+H: DIC: propper overalt bruker opp alt, og pasienten blør.
+## 3 Hvilke tilstander
+E: DIC kommer aldri av seg selv. Den utløses av en alvorlig sykdom som setter i gang koagulasjonen, som sepsis, store skader eller alvorlige komplikasjoner ved fødsel. Behandlingen er å behandle årsaken.
+H: DIC følger alltid noe annet: sepsis, traume, fødsel.
+## 4 Hva er
+E: Trombocytt betyr blodplate, og -peni betyr for lite. Trombocytopeni er altså for få blodplater i blodet.
+H: -peni = for lite. Trombocytopeni = for få blodplater.
+## 5 Hvilken type
+E: Blodplatene tetter små hull i de minste blodårene. Mangler de, blir det små prikkblødninger i huden (petekkier), blåmerker og blødninger fra nese og tannkjøtt.
+H: Lave blodplater: prikkblødninger og slimhinneblødninger.
+## 6 Hva kjennetegner
+E: Ved hemofili mangler en koagulasjonsfaktor (VIII eller IX), så proppen ikke blir stabil. Det blør inn i ledd og muskler, ofte etter små støt. Genet sitter på X-kromosomet, så det rammer nesten bare gutter.
+H: Hemofili: gutter med ledd- og muskelblødninger.
+## 7 Hvordan påvirker
+E: Hemoglobin er lastebilene som frakter oksygen. Ved anemi er det færre lastebiler, så blodet bærer mindre oksygen, selv om metningen (hvor fulle bilene er) kan være normal.
+H: Anemi = færre lastebiler. Metningen kan likevel være normal.
+## 8 Hva er
+E: Menn og kvinner etter overgangsalderen mister normalt ikke blod. Jernmangel hos dem skyldes derfor ofte en skjult blødning fra mage eller tarm, som magesår eller tarmkreft, og skal alltid utredes.
+H: Jernmangel hos mann eller eldre: let etter blødning i mage-tarm.
+## 9 Hvordan ser
+E: Uten nok jern klarer ikke cellene å lage nok hemoglobin, så de røde blodcellene blir små og bleke. På blodprøven ses lav MCV og lav ferritin.
+H: Jernmangel = små og bleke celler (lav MCV).
+## 10 Hva er
+E: Jern fyller opp lagrene, men løser ikke problemet hvis pasienten fortsatt blør. Derfor må man både finne årsaken, for eksempel et magesår, og gi jern.
+H: Finn årsaken og gi jern.
+## 11 Hva er
+E: For å ta opp B12 fra maten trenger vi intrinsic factor fra magesekken. Ved perniciøs anemi ødelegger immunforsvaret cellene som lager det, så B12 ikke tas opp. Det gir store røde blodceller og kan skade nervene.
+H: Perniciøs anemi = autoimmun B12-mangel. Behandles med B12.
+## 12 Hvorfor får
+E: Beinmargen er fabrikken for alle blodceller. Ved akutt leukemi fylles den av umodne kreftceller, så det blir for lite plass til normale celler: for få røde (anemi), hvite (infeksjoner) og blodplater (blødninger).
+H: Leukemi: kreftcellene tar plassen i beinmargen.
+## 13 Hvilke funn
+E: Lymfom er kreft i lymfeknutene. De vokser seg store, faste og smertefrie over uker. Mange får også feber, nattesvette og vekttap (B-symptomer).
+H: Smertefrie, voksende lymfeknuter + nattesvette: tenk lymfom.
+## 14 En pasient
+E: Cellegift slår ut de nøytrofile, som er forsvaret mot bakterier. Feber kan da være det eneste tegnet på en infeksjon som raskt blir til sepsis. Pasienten skal straks på sykehus for antibiotika.
+H: Cellegift + feber = nøytropen feber. Det haster.
+## 15 Hva er
+E: Hemolyse betyr at røde blodceller sprekker for tidlig. Hemoglobinet brytes ned til bilirubin, som gir gul hud og mørk urin, i tillegg til anemi.
+H: Anemi + gulsott: tenk hemolyse.
+## 16 Hva er
+E: Ved polycytemi er det for mange røde blodceller, så blodet blir tykt som sirup. Det flyter tregt og lager lettere propper. Det kan skyldes en beinmargssykdom eller langvarig oksygenmangel, som ved KOLS.
+H: For mange røde blodceller = tykt blod = propprisiko.
+## 17 Hvilken behandling
+E: Cellegift angriper celler som deler seg raskt, og beinmargen er blant de raskeste. Derfor faller produksjonen av blodplater og andre blodceller under behandlingen.
+H: Cellegift hemmer beinmargen.

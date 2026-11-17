@@ -1,0 +1,1153 @@
+@case stemi | hjerte | -
+T: Trykkende brystsmerter hos en 62-åring
+I: En mann på 62 år har hatt trykkende smerter midt i brystet i 40 minutter. Smertene stråler mot venstre arm, og han er kaldsvett og kvalm. Han røyker og har høyt blodtrykk.
+I: Puls 96, blodtrykk 150/90, SpO2 96 %, RF 20. EKG viser ST-heving i II, III og aVF.
+M: P 96 · BT 150/90 · SpO2 96 · RF 20 · GCS 15 · T 36,8 · EKG stemi
+R: rød | ST-heving betyr at en kransåre er tett. Han trenger utblokking så raskt som mulig og kan få hjertestans når som helst.
+AMK: Kona ringer: Mannen min på 62 har vondt i brystet, det trykker. Han er svett og kvalm.
+SC: Han sitter på en kjøkkenstol, blek og svett, med hånden mot brystet. Han svarer når du snakker til ham.
+K: A | Snakker eller gråter? | Snakker i hele setninger, men er tydelig plaget.
+K: B | Lytt på lungene | Like pustelyder. Ingen knatrelyder.
+K: C | Blodtrykk | 150/90 i høyre og 148/88 i venstre arm.
+K: C | Kapillærfylning | 2 sekunder.
+K: C | Hud: farge og temperatur | Blek, kald og klam. | !
+K: C | 12-avlednings EKG | ST-heving i II, III og aVF. Det passer med infarkt i nedre vegg. | !
+K: D | Blodsukker | 7,4 mmol/l.
+K: S | Hva har skjedd? | Han fikk vondt i brystet for 40 minutter siden mens han så på tv. Det har ikke gått over. | !
+K: S | Symptomer og plager | Trykkende smerte midt i brystet som stråler ut i venstre arm. Han er kvalm. | !
+K: S | Faste medisiner | Blodtrykksmedisin. Ikke blodfortynnende.
+K: S | Tidligere sykdommer | Høyt blodtrykk. Han røyker.
+TT: B | Oksygen | unødvendig | Metningen er 96 %. Oksygen gis bare ved lav metning og gir ingen gevinst ved infarkt ellers.
+TT: C | Koble til monitor | kritisk | Et ferskt infarkt gir fare for ventrikkelflimmer. Monitor og hjertestarter skal være klar hele tiden.
+TT: C | Acetylsalisylsyre | kritisk | Tygges med en gang. Den hindrer at proppen i kransåren vokser.
+TT: C | Venekanyle | nyttig | Gir tilgang til legemidler hvis han blir dårligere.
+TT: C | Nitroglyserin | unødvendig | Kan lindre smerter, men er ikke nødvendig. Ved infarkt i nedre vegg kan det gi kraftig blodtrykksfall.
+TT: C | Væske intravenøst | unødvendig | Blodtrykket er 150/90.
+TT: C | Ryggleie med bena hevet | unødvendig | Blodtrykket er godt. La ham sitte eller ligge slik det er best for ham.
+TT: A | Adrenalin i muskel | skadelig | Øker hjertets arbeid og oksygenbehov. Adrenalin i muskel er for anafylaksi, ikke infarkt.
+TT: E | Smertelindring | nyttig | Smerter øker stress og hjertets arbeid. Gis etter lokal prosedyre.
+TT: V | Send EKG og varsle PCI-senter | kritisk | Tid er hjertemuskel. Med tidlig varsling kan han kjøres rett til utblokking.
+TT: V | Forhåndsvarsle sykehuset | nyttig | PCI-varslingen er det viktigste, men mottaket skal også vite at dere kommer.
+TT: V | Rask transport, behandle underveis | nyttig | Han skal raskt til PCI. Behandlingen fortsetter i bilen.
+TT: V | Behandle ferdig på stedet først | skadelig | Hvert minutt med tett kransåre koster hjertemuskel.
+## 1
+L: diag
+F: Uten riktig arbeidsdiagnose blir infarktvarslingen forsinket, og smertene øker.
+Q: Hva er mest sannsynlig?
+A: Akutt hjerteinfarkt med ST-heving (STEMI)
+D: Stabil angina pectoris utløst av anstrengelse
+D: Akutt perikarditt
+D: Refluks fra magesekken
+E: Trykkende brystsmerte med utstråling, kaldsvette og kvalme hos en røyker med høyt blodtrykk er typisk for infarkt. ST-heving på EKG viser at en kransåre er helt tett.
+H: Trykk i brystet + kaldsvette + ST-heving = STEMI.
+## 2
+Q: Hva er den vanligste mekanismen bak et slikt infarkt?
+A: Et plakk sprekker, og en blodpropp tetter kransåren
+D: En krampe i kransåren uten noen åreforkalkning
+D: Betennelse i hjerteposen etter en nylig virusinfeksjon
+D: For lite blod i kroppen etter en indre blødning
+E: Plakket i kransåren revner, blodplatene reagerer som på et sår, og en propp tetter åren. Hjertemuskelen bak får ikke oksygen og begynner å dø.
+H: Plakk sprekker → propp → infarkt.
+## 3
+Y: flere
+F: Behandlingen kommer sent i gang, og mer hjertemuskel dør. Blodtrykket faller.
+Q: Hvilke tiltak er riktige nå? Velg alle som stemmer.
+A: Acetylsalisylsyre som tygges
+A: Send EKG og varsle for rask utblokking (PCI)
+A: Hjertestarter klar og kontinuerlig overvåking
+D: Oksygen på maske selv om metningen er 96 %
+D: Vente med varsling til smertene har vart en time
+D: La ham gå selv ut til ambulansen
+E: Acetylsalisylsyre hindrer at proppen vokser. Tidlig varsling med EKG gjør at han kan kjøres rett til PCI. Et ferskt infarkt gir fare for ventrikkelflimmer, så hjertestarteren skal være klar. Oksygen gis bare ved lav metning, og han skal ikke anstrenge seg.
+H: STEMI: ASA, varsle tidlig, hjertestarter klar.
+## 4
+Y: tekst
+Q: Forklar kort hvorfor tiden er så viktig ved STEMI.
+P: Kransåren er tett, og hjertemuskelen bak får ikke oksygen
+P: Muskelcellene begynner å dø etter omtrent 20–40 minutter, og skaden vokser med tiden
+P: Rask utblokking (PCI eller trombolyse) redder hjertemuskel og gir mindre fare for hjertesvikt og farlige rytmer
+E: Hvert minutt uten blod dør mer hjertemuskel. Jo raskere åren åpnes, jo mer muskel reddes. Død muskel blir til arr, som kan gi hjertesvikt og rytmeforstyrrelser.
+H: Tid er muskel.
+## 5
+M: P 0 · BT – · SpO2 – · RF 0 · GCS 3 · EKG vf
+F: Uten rask HLR og støt faller sjansen for å overleve for hvert minutt.
+S: Under transporten blir pasienten plutselig bevisstløs og pulsløs.
+W: Et ferskt infarkt gjør hjertemuskelen elektrisk ustabil. Dette er sykdomsforløpet, ikke en følge av det du gjorde.
+Q: Hvilken rytme er mest sannsynlig?
+A: Ventrikkelflimmer
+D: Sinusrytme
+D: Atrieflimmer med normal puls
+D: Sinusbradykardi
+E: Hjertemuskel som mangler oksygen, er elektrisk ustabil. Ventrikkelflimmer er den vanligste årsaken til hjertestans tidlig i et infarkt og behandles med HLR og støt fra hjertestarteren.
+H: Ferskt infarkt + hjertestans: tenk ventrikkelflimmer og støt raskt.
+## 6
+Y: rekke
+L: klinisk
+F: Feil rekkefølge koster tid uten blodsirkulasjon.
+Q: Sett tiltakene ved hjertestansen i riktig rekkefølge.
+A: Konstater stans og start hjerte-lunge-redning
+A: Koble til hjertestarteren og analyser rytmen
+A: Gi støt ved ventrikkelflimmer
+A: Fortsett HLR med en gang i to minutter før ny analyse
+E: HLR starter med en gang, og hjertestarteren kobles til så raskt som mulig. Ved ventrikkelflimmer gis støt, og kompresjonene startes igjen rett etter støtet uten å kjenne etter puls først. Ny rytmeanalyse kommer etter to minutter.
+H: HLR – analyse – støt – HLR i to minutter.
+## 7
+L: klinisk
+M: P 104 · BT 105/65 · SpO2 94 · RF 12 · GCS 6 · EKG stemi
+F: Han får ny stans eller for lite oksygen fordi overvåkingen svikter.
+S: Etter ett støt får han tilbake egen sirkulasjon, men han er fortsatt bevisstløs.
+W: Det er effekten av støtet og hjerte-lunge-redningen.
+Q: Hva er viktigst videre?
+A: Sikre luftvei og pust, overvåke tett og kjøre til PCI-senter
+D: Avslutte overvåkingen fordi han har fått puls
+D: Gi mye intravenøs væske for å heve blodtrykket raskt
+D: Vente på stedet til han våkner
+E: Etter at sirkulasjonen er tilbake, er pasienten ustabil og kan få ny stans. Luftvei, pust og blodtrykk må sikres, og årsaken, den tette kransåren, må behandles med PCI.
+H: Etter gjenopprettet sirkulasjon: ABC, overvåk og behandle årsaken.
+
+@case sepsis | infeksjon | -
+T: Feber og forvirring hos en 78-åring
+I: En kvinne på 78 år har hatt hoste og feber i to dager. I dag er hun ny forvirret, forteller datteren.
+I: Temp 39,1 °C, RF 28, SpO2 89 %, puls 118, blodtrykk 92/55. Huden er varm, og hun virker sløv.
+M: P 118 · BT 92/55 · SpO2 89 · RF 28 · GCS 14 · T 39,1
+R: rød | Infeksjon med lavt blodtrykk, lav metning og ny forvirring tyder på sepsis med organsvikt. Behandlingen må starte med en gang.
+AMK: Datteren ringer: Mora mi på 78 har hatt feber og hoste i to dager. I dag er hun rar og forvirret.
+SC: Hun ligger i sengen, varm og sløv. Hun puster raskt og svarer ikke helt riktig når du hilser.
+K: A | Snakker eller gråter? | Snakker, men gir korte og litt usammenhengende svar.
+K: B | Respirasjonsfrekvens | 28 per minutt. | !
+K: B | Metning | 89 % på romluft. | !
+K: B | Pustearbeid | Puster raskt og overfladisk, men uten inndragninger.
+K: B | Lytt på lungene | Knatrelyder og svak pustelyd nederst på høyre side. | !
+K: B | Perkuter thorax | Dempning nederst på høyre side.
+K: C | Puls | 118 per minutt, regelmessig. | !
+K: C | Blodtrykk | 92/55. | !
+K: C | Kapillærfylning | 3 sekunder.
+K: C | Hud: farge og temperatur | Varm og tørr hud. Tørre slimhinner.
+K: D | Bevissthet (AVPU/GCS) | Våken, men vet ikke hvor hun er eller hvilken dag det er. GCS 14. | !
+K: D | Blodsukker | 8,1 mmol/l.
+K: S | Hva har skjedd? | Hoste og feber i to døgn. I dag er hun ny forvirret, sier datteren. | !
+K: S | Symptomer og plager | Hoste, feber og slapphet.
+K: S | Faste medisiner | Vanndrivende og blodtrykksmedisin.
+K: S | Tidligere sykdommer | Høyt blodtrykk og lett hjertesvikt.
+K: S | Siste måltid | Hun har nesten ikke spist eller drukket på to dager.
+TT: B | Oksygen | kritisk | Metningen er 89 %. Gi oksygen til metning 94–98 %.
+TT: B | Sittende stilling | unødvendig | Hun kan ligge med hevet overkropp, men det er oksygen og væske som haster.
+TT: B | Luftveisutvidende på forstøver | unødvendig | Hun har ikke piping. Lungebetennelse trenger oksygen, ikke luftveisutvidende.
+TT: B | CPAP | unødvendig | Start med oksygen på maske.
+TT: C | Venekanyle | kritisk | Hun trenger væske raskt. Legg venekanyle med en gang.
+TT: C | Væske intravenøst | kritisk | Lavt blodtrykk ved sepsis trenger væske. Lytt på lungene mellom porsjonene fordi hun har hjertesvikt.
+TT: C | Ryggleie med bena hevet | unødvendig | Med lav metning og lungebetennelse kan flatt leie gjøre pusten verre. Væske er viktigere.
+TT: C | Nitroglyserin | skadelig | Senker blodtrykket, som allerede er for lavt.
+TT: C | Furosemid | skadelig | Hun er tørr. Vanndrivende gir enda mindre væske i blodbanen.
+TT: E | Antibiotika | nyttig | Skal gis så raskt som mulig. Gis ofte først på sykehus, så tidlig varsling er viktig. Følg lokal prosedyre.
+TT: E | Kle av og avkjøl | unødvendig | Feberen er ikke farlig i seg selv. Oksygen og væske haster mer.
+TT: E | Febernedsettende | unødvendig | Kan gi komfort, men behandler ikke sepsis.
+TT: E | Hold pasienten varm | unødvendig | Hun har 39,1 i feber.
+TT: V | Forhåndsvarsle sykehuset | kritisk | Varsle om sepsis, så antibiotika og videre behandling er klar når dere kommer.
+TT: V | Rask transport, behandle underveis | nyttig | Start oksygen og væske, men ikke bli stående. Hun trenger sykehus raskt.
+TT: V | Behandle ferdig på stedet først | skadelig | Ikke vent på stedet til blodtrykket stiger. Behandlingen fortsetter i bilen.
+## 1
+L: diag
+F: Hun blir ikke behandlet som sepsis, og blodtrykket synker videre.
+Q: Hva er det mest bekymringsfulle ved funnene?
+A: Hun har tegn på sepsis med organpåvirkning
+D: Hun har en vanlig forkjølelse
+D: Hun er sannsynligvis bare litt dehydrert
+D: Forvirringen skyldes trolig en begynnende demens
+E: Infeksjon sammen med rask pust, lavt blodtrykk og ny forvirring betyr at infeksjonen påvirker organene. qSOFA er 3 av 3, så risikoen for sepsis er høy.
+H: Infeksjon + rask pust + lavt blodtrykk + forvirring = sepsis.
+## 2
+Y: flere
+Q: Hvilke funn gir poeng i qSOFA? Velg alle som stemmer.
+A: Respirasjonsfrekvens 22 eller høyere
+A: Systolisk blodtrykk 100 eller lavere
+A: Endret bevissthet
+D: Temperatur over 38 °C
+D: Puls over 100
+E: qSOFA har tre kriterier: rask pust, lavt systolisk blodtrykk og endret bevissthet. To eller flere hos en pasient med infeksjon gir høy risiko for et alvorlig forløp. Hun har alle tre. Feber og høy puls er vanlig ved infeksjon, men er ikke med i qSOFA.
+H: qSOFA: RF 22 eller mer, systolisk BT 100 eller lavere, endret bevissthet.
+## 3
+Q: Hvorfor er blodtrykket lavt?
+A: Blodårene er utvidet og lekker væske ut i vevet
+D: Hjertet pumper svakt etter et stille hjerteinfarkt
+D: Hun har mistet mye blod fra en skjult blødning
+D: Lungene er tette, så det blir for lite oksygen
+E: Ved sepsis gjør betennelsesstoffer i hele kroppen blodårene vide og lekke. Karsengen blir for stor, og blodtrykket faller. Det kalles distributivt sjokk.
+H: Sepsis gir distributivt sjokk: vide og lekke kar.
+## 4
+Q: Hva betyr det at laktat er 4 mmol/l?
+A: Vevet får for lite oksygen og bruker anaerob forbrenning
+D: Hun har spist mye sukker, som brytes ned til laktat
+D: Leveren lager for mye laktat på grunn av feberen
+D: Det er et normalt funn ved feber og trenger ikke tiltak
+E: Når cellene mangler oksygen, lager de energi uten oksygen, og det gir melkesyre. Høyt laktat ved sepsis viser at sirkulasjonen svikter og er et tegn på alvorlig sykdom.
+H: Høyt laktat = vevet mangler oksygen.
+## 5
+F: Hver time uten antibiotika og væske øker risikoen for at hun dør.
+Q: Hva er viktigst videre?
+A: Oksygen, væske og antibiotika raskt
+D: Febernedsettende og ny vurdering hjemme i morgen
+D: Vente med antibiotika til CRP-svaret er klart
+D: Vanndrivende og nitroglyserin for å lette pusten
+E: Ved sepsis teller hver time. Oksygen og væske støtter sirkulasjonen, og antibiotika skal gis raskt, helst etter at blodkulturer er tatt, men uten å forsinke behandlingen.
+H: Sepsis: oksygen, væske og antibiotika raskt.
+## 6
+L: klinisk
+M: P 124 · BT 85/50 · SpO2 92 · RF 30 · GCS 13 · T 39,0
+F: Blodtrykket faller videre, og hun blir sløvere.
+S: Hun har fått oksygen og én liter Ringer-acetat. Blodtrykket er likevel 85/50, og hun er sløvere enn før.
+W: Sepsis kan bli verre selv med riktig behandling. Det betyr ikke at væsken var feil.
+Q: Hun har ikke respondert på den første væsken. Hva gjør du nå?
+A: Gir mer væske i porsjoner, lytter på lungene mellom hver og varsler sykehuset om sepsis
+D: Stopper væsken fordi den ikke har virket
+D: Gir vanndrivende fordi hun har hjertesvikt
+D: Blir på stedet til blodtrykket har steget
+E: Ved septisk sjokk trengs ofte mer enn én porsjon væske. Fordi hun har hjertesvikt, må du lytte etter knatrelyder og følge metningen mellom porsjonene. Hun trenger antibiotika så raskt som mulig og kanskje blodtrykksstøttende medisin på sykehuset, så tidlig varsling er viktig.
+H: Septisk sjokk: væske i porsjoner, vurder på nytt, varsle tidlig.
+## 7
+Y: tekst
+L: klinisk
+Q: Hva følger du med på under transporten, og hvorfor?
+P: Blodtrykk, puls og kapillær fylning, for å se om sirkulasjonen bedres
+P: Respirasjonsfrekvens, metning og lungelyder, for å se om pusten blir verre eller væsken samler seg i lungene
+P: Bevissthet, for å se om hjernen får nok blod og oksygen
+P: Ny NEWS-skår underveis, så du ser utviklingen
+E: Sepsis kan bli verre raskt. Gjentatte målinger viser om behandlingen virker. Hos en pasient med hjertesvikt kan væske gi lungeødem, så pusten må følges nøye.
+H: Mål, behandle, mål igjen.
+
+@case foling | endo | -
+T: Forvirret og svett ung mann med diabetes
+I: En mann på 24 år med diabetes type 1 blir funnet forvirret og svett på en fest. Han trente hardt tidligere i dag og har drukket alkohol.
+I: Blodsukker 2,1 mmol/l. Han svarer usammenhengende og klarer ikke å svelge trygt.
+M: P 108 · BT 135/80 · SpO2 98 · RF 18 · GCS 12 · BS 2,1
+R: rød | Nedsatt bevissthet og lavt blodsukker er livstruende til det er behandlet, selv om tilstanden ofte snur raskt.
+AMK: En venn ringer fra en fest: Kompisen vår har diabetes og er helt rar. Han er svett og skjelver og svarer ikke ordentlig.
+SC: Han sitter sammensunket i en sofa, blek og svett. Mens du starter undersøkelsen, prøver kollegaen din to ganger å legge venekanyle uten å lykkes.
+K: A | Snakker eller gråter? | Svarer usammenhengende.
+K: A | Sikling og svelging | Frie luftveier, men han klarer ikke å svelge trygt. | !
+K: A | Lukt fra munnen | Lukter alkohol.
+K: C | Puls | 108 per minutt, regelmessig.
+K: C | Hud: farge og temperatur | Blek, klam og svett. Han skjelver. | !
+K: D | Bevissthet (AVPU/GCS) | Åpner øynene når du snakker til ham, er forvirret og tar seg til smertestedet. GCS 12. | !
+K: D | Blodsukker | 2,1 mmol/l. | !
+K: D | Ansikt, arm, tale | Ingen skjevhet i ansiktet og beveger armene likt, men talen er uklar.
+K: E | Undersøk hele kroppen | Ingen tegn til hodeskade eller andre skader.
+K: S | Hva har skjedd? | Han trente hardt i ettermiddag, har drukket alkohol og nesten ikke spist, sier vennene. | !
+K: S | Faste medisiner | Insulin. Vennene vet ikke når han tok det sist, men han har en insulinpenn i lomma.
+K: S | Tidligere sykdommer | Diabetes type 1.
+K: S | Siste måltid | Nesten ingenting siden lunsj.
+TT: A | Stabilt sideleie | nyttig | Beskytter luftveien når han ikke klarer å svelge trygt.
+TT: A | Svelgtube | skadelig | Han reagerer på tiltale. Svelgtube gir brekninger og oppkast.
+TT: B | Oksygen | unødvendig | Metningen er 98 %.
+TT: C | Venekanyle | nyttig | Prøv gjerne igjen, men ikke la det forsinke glukagonet.
+TT: C | Væske intravenøst | unødvendig | Han trenger sukker, ikke væske.
+TT: D | Glukagon i muskel | kritisk | Riktig når dere ikke har venetilgang. Glukagon får leveren til å slippe ut sukker.
+TT: D | Glukose intravenøst | unødvendig | Ikke mulig ennå, dere har ikke venetilgang. Glukagon i muskel virker uten.
+TT: D | Glukose i munnen | skadelig | Han klarer ikke å svelge trygt og kan få det i lungene.
+TT: D | Ingenting å spise eller drikke | nyttig | Han klarer ikke å svelge trygt nå. Mat og drikke kommer når han er våken.
+TT: V | Forhåndsvarsle sykehuset | unødvendig | Ikke nødvendig nå. Først må blodsukkeret opp.
+TT: V | Rask transport, behandle underveis | unødvendig | Føling behandles raskest på stedet.
+TT: V | Behandle ferdig på stedet først | nyttig | Føling behandles på stedet. Etterpå vurderes transport og observasjon.
+## 1
+L: diag
+Q: Hvorfor er han svett og skjelven?
+A: Lavt blodsukker utløser adrenalin
+D: Han har feber fra en infeksjon
+D: Alkohol øker blodsukkeret kraftig
+D: Insulinet gir en kraftig varmefølelse
+E: Når blodsukkeret faller, skiller kroppen ut adrenalin for å få det opp igjen. Adrenalinet gir svette, skjelving og hjertebank. Forvirringen kommer fordi hjernen får for lite sukker.
+H: Føling: adrenalin gir svette og skjelving, sukkermangel gir forvirring.
+## 2
+F: Mens riktig behandling uteblir, synker blodsukkeret videre, og han blir mer uklar.
+Q: Hva er riktig behandling når han ikke kan svelge og du ikke får lagt venekanyle?
+A: Glukagon i muskelen
+D: Sukkerholdig drikke
+D: Mer insulin
+D: Nalokson
+E: Han kan sette mat eller drikke i halsen. Glukagon i muskelen får leveren til å slippe ut sukker. Med venetilgang er intravenøs glukose førstevalg.
+H: Kan ikke svelge og ingen venetilgang: glukagon i muskelen.
+## 3
+Y: tekst
+M: P 102 · BT 130/80 · SpO2 98 · RF 16 · GCS 13 · BS 2,9
+S: Ti minutter etter glukagonet er blodsukkeret bare 2,9, og han er fortsatt uklar.
+W: Dette er en kjent begrensning ved behandlingen, ikke en feil du gjorde.
+Q: Forklar hvorfor glukagon kan virke dårlig hos akkurat ham.
+P: Glukagon virker ved å frigjøre sukker fra glykogenlageret i leveren
+P: Hard trening har brukt opp mye av lageret
+P: Alkohol hemmer leverens egen sukkerproduksjon
+E: Glukagon frigjør sukker fra leverens glykogenlager. Hard trening bruker opp lageret, og alkohol hemmer leverens sukkerproduksjon, så effekten kan bli svak.
+H: Tomt sukkerlager: glukagon virker dårlig.
+## 4
+L: klinisk
+F: Blodsukkeret holder seg lavt, og han blir mer uklar.
+S: Du får lagt inn en venekanyle.
+Q: Hva gjør du nå?
+A: Gir glukose intravenøst og måler blodsukkeret igjen
+D: Gir en ny dose glukagon og venter
+D: Gir ham sukkerholdig drikke
+D: Venter, fordi glukagon alltid virker etter hvert
+E: Med venetilgang er intravenøs glukose førstevalg. Den virker med en gang og er ikke avhengig av sukkerlageret i leveren. Blodsukkeret måles igjen etter noen minutter.
+H: Venetilgang: glukose intravenøst.
+## 5
+M: P 86 · BT 128/78 · SpO2 99 · RF 14 · GCS 15 · BS 6,4
+F: Uten mat faller blodsukkeret igjen når behandlingen slutter å virke.
+S: Han våkner og blir klar etter behandlingen.
+W: Det er effekten av glukose intravenøst.
+Q: Hva er viktigst nå?
+A: At han spiser karbohydrater og blir observert
+D: At han får mer insulin nå for å stabilisere seg
+D: At han legger seg til å sove alene
+D: Ingenting, faren er over
+E: Insulinet virker fortsatt, og alkohol hemmer leveren i mange timer. Uten mat kan blodsukkeret falle igjen. Han må spise og ikke være alene.
+H: Etter føling: spis og bli observert.
+
+@case anafylaksi | immunrevma | -
+T: Vepsestikk og pustebesvær
+I: En kvinne på 35 år ble stukket av en veps for ti minutter siden. Hun har kløende utslett på hele kroppen, hovne lepper og piper når hun puster.
+I: Puls 128, blodtrykk 80/50, SpO2 91 %, RF 28.
+M: P 128 · BT 80/50 · SpO2 91 · RF 28 · GCS 15
+R: rød | Anafylaksi med lavt blodtrykk og piping er livstruende og kan bli verre i løpet av minutter.
+AMK: En mann ringer: Kona mi ble stukket av en veps. Nå klør hun over hele kroppen, leppene hovner opp, og hun piper når hun puster.
+SC: Hun sitter på en benk i hagen, rød og hoven i ansiktet. Hun puster raskt og ser redd ut.
+K: A | Snakker eller gråter? | Snakker, men stemmen er hes. | !
+K: A | Lyder fra luftveien | Ingen stridor ved innpust.
+K: A | Se i munn og svelg | Hovne lepper. Tungen ser normal ut. | !
+K: B | Respirasjonsfrekvens | 28 per minutt.
+K: B | Metning | 91 % på romluft. | !
+K: B | Pustearbeid | Puster raskt og anstrengt.
+K: B | Lytt på lungene | Piping over begge lunger når hun puster ut. | !
+K: C | Puls | 128 per minutt, svak og regelmessig.
+K: C | Blodtrykk | 80/50. | !
+K: C | Kapillærfylning | 3 sekunder.
+K: C | Hud: farge og temperatur | Rød og varm.
+K: E | Hud og utslett | Kløende elveblest over hele kroppen. | !
+K: E | Undersøk hele kroppen | Stikkmerke og hevelse på venstre underarm.
+K: E | Mage, urin og avføring | Myk mage, men hun er kvalm og har vondt.
+K: S | Hva har skjedd? | Stukket av en veps i armen for ti minutter siden. | !
+K: S | Allergier | Armen hovnet kraftig opp etter et vepsestikk i fjor. Hun har ingen adrenalinpenn. | !
+K: S | Symptomer og plager | Klør over hele kroppen, er kvalm og har vondt i magen. Kjenner at det strammer i halsen.
+TT: A | Adrenalin på forstøver | unødvendig | Adrenalin i muskel er hovedbehandlingen. Forstøver erstatter den ikke.
+TT: A | Stabilt sideleie | unødvendig | Ved lavt blodtrykk er ryggleie med bena hevet bedre.
+TT: B | Oksygen | kritisk | Metningen er 91 %. Gi oksygen med høy flow.
+TT: B | Sittende stilling | skadelig | Med blodtrykk 80/50 kan det å sette seg opp gi farlig blodtrykksfall.
+TT: B | Luftveisutvidende på forstøver | nyttig | Kan lindre pipingen, men erstatter ikke adrenalin i muskel.
+TT: B | CPAP | unødvendig | Adrenalin og oksygen er riktig nå.
+TT: A | Adrenalin i muskel | kritisk | Hes stemme og hovne lepper betyr at luftveien er truet. Adrenalin i lårmuskelen er det første og viktigste legemiddelet og gis med en gang.
+TT: C | Væske intravenøst | kritisk | Lavt blodtrykk ved anafylaksi trenger rikelig væske i tillegg til adrenalinet.
+TT: C | Venekanyle | nyttig | Trengs for væsken. Ikke la det forsinke adrenalinet.
+TT: C | Ryggleie med bena hevet | nyttig | Ved lavt blodtrykk skal hun ligge, gjerne med bena hevet. Puster hun dårligere flatt, kan overkroppen heves litt.
+TT: C | Nitroglyserin | skadelig | Senker blodtrykket, som allerede er farlig lavt.
+TT: C | Furosemid | skadelig | Hun har for lite væske i blodbanen. Vanndrivende gjør det verre.
+TT: V | Forhåndsvarsle sykehuset | nyttig | Luftveien kan bli truet. Mottaket bør være klart.
+TT: V | Rask transport, behandle underveis | nyttig | Gi adrenalin med en gang, og kjør så raskt til sykehus.
+TT: V | Behandle ferdig på stedet først | unødvendig | Adrenalin gis på stedet, men hun trenger sykehus og observasjon. Ikke bli stående.
+N: B 3
+## 1
+L: diag
+F: Uten riktig diagnose får hun ikke adrenalin. Hevelsen og pipingen øker.
+Q: Hva er mest sannsynlig?
+A: Anafylaksi
+D: Lokal reaksjon på stikket
+D: Panikkanfall
+D: Astmaanfall uten sammenheng med stikket
+E: Hud (utslett, hevelse), luftveier (piping) og sirkulasjon (lavt blodtrykk) er rammet like etter et stikk. Det er en alvorlig allergisk reaksjon i hele kroppen.
+H: Utslett + problemer med pust eller sirkulasjon etter allergen = anafylaksi.
+## 2
+Y: flere
+Q: Hvilke organsystemer er rammet hos henne? Velg alle som stemmer.
+A: Huden: elveblest og hevelse
+A: Luftveiene: piping og pustebesvær
+A: Sirkulasjonen: lavt blodtrykk og høy puls
+D: Nervesystemet: lammelser
+D: Nyrene: blod i urinen
+E: Anafylaksi rammer flere organsystemer samtidig. Hos henne er hud, luftveier og sirkulasjon rammet. Ofte kommer også kvalme, oppkast og magesmerter.
+H: Anafylaksi: hud + luftveier og/eller sirkulasjon.
+## 3
+Q: Hvilken mekanisme ligger bak?
+A: IgE på mastcellene utløser histamin (type I-reaksjon)
+D: T-celler angriper huden etter flere døgn (type IV)
+D: Antistoffer ødelegger de røde blodcellene (type II)
+D: Giftstoffet i stikket skader hjertet direkte (toksisk)
+E: Hun har IgE mot vepsegift. Når giften fester seg til IgE på mastcellene, tømmer de ut histamin i løpet av sekunder til minutter. Det er en type I-reaksjon.
+H: Anafylaksi = type I: IgE, mastceller og histamin.
+## 4
+F: Uten adrenalin faller blodtrykket videre, og luftveiene blir trangere.
+Q: Hva er første og viktigste legemiddel?
+A: Adrenalin 0,5 mg i lårmuskelen
+D: Antihistamin 10 mg som tablett
+D: Kortison intravenøst så raskt som mulig
+D: Salbutamol på forstøver alene
+E: Adrenalin trekker sammen blodårene, åpner luftveiene og demper hevelsen, alt på én gang. Antihistamin, kortison og salbutamol er bare tillegg.
+H: Anafylaksi: adrenalin i muskelen først.
+## 5
+Y: flere
+L: klinisk
+M: P 134 · BT 78/48 · SpO2 89 · RF 30 · GCS 15
+F: Uten ny adrenalin og væske faller blodtrykket videre, og luftveien blir trangere.
+S: Fem minutter etter adrenalinet er blodtrykket 78/48, og du hører stridor når hun puster inn.
+W: Reaksjonen er fortsatt i utvikling. Det betyr ikke at det var feil å gi adrenalin.
+Q: Hun reagerer ikke godt nok på behandlingen. Hva gjør du nå? Velg alle som stemmer.
+A: Gir en ny dose adrenalin i lårmuskelen
+A: Gir intravenøs væske raskt
+A: Gir oksygen og tilkaller hjelp til luftveien
+D: Venter en halvtime for å se om kortisonen virker
+D: Gir antihistamin og venter
+E: Adrenalin i muskelen kan gjentas etter fem minutter når effekten uteblir. Mye væske har lekket ut av blodbanen, så hun trenger rikelig med væske. Stridor betyr at luftveien er truet, og da må det tilkalles hjelp tidlig.
+H: Ingen bedring etter fem minutter: ny adrenalin, væske og hjelp.
+## 6
+Q: Hvorfor faller blodtrykket ved anafylaksi?
+A: Blodårene blir vide og lekker væske
+D: Hjertet pumper svakere på grunn av et infarkt
+D: Hun har mistet blod fra stikkstedet
+D: Nyrene skiller ut for mye væske på kort tid
+E: Histamin gjør blodårene vide og lekke. Væske siver ut i vevet, og blodet fordeles i en for stor beholder, så trykket faller. Det er et distributivt sjokk.
+H: Anafylaksi gir distributivt sjokk.
+## 7
+M: P 104 · BT 115/70 · SpO2 96 · RF 20 · GCS 15
+F: Sendes hun hjem for tidlig, kan reaksjonen blusse opp igjen.
+S: Etter behandlingen blir hun mye bedre.
+Q: Hvorfor skal hun likevel observeres i flere timer?
+A: Reaksjonen kan komme tilbake når adrenalinet går ut
+D: Hun kan bli avhengig av adrenalin hvis hun får mer
+D: Utslettet må være helt borte før hun kan reise hjem
+D: Det er bare av juridiske grunner, ikke medisinske
+E: Adrenalin virker i kort tid, mens allergireaksjonen kan vare lenger eller blusse opp igjen timer senere. Derfor skal pasienten observeres.
+H: Anafylaksi: observer også etter bedring.
+
+@case slag | nevro | -
+T: Plutselig lammelse og talevansker
+I: En mann på 71 år fikk plutselig problemer med å snakke og ble svak i høyre arm for 50 minutter siden. Høyre munnvik henger.
+I: Blodsukker 6,2 mmol/l, blodtrykk 175/95. Han har atrieflimmer og har sluttet med blodfortynnende på egen hånd.
+M: P 88 · BT 175/95 · SpO2 96 · RF 16 · GCS 14 · BS 6,2 · EKG af
+R: rød | Mulig hjerneinfarkt innenfor tidsvinduet for trombolyse. Hvert minutt teller.
+AMK: Kona ringer: Mannen min på 71 snakker ikke ordentlig, og han klarer ikke å løfte høyre arm. Det skjedde plutselig.
+SC: Han sitter i godstolen. Høyre munnvik henger, og han prøver å si noe, men ordene blir feil.
+K: A | Snakker eller gråter? | Prøver å snakke, men ordene blir feil og uforståelige.
+K: A | Sikling og svelging | Han hoster når han svelger spytt. | !
+K: C | Puls | 88 per minutt, uregelmessig.
+K: C | Blodtrykk | 175/95.
+K: C | 12-avlednings EKG | Atrieflimmer, 88 per minutt. Ingen ST-heving. | !
+K: D | Bevissthet (AVPU/GCS) | Våken, men kan ikke svare ordentlig på grunn av talevanskene. GCS 14.
+K: D | Ansikt, arm, tale | Høyre munnvik henger, han klarer ikke å holde høyre arm oppe, og talen er uforståelig. | !
+K: D | Blodsukker | 6,2 mmol/l. Lavt blodsukker er utelukket. | !
+K: S | Hva har skjedd? | Han ble plutselig dårlig for 50 minutter siden. Da ble han sist sett frisk, sier kona. | !
+K: S | Faste medisiner | Han har atrieflimmer, men sluttet med blodfortynnende for tre uker siden. | !
+K: S | Tidligere sykdommer | Atrieflimmer og høyt blodtrykk.
+TT: B | Oksygen | unødvendig | Metningen er 96 %. Oksygen gis bare ved lav metning.
+TT: C | Acetylsalisylsyre | skadelig | Det kan være en hjerneblødning. Gis ikke før CT har utelukket blødning.
+TT: C | Nitroglyserin | skadelig | Blodtrykket skal som regel ikke senkes før sykehus. Hjernen trenger trykket.
+TT: C | Venekanyle | nyttig | Gir tilgang til proppløsende behandling og legemidler på sykehuset.
+TT: D | Ingenting å spise eller drikke | kritisk | Svelget fungerer ofte dårlig etter hjerneslag. Ingen mat eller drikke før svelget er testet.
+TT: D | Glukose i munnen | skadelig | Han hoster når han svelger, og det kan havne i lungene.
+TT: V | Varsle hjerneslagsteamet | kritisk | Han er innenfor tidsvinduet for proppløsende behandling. Varsling sparer tid.
+TT: V | Forhåndsvarsle sykehuset | nyttig | Slagvarslingen er det viktigste, men mottaket skal også vite at dere kommer.
+TT: V | Send EKG og varsle PCI-senter | unødvendig | EKG viser atrieflimmer, ikke hjerteinfarkt.
+TT: V | Rask transport, behandle underveis | nyttig | Hvert minutt teller. Ikke bli stående på stedet.
+TT: V | Behandle ferdig på stedet først | skadelig | Tid er hjerne. Mer tid på stedet krymper tidsvinduet.
+## 1
+L: diag
+F: Slagvarslingen blir forsinket, og flere hjerneceller dør.
+Q: Hva er mest sannsynlig?
+A: Akutt hjerneslag i venstre hjernehalvdel
+D: Akutt hjerneslag i høyre hjernehalvdel
+D: Føling med lavt blodsukker som gir lammelse
+D: Migrene med aura og forbigående lammelse
+E: Plutselige utfall i høyre arm og ansikt skyldes skade i venstre hjernehalvdel, fordi nervebanene krysser. Språksenteret sitter også oftest i venstre halvdel. Blodsukkeret er normalt, så føling er utelukket.
+H: Høyresidige utfall + språkvansker = venstre hjernehalvdel.
+## 2
+Q: Hva er den mest sannsynlige årsaken hos ham?
+A: Propp fra hjertet på grunn av atrieflimmer
+D: Sikker hjerneblødning fra høyt blodtrykk
+D: Hjernehinnebetennelse med bakterier i blodet
+D: En hjernesvulst som har vokst over lang tid
+E: Ved atrieflimmer kan det dannes propper i venstre forkammer som skylles opp i hjernen, og han har sluttet med blodfortynnende. Blødning kan likevel ikke utelukkes uten CT.
+H: Atrieflimmer uten blodfortynnende → propp til hjernen.
+## 3
+Y: tekst
+Q: Forklar hvorfor det må tas CT før proppløsende behandling.
+P: Hjerneinfarkt og hjerneblødning gir de samme symptomene og kan ikke skilles uten bilde
+P: Proppløsende behandling ved en blødning ville gjort blødningen verre
+E: Infarkt og blødning gir de samme symptomene. Proppløsende behandling ved en blødning ville gjort blødningen verre. Derfor må CT vise at det ikke blør.
+H: Ingen trombolyse før CT.
+## 4
+F: Tidsvinduet for proppløsende behandling krymper mens tiden går.
+Q: Hvorfor haster det?
+A: Behandlingen virker bare innenfor et tidsvindu
+D: Han kan få høy feber hvis man venter for lenge
+D: Blodtrykket må ned til normalt innen en time
+D: Det haster ikke når symptomene er stabile
+E: Hjerneceller dør raskt uten blod. Trombolyse kan gis innen omtrent 4,5 timer, og jo tidligere den gis, jo mer hjerne reddes.
+H: Tid er hjerne.
+## 5
+F: Vannet havner i lungene. Han hoster, og metningen faller.
+S: Han er tørst og ber om vann.
+Q: Hva bør gjøres før han får drikke?
+A: En svelgtest
+D: Ingenting, vann er ufarlig
+D: Gi vannet med sugerør
+D: Legge ham flatt mens han drikker
+E: Etter hjerneslag fungerer svelget ofte dårlig, og vann kan havne i lungene og gi lungebetennelse. Svelgtesten viser om han kan drikke trygt.
+H: Hjerneslag: svelgtest før mat og drikke.
+## 6
+Y: flere
+L: klinisk
+F: Viktig tid går tapt, og slagteamet er ikke klart når dere kommer.
+Q: Hva gjør du på stedet og under transporten? Velg alle som stemmer.
+A: Noterer tidspunktet han sist var frisk og varsler slagteamet
+A: Måler blodsukker
+A: Gir ikke mat eller drikke før svelget er testet
+D: Senker blodtrykket raskt med nitroglyserin
+D: Gir acetylsalisylsyre før CT
+E: Tidspunktet han sist var frisk avgjør om han kan få trombolyse, og forhåndsvarsling sparer tid. Blodsukkeret utelukker føling. Acetylsalisylsyre kan ikke gis før blødning er utelukket, og høyt blodtrykk skal som regel ikke senkes før sykehus, fordi hjernen trenger trykket.
+H: Slag: tidspunkt, blodsukker, varsle. Ikke ASA før CT.
+
+@case kols | lunge | -
+T: KOLS-pasient som blir dårligere
+I: En kvinne på 68 år med kjent KOLS har vært mer tungpust de siste tre dagene. Hun hoster mer og har grønt oppspytt.
+I: SpO2 84 %, RF 26, puls 110. Hun er døsig, har varm og rød hud og klager over hodepine.
+M: P 110 · BT 150/85 · SpO2 84 · RF 26 · GCS 14 · T 37,8
+R: rød | Lav metning, døsighet og tegn på høy CO2 betyr truende respirasjonssvikt.
+AMK: En kvinne på 68 ringer selv. Hun har KOLS, er mye tyngre i pusten enn vanlig og klarer bare korte setninger.
+SC: Hun sitter foroverlent ved kjøkkenbordet med armene på bordet. Hun er døsig og puster med leppepust.
+K: A | Snakker eller gråter? | Klarer bare korte setninger. | !
+K: B | Metning | 84 % på romluft. Vanlig metning er 90–92 %, sier hun. | !
+K: B | Pustearbeid | Sitter foroverlent, puster med leppepust og bruker hjelpemuskulaturen. | !
+K: B | Lytt på lungene | Forlenget utpust og piping over begge lunger.
+K: B | Perkuter thorax | Hypersonor perkusjonslyd på begge sider.
+K: C | Puls | 110 per minutt, regelmessig.
+K: C | Hud: farge og temperatur | Varm og rød hud. | !
+K: D | Bevissthet (AVPU/GCS) | Døsig, men svarer riktig når du snakker til henne. GCS 14. | !
+K: S | Hva har skjedd? | Mer tungpust og hoste de siste tre dagene, og grønt oppspytt. | !
+K: S | Symptomer og plager | Hodepine siden i morges. | !
+K: S | Faste medisiner | Inhalatorer for KOLS.
+K: S | Tidligere sykdommer | KOLS.
+TT: A | Stabilt sideleie | skadelig | Hun må sitte for å puste. Liggende stilling øker pustearbeidet.
+TT: B | Oksygen | kritisk | Gi forsiktig oksygen med mål 88–92 %. Mye oksygen kan gi farlig CO2-opphopning.
+TT: B | Luftveisutvidende på forstøver | kritisk | Åpner luftveiene. Hold oksygenmålet på 88–92 % også mens hun forstøver.
+TT: B | Sittende stilling | nyttig | La henne sitte foroverlent slik hun vil. Det letter pustearbeidet.
+TT: B | CPAP | unødvendig | Start med medisin på forstøver og riktig oksygenmål. Ved høyt CO2 brukes pustestøtte med BiPAP, oftest på sykehus.
+TT: B | Bag og maske | unødvendig | Hun puster selv. Assistert ventilasjon trengs hvis hun puster for lite eller blir bevisstløs.
+TT: C | Nitroglyserin | unødvendig | Ingen tegn til hjertesvikt eller infarkt.
+TT: C | Furosemid | unødvendig | Ingen tegn til lungeødem. Vanndrivende hjelper ikke ved KOLS.
+TT: E | Antibiotika | unødvendig | Kan bli aktuelt ved grønt oppspytt, men det er oksygen og forstøver som haster nå.
+TT: V | Forhåndsvarsle sykehuset | nyttig | Hun har truende respirasjonssvikt og kan trenge pustestøtte.
+TT: V | Rask transport, behandle underveis | nyttig | Start forstøver og oksygen, og kjør. Hun kan bli dårligere.
+TT: V | Behandle ferdig på stedet først | unødvendig | Behandlingen fortsetter i bilen.
+N: B 3
+## 1
+L: diag
+Q: Hva har sannsynligvis utløst forverringen?
+A: En luftveisinfeksjon
+D: Et hjerteinfarkt
+D: En allergisk reaksjon
+D: For mye trening
+E: Mer hoste, mer oppspytt og grønn farge tyder på en luftveisinfeksjon. Det er den vanligste årsaken til at KOLS blir akutt verre.
+H: KOLS-forverring utløses oftest av infeksjon.
+## 2
+Y: flere
+F: CO2 fortsetter å stige, og hun blir mer døsig.
+Q: Hvilke funn hos henne tyder på høyt CO2 i blodet? Velg alle som stemmer.
+A: Døsighet
+A: Hodepine
+A: Varm og rød hud
+D: Kalde og klamme hender
+D: Lavt blodsukker
+E: Når pasienten puster for lite, hoper CO2 seg opp. CO2 utvider blodårene, som gir varm hud og hodepine, og virker bedøvende, så pasienten blir døsig. Kalde og klamme hender passer bedre med sjokk.
+H: Høy CO2: hodepine, varm hud og døsighet.
+## 3
+F: Feil oksygenmål er farlig: for mye kan øke CO2, for lite gir oksygenmangel.
+Q: Hvilket mål for oksygenmetning er riktig for henne?
+A: 88–92 %
+D: 98–100 %
+D: 80–84 %
+D: Målet spiller ingen rolle
+E: Hos KOLS-pasienter som har eller kan få høy CO2, kan mye oksygen gjøre CO2-opphopningen verre. Derfor sikter man mot 88–92 %.
+H: KOLS med fare for høy CO2: sikt mot 88–92 %.
+## 4
+F: Uten luftveisutvidende behandling blir hun mer utmattet og puster dårligere.
+Q: Hvilken behandling er riktig å starte med?
+A: Luftveisutvidende på forstøver og kortison
+D: Furosemid og nitroglyserin mot væske i lungene
+D: Antihistamin og adrenalin i muskelen
+D: Bare ro, hvile og frisk luft
+E: Medisin på forstøver åpner luftveiene, kortison demper betennelsen, og antibiotika gis når en bakterie står bak. Ved høy CO2 og acidose kan hun trenge pustestøtte med maske (NIV).
+H: KOLS-forverring: åpne, dempe og eventuelt antibiotika.
+## 5
+L: klinisk
+M: P 104 · BT 155/90 · SpO2 98 · RF 12 · GCS 11 · T 37,8
+F: Hun puster stadig mindre, CO2 stiger, og hun blir bevisstløs.
+S: På vei til bilen har en kollega gitt henne oksygen på maske med full styrke. Metningen er nå 98 %, men hun puster langsomt og er vanskelig å vekke.
+Q: Hva gjør du nå?
+A: Skrur ned oksygenet til metning 88–92 % og vurderer pustestøtte
+D: Øker oksygenet enda mer fordi hun blir sløvere
+D: Fjerner oksygenet helt
+D: Gir beroligende så hun slapper av
+E: For mye oksygen kan gi CO2-opphopning hos noen med KOLS. Langsom pust og døsighet viser at hun puster for lite. Oksygenet skal justeres til målet, ikke fjernes helt, fordi metningen da kan falle brått. Hun kan trenge pustestøtte med maske (NIV) eller bag og maske.
+H: KOLS og døsig på mye oksygen: juster til 88–92 % og støtt pusten.
+## 6
+Y: tekst
+Q: Forklar hvorfor KOLS-pasienter kan få for høyt CO2 i blodet.
+P: Trange luftveier og ødelagte lungeblærer gir dårlig gassutveksling, og luft blir fanget i lungene
+P: Pustemusklene blir utslitt, så pasienten puster for lite
+P: For mye oksygen kan gjøre CO2-opphopningen verre
+E: Ved KOLS er luftveiene trange og lungeblærene ødelagt, så CO2 er vanskelig å få ut. Under en forverring blir pustemusklene slitne, og pasienten puster for lite. Mye oksygen kan i tillegg svekke pustedriven og forverre balansen mellom lufting og blodgjennomstrømning i lungene.
+H: KOLS + utmattelse = CO2 hoper seg opp.
+
+@case meningokokk | barn | -
+T: Febersyk treåring med utslett
+I: En gutt på 3 år har hatt feber siden i går og er nå slapp og lite kontaktbar. Foreldrene har sett små lilla prikker på beina som ikke forsvinner når de trykker på dem.
+I: Puls 170, RF 40, kapillær fylningstid 4 sekunder, kalde hender og føtter.
+M: P 170 · BT 95/60 · SpO2 95 · RF 40 · GCS 12 · T 39,5 · KFT 4
+R: rød | Feber med utslett som ikke blekner og tegn på sjokk hos et barn er livstruende og kan bli verre i løpet av timer.
+AMK: En mor ringer: Gutten min på 3 år har hatt feber siden i går. Nå er han slapp, og vi ser små lilla prikker på beina som ikke går bort når vi trykker.
+SC: Han ligger slapp i sofaen og følger lite med når du kommer inn. Han er blek.
+K: A | Snakker eller gråter? | Klager svakt, men sier ingen ord.
+K: B | Respirasjonsfrekvens | 40 per minutt.
+K: B | Pustearbeid | Puster raskt, men uten inndragninger.
+K: C | Puls | 170 per minutt, svak. | !
+K: C | Kapillærfylning | 4 sekunder. | !
+K: C | Hud: farge og temperatur | Blek. Kalde hender og føtter. | !
+K: D | Bevissthet (AVPU/GCS) | Lite kontaktbar. Åpner øynene og klager når du klyper ham. GCS 12. | !
+K: D | Blodsukker | 4,8 mmol/l.
+K: D | Ansikt, arm, tale | Beveger armer og bein, men er slapp.
+K: D | Nakkestivhet | Ikke tydelig nakkestiv.
+K: E | Hud og utslett | Små lilla prikker på beina og magen som ikke blekner når du trykker et glass mot dem. | !
+K: S | Hva har skjedd? | Feber siden i går. I dag er han slapp og vil ikke drikke. | !
+K: S | Siste måltid | Han har nesten ikke drukket i dag.
+TT: B | Oksygen | kritisk | Barn i sjokk skal ha oksygen.
+TT: B | Bag og maske | unødvendig | Han puster selv.
+TT: C | Venekanyle | kritisk | Han trenger væske mot sjokket. Får du ikke venetilgang, brukes intraossøs nål.
+TT: C | Væske intravenøst | kritisk | Han er i sjokk med lang kapillærfylning og høy puls. Gi væske i porsjoner.
+TT: C | Ryggleie med bena hevet | unødvendig | Hos små barn i sjokk er væske det viktigste.
+TT: C | Acetylsalisylsyre | skadelig | Gis ikke til barn, og øker blødningstendensen.
+TT: D | Glukose i munnen | skadelig | Han er for slapp til å drikke trygt.
+TT: D | Glukose intravenøst | unødvendig | Blodsukkeret er 4,8.
+TT: E | Antibiotika | kritisk | Ved mistanke om meningokokksykdom skal antibiotika gis så tidlig som mulig, også før sykehus.
+TT: E | Febernedsettende | unødvendig | Kan gis, men antibiotika, væske og rask transport er det som haster.
+TT: E | Kle av og avkjøl | unødvendig | Ikke avkjøl aktivt. Han er i sjokk med kalde hender og føtter.
+TT: V | Forhåndsvarsle sykehuset | kritisk | Sykehuset må være klart med antibiotika, væske og intensivteam.
+TT: V | Rask transport, behandle underveis | kritisk | Meningokokksepsis kan drepe i løpet av timer.
+TT: V | Behandle ferdig på stedet først | skadelig | Hver forsinkelse gir bakteriene mer tid, og sjokket blir dypere.
+K: A | Sikling og svelging | Sikler ikke, men vil ikke drikke.
+## 1
+Y: flere
+F: Overser du alarmtegnene, går verdifull tid tapt.
+Q: Hvilke av disse er alarmtegn hos et febersykt barn? Velg alle som stemmer.
+A: Utslett som ikke blekner ved trykk
+A: Kalde hender og føtter med lang kapillær fylningstid
+A: Slapp og lite kontaktbar
+D: Feber i ett døgn
+D: Rennende nese
+E: Prikker som ikke blekner, er små blødninger i huden. Sammen med tegn på dårlig sirkulasjon og nedsatt bevissthet er det alarmtegn på meningokokksepsis. Feber i et døgn og rennende nese er vanlig ved mange ufarlige infeksjoner.
+H: Feber + utslett som ikke blekner = alarm.
+## 2
+L: diag
+F: Uten mistanke om meningokokker blir antibiotika forsinket.
+Q: Hva er mest sannsynlig?
+A: Meningokokksepsis
+D: Vannkopper
+D: Vanlig virusinfeksjon
+D: Matallergi
+E: Meningokokker i blodet skader blodårene og gir blødninger i huden. Tilstanden kan gå fra feber til sjokk i løpet av timer.
+H: Petekkier hos et febersykt barn: tenk meningokokker.
+## 3
+Q: Hva forteller kalde hender og lang kapillær fylningstid?
+A: Begynnende sjokk med sviktende sirkulasjon
+D: At rommet er kaldt, så han fryser litt
+D: At feberen er på vei ned, og han blir bedre
+D: Ingenting av betydning, det er vanlig ved feber
+E: Barnet trekker sammen blodårene i hender og føtter for å holde blodtrykket oppe. Kalde ekstremiteter og fylningstid over 2 sekunder er tidlige tegn på sjokk hos barn.
+H: Barn i sjokk: høy puls og kalde ekstremiteter før blodtrykket faller.
+## 4
+F: Uten antibiotika blir sjokket raskt verre.
+Q: Hva er viktigst?
+A: Antibiotika så tidlig som mulig og rask transport
+D: Febernedsettende og ny vurdering i morgen tidlig
+D: Ta glassprøven flere ganger for å være helt sikker
+D: Vente på blodprøvesvar før behandling
+E: Meningokokksepsis kan drepe i løpet av timer. Antibiotika så tidlig som mulig og rask transport til sykehus er det som redder liv.
+H: Mistenkt meningokokksykdom: antibiotika uten forsinkelse.
+## 5
+Y: tekst
+Q: Forklar hvorfor lavt blodtrykk er et sent tegn på sjokk hos barn.
+P: Barn holder blodtrykket oppe lenge ved å øke pulsen og trekke sammen blodårene
+P: Når blodtrykket faller, er kompensasjonen brukt opp, og barnet er nær sirkulasjonssvikt
+E: Barn holder blodtrykket oppe lenge med høy puls og sammentrukne blodårer. Når blodtrykket faller, er kreftene nesten brukt opp.
+H: Lavt blodtrykk hos barn er et sent og farlig tegn.
+## 6
+Y: flere
+L: klinisk
+F: Hver forsinkelse gir bakteriene mer tid, og sjokket blir dypere.
+Q: Hva gjør du nå? Velg alle som stemmer.
+A: Gir oksygen
+A: Legger venetilgang eller intraossøs tilgang og gir væske
+A: Gir antibiotika så raskt som mulig
+A: Kjører raskt med forhåndsvarsling
+D: Venter med antibiotika til blodkultur er tatt på sykehuset
+D: Gir febernedsettende og observerer hjemme
+E: Ved mistanke om meningokokksykdom skal antibiotika gis så tidlig som mulig, også før sykehus, uten å vente på prøver. Barnet trenger oksygen, væske mot sjokket og rask transport til et sykehus som er varslet.
+H: Mistenkt meningokokker: antibiotika med en gang.
+
+@case gulvet | geriatri | -
+T: Eldre kvinne funnet på gulvet
+I: Hjemmetjenesten finner en kvinne på 86 år på gulvet. Hun har trolig ligget der siden i går kveld. Hun er forvirret, noe hun vanligvis ikke er.
+I: Høyre bein er forkortet og utoverrotert. Temp 35,1 °C. Urinen i bleien er mørkebrun.
+M: P 96 · BT 105/60 · SpO2 94 · RF 20 · GCS 14 · T 35,1
+R: oransje | Hoftebrudd med lang liggetid, nedkjøling og delirium haster, men luftvei, pust og sirkulasjon er stabile nå.
+AMK: Hjemmesykepleien ringer: Vi har funnet en dame på 86 på gulvet. Hun har nok ligget der siden i går kveld og er forvirret.
+SC: Hun ligger på soveromsgulvet, kald og blek. Høyre bein ligger rart, og hun klager når hun beveger seg.
+K: A | Snakker eller gråter? | Snakker, men svarer usammenhengende.
+K: B | Metning | 94 % på romluft.
+K: C | Hud: farge og temperatur | Blek og kald hud. Tørre slimhinner.
+K: D | Bevissthet (AVPU/GCS) | Våken, men vet ikke hvor hun er, og oppmerksomheten svinger. GCS 14. | !
+K: D | Blodsukker | 5,9 mmol/l.
+K: E | Temperatur | 35,1 °C. | !
+K: E | Undersøk hele kroppen | Høyre bein er forkortet og utoverrotert, og det gjør vondt å bevege det. Et lite skrubbsår i pannen. | !
+K: E | Hud og utslett | Et rødt område over høyre hofte som ikke blekner ved trykk. Det er et begynnende trykksår.
+K: E | Mage, urin og avføring | Myk mage. Mørkebrun urin i bleien. | !
+K: S | Hva har skjedd? | Hun husker det ikke. Sengen er urørt, så hun har trolig ligget siden i går kveld. | !
+K: S | Symptomer og plager | Vondt i høyre hofte.
+K: S | Faste medisiner | Blodtrykksmedisin og vanndrivende. Gårsdagens dosett er ikke tatt.
+K: S | Tidligere sykdommer | Høyt blodtrykk.
+K: S | Siste måltid | Ukjent. Trolig ingenting siden i går.
+TT: B | Oksygen | unødvendig | Metningen er 94 %, innenfor målet.
+TT: C | Venekanyle | nyttig | Gir tilgang til væske og smertelindring.
+TT: C | Væske intravenøst | nyttig | Lang liggetid gir væsketap og fare for nyreskade. Mørk urin tyder på muskelnedbrytning.
+TT: C | Ryggleie med bena hevet | unødvendig | Blodtrykket er greit, og beinet skal ikke løftes eller vris.
+TT: C | Furosemid | skadelig | Hun er tørr. Vanndrivende gir mer væsketap.
+TT: E | Hold pasienten varm | kritisk | Hun er nedkjølt etter lang liggetid. Pakk henne inn og varm forsiktig.
+TT: E | Smertelindring | kritisk | Et hoftebrudd er svært smertefullt. Gi smertelindring før du flytter henne.
+TT: E | Kle av og avkjøl | skadelig | Hun er allerede nedkjølt.
+TT: E | Febernedsettende | unødvendig | Hun har ikke feber.
+TT: V | Forhåndsvarsle sykehuset | unødvendig | Kan gjøres etter lokal rutine, men er ikke nødvendig når hun er stabil.
+TT: V | Rask transport, behandle underveis | unødvendig | Hun er stabil nå. Smertelindring og varme før flytting er viktigere enn fart.
+TT: V | Behandle ferdig på stedet først | nyttig | Smertelindring, varme og skånsom forflytning før transport gjør det tryggere.
+N: E 3
+K: C | Kapillærfylning | 3 sekunder.
+TT: D | Ingenting å spise eller drikke | unødvendig | Ikke nødvendig å vurdere nå. Det avgjøres på sykehuset før en eventuell operasjon.
+## 1
+Y: rekke
+F: Uten fast rekkefølge kan du overse noe livstruende.
+Q: Du kommer inn til henne. Sett vurderingen i riktig rekkefølge.
+A: Luftvei
+A: Pust
+A: Sirkulasjon
+A: Bevissthet og blodsukker
+A: Eksponering: skader, hud og temperatur
+E: ABCDE tar det som dreper raskest først. Hos eldre som er funnet på gulvet, er E-en ekstra viktig: skader, trykksår og nedkjøling.
+H: ABCDE: det som dreper raskest, først.
+## 2
+L: diag
+Q: Hva tyder beinets stilling på?
+A: Hoftebrudd
+D: Hjerneslag
+D: Kneleddsluksasjon
+D: Dyp venetrombose
+E: Når lårhalsen brekker, trekker musklene beinet opp og roterer det utover. Et forkortet og utoverrotert bein etter fall er typisk for hoftebrudd.
+H: Forkortet og utoverrotert bein = hoftebrudd.
+## 3
+Y: tekst
+Q: Forklar hvorfor lang liggetid kan skade nyrene.
+P: Muskler som ligger klemt lenge, brytes ned (rabdomyolyse)
+P: Muskelproteinet myoglobin lekker ut i blodet og kan skade nyrene
+P: Dehydrering gjør skaden verre, så hun trenger væske
+E: Når muskler ligger klemt lenge, brytes de ned, og myoglobin lekker ut i blodet og urinen. Det gir den mørkebrune urinen og kan skade nyrene, særlig når pasienten samtidig er dehydrert.
+H: Lang liggetid + brun urin: tenk rabdomyolyse.
+## 4
+Q: Hvordan bør forvirringen hennes forstås?
+A: Som delirium utløst av akutt sykdom
+D: Som vanlig aldring hos en 86-åring
+D: Som sikker demens som har kommet snikende
+D: Som et tegn på at hun overdriver
+E: Hun er vanligvis klar, men nå akutt forvirret. Det er delirium, utløst av for eksempel bruddet, smerter, nedkjøling eller dehydrering. Årsakene må behandles.
+H: Ny forvirring hos eldre = delirium. Let etter årsaken.
+## 5
+F: Hun blir kaldere, og forvirringen øker.
+Q: Hva bør du gjøre med den lave kroppstemperaturen?
+A: Varme henne forsiktig opp
+D: Ingenting, 35,1 °C er normalt for eldre
+D: Gi henne kald drikke for å vekke henne
+D: Holde henne kald for å dempe smerter og hevelse
+E: Eldre som har ligget lenge på gulvet, blir lett nedkjølt. Nedkjøling forverrer forvirring, blødningstendens og hjerterytme, så hun skal pakkes inn og varmes forsiktig.
+H: Lang liggetid: tenk nedkjøling, trykksår og dehydrering.
+## 6
+L: klinisk
+F: Hun får sterke smerter, og forvirringen øker.
+Q: Hvordan flytter du henne fra gulvet?
+A: Gir smertelindring først og flytter henne skånsomt på båre eller scoop
+D: Ber henne reise seg selv for å se om hun kan gå
+D: Løfter henne opp etter armene
+D: Venter med smertelindring til sykehuset
+E: Et hoftebrudd er svært smertefullt. Smertelindring før flytting gjør det tryggere og skånsommere, og smerter kan i seg selv forverre et delirium. Hun skal flyttes uten å belaste beinet.
+H: Hoftebrudd: smertelindring før flytting.
+
+@case ketoacidose | endo | -
+T: Ung kvinne med oppkast og rask pust
+I: En kvinne på 19 år med diabetes type 1 har kastet opp i to døgn og har vondt i magen. Hun har ikke tatt insulin fordi hun ikke har spist.
+I: Hun puster dypt og raskt, og pusten lukter søtlig. Blodsukker 28 mmol/l, puls 124, blodtrykk 100/60.
+M: P 124 · BT 100/60 · SpO2 98 · RF 30 · GCS 15 · BS 28 · T 36,9
+R: oransje | Ketoacidose med væsketap og rask pust haster. Hun er våken og har frie luftveier nå, men kan bli dårligere raskt.
+AMK: En jente på 19 ringer selv. Hun har diabetes, har kastet opp i to døgn og har vondt i magen.
+SC: Hun ligger i sengen, blek og slapp, med en bøtte ved siden av seg. Hun puster dypt og raskt.
+K: A | Lukt fra munnen | Søtlig, fruktaktig lukt. | !
+K: B | Respirasjonsfrekvens | 30 per minutt.
+K: B | Pustearbeid | Dyp og rask pust, men uten inndragninger. | !
+K: C | Puls | 124 per minutt, regelmessig.
+K: C | Kapillærfylning | 3 sekunder.
+K: C | Hud: farge og temperatur | Blek og tørr. Tørre slimhinner og nedsatt hudturgor.
+K: D | Blodsukker | 28 mmol/l. Ketoner i blodet er 5,2 mmol/l. | !
+K: E | Mage, urin og avføring | Øm over hele magen, men myk.
+K: S | Hva har skjedd? | Oppkast i to døgn og vondt i magen. Hun har ikke tatt insulin fordi hun ikke har spist. | !
+K: S | Faste medisiner | Insulin, men hun har ikke tatt det de siste to døgnene.
+K: S | Tidligere sykdommer | Diabetes type 1.
+K: S | Siste måltid | Nesten ingenting på to døgn.
+TT: B | Oksygen | unødvendig | Metningen er 98 %. Den raske pusten skyldes syre i blodet, ikke oksygenmangel.
+TT: B | Bag og maske | skadelig | Den dype pusten er kroppens måte å kvitte seg med syre på. Ikke ta over pusten.
+TT: C | Venekanyle | kritisk | Hun trenger væske intravenøst.
+TT: C | Væske intravenøst | kritisk | Det viktigste første tiltaket. Væske fyller opp blodbanen, og blodsukkeret faller litt allerede av det.
+TT: C | Koble til monitor | nyttig | Forstyrrelser i kalium kan gi farlige rytmer. Følg EKG.
+TT: C | Furosemid | skadelig | Hun er tørr. Vanndrivende gjør væsketapet verre.
+TT: C | Nitroglyserin | skadelig | Senker blodtrykket hos en som allerede er tørr.
+TT: D | Glukose i munnen | skadelig | Blodsukkeret er 28. Hun trenger væske, ikke sukker.
+TT: D | Glukose intravenøst | skadelig | Blodsukkeret er 28.
+TT: E | Febernedsettende | unødvendig | Hun har ikke feber.
+TT: V | Forhåndsvarsle sykehuset | nyttig | Hun trenger insulin og tett oppfølging av blodprøver.
+TT: V | Rask transport, behandle underveis | nyttig | Start væske og kjør. Behandlingen fortsetter i bilen.
+TT: V | Behandle ferdig på stedet først | unødvendig | Ketoacidose behandles på sykehus. Start væske og kjør.
+K: S | Symptomer og plager | Kvalm, tørst og slapp. Hun har tisset mye det siste døgnet.
+## 1
+L: diag
+F: Uten riktig diagnose fortsetter væsketapet, og syren øker.
+Q: Hva er mest sannsynlig?
+A: Diabetisk ketoacidose
+D: Føling (lavt blodsukker)
+D: Blindtarmbetennelse
+D: Hyperventilering på grunn av angst
+E: Uten insulin forbrenner kroppen fett og lager ketonsyrer. Høyt blodsukker, oppkast, magesmerter, dyp pust og acetonlukt er typisk for ketoacidose.
+H: Høyt sukker + dyp pust + acetonlukt = ketoacidose.
+## 2
+Y: tekst
+Q: Forklar hvorfor hun puster dypt og raskt.
+P: Ketonsyrene gjør blodet surt (metabolsk acidose)
+P: Kroppen puster ut mer CO2 for å dempe forsuringen
+P: Dette kalles Kussmauls respirasjon
+E: Ketonsyrene gjør blodet surt. CO2 er også en syre, så kroppen puster ut mer CO2 for å dempe forsuringen. Det kalles Kussmauls respirasjon.
+H: Metabolsk acidose → dyp og rask Kussmaul-pust.
+## 3
+Q: Hvorfor er hun så dehydrert?
+A: Sukkeret i urinen drar vann med seg
+D: Hun har svettet mye på grunn av høy feber
+D: Insulinet har drevet vann ut gjennom nyrene
+D: Hun har blødd fra et magesår
+E: Når blodsukkeret er svært høyt, lekker sukker ut i urinen og drar vann med seg (osmotisk diurese). Oppkastet gjør væsketapet enda større.
+H: Høyt sukker + oppkast = stort væsketap.
+## 4
+F: Uten væske faller blodtrykket videre, og nyrene får for lite blod.
+Q: Hva er det viktigste første tiltaket prehospitalt?
+A: Intravenøs væske
+D: Høy dose insulin uten overvåking
+D: Bikarbonat til alle
+D: Sukkerholdig drikke
+E: Væske fyller opp blodbanen og bedrer sirkulasjonen, og blodsukkeret faller litt allerede av det. Insulin gis på sykehus med tett kontroll av blodprøver.
+H: Ketoacidose: væske først.
+## 5
+Y: flere
+L: klinisk
+F: Forverringen blir oppdaget for sent.
+Q: Hva følger du med på under transporten? Velg alle som stemmer.
+A: Bevissthet og pustemønster
+A: Puls, blodtrykk og EKG
+A: Blodsukker
+D: Ingenting, hun er våken og stabil
+D: Bare temperaturen
+E: Bevisstheten kan synke når acidosen øker. Væsketapet påvirker puls og blodtrykk, og forstyrrelser i kalium kan gi farlige rytmer på EKG. Blodsukkeret viser hvordan behandlingen virker.
+H: Ketoacidose: følg bevissthet, sirkulasjon, EKG og blodsukker.
+## 6
+M: P 104 · BT 112/70 · SpO2 98 · RF 24 · GCS 15 · BS 21 · T 36,9
+F: Kaliumet faller uten at noen følger med, og hjerterytmen kan bli farlig.
+S: På sykehuset starter insulinbehandlingen.
+Q: Hvilken blodprøve må følges spesielt nøye når insulinbehandlingen starter?
+A: Kalium
+D: Hemoglobin
+D: CRP
+D: Kolesterol
+E: Insulin flytter kalium inn i cellene. Kalium i blodet kan da falle raskt og gi farlige hjerterytmeforstyrrelser, så det må måles ofte og ofte tilføres.
+H: Insulin senker kalium. Mål det ofte.
+
+@case krupp | barn | -
+T: Toåring med gjøende hoste om natten
+I: En jente på 2 år våkner om natten med gjøende hoste og en pipende lyd når hun puster inn. Hun har vært litt forkjølet.
+I: Temp 38,0 °C. Hun gråter, men drikker og sikler ikke. Ingen inndragninger i hvile.
+M: P 145 · SpO2 97 · RF 32 · GCS 15 · T 38,0
+R: gul | Stridor bare når hun gråter, ingen inndragninger i hvile og god metning: det haster, men er ikke livstruende nå.
+AMK: En mor ringer i natt: Datteren vår på 2 år våknet med en hoste som høres ut som en sel, og det piper når hun puster inn.
+SC: Hun sitter på fanget til mor og gråter. Du hører en gjøende hoste og en pipelyd når hun puster inn.
+K: A | Snakker eller gråter? | Gråter kraftig. Luftveien er åpen nå.
+K: A | Lyder fra luftveien | Gjøende hoste. Pipelyd ved innpust (stridor) når hun gråter, stille i ro. | !
+K: A | Sikling og svelging | Sikler ikke og drikker litt. | !
+K: A | Se i munn og svelg | Hun blir redd og gråter, og stridoren øker. Ved stridor hos små barn skal du ikke se i svelget, fordi uro kan gjøre trangheten verre. | x
+K: B | Metning | 97 % på romluft. | !
+K: B | Pustearbeid | Sitter på fanget til mor. Ingen inndragninger i ro, og hun er ikke foroverlent. | !
+K: B | Lytt på lungene | Lik luft på begge sider. Ingen pipelyd ved utpust.
+K: C | Puls | 145 per minutt, kraftig.
+K: C | Hud: farge og temperatur | Rosa og varm. Ikke blek eller blå.
+K: D | Bevissthet (AVPU/GCS) | Våken, gråter og søker mor.
+K: S | Hva har skjedd? | Hun våknet i natt med gjøende hoste. Hun har vært forkjølet i to dager. | !
+K: S | Symptomer og plager | Snørr og litt feber. Ingen sikling eller svelgvansker.
+TT: A | Hodeleie og kjeveløft | unødvendig | Hun er våken og holder luftveien åpen selv.
+TT: A | Sug munn og svelg | skadelig | Skaper uro og kan gjøre trangheten verre.
+TT: A | Svelgtube | skadelig | Hun er våken. Svelgtube gir brekninger og kan gjøre trangheten verre.
+TT: A | Stabilt sideleie | skadelig | Barn med stridor skal sitte slik de selv vil.
+TT: A | Adrenalin på forstøver | unødvendig | Brukes ved stridor i ro eller inndragninger. Her kommer stridoren bare når hun gråter.
+TT: B | Sittende stilling | kritisk | La henne sitte på fanget til mor. Ro og trygghet gir mindre stridor.
+TT: B | Oksygen | unødvendig | Metningen er 97 %. Oksygen gis ved lav metning.
+TT: B | Luftveisutvidende på forstøver | unødvendig | Virker på bronkiene, ikke på hevelsen i strupen.
+TT: B | CPAP | skadelig | Maske og trykk skaper uro og hjelper ikke ved krupp.
+TT: B | Bag og maske | skadelig | Hun puster godt selv. Det skaper bare uro.
+TT: C | Koble til monitor | nyttig | Metningsmåler og puls er nok. Unngå unødig uro.
+TT: C | Venekanyle | unødvendig | Ingen tegn til sjokk, og stikket gir uro som øker stridoren.
+TT: C | Væske intravenøst | unødvendig | Hun drikker litt og har ikke tegn til sjokk.
+TT: C | Ryggleie med bena hevet | skadelig | Hun skal sitte.
+TT: C | Acetylsalisylsyre | skadelig | Acetylsalisylsyre gis ikke til barn.
+TT: D | Ingenting å spise eller drikke | unødvendig | Hun kan drikke litt hvis hun vil.
+TT: E | Hold pasienten varm | nyttig | Pakk henne inn i et pledd på vei ut i nattelufta.
+TT: E | Kle av og avkjøl | unødvendig | Lett feber trenger ikke avkjøling.
+TT: E | Febernedsettende | unødvendig | Kan gi komfort, men behandler ikke krupp.
+TT: V | Forhåndsvarsle sykehuset | unødvendig | Ikke nødvendig når hun er stabil. Det blir aktuelt hvis hun blir dårligere.
+TT: V | Rask transport, behandle underveis | unødvendig | Rolig transport er bedre. Stress gir uro og mer stridor.
+TT: V | Behandle ferdig på stedet først | unødvendig | Hun trenger ingen behandling på stedet utover ro, men bør vurderes av lege.
+## 1
+L: diag
+Q: Hva er mest sannsynlig?
+A: Falsk krupp (akutt laryngitt)
+D: Epiglottitt (betent strupelokk)
+D: Astmaanfall
+D: Fremmedlegeme i spiserøret
+E: Gjøende hoste og stridor ved innpust om natten hos et småbarn med forkjølelse er typisk for falsk krupp. Hun sikler ikke og er ikke svært syk, så epiglottitt er lite sannsynlig.
+H: Gjøende hoste + stridor om natten = falsk krupp.
+## 2
+Y: tekst
+Q: Forklar hvorfor litt hevelse gir mye pustebesvær hos små barn.
+P: Luftveiene til små barn er trange fra før
+P: Når diameteren blir litt mindre, øker luftmotstanden kraftig
+P: Små barn har små reserver og blir fort slitne
+E: Luftrøret til et småbarn er omtrent som et sugerør. Litt hevelse gjør det mye trangere, og luftmotstanden øker kraftig.
+H: Smale rør: litt hevelse gir mye motstand.
+## 3
+F: Uro og gråt øker pustearbeidet, og stridoren blir verre.
+Q: Hva hjelper best i første omgang?
+A: Ro, sittende hos mor og kortison
+D: Legge henne flatt og se i halsen med spatel
+D: Antibiotika
+D: Få henne til å gråte så hun puster dypere
+E: Uro øker luftbehovet og forverrer stridoren, så ro og trygg sittestilling hos mor hjelper. Kortison demper hevelsen og er hovedbehandlingen ved alle grader av krupp. Kald luft er et vanlig råd, men effekten er ikke dokumentert. Ved alvorlige tilfeller gis adrenalin på forstøver.
+H: Falsk krupp: ro, sittende hos mor og kortison.
+## 4
+Y: flere
+Q: Hvilke funn ville fått deg til å mistenke epiglottitt i stedet? Velg alle som stemmer.
+A: Sikling
+A: Høy feber og et svært sykt barn
+A: Sitter foroverlent og vil ikke legge seg
+D: Gjøende hoste
+D: Forkjølelse i dagene før
+E: Ved epiglottitt er strupelokket betent av bakterier. Barnet er svært sykt, sikler fordi det ikke klarer å svelge, og sitter foroverlent for å holde luftveien åpen. Gjøende hoste og forkjølelse i forkant passer bedre med falsk krupp.
+H: Sikling + høy feber + sitter foroverlent = epiglottitt.
+## 5
+L: klinisk
+M: P 165 · SpO2 93 · RF 44 · GCS 15 · T 38,0
+F: Hevelsen øker, og hun blir utslitt.
+S: I bilen blir hun urolig. Nå hører du stridor også i ro, og du ser inndragninger under brystbeinet.
+W: Krupp svinger og blir ofte verre om natten. Dette er sykdomsforløpet, ikke noe du gjorde.
+Q: Hva gjør du nå?
+A: Gir adrenalin på forstøver og oksygen, og varsler sykehuset
+D: Ser i halsen med spatel for å vurdere hevelsen
+D: Legger henne flatt på båren
+D: Tar henne fra mor for å undersøke henne bedre
+E: Stridor i ro og inndragninger betyr alvorlig krupp. Adrenalin på forstøver demper hevelsen raskt. Hold henne rolig hos mor, ikke undersøk halsen og ikke legg henne ned. Effekten av adrenalinet varer kort, så hun må observeres på sykehus.
+H: Stridor i ro: adrenalin på forstøver og ro.
+
+@case varicer | ford | -
+T: Blodig oppkast hos en mann med skrumplever
+I: En mann på 58 år med kjent levercirrhose etter mange års alkoholbruk kaster opp store mengder friskt blod. Han har også hatt svart avføring.
+I: Puls 125, blodtrykk 95/60, blek, kald og klam hud, kapillær fylningstid 4 sekunder.
+M: P 125 · BT 95/60 · SpO2 95 · RF 24 · GCS 15 · KFT 4
+R: rød | Stor blødning med tegn på sjokk er livstruende.
+AMK: En kvinne ringer: Mannen min kaster opp mye blod. Han har skrumplever.
+SC: Han sitter på badegulvet, blek og klam, med blod rundt munnen og i toalettet.
+K: A | Snakker eller gråter? | Snakker, men er urolig.
+K: A | Se i munn og svelg | Blod i munnen. Ingen fremmedlegemer. | !
+K: A | Lukt fra munnen | Lukter blod.
+K: B | Respirasjonsfrekvens | 24 per minutt.
+K: C | Puls | 125 per minutt, svak. | !
+K: C | Blodtrykk | 95/60. | !
+K: C | Kapillærfylning | 4 sekunder. | !
+K: C | Hud: farge og temperatur | Blek, kald og klam. | !
+K: D | Bevissthet (AVPU/GCS) | Våken og orientert, men urolig. GCS 15.
+K: E | Hud og utslett | Gulfarget hud.
+K: E | Mage, urin og avføring | Stor, spent buk med væske. Svart avføring de siste dagene.
+K: S | Hva har skjedd? | Han har kastet opp store mengder friskt blod den siste halvtimen. | !
+K: S | Tidligere sykdommer | Skrumplever etter mange års alkoholbruk. | !
+K: S | Symptomer og plager | Svart avføring de siste to dagene. Svimmel når han reiser seg.
+K: S | Faste medisiner | Vanndrivende tabletter.
+TT: A | Stabilt sideleie | kritisk | Blod i munnen kan havne i lungene. Sideleie holder luftveien fri.
+TT: A | Sug munn og svelg | nyttig | Fjerner blod fra munnen, så det ikke havner i lungene.
+TT: A | Svelgtube | skadelig | Han er våken. Svelgtube gir brekninger og mer oppkast.
+TT: B | Oksygen | nyttig | Ved sjokk er oksygen riktig, selv om metningen er 95 %.
+TT: B | Sittende stilling | nyttig | Sittende stilling eller sideleie holder luftveien fri for blod.
+TT: C | Venekanyle | kritisk | Legg to grove venekanyler. Han kan trenge mye væske og blod.
+TT: C | Væske intravenøst | nyttig | Gi væske forsiktig, bare nok til å holde blodtrykket oppe. Høyere trykk kan øke blødningen.
+TT: C | Ryggleie med bena hevet | skadelig | Han kaster opp blod. Flatt på ryggen kan han få blod i lungene.
+TT: C | Acetylsalisylsyre | skadelig | Øker blødningen.
+TT: C | Nitroglyserin | skadelig | Senker blodtrykket hos en som blør.
+TT: C | Furosemid | skadelig | Han er i blødningssjokk. Vanndrivende gir mindre væske i blodbanen.
+TT: E | Hold pasienten varm | nyttig | Nedkjøling gjør blødningen verre.
+TT: V | Forhåndsvarsle sykehuset | kritisk | Sykehuset må ha blod og endoskopi klart.
+TT: V | Rask transport, behandle underveis | kritisk | Blødningen kan bare stoppes på sykehus.
+TT: V | Behandle ferdig på stedet først | skadelig | Han blør, og det kan bare stoppes på sykehus.
+K: A | Lyder fra luftveien | Litt gurgling av blod i munnen.
+K: A | Sikling og svelging | Svelger, men spytter ut blod.
+TT: D | Ingenting å spise eller drikke | nyttig | Han skal til endoskopi og skal ikke spise eller drikke.
+## 1
+F: Mens du vurderer feil sjokktype, fortsetter blødningen.
+Q: Hvilken type sjokk er han i?
+A: Hypovolemisk sjokk
+D: Kardiogent sjokk
+D: Distributivt sjokk
+D: Obstruktivt sjokk
+E: Han har mistet mye blod, så det er for lite volum i blodbanen. Høy puls og kald, klam hud viser at kroppen kompenserer for blodtapet.
+H: Blødning = hypovolemisk sjokk.
+## 2
+L: diag
+F: Feil blødningskilde gir feil behandling, og han blør videre.
+Q: Hva er den mest sannsynlige blødningskilden?
+A: Åreknuter i spiserøret (øsofagusvaricer)
+D: Lungekreft som blør inn i luftveiene
+D: Neseblødning der blodet svelges og kastes opp
+D: Hemoroider som blør fra endetarmen
+E: Ved skrumplever kommer ikke blodet gjennom leveren og tar omveier via venene nederst i spiserøret. Venene blir store og skjøre og kan sprekke med massiv blødning.
+H: Cirrhose + blodig oppkast: tenk øsofagusvaricer.
+## 3
+Y: tekst
+Q: Forklar hvorfor pasienter med skrumplever blør så lett.
+P: Leveren lager for lite koagulasjonsfaktorer
+P: En forstørret milt fanger opp blodplater, så det blir for få av dem
+P: Høyt trykk i portåren gir store og skjøre åreknuter i spiserøret
+E: Leveren lager koagulasjonsfaktorene, og en stor milt fanger opp blodplater. Høyt trykk i portåren gir store, skjøre vener. Alt dette gjør blødninger vanskelige å stoppe.
+H: Cirrhose: få faktorer, få blodplater og skjøre årer.
+## 4
+Y: flere
+L: klinisk
+F: Han får blod i lungene, eller blødningen øker fordi trykket blir for høyt.
+Q: Hva gjør du før og under transporten? Velg alle som stemmer.
+A: Legger ham i sideleie eller sittende, så luftveien holdes fri for blod
+A: Legger to grove venekanyler og gir væske forsiktig
+A: Kjører raskt med forhåndsvarsling
+D: Gir mye væske til blodtrykket er helt normalt
+D: Gir acetylsalisylsyre
+E: Blod i munnen kan havne i lungene, så luftveien må beskyttes. Væske gis forsiktig, bare nok til å holde blodtrykket oppe, fordi høyere trykk kan øke blødningen. Sykehuset må varsles, så blod og endoskopi er klart. Acetylsalisylsyre øker blødningen.
+H: Varicerblødning: fri luftvei, forsiktig væske, rask transport.
+## 5
+M: P 92 · BT 118/70 · SpO2 96 · RF 16 · GCS 12 · T 37,2
+F: Ammoniakken stiger videre, og han blir mer døsig.
+S: Blødningen stoppes på sykehuset. Dagen etter blir han døsig og forvirret.
+Q: Hva er en sannsynlig forklaring?
+A: Hepatisk encefalopati
+D: Hjerneslag fordi hjernen fikk for lite blod
+D: Han har sovet for lite på sykehuset
+D: Han har fått for mye oksygen i nesekateter
+E: Blod i tarmen brytes ned av bakterier til ammoniakk. En syk lever klarer ikke å rense det, så ammoniakk når hjernen og gir forvirring og døsighet.
+H: Cirrhose + blødning + forvirring = ammoniakk i hjernen.
+
+@case lungeodem | hjerte | -
+T: Akutt tungpust om natten
+I: En kvinne på 79 år med kjent hjertesvikt våkner om natten og får nesten ikke puste. Hun sitter på sengekanten og hoster opp skummende, rosa oppspytt.
+I: SpO2 86 %, RF 32, puls 118, blodtrykk 190/100. Du hører knatrelyder over begge lunger.
+M: P 118 · BT 190/100 · SpO2 86 · RF 32 · GCS 15
+R: rød | Metning på 86 % med uttalt pustebesvær er livstruende.
+AMK: En kvinne på 79 ringer selv i natt. Hun får nesten ikke puste og hoster opp skum.
+SC: Hun sitter på sengekanten med bena ned, puster raskt og hoster opp skummende, rosa oppspytt.
+K: A | Snakker eller gråter? | Klarer bare korte setninger. | !
+K: A | Se i munn og svelg | Skummende, rosa oppspytt i munnen. | !
+K: B | Respirasjonsfrekvens | 32 per minutt.
+K: B | Metning | 86 % på romluft. | !
+K: B | Pustearbeid | Sitter på sengekanten, puster raskt og bruker hjelpemuskulaturen.
+K: B | Lytt på lungene | Knatrelyder over begge lunger. | !
+K: B | Perkuter thorax | Litt dempning nederst på begge sider.
+K: C | Puls | 118 per minutt, regelmessig.
+K: C | Blodtrykk | 190/100. | !
+K: C | Hud: farge og temperatur | Blek, kald og svett.
+K: C | 12-avlednings EKG | Sinustakykardi, 118 per minutt. Ingen ST-heving.
+K: E | Undersøk hele kroppen | Hovne ankler. Det blir groper når du trykker.
+K: S | Hva har skjedd? | Hun våknet med akutt tungpust. I det siste har hun sovet med flere puter. | !
+K: S | Faste medisiner | Vanndrivende tabletter, men hun har glemt dem de siste tre dagene. | !
+K: S | Tidligere sykdommer | Kjent hjertesvikt.
+TT: A | Stabilt sideleie | skadelig | Hun må sitte oppreist for å puste.
+TT: A | Sug munn og svelg | unødvendig | Hun hoster opp oppspyttet selv.
+TT: B | Sittende stilling | kritisk | Sitte oppreist med bena ned gir mindre blod tilbake til hjertet og letter pusten.
+TT: B | Oksygen | kritisk | Metningen er 86 %. Gi oksygen.
+TT: B | CPAP | nyttig | Holder lungeblærene åpne og letter pustearbeidet. Brukes der det er tilgjengelig.
+TT: B | Luftveisutvidende på forstøver | unødvendig | Pustebesværet skyldes væske i lungene, ikke trange bronkier.
+TT: B | Bag og maske | unødvendig | Hun puster selv.
+TT: C | Nitroglyserin | kritisk | Blodtrykket er 190/100. Nitroglyserin gir mindre blod tilbake til hjertet.
+TT: C | Furosemid | nyttig | Skiller ut væske. Hun har glemt de vanndrivende tablettene.
+TT: C | Væske intravenøst | skadelig | Mer væske gjør lungeødemet verre.
+TT: C | Ryggleie med bena hevet | skadelig | Flatt leie med bena hevet gir mer blod til lungene og gjør pusten verre.
+TT: C | Venekanyle | nyttig | Gir tilgang til legemidler.
+TT: C | Acetylsalisylsyre | unødvendig | Ingen tegn til hjerteinfarkt på EKG.
+TT: V | Forhåndsvarsle sykehuset | nyttig | Hun kan trenge pustestøtte og intensiv behandling.
+TT: V | Rask transport, behandle underveis | nyttig | Start behandlingen og kjør. Den fortsetter i bilen.
+TT: V | Behandle ferdig på stedet først | unødvendig | Start nitroglyserin og oksygen, men ikke bli stående.
+N: B 3
+K: C | Kapillærfylning | 3 sekunder.
+K: S | Symptomer og plager | Hoster opp skummende, rosa oppspytt. Hun har merket at anklene er hovne.
+## 1
+L: diag
+F: Uten riktig diagnose får hun feil behandling, og lungene fylles mer.
+Q: Hva er mest sannsynlig?
+A: Akutt lungeødem ved hjertesvikt
+D: Lungebetennelse med væske i lungeblærene
+D: Astmaanfall utløst av kald luft
+D: Lungeemboli etter lang tids sengeleie
+E: Kjent hjertesvikt, plutselig tungpust om natten, skummende oppspytt og knatrelyder over begge lunger passer med væske i lungene fordi venstre ventrikkel svikter.
+H: Hjertesvikt + skummende oppspytt + knatrelyder = lungeødem.
+## 2
+Y: tekst
+Q: Forklar hvorfor det kommer væske i lungene ved venstresidig hjertesvikt.
+P: Venstre ventrikkel klarer ikke å pumpe ut blodet den får
+P: Blodet hoper seg opp bakover i lungekarene
+P: Høyt trykk i lungekapillærene presser væske ut i lungevevet og lungeblærene
+E: Når venstre ventrikkel svikter, hoper blodet seg opp bakover i lungene. Høyt trykk i kapillærene presser væske ut i lungevevet og lungeblærene.
+H: Venstresvikt → høyt trykk i lungekarene → lungeødem.
+## 3
+Q: Hvorfor ble det verre om natten?
+A: Mer blod strømmer tilbake til hjertet
+D: Det er kaldere i soverommet om natten
+D: Hun puster saktere når hun drømmer
+D: Medisinene virker dårligere om natten
+E: Når hun ligger flatt, renner væske fra beina tilbake til hjertet. Det svake hjertet klarer ikke det ekstra volumet, så det hoper seg opp i lungene.
+H: Tungpust når man ligger: tenk hjertesvikt.
+## 4
+Y: flere
+F: Feil tiltak gjør lungeødemet verre, og metningen faller.
+Q: Hvilke tiltak er riktige? Velg alle som stemmer.
+A: Sitte oppreist med beina ned
+A: Oksygen, eventuelt med CPAP
+A: Nitroglyserin
+A: Furosemid
+D: Legge henne flatt
+D: Gi intravenøs væske raskt
+E: Sittende stilling og nitroglyserin gir mindre blod tilbake til hjertet, furosemid skiller ut væske, og oksygen bedrer pusten. CPAP kan holde lungeblærene åpne. Flatt leie og væske gjør lungeødemet verre.
+H: Lungeødem: sitt opp, oksygen, nitro og furosemid.
+## 5
+L: klinisk
+M: P 124 · BT 165/95 · SpO2 88 · RF 34 · GCS 15
+F: Hun blir utslitt, og metningen faller videre.
+S: Etter oksygen på maske og nitroglyserin er metningen 88 %, og hun blir sliten.
+W: Lungeødemet er fortsatt alvorlig. Det betyr ikke at oksygen og nitroglyserin var feil.
+Q: Hva er neste tiltak?
+A: CPAP på maske
+D: Intravenøs væske
+D: Legge henne ned så hun kan hvile
+D: Morfin i høy dose for å roe pusten
+E: CPAP gir et overtrykk som holder lungeblærene åpne, presser væske tilbake og letter pustearbeidet. Morfin brukes ikke lenger rutinemessig ved lungeødem, og flatt leie gjør pusten verre.
+H: Lungeødem som ikke bedres: CPAP.

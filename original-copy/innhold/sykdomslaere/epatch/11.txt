@@ -1,0 +1,69 @@
+## 1 Hva er
+E: Pre betyr før. Ved prerenal nyreskade er det ikke noe galt med selve nyrene, men de får for lite blod å filtrere, for eksempel ved blødning, dehydrering eller sjokk.
+H: Pre = før nyren (for lite blod). Post = etter nyren (tett avløp).
+## 2 Hvilken av
+E: Post betyr etter. Her lager nyrene urin, men den kommer ikke ut, for eksempel fordi en forstørret prostata klemmer urinrøret. Trykket hoper seg opp bakover og skader nyrene.
+H: Postrenal = urinen kommer ikke ut. Løsning: fjern hinderet.
+## 3 Hvilken av
+E: Ved renal nyreskade er selve nyrevevet skadet, for eksempel når rørsystemet (tubuli) dør etter lang tid uten blod eller av giftstoffer.
+H: Renal = skade i selve nyren.
+## 4 Hva skiller
+E: Akutt nyreskade kommer i løpet av timer til dager, for eksempel ved dehydrering, og kan ofte gå tilbake. Kronisk nyresykdom utvikler seg over måneder til år, oftest av diabetes eller høyt blodtrykk, og er varig.
+H: Akutt = raskt og ofte reversibelt. Kronisk = sakte og varig.
+## 5 Hvorfor får
+E: Nyrene lager hormonet EPO, som sier til beinmargen at den skal lage røde blodceller. Syke nyrer lager for lite EPO, så det blir for få røde blodceller.
+H: Syke nyrer → lite EPO → anemi.
+## 6 Hvilke biokjemiske
+E: Når nyrene filtrerer dårlig, blir avfallsstoffer som kreatinin, kalium og syre liggende igjen i blodet. Derfor stiger kreatinin og kalium, eGFR faller, og blodet blir surt.
+H: Nyresvikt: høyt kreatinin og kalium, lav eGFR og acidose.
+## 7 Hvilke blodprøver
+E: Kreatinin er et avfallsstoff fra musklene som skilles ut gjennom nyrene. Når nyrene filtrerer dårlig, stiger kreatinin. eGFR regnes ut fra kreatinin og viser hvor mye nyrene filtrerer.
+H: Høyt kreatinin og lav eGFR = dårlig nyrefunksjon.
+## 8 Hvilke symptomer
+E: Uremi betyr urinstoffer i blodet. Avfallsstoffer som vanligvis tisses ut, hoper seg opp og forgifter kroppen: kvalme, kløe, tretthet, forvirring og i verste fall betennelse rundt hjertet.
+H: Uremi = kroppen forgiftes av sitt eget avfall.
+## 9 Når er
+E: Dialyse renser blodet når nyrene ikke klarer det selv. Det trengs når farlige ting hoper seg opp: livstruende høyt kalium, mye syre, for mye væske i kroppen eller alvorlig uremi.
+H: Dialyse ved farlig kalium, syre, væskeoverskudd eller uremi.
+## 10 Hva er
+E: Når en stein kiler seg fast i urinlederen, prøver muskelen å presse den videre i bølger. Det gir ekstreme smerter som kommer og går, fra flanken ned mot lysken. Pasienten klarer ofte ikke å ligge stille.
+H: Bølgende smerter fra flanken mot lysken: nyrestein.
+## 11 Hva er
+E: En stein under 5 mm går som regel ut av seg selv. NSAIDs demper smerten og trykket i urinlederen, og rikelig drikke hjelper til å skylle steinen ut.
+H: Liten stein: smertestillende, drikke og vente.
+## 12 Hvilken faktor
+E: Når du drikker lite, blir urinen konsentrert, og saltene krystalliserer lettere, som sukker som felles ut i for sterk saft. Krystallene vokser til stein.
+H: Drikk nok vann for å forebygge nyrestein.
+## 13 Hvilke symptomer
+E: Når blæreslimhinnen er betent, svir det når pasienten tisser, og blæren føles full selv om det er lite urin. Pasienten må derfor tisse ofte og plutselig.
+H: Svie + hyppig vannlating = blærekatarr.
+## 14 Hvorfor får
+E: Kvinner har et kort urinrør som munner ut nær endetarmen. Tarmbakterier har dermed kort vei opp til blæren.
+H: Kort urinrør nær endetarmen gir kort vei for bakteriene.
+## 15 Hvilke funn
+E: Når infeksjonen går fra blæren opp i nyrene, blir pasienten mye sykere: høy feber, frysninger og vondt når du banker over nyren. Det kan utvikle seg til sepsis.
+H: Feber + flankesmerter = infeksjonen har nådd nyren.
+## 16 Hva kjennetegner
+E: Etter en streptokokkinfeksjon kan immunkomplekser sette seg fast i nyrenes filter og gi betennelse. Filteret lekker blod og protein og filtrerer dårligere, så kroppen holder på salt og vann.
+H: Blod i urinen + ødem + høyt blodtrykk etter halsbetennelse.
+## 17 Hva kjennetegner
+E: Ved nefrotisk syndrom har nyrefilteret fått store hull, så mye protein (albumin) lekker ut i urinen. Lite albumin i blodet gjør at væske siver ut i vevet og gir ødemer.
+H: Nefrotisk = mye protein i urinen og ødemer.
+## 18 Hva bør
+E: Blærekreft gir ofte blod i urinen uten smerter. Røyking er den viktigste risikofaktoren fordi giftstoffene skilles ut gjennom urinen og blir liggende i blæren.
+H: Smertefritt blod i urinen hos eldre røyker: utred blæren.
+## 19 Hvilke symptomer
+E: Prostata ligger rundt urinrøret som en ring. Når den vokser, klemmer den på røret, så strålen blir svak, det er vanskelig å starte, det drypper etterpå, og mannen må opp om natten.
+H: Eldre mann med svak stråle og nattlig vannlating: BPH.
+## 20 Hvordan virker
+E: Alfablokkere får den glatte muskulaturen i blærehalsen og prostata til å slappe av, så urinrøret blir videre og urinen renner lettere. Effekten kommer raskt, men prostata krymper ikke.
+H: Alfablokker slapper av. 5-alfa-reduktasehemmer krymper.
+## 21 Hva er
+E: Ved akutt urinretensjon er blæren full, men urinen kommer ikke ut, oftest på grunn av forstørret prostata. Blæren blir utspilt og svært vond. Et kateter tømmer den.
+H: Full, vond blære uten vannlating: tøm med kateter.
+## 22 Hva kjennetegner
+E: Prostatakreft gir ofte ingen plager tidlig. PSA i blodet kan stige og brukes til å følge sykdommen. Når den sprer seg, går den gjerne til skjelettet og kan gi ryggsmerter.
+H: Prostatakreft: PSA og spredning til skjelettet.
+## 23 En 14
+E: Testikkelen har vridd seg rundt sædstrengen, så blodårene klemmes av. Uten blod dør testikkelen i løpet av få timer, så gutten må opereres raskt.
+H: Plutselig testikkelsmerte hos gutt: torsjon til det motsatte er bevist.

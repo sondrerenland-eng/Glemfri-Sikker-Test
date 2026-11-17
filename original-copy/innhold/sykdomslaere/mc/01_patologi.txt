@@ -1,0 +1,348 @@
+@topic patologi
+
+## tumor | SL-H25 Del 1 oppg. 1; 301-H25 oppg. 1 | s. 116–120
+Q: Hvilket kjennetegn skiller en malign svulst fra en benign?
+V: Hva er typisk for en ondartet svulst, men ikke for en godartet?
+A: Den vokser infiltrerende inn i vevet rundt og kan danne metastaser
+D: Den er omgitt av en tydelig kapsel og vokser langsomt og avgrenset
+D: Cellene ligner normale celler, har lite atypi og få celledelinger
+D: Den gir alltid tidlige symptomer fordi den trykker på nerver
+D: Den kan bli stor, men skyver bare vevet rundt til side
+E: Ondartet (malign) betyr at svulsten vokser inn i vevet rundt, som røtter i jord, og kan sende celler videre til andre organer (metastaser). En godartet svulst ligger avgrenset, ofte med kapsel, og sprer seg ikke.
+H: Malign = vokser inn og sprer seg. Benign = holder seg på plass.
+M: Malign betyr infiltrerende vekst og evne til spredning via blod, lymfe eller kroppshulrom. Kapsel, langsom vekst og lite atypi er typisk for benigne svulster.
+
+## tumor | SL-H25 Del 1 oppg. 1 | s. 116–120
+Q: Hva er et lipom?
+V: En pasient har en myk, flyttbar kul under huden som viser seg å være et lipom. Hva er det?
+A: En godartet svulst utgått fra fettvev
+D: En ondartet svulst utgått fra fettvev
+D: En godartet svulst i kjertelvev
+D: En ondartet svulst i lymfatisk vev
+D: En godartet svulst utgått fra bindevev
+E: Lip- betyr fett, og endelsen -om betyr som regel en godartet svulst. Et lipom er altså en myk, ufarlig fettkul, ofte rett under huden.
+H: Vevsnavn + -om = godartet (lipom, fibrom, adenom).
+M: Endelsen -om brukes om godartede svulster: lipom (fett), fibrom (bindevev), adenom (kjertelvev). En ondartet svulst fra fettvev heter liposarkom.
+
+## tumor | 301-H25 oppg. 1 | s. 116–120
+Q: Hva kalles en ondartet svulst som utgår fra epitelvev?
+V: Lungekreft, brystkreft og tarmkreft utgår fra epitelvev. Hva kalles denne typen ondartet svulst?
+A: Karsinom
+D: Sarkom
+D: Lymfom
+D: Adenom
+D: Gliom
+E: Epitel er vevet som kler overflater, som hud, slimhinner og kjertler. Kreft herfra kalles karsinom, og det er den vanligste kreftformen, for eksempel lunge-, bryst- og tarmkreft.
+H: Epitel → karsinom. Bein, muskel, fett → sarkom.
+M: Karsinomer utgår fra epitel, for eksempel plateepitelkarsinom og adenokarsinom. Sarkom utgår fra bindevev og støttevev, lymfom fra lymfatisk vev. Adenom er godartet.
+
+## tumor | SL-H25 Del 1 oppg. 1 | -
+Q: Osteosarkom er et eksempel på …
+V: Et osteosarkom kan best beskrives som …
+A: en ondartet svulst utgått fra beinvev
+D: en godartet svulst i brusk
+D: en metastase fra brystkreft til skjelettet
+D: et karsinom i beinmargen
+D: en godartet svulst utgått fra beinvev
+E: Osteo betyr bein, og sarkom er en ondartet svulst fra støttevev. Osteosarkom er altså kreft som starter i selve beinet.
+H: Osteo = bein. Sarkom = kreft i støttevev.
+M: Sarkomer er maligne svulster fra mesenkymalt vev som bein, muskel og fett. Osteosarkom er primær beinkreft.
+
+## tumor | 301-H25 oppg. 1 | -
+Q: Hvilke veier kan en ondartet svulst spre seg via?
+V: Hvordan kan kreftceller fra en ondartet svulst nå fram til andre deler av kroppen?
+A: Blodbanen, lymfebanene og kroppshulrom
+D: Luftveiene og fordøyelseskanalen
+D: Urinveiene og galleveiene
+D: Svettekjertlene og talgkjertlene
+D: Nervetrådene og muskelfibrene
+E: Kreftceller kan løsne og reise med blodet (for eksempel til lever og lunger), med lymfen (til lymfeknuter) eller drysse utover i et kroppshulrom som bukhulen.
+H: Spredning skjer via blod, lymfe og kroppshulrom.
+M: Metastasering skjer hematogent, lymfogent og ved spredning i kroppshulrom som bukhulen. Direkte innvekst i naboorganer kalles infiltrasjon, ikke metastase.
+
+## - | - | -
+Q: Hva beskriver TNM-klassifikasjonen av kreft?
+V: Hva sier T, N og M i TNM-klassifikasjonen noe om?
+A: Svulstens utbredelse, spredning til lymfeknuter og fjernmetastaser
+D: Hvor differensierte og atypiske kreftcellene er under mikroskopet
+D: Hvilken vevstype svulsten kommer fra, for eksempel epitel eller bindevev
+D: Hvor raskt svulsten vokser, målt i millimeter per måned
+D: Hvilke gener som er skadet, og om kreften er arvelig
+D: Hvor mange behandlinger pasienten trenger før kreften er borte
+E: TNM er en sjekkliste for hvor langt kreften har kommet: T = hvor stor svulsten er, N = om den har nådd lymfeknuter, M = om den har spredd seg til andre organer.
+H: T = tumor, N = lymfeknute (nodus), M = metastase.
+M: T = tumor, N = regionale lymfeknuter (nodi), M = fjernmetastaser. Stadiet styrer behandlingen og prognosen. Hvor differensierte cellene er, kalles gradering.
+
+## - | - | -
+Q: Hvilke allmennsymptomer er typiske ved avansert kreftsykdom?
+V: Hvilke plager er vanlige hos en pasient med kreft som har spredt seg?
+A: Vekttap, tretthet og nattesvette
+D: Vektøkning og økt energi
+D: Kløende elveblest
+D: Lav puls og lavt blodtrykk som eneste symptom
+D: Høy feber over 40 °C og frostanfall som eneste symptom
+E: Kreften bruker energi og setter i gang betennelsesstoffer i hele kroppen. Derfor går pasienten ned i vekt, blir slapp og kan svette om natten, i tillegg til symptomene fra selve svulsten.
+H: Ufrivillig vekttap og nattesvette er røde flagg for kreft.
+M: Kreft kan gi kakeksi (avmagring), fatigue, feber og nattesvette i tillegg til lokale symptomer fra svulsten eller metastasene.
+
+## - | - | -
+Q: Hvilken kombinasjon av risikofaktor og kreftform er riktig?
+V: Hvilken infeksjon er en kjent årsak til en bestemt kreftform?
+A: HPV-infeksjon og livmorhalskreft
+D: Asbest og føflekkreft (malignt melanom)
+D: UV-stråling og primær leverkreft
+D: Hepatitt B-infeksjon og lungekreft
+D: Influensavirus og brystkreft
+E: HPV er et virus som smitter seksuelt og over mange år kan forandre cellene i livmorhalsen. Derfor finnes både HPV-vaksine og screening med celleprøve.
+H: HPV → livmorhalskreft. Vaksine og celleprøve forebygger.
+M: Kjente sammenhenger: HPV og livmorhalskreft, UV-stråling og hudkreft/melanom, røyking og lungekreft, asbest og mesoteliom, hepatitt B/C og leverkreft.
+
+## - | - | -
+Q: Hvordan oppstår kreft på cellenivå?
+V: Hva skjer i cellene når kreft utvikler seg?
+A: Flere mutasjoner aktiverer onkogener og slår ut tumorsuppressorgener
+D: Én enkelt mutasjon i én celle er alltid nok til å gi kreft
+D: Cellene mister evnen til å dele seg og samles i klumper
+D: Immunforsvaret angriper friske celler så de blir ondartede
+D: Cellene blir mindre og dør raskere enn normalt
+E: Kreft krever flere feil i arvestoffet: gasspedalen for celledeling står fast (onkogen), og bremsen slutter å virke (tumorsuppressorgen). Feilene samler seg over tid, derfor er kreft vanligst hos eldre.
+H: Onkogen = gass som står fast. Tumorsuppressor = brems som svikter.
+M: Kreftutvikling er en flertrinnsprosess. Cellene får ukontrollert deling, unngår apoptose og kan til slutt invadere og spre seg. Derfor øker risikoen med alder og eksponering.
+
+## - | SL-H25 Del 1 oppg. 2 | -
+Q: Hvilke kjerneforandringer er typiske ved nekrose?
+V: Hva skjer med cellekjernen når en celle går i nekrose?
+A: Pyknose, karyorrhexis og karyolyse
+D: Hypertrofi, hyperplasi og metaplasi
+D: Apoptotiske legemer uten betennelse
+D: Økt ATP-produksjon og mitokondriedeling
+D: Atypi, hyperkromasi og mange mitoser
+E: Når cellen dør, går kjernen i oppløsning i tre trinn: den krymper (pyknose), brytes i biter (karyorrhexis) og løses til slutt helt opp (karyolyse).
+H: Kjernen krymper, knuses og løses opp.
+M: Ved nekrose skrumper kjernen (pyknose), fragmenteres (karyorrhexis) og løses opp (karyolyse). Hypertrofi, hyperplasi og metaplasi er tilpasninger, ikke celledød.
+
+## - | SL-H25 Del 1 oppg. 2 | -
+Q: Hva skjer med cellen ved nekrose?
+V: Hvordan dør en celle ved nekrose, i motsetning til ved apoptose?
+A: Den sveller, membranen brister og innholdet lekker ut og gir betennelse
+D: Den skrumper kontrollert, pakkes i små legemer og fjernes uten betennelse
+D: Den deler seg raskere enn normalt og danner en godartet svulst
+D: Den omdannes gradvis til en annen, mer robust celletype
+D: Den legger seg i dvale og våkner igjen når oksygenet kommer tilbake
+E: Uten energi stopper pumpene i cellemembranen. Vann strømmer inn, og cellen blåses opp som en ballong til den sprekker. Innholdet som lekker ut, irriterer vevet og gir betennelse.
+H: Nekrose: cellen sveller, sprekker og gir betennelse.
+M: Når ionepumpene svikter, trekker vann inn og cellen og mitokondriene sveller. Membranen brister, og innholdet utløser en inflammatorisk reaksjon. Kontrollert skrumping uten betennelse er apoptose.
+
+## - | - | -
+Q: Hva skiller apoptose fra nekrose?
+V: Hvordan skiller programmert celledød seg fra nekrose?
+A: Apoptose er kontrollert celledød uten betennelse, nekrose gir betennelse
+D: Apoptose skyldes alltid ytre skade, mens nekrose er programmert
+D: Nekrose rammer bare enkeltceller, apoptose store vevsområder
+D: Apoptose gir kraftig betennelse fordi cellene sprekker
+D: Begge gir like mye betennelse, men apoptose skjer raskere
+E: Apoptose er planlagt celledød: cellen krymper og pakkes ryddig inn, så makrofager spiser den uten søl. Ved nekrose sprekker cellen ukontrollert, og innholdet gir betennelse.
+H: Apoptose = ryddig, uten betennelse. Nekrose = søl og betennelse.
+M: Ved apoptose pakkes cellen i apoptotiske legemer som spises av makrofager. Apoptose er normalt, for eksempel under fosterutvikling, og når skadde celler skal fjernes.
+
+## - | - | -
+Q: Hvilken type nekrose ses typisk i hjertet etter et infarkt?
+V: Hvilken form for celledød dominerer i hjertemuskelen etter et hjerteinfarkt?
+A: Koagulasjonsnekrose
+D: Kolliksjonsnekrose (likvefaksjon)
+D: Kaseøs nekrose
+D: Fettnekrose
+D: Apoptose uten noen form for vevsdød
+E: Når hjertemuskelen mister blodtilførselen, dør cellene, men vevet holder formen en stund og blir fast, litt som et kokt egg. Det kalles koagulasjonsnekrose. I hjernen blir dødt vev derimot flytende.
+H: Hjerte og nyre: koagulasjonsnekrose. Hjerne: flytende (kolliksjons-) nekrose.
+M: Iskemi i solide organer som hjerte og nyre gir koagulasjonsnekrose. Kolliksjonsnekrose ses i hjernen og i abscesser, kaseøs nekrose ved tuberkulose og fettnekrose ved pankreatitt.
+
+## - | - | -
+Q: Hva er metaplasi?
+V: Hva skjer ved metaplasi, for eksempel i bronkiene hos røykere?
+A: At én moden celletype erstattes av en annen moden celletype
+D: At antall celler i et vev øker, for eksempel i prostata
+D: At hver celle blir større fordi belastningen øker
+D: At atypiske celler vokser ukontrollert og invaderer vevet rundt
+D: At cellene blir atypiske og mister den normale vevsstrukturen
+E: Ved metaplasi bytter vevet til en mer robust celletype for å tåle en belastning. Eksempel: hos røykere byttes de sarte flimmerhårcellene i bronkiene ut med tøffere plateepitel, men da renses luftveiene dårligere.
+H: Metaplasi = bytte av celletype. Klassisk eksempel: røykerens bronkier.
+M: Hos røykere kan sylinderepitel med flimmerhår i bronkiene erstattes av plateepitel, som tåler røyken bedre men renser dårligere. Metaplasi kan være et forstadium til dysplasi.
+
+## - | - | -
+Q: Hjertet hos en person med langvarig høyt blodtrykk får tykkere venstre ventrikkelvegg fordi muskelcellene blir større. Hva kalles dette?
+V: Hva kalles det når et organ blir større fordi hver enkelt celle blir større?
+A: Hypertrofi
+D: Hyperplasi
+D: Atrofi
+D: Dysplasi
+D: Metaplasi
+E: Hjertemuskelceller kan nesten ikke dele seg. Når hjertet må pumpe mot høyt trykk, blir derfor hver celle større, slik en muskel vokser av styrketrening.
+H: Hypertrofi = større celler. Hyperplasi = flere celler.
+
+## - | - | -
+Q: Hva er et eksempel på hyperplasi?
+V: Hvilken tilstand skyldes at antallet celler i et organ øker?
+A: Forstørret prostata hos eldre menn
+D: Muskelsvinn i et ben som har vært i gips
+D: Plateepitel i bronkiene hos røykere
+D: Arrvev i hjertet etter et infarkt
+D: Fettlever hos en person som drikker mye alkohol
+E: Hyperplasi betyr flere celler. Hos eldre menn får prostata flere celler under påvirkning av hormoner og vokser, så den kan klemme på urinrøret og gi vannlatingsproblemer.
+H: Hyperplasi = flere celler, for eksempel prostata hos eldre menn.
+M: Hyperplasi betyr økt antall celler. Muskelsvinn er atrofi, plateepitel i bronkiene er metaplasi og arrvev er reparasjon med bindevev.
+
+## - | - | -
+Q: Hva er atrofi?
+V: Hva skjer i vevet ved atrofi, for eksempel i et ben som har ligget i gips?
+A: At et vev eller organ skrumper fordi cellene blir mindre eller færre
+D: At cellene blir større fordi belastningen på vevet øker
+D: At én moden celletype erstattes av en annen celletype
+D: At atypiske celler vokser ukontrollert og danner en svulst
+D: At cellene fylles med fett og blir lyse i mikroskopet
+E: Atrofi er det motsatte av vekst: vevet skrumper når det brukes lite eller får for lite blod eller næring. Eksempel: musklene i et gipset bein blir tynnere på få uker.
+H: Atrofi = skrumping, som muskelen under gipsen.
+M: Atrofi kan skyldes inaktivitet, redusert blodforsyning, underernæring, manglende nervetilførsel eller alder, for eksempel muskelatrofi etter immobilisering.
+
+## - | - | -
+Q: Hva er dysplasi?
+V: Hva kjennetegner dysplasi i en celleprøve?
+A: Atypiske celler og forstyrret vevsarkitektur, mulig forstadium til kreft
+D: En godartet svulst som er omgitt av en tydelig kapsel
+D: Svinn av vev og muskler på grunn av inaktivitet
+D: Normal tilpasning der cellene blir større ved økt belastning
+D: Normale celler som er blitt større fordi vevet belastes mer
+E: Ved dysplasi ser cellene unormale ut og ligger i uorden, men de har ennå ikke vokst inn i vevet rundt. Det er et forstadium som kan bli kreft, og det er dette celleprøven fra livmorhalsen leter etter.
+H: Dysplasi = forstadium til kreft, ennå ikke innvekst.
+M: Høygradig dysplasi kan utvikle seg til kreft. Et kjent eksempel er celleforandringer i livmorhalsen som oppdages ved screening.
+
+## - | - | -
+Q: Hvilke er de klassiske tegnene på akutt betennelse?
+V: Hvilke tegn ser og kjenner du typisk ved en akutt betennelse i et sår?
+A: Rødme, varme, hevelse, smerte og nedsatt funksjon
+D: Feber, kvalme, blekhet, kaldsvette og lavt blodtrykk
+D: Kløe, vabler, hoste og tetthet i brystet
+D: Kramper, nakkestivhet, lysskyhet og hodepine
+D: Blekhet, kulde, nummenhet og manglende puls
+E: Ved betennelse utvider blodårene seg (rødme og varme) og blir lekke, så væske siver ut (hevelse). Betennelsesstoffer irriterer nervene (smerte), og til sammen fungerer området dårligere.
+H: Rubor, calor, tumor, dolor og functio laesa.
+M: Rødme og varme skyldes vasodilatasjon, hevelsen økt karpermeabilitet (ødem) og smerten mediatorer som prostaglandiner og bradykinin som irriterer nerveendene.
+
+## - | - | -
+Q: Hvilke celler dominerer tidlig i en akutt bakteriell betennelse?
+V: Hvilke hvite blodceller kommer først til stedet ved en akutt bakteriell infeksjon?
+A: Nøytrofile granulocytter
+D: Plasmaceller
+D: Eosinofile granulocytter
+D: Fibroblaster
+D: Lymfocytter
+E: Nøytrofile granulocytter er førstelinjesoldatene: de kommer først fra blodet og spiser bakterier. Puss består stort sett av døde nøytrofile.
+H: Akutt bakteriell infeksjon = nøytrofile. Puss = døde nøytrofile.
+M: Nøytrofile er de første cellene som vandrer ut fra blodet og fagocyterer bakterier. Puss består i stor grad av døde nøytrofile. Eosinofile er typisk ved allergi og parasitter.
+
+## - | - | -
+Q: Hvilke celler preger en kronisk betennelse?
+V: Hvilke celler finner man mest av i vevet ved langvarig betennelse?
+A: Makrofager, lymfocytter og plasmaceller
+D: Nesten bare nøytrofile granulocytter
+D: Røde blodceller, blodplater og fibrin
+D: Osteoblaster, osteoklaster og kondrocytter
+D: Mest eosinofile granulocytter og mastceller
+E: Når en betennelse varer i uker eller år, overtar langtidsmannskapet: makrofager, lymfocytter og plasmaceller. Samtidig dannes ofte arrvev (fibrose).
+H: Akutt = nøytrofile. Kronisk = makrofager og lymfocytter.
+M: Kronisk betennelse varer i uker til år og går ofte sammen med vevsskade og fibrose. Ved tuberkulose dannes granulomer, en spesiell form for kronisk betennelse.
+
+## - | - | -
+Q: Hva er CRP?
+V: Hva er C-reaktivt protein (CRP)?
+A: Et akuttfaseprotein fra leveren som stiger ved betennelse og infeksjon
+D: Et enzym som lekker ut fra skadet hjertemuskel ved infarkt
+D: Et hormon fra nyrene som øker blodtrykket ved lavt volum
+D: Et antistoff som dannes mot virus de første dagene
+D: En blodplatefaktor som stopper blødninger
+E: CRP lages i leveren når kroppen har en betennelse eller infeksjon, og stiger i løpet av 6–12 timer. Den sier at noe er betent, men ikke hvor. Den egner seg godt til å følge om en infeksjon blir bedre.
+H: CRP = alarm for betennelse, men sier ikke hvor.
+M: CRP stiger i løpet av 6–12 timer og er nyttig for å følge en infeksjon eller betennelse. Troponin er markøren for skade på hjertemuskelen.
+
+## - | - | -
+Q: Hvordan oppstår feber?
+V: Hvorfor får man feber ved infeksjon?
+A: Betennelsesstoffer hever settpunktet for temperatur i hypothalamus
+D: Huden og musklene produserer mer varme når de er infisert
+D: Bakteriene produserer selv varme som spres med blodet
+D: Svettekjertlene slutter å fungere når man er infisert
+D: Fordi blodet blir tykkere og sirkulerer saktere
+E: Betennelsesstoffer skrur opp termostaten i hypothalamus. Kroppen fryser og skjelver til temperaturen når det nye nivået. Febernedsettende midler skrur termostaten ned igjen.
+H: Feber = termostaten i hypothalamus er skrudd opp.
+M: Kroppen øker varmeproduksjonen (frysninger) og reduserer varmetapet til det nye settpunktet er nådd. Paracetamol og NSAIDs senker settpunktet ved å hemme prostaglandinsyntesen.
+
+## - | - | -
+Q: Hva skiller primær fra sekundær sårtilheling?
+V: Hva kjennetegner sekundær sårtilheling sammenlignet med primær?
+A: Ved sekundær tilheling må såret fylles opp med granulasjonsvev
+D: Ved primær tilheling er det alltid infeksjon i såret
+D: Ved sekundær tilheling blir arret mindre enn ved primær
+D: Primær tilheling skjer bare hos barn og unge voksne
+D: Ved sekundær tilheling syes sårkantene alltid sammen
+E: Et sydd kutt med kantene inntil hverandre gror raskt med tynt arr (primær tilheling). Et åpent eller infisert sår må fylles nedenfra med granulasjonsvev, som tar lengre tid og gir større arr (sekundær).
+H: Primær = sydd og lukket. Sekundær = gror nedenfra.
+
+## - | 301-H26 oppg. 1 | -
+Q: Hva er forskjellen på insidens og prevalens?
+V: Hva beskriver insidens og prevalens?
+A: Insidens: nye tilfeller i en periode. Prevalens: alle som har sykdommen nå
+D: Insidens: alle som har sykdommen nå. Prevalens: nye tilfeller per år i landet
+D: Insidens og prevalens er to navn på det samme målet
+D: Prevalens: antall som dør av sykdommen i løpet av ett år
+D: Insidens: hvor alvorlig sykdommen er. Prevalens: hvor smittsom den er
+E: Insidens teller nye tilfeller i en periode, for eksempel per år. Prevalens teller alle som har sykdommen akkurat nå, både nye og gamle.
+H: Insidens = nye tilfeller. Prevalens = alle som har det nå.
+M: Diabetes type 2 har moderat insidens, men høy prevalens fordi sykdommen er kronisk. Antall dødsfall i en periode kalles mortalitet.
+
+## - | 301-H26 oppg. 1 | -
+Q: En sykdom med kort varighet, som forkjølelse, har typisk …
+V: Mange får forkjølelse hvert år, men den varer bare noen dager. Hva betyr det for insidens og prevalens?
+A: høy insidens, men lav prevalens
+D: lav insidens, men høy prevalens
+D: lik insidens og prevalens hele året
+D: prevalens som alltid er høyere enn insidensen
+D: lav insidens og lav prevalens
+E: Mange blir forkjølet hvert år (høy insidens), men hver forkjølelse varer bare noen dager. På en tilfeldig dag er derfor relativt få syke (lav prevalens).
+H: Prevalens ≈ insidens × varighet.
+M: Prevalens ≈ insidens × varighet. Korte sykdommer forsvinner raskt ut av prevalensen selv om mange blir syke.
+
+## - | - | -
+Q: Hva betyr etiologi og patogenese?
+V: Hva er forskjellen på etiologi og patogenese?
+A: Etiologi er årsaken; patogenese er hvordan sykdommen utvikler seg
+D: Etiologi er symptomene; patogenese er behandlingen som gis
+D: Etiologi er sykdomsforløpet; patogenese er prognosen
+D: Begge ordene betyr det samme som diagnose
+D: Etiologi er behandlingen; patogenese er årsaken
+E: Etiologi svarer på hvorfor (årsaken), patogenese på hvordan (hva som skjer i kroppen fra årsak til sykdom). Ved lungebetennelse er bakterien etiologien, mens betennelsen og væsken i lungeblærene er patogenesen.
+H: Etiologi = hvorfor. Patogenese = hvordan.
+M: Sykdomslæren følger kjeden årsak → mekanisme → symptomer og tegn → diagnostikk → behandling → prognose.
+
+## - | - | -
+Q: Hva betyr det at en sykdom er multifaktoriell?
+V: Hva menes med at for eksempel diabetes type 2 er multifaktoriell?
+A: Den skyldes et samspill mellom flere gener og miljøfaktorer
+D: Den skyldes alltid én enkelt genfeil som arves dominant
+D: Den smitter fra flere personer samtidig, for eksempel i familier
+D: Den rammer flere organer samtidig, for eksempel ved sepsis
+D: Den skyldes alltid bare livsstil og aldri arv
+E: Det finnes ikke én årsak, men flere som virker sammen. Arv kan gjøre deg utsatt, og livsstil og miljø avgjør om sykdommen bryter ut. Eksempler er diabetes type 2 og høyt blodtrykk.
+H: Multifaktoriell = arv og miljø sammen.
+M: Mange vanlige sykdommer er multifaktorielle, for eksempel hypertensjon, diabetes type 2, astma og koronarsykdom. Arv gir disposisjon, og livsstil og miljø utløser.
+
+## - | - | -
+Q: Hva er forskjellen på symptom og tegn?
+V: Hva er et symptom, og hva er et tegn?
+A: Symptom: det pasienten selv kjenner. Tegn: det andre kan se eller måle
+D: Symptom: det som kan måles. Tegn: det pasienten selv kjenner
+D: Symptomer finnes bare ved kroniske sykdommer, tegn ved akutte
+D: Det er ingen forskjell, ordene brukes om hverandre
+D: Symptom er alltid alvorlig, tegn er alltid ufarlig
+E: Et symptom er noe pasienten selv kjenner og forteller om, som smerte eller kvalme. Et tegn er noe du kan se eller måle, som feber, høy puls eller lav metning.
+H: Symptom = pasienten forteller. Tegn = du finner.
+M: Smerte, kvalme og tungpust er symptomer. Feber, takykardi, ødem og nedsatt metning er tegn eller funn.

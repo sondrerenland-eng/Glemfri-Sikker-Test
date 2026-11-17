@@ -1,0 +1,57 @@
+## 1 Hva er
+E: Sjokk betyr at blodet ikke leverer nok oksygen til cellene, uansett årsak. Cellene må da lage energi uten oksygen. Det gir melkesyre (laktat) og etter hvert organsvikt.
+H: Sjokk = for lite oksygen til vevet, ikke bare lavt blodtrykk.
+## 2 En traumepasient
+E: Hypovolemi betyr for lite volum i blodbanen. Når det er for lite blod i karene, får hjertet for lite å pumpe, og vevet får for lite oksygen.
+H: Blødning, brannskade og dehydrering gir hypovolemisk sjokk.
+## 3 Et stort
+E: Kardio betyr hjerte. Her er det nok blod, men pumpen svikter. Blodet hoper seg opp bakover og kan gi lungeødem og fylte halsvener.
+H: Kardiogent = pumpesvikt. Se etter stuvning.
+## 4 Hvilke tilstander
+E: Ved distributivt sjokk blir blodårene vide og lekke over hele kroppen. Blodet fordeles i en for stor beholder, så trykket faller selv om blodvolumet er normalt.
+H: Sepsis, anafylaksi og nevrogent sjokk: karene er for vide.
+## 5 Hvilke tilstander
+E: Noe blokkerer blodstrømmen mekanisk: en propp i lungearterien, luft under trykk som klemmer hjertet, eller væske rundt hjertet. Pumpen og volumet er i orden, men blodet kommer ikke fram.
+H: Obstruktivt sjokk: fjern hinderet.
+## 6 Hvorfor har
+E: Ved høy ryggmargsskade blir sympatikus kuttet av. Da mangler gasspedalen som vanligvis gir høy puls og trekker sammen blodårene. Resultatet er lav puls og varm, tørr hud.
+H: Nevrogent sjokk: lavt blodtrykk, lav puls og varm hud.
+## 7 Hva skjer
+E: Allergenet får mastceller til å slippe ut histamin. Histamin gjør blodårene vide og lekke (blodtrykket faller, hevelse) og trekker sammen luftveiene (pipelyder). Adrenalin i muskelen motvirker alt dette.
+H: Anafylaksi: adrenalin i muskel først.
+## 8 Hvilken kompensasjonsmekanisme
+E: Baroreseptorene i halspulsåren merker trykkfallet på sekunder og skrur opp sympatikus: pulsen øker og blodårene trekker seg sammen. Hormonene i RAAS og ADH kommer senere, over minutter til timer.
+H: Sekunder: sympatikus. Minutter til timer: RAAS og ADH.
+## 9 Hvilket funn
+E: Unge friske holder blodtrykket oppe lenge med høy puls og sammentrukne blodårer. Når blodtrykket først faller, har de mistet mye blod. Et normalt blodtrykk utelukker altså ikke sjokk.
+H: Lavt blodtrykk hos unge er et sent og alvorlig tegn.
+## 10 Hvilke kliniske
+E: Kroppen sparer blodet til de viktigste organene: pulsen går opp, huden blir kald og klam, kapillærfyllingen blir treg, og nyrene lager lite urin.
+H: Hypovolemi: rask puls, kald og klam hud, lite urin.
+## 11 Hvilken mekanisme
+E: Når hjertet pumper dårlig, hoper blodet seg opp i venene. Trykket i kapillærene stiger, og væske presses ut i vevet, som vann gjennom en lekk hageslange.
+H: Ødem ved hjertesvikt = økt trykk i kapillærene.
+## 12 Hvorfor kan
+E: Leveren lager albumin, som holder på vannet inne i blodårene som en svamp. Med lite albumin siver væske ut i vevet og ned i bukhulen (ascites).
+H: Lite albumin: vannet holdes ikke inne i karene.
+## 13 Hvilke faktorer
+E: En blodpropp dannes lettere når tre ting er til stede: skade på åreveggen, blod som står stille (sengeleie, lange flyreiser) og blod som levrer seg lettere (graviditet, p-piller, kreft).
+H: Virchow: karskade, staser og økt koagulabilitet.
+## 14 Hvilke symptomer
+E: En propp i en dyp vene hindrer blodet i å komme tilbake fra leggen. Leggen blir hoven, øm, varm og rød, typisk bare på den ene siden.
+H: Ensidig hoven og øm legg: tenk DVT.
+## 15 En dyp
+E: Venene fører blodet til høyre hjertehalvdel og derfra rett ut i lungene. En løsrevet propp fra leggen setter seg derfor fast i lungearteriene (lungeemboli).
+H: Propp fra vene → lunge. Propp fra venstre hjerte → hjerne og kropp.
+## 16 Hvilken tilstand
+E: Ved atrieflimmer dirrer forkamrene i stedet for å trekke seg sammen, så blodet står og virvler. Da kan det dannes propper i venstre forkammer, som kan skylles rett opp i hjernen.
+H: Atrieflimmer → propp i venstre forkammer → hjerneslag.
+## 17 Hvilken type
+E: Når et stort rørbein som lårbeinet brekker, kan fett fra beinmargen komme ut i blodet og sette seg fast i små blodårer i lunger, hjerne og hud.
+H: Lårbeinsbrudd + tungpust + forvirring + petekkier = fettemboli.
+## 18 Hva er
+E: Et infarkt er vev som dør fordi blodtilførselen stopper, for eksempel når en propp tetter en arterie i hjertet eller hjernen.
+H: Infarkt = vevsdød fordi blodet ikke kommer fram.
+## 19 Hvordan skiller
+E: Arterieblod kommer rett fra hjertet med høyt trykk og mye oksygen, så det spruter i takt med pulsen og er lyst rødt. Veneblod har lavt trykk og mindre oksygen, så det renner jevnt og er mørkere.
+H: Arterie: pulserende og lyst. Vene: jevnt og mørkt.

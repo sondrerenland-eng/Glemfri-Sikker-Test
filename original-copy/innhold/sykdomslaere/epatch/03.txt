@@ -1,0 +1,99 @@
+## 1 Hvilken elektrolytt
+E: Vann følger salt. Natrium er saltet det er mest av utenfor cellene, så der natriumet går, går vannet etter. Derfor styrer natrium hvor mye væske vi har i blodbanen og vevet.
+H: Vann følger natrium.
+## 2 Hvor virker
+E: ADH setter inn vannkanaler i samlerørene i nyrene, så vannet suges tilbake i stedet for å gå ut i urinen. Resultatet er lite og konsentrert urin.
+H: ADH = spar på vannet. Mye ADH gir lite og mørk urin.
+## 3 Hvor dannes
+E: ADH lages i hypothalamus og fraktes langs nervetråder ned til baklappen av hypofysen, som fungerer som et lager. Derfra slippes det ut i blodet ved behov.
+H: Lages i hypothalamus, slippes ut fra bakre hypofyse.
+## 4 Hva er
+E: Aldosteron er et byttehormon i nyrene: natrium tas tilbake (og vann følger med), mens kalium sendes ut i urinen. Blodvolumet øker, og kalium i blodet faller.
+H: Aldosteron holder på natrium og kvitter seg med kalium.
+## 5 Hva utløser
+E: Nyrene merker når blodtrykket er lavt eller de får for lite blod, og slipper da ut renin. Det starter en kjede (RAAS) som trekker sammen blodårene og holder på salt og vann, så trykket øker igjen.
+H: Lavt trykk i nyrene → renin → RAAS → trykket opp.
+## 6 Hva er
+E: Når hjertet blir strukket av for mye væske, sender det ut ANP og BNP. De får nyrene til å skille ut salt og vann, altså det motsatte av RAAS. Derfor er høy BNP et tegn på hjertesvikt.
+H: ANP og BNP: hjertet sier fra om for mye væske.
+## 7 Hvor sitter
+E: Osmoreseptorene i hypothalamus merker når blodet blir for konsentrert. Da blir vi tørste og skiller ut ADH, så vi drikker mer og holder på vannet.
+H: Osmoreseptorer i hypothalamus styrer tørst og ADH.
+## 8 Hvordan er
+E: Omtrent to tredeler av vannet er inne i cellene. Den siste tredelen er utenfor cellene, mest i vevet mellom cellene og en mindre del i blodet (plasma).
+H: To tredeler inne i cellene, én tredel utenfor.
+## 9 Hvor finnes
+E: Nesten alt kalium (ca. 98 %) er inne i cellene, holdt der av natrium-kalium-pumpen. Bare litt er i blodet, så en liten forskyvning inn eller ut gir store utslag på blodprøven.
+H: Kalium er inne i cellene, natrium utenfor.
+## 10 Hva er
+E: Ved diabetes insipidus mangler ADH, eller nyrene reagerer ikke på det. Nyrene klarer da ikke å spare på vannet, så pasienten tisser store mengder tynn urin og er svært tørst.
+H: Diabetes insipidus = ADH-problem: mye tynn urin.
+## 11 Hvordan skiller
+E: Begge gir mye urin og tørste, men av ulike grunner. Ved diabetes mellitus drar sukkeret i urinen vannet med seg. Ved diabetes insipidus er blodsukkeret normalt, men nyrene holder ikke på vannet.
+H: Mellitus = sukker i urinen. Insipidus = ADH-problem, ikke sukker.
+## 12 Hva kan
+E: Pasienten mister vann i urinen, men beholder saltet. Når vannet ikke erstattes, blir blodet for salt (hypernatremi), og pasienten blir dehydrert og kan bli forvirret.
+H: Vanntap uten salttap gir for høyt natrium.
+## 13 Hva er
+E: Ved SIADH skilles det ut for mye ADH. Nyrene holder på for mye vann, og natrium i blodet blir uttynnet, som saft blandet med for mye vann.
+H: SIADH: for mye ADH → for mye vann → lavt natrium.
+## 14 Hva er
+E: Når natrium i blodet faller raskt, trekker vann inn i cellene, også i hjernen. Hjernen hovner opp inne i skallen og gir hodepine, kvalme, forvirring og i verste fall kramper.
+H: Lavt natrium = hjernen hovner: hodepine, forvirring, kramper.
+## 15 Hvilket legemiddel
+E: Tiazider er vanndrivende som får nyrene til å skille ut natrium. Hos eldre, som ofte drikker og spiser lite, faller natrium lett for lavt.
+H: Eldre + tiazid + forvirring: sjekk natrium.
+## 16 Hvilken tilstand
+E: Uten insulin forbrenner kroppen fett i stedet for sukker. Da dannes ketonsyrer som hoper seg opp og gjør blodet surt. Det er metabolsk acidose.
+H: Ketonsyrer gir metabolsk acidose.
+## 17 Hvorfor kan
+E: Tarmsaften inneholder mye bikarbonat, som er kroppens base. Ved kraftig diaré tapes basen, og blodet blir surt. Ved oppkast tapes derimot magesyre, og blodet blir basisk.
+H: Diaré = tap av base → acidose. Oppkast = tap av syre → alkalose.
+## 18 Hvorfor gir
+E: Uten nok oksygen må cellene lage energi på nødaggregat (anaerobt). Det gir mye melkesyre (laktat), og blodet blir surt.
+H: For lite oksygen → laktat → metabolsk acidose.
+## 19 Hvordan kompenserer
+E: CO2 er en syre som vi puster ut. Ved metabolsk acidose puster pasienten derfor dypt og raskt for å kvitte seg med syre (Kussmaul-pust ved ketoacidose). Nyrene hjelper til senere, over timer til dager.
+H: Metabolsk acidose → dyp og rask pust blåser ut CO2.
+## 20 Hva skjer
+E: Ved acidose er det mye H+ i blodet. Cellene tar inn H+ og sender ut kalium i bytte, så kalium i blodet stiger. Ved alkalose skjer det motsatte.
+H: Surt blod → kalium ut av cellene → høyt kalium.
+## 21 Hva er
+E: Syren er et tegn på et annet problem. Derfor behandler man årsaken: insulin og væske ved ketoacidose, bedre sirkulasjon ved sjokk og dialyse ved alvorlig nyresvikt.
+H: Behandle årsaken, ikke bare pH-verdien.
+## 22 En pasient
+E: Når pasienten puster for lite, blir CO2 liggende igjen i kroppen. CO2 er en syre, så blodet blir surt. Fordi årsaken er pusten, kalles det respiratorisk acidose.
+H: Puster for lite → CO2 hoper seg opp → respiratorisk acidose.
+## 23 En pasient
+E: Ved hyperventilering blåses for mye CO2 ut, og blodet blir basisk. Da binder kalsium seg mer til albumin, så det blir mindre fritt kalsium. Nervene blir lettirriterte og gir prikking og kramper i hender og føtter.
+H: Hyperventilering → alkalose → lite fritt kalsium → prikking.
+## 24 Hva er
+E: Normal pH i arterieblod er 7,35–7,45. Under 7,35 er acidose (for surt), over 7,45 er alkalose (for basisk). Selv små avvik påvirker enzymer og hjertet.
+H: pH 7,35–7,45. Under = acidose, over = alkalose.
+## 25 En blodgass
+E: Lav pH betyr acidose. Lavt bikarbonat viser at basen er brukt opp, altså et metabolsk problem. Lav pCO2 viser at lungene prøver å hjelpe til ved å blåse ut CO2.
+H: Se på pH først, så hva som forklarer den, så hva som kompenserer.
+## 26 Hvilken tilstand
+E: Mageinnholdet er saltsyre. Ved gjentatte oppkast mister kroppen syre, og blodet blir basisk. Samtidig tap av væske og kalium gjør at alkalosen holder seg.
+H: Oppkast = tap av syre → metabolsk alkalose.
+## 27 Hva er
+E: Kalium skilles nesten bare ut gjennom nyrene. Når nyrene svikter, hoper kalium seg opp i blodet. Noen blodtrykksmedisiner, som ACE-hemmere, forsterker dette.
+H: Nyresvikt → kalium hoper seg opp.
+## 28 Hvorfor er
+E: Kalium styrer den elektriske spenningen i hjertecellene. For høyt kalium forstyrrer signalene og kan gi spisse T-takker, bred QRS og til slutt ventrikkelflimmer eller hjertestans.
+H: Høyt kalium: spisse T-takker og fare for hjertestans.
+## 29 Hva inngår
+E: Kalsium intravenøst beskytter hjertet med en gang, men senker ikke kalium. Insulin med glukose (og salbutamol) flytter kalium inn i cellene. Til slutt må kalium ut av kroppen, eventuelt med dialyse.
+H: Beskytt hjertet (kalsium), flytt kalium inn (insulin), fjern det.
+## 30 Hva er
+E: Tiazider og slyngediuretika får nyrene til å skille ut mer salt og vann, og da følger mye kalium med i urinen. Oppkast og diaré gir også kaliumtap.
+H: Vanndrivende → kalium forsvinner i urinen.
+## 31 Hvilke symptomer
+E: Muskler og nerver trenger kalium for å fungere. Lavt kalium gir slappe muskler, i verste fall lammelser og pustesvikt, treg tarm og farlige hjerterytmeforstyrrelser.
+H: Lavt kalium: svake muskler, treg tarm og arytmier.
+## 32 Hvordan påvirker
+E: Insulin åpner cellene for både sukker og kalium. Kalium flyttes inn i cellene, og nivået i blodet faller. Derfor brukes insulin ved høyt kalium, og kalium må følges nøye når ketoacidose behandles med insulin.
+H: Insulin flytter kalium inn i cellene.
+## 33 Hvilken type
+E: Diaré og oppkast tømmer kroppen for både salt og vann samtidig. Natriumverdien kan derfor være normal, men det er for lite væske i blodbanen, og sirkulasjonen svikter.
+H: Diaré og oppkast: tap av både salt og vann.

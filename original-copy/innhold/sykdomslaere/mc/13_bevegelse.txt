@@ -1,0 +1,157 @@
+@topic bevegelse
+
+## - | 401-V26s oppg. 13 | s. 483
+Q: Hva er de tre hovedfasene i normal bruddtilheling?
+V: I hvilken rekkefølge skjer tilhelingen av et beinbrudd?
+A: Betennelsesfase, reparasjonsfase med kallus og remodelleringsfase
+D: Åpningsfase, utdrivningsfase og etterbyrdsfase
+D: Akutt fase, kronisk fase og sluttfase med arrdannelse
+D: Infeksjonsfase, nekrosefase og arrfase med fibrose
+D: Remodelleringsfase, betennelsesfase og kallusfase
+E: Først blør bruddet og blir betent, og betennelsen rydder opp og legger grunnlaget. Så bygges en klump av nytt vev (kallus) som blir til bein. Til slutt formes beinet om til sin gamle styrke og form.
+H: Betennelse → kallus → remodellering.
+M: Blodansamlingen gir grunnlag for innvekst av kar og celler. Bløt kallus erstattes av hard kallus, som omdannes til lamellært bein. Stabilitet og god blodforsyning er avgjørende.
+
+## - | 401-V26s oppg. 13 | s. 483
+Q: Hvilke celler bryter ned beinvev?
+V: Hvilke celler står for nedbrytningen når skjelettet bygges om?
+A: Osteoklaster
+D: Osteoblaster
+D: Kondrocytter
+D: Fibroblaster
+D: Osteocytter
+E: Beinvev bygges og brytes ned hele livet. Osteoblaster bygger nytt bein, og osteoklaster bryter ned gammelt.
+H: OsteoBlast = Bygger. OsteoKlast = Knuser.
+M: Osteoblaster bygger nytt bein, mens osteoklaster bryter ned. Paratyreoideahormon stimulerer osteoklastene, og kalsitonin hemmer dem.
+
+## - | 401-V26s oppg. 14 | s. 487–488
+Q: Hva er de viktigste prinsippene for smertelindring ved brudd?
+V: Hvordan lindrer du smerter best hos en pasient med et brudd?
+A: Rette opp feilstilling, stabilisere og gi smertestillende
+D: Massere bruddstedet og la pasienten belaste tidlig
+D: Bandasjere så stramt at blodtilførselen stopper
+D: Varmebehandling og bevegelse av bruddet hver time
+D: Legge is direkte på huden i en time
+E: Det gjør mest vondt når bruddendene beveger seg mot hverandre. Rett opp grov feilstilling, støtt bruddet godt med skinne og gi smertestillende, så blir smertene raskt mindre.
+H: Rett opp, stabiliser og gi smertestillende.
+M: Et godt stabilisert brudd gir raskt mindre smerter. En lett komprimerende bandasje kan lindre, men sirkulasjon, følelse og bevegelse må sjekkes nedenfor bruddet.
+
+## - | K-V26 oppg. 3 | s. 476
+Q: Hvordan oppstår osteomyelitt hos barn oftest?
+V: Hvordan kommer bakteriene til beinet ved osteomyelitt hos barn?
+A: Bakterier spres via blodet til metafysen i rørknokler
+D: Ved et autoimmunt angrep på beinvevet i vekstsonen hos barnet
+D: Ved mangel på vitamin D i vekstperioden
+D: Ved slitasje av leddbrusk etter mye idrett
+D: Gjennom huden ved et insektstikk over leddet
+E: Hos barn har beinenden nær vekstsonen (metafysen) svært god blodforsyning. Bakterier i blodet, oftest gule stafylokokker, kan sette seg der og gi beininfeksjon.
+H: Barn: beininfeksjon via blodet til metafysen.
+M: Metafysen har rik blodgjennomstrømning. Hos voksne kommer infeksjonen oftere via åpne brudd, operasjoner eller sår, for eksempel diabetiske fotsår. Vanligste bakterie er Staphylococcus aureus.
+
+## - | K-V26 oppg. 3 | s. 476
+Q: Hva er prinsippene for behandling av osteomyelitt?
+V: Hvordan behandles osteomyelitt?
+A: Langvarig antibiotika etter dyrkning, og kirurgi ved behov
+D: En kort kur med antivirale midler i fem til sju dager hjemme
+D: Bare gips og hvile til infeksjonen går over
+D: Bare fysioterapi og opptrening av muskulaturen
+D: Smertestillende og avvente spontan bedring
+E: Bakterier i bein er vanskelige å nå, så det trengs antibiotika i mange uker, valgt etter bakterieprøve. Dødt beinvev eller puss må ofte fjernes kirurgisk.
+H: Beininfeksjon: lang antibiotikakur og ofte kirurgi.
+M: Behandlingen varer ofte i flere uker. Ubehandlet kan osteomyelitt bli kronisk, ødelegge bein, gi vekstforstyrrelser hos barn og føre til sepsis.
+
+## - | 401-V26s oppg. 17 | -
+Q: Hva skyldes rakitt?
+V: Hva er årsaken til rakitt hos barn?
+A: Mangel på vitamin D, som gir bløtt og deformert skjelett
+D: Mangel på vitamin C, som gir skjørt bindevev og blødninger
+D: For mye kalsium, som gir stive og sprø knokler
+D: Mangel på jern, som gir anemi og svake knokler
+D: Mangel på vitamin B12, som gir nerveskader og svake bein
+E: Vitamin D trengs for å ta opp kalsium fra maten. Uten nok vitamin D får barnet for lite kalsium i skjelettet, så beina blir myke og bøyer seg.
+H: Rakitt = mangel på vitamin D hos barn.
+M: Vitamin D trengs for opptak av kalsium og fosfat. Sollys danner vitamin D i huden, og morsmelk inneholder lite, så spedbarn anbefales tilskudd.
+
+## - | - | -
+Q: Hva er osteoporose?
+V: Hva skjer med skjelettet ved osteoporose?
+A: Redusert beinmasse og svekket beinstruktur med økt bruddrisiko
+D: Infeksjon i beinvevet, oftest med gule stafylokokker
+D: Betennelse i leddhinnen i mange små ledd på begge sider
+D: Godartet beinsvulst som vokser langsomt
+D: Leddbrusken slites ned i vektbærende ledd
+E: Ved osteoporose blir beinet porøst og skjørt, som en tørr kvist. Da kan selv et lite fall gi brudd i håndledd, rygg eller hofte.
+H: Osteoporose = skjørt bein og brudd etter små fall.
+M: Typiske brudd er håndleddsbrudd, sammenfalte ryggvirvler og hoftebrudd. Risikofaktorer er høy alder, kvinnelig kjønn etter overgangsalderen, langvarig kortison og røyking.
+
+## - | - | -
+Q: Hva er typisk for et kompartmentsyndrom etter et leggbrudd?
+V: Hvilket funn gir mistanke om kompartmentsyndrom etter et leggbrudd?
+A: Sterkere smerte enn forventet, verst ved passiv strekk av musklene
+D: Smerte som bedres tydelig når foten heves og beveges aktivt
+D: Varm og rød hud med feber som kommer etter flere dager
+D: Smertefri hevelse i begge ankler utover kvelden
+D: Kløe rundt gipsen
+E: Hevelse i en lukket muskellosje øker trykket så mye at blodet ikke kommer inn. Det gir sterkere smerter enn bruddet skulle tilsi, verst når du strekker musklene passivt. Losjen må åpnes kirurgisk.
+H: Smerte ute av proporsjon, verre ved passiv strekk: kompartmentsyndrom.
+M: Økt trykk i en muskellosje stenger blodforsyningen. Losjen kjennes hard, og nummenhet og manglende puls er sene tegn. Behandlingen er akutt kirurgisk avlastning (fasciotomi).
+
+## - | - | -
+Q: Hvordan ligger benet typisk hos en pasient med hoftebrudd?
+V: Hvordan ligger benet til en eldre kvinne som har brukket lårhalsen?
+A: Forkortet og utadrotert
+D: Forlenget og innadrotert
+D: Helt normalt, uten feilstilling
+D: Bøyd i kneet og innadrotert
+D: Forlenget og utadrotert
+E: Når lårhalsen brekker, trekker musklene beinet oppover og roterer det utover. Beinet ser derfor kortere ut, og foten peker utover.
+H: Hoftebrudd: forkortet og utadrotert bein.
+M: Hoftebrudd rammer særlig eldre med osteoporose etter fall. Pasienten klarer ofte ikke å belaste benet. Smertelindring, skånsom forflytning og rask operasjon er viktig.
+
+## - | - | -
+Q: Hvilke symptomer gir mistanke om cauda equina-syndrom?
+V: Hvilke funn hos en pasient med ryggsmerter krever akutt vurdering for cauda equina-syndrom?
+A: Ryggsmerter med nummenhet i setet og vansker med å tømme blæren
+D: Ryggsmerter som bedres i hvile og ved varmebehandling
+D: Smerter i begge knær ved trappegang og etter hvile
+D: Kløende utslett langs ryggen etter et insektstikk
+D: Smerter som stråler ned i den ene leggen, uten andre funn
+E: Nederst i ryggmargskanalen ligger nerverøttene som styrer blære, endetarm og følelsen i setet. Klemmes de, mister pasienten følelsen i ridebukseområdet og får problemer med å tømme blæren. Det må opereres raskt.
+H: Ryggsmerte + nummenhet i setet + blæreproblemer = akutt MR.
+M: Prolaps eller annen trykk på nerverøttene nederst i ryggmargskanalen kan gi ridebukseanestesi, urinretensjon eller inkontinens og svakhet i bena. Det krever akutt MR og eventuelt kirurgi.
+
+## - | - | -
+Q: Hva er viktig ved behandling av et åpent brudd?
+V: Hvordan håndteres et åpent brudd før pasienten kommer til sykehus?
+A: Dekke såret sterilt, stabilisere bruddet og gi antibiotika tidlig
+D: Skylle såret med springvann og vente med antibiotika til dagen etter
+D: Presse beinet tilbake gjennom huden med en gang
+D: La såret ligge åpent og ubehandlet for at det skal drenere
+D: Fjerne alt rusk fra såret med fingrene
+E: Når bruddet går gjennom huden, kan bakterier komme rett inn i beinet. Dekk såret sterilt, stabiliser bruddet og gi antibiotika tidlig for å hindre beininfeksjon.
+H: Åpent brudd: steril dekking, stabilisering og tidlig antibiotika.
+M: Åpne brudd har høy risiko for infeksjon og osteomyelitt. Sirkulasjon, følelse og bevegelse nedenfor bruddet kontrolleres, og pasienten trenger kirurgisk revisjon.
+
+## - | 401-V26s oppg. 14 | s. 487–488
+Q: Hva skal alltid kontrolleres nedenfor et brudd etter at det er stabilisert?
+V: Hva må du sjekke distalt for bruddet etter at du har lagt på skinne?
+A: Sirkulasjon, følelse og bevegelse
+D: Hudtemperatur og svettesekresjon
+D: Pulsen ved halsen og blodtrykket
+D: Reflekser og muskeltonus i det friske beinet
+D: Blodsukker og oksygenmetning
+E: En skinne eller hevelse kan klemme blodårer og nerver. Derfor sjekker du sirkulasjon, følelse og bevegelse nedenfor bruddet, både før og etter stabilisering og jevnlig etterpå.
+H: Sjekk sirkulasjon, følelse og bevegelse nedenfor bruddet.
+M: En skinne eller bandasje som strammer, eller et brudd som skader kar og nerver, kan gi alvorlig iskemi. Kontrollen gjentas regelmessig, særlig ved økende smerter.
+
+## - | 401-V26s oppg. 17 | -
+Q: Hvorfor anbefales vitamin D-tilskudd til spedbarn i Norge?
+V: Hvorfor får spedbarn i Norge D-vitamindråper?
+A: Morsmelk inneholder lite vitamin D, og det er lite sol i Norge
+D: Vitamin D hindrer øreinfeksjoner og forkjølelse
+D: Vitamin D erstatter jernet som mangler i morsmelk
+D: Spedbarn kan ikke ta opp kalsium uten tilskudd av fluor
+D: D-vitamin gjør at barnet sover bedre om natten
+E: Morsmelk inneholder lite vitamin D, og i Norge er det for lite sol store deler av året til at huden lager nok. Derfor anbefales tilskudd for å forebygge rakitt.
+H: Spedbarn i Norge trenger vitamin D-tilskudd.
+M: Vitamin D trengs for opptak av kalsium og fosfat. Mangel gir rakitt med bløtt og deformert skjelett.

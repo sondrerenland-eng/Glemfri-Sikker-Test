@@ -1,0 +1,84 @@
+## 1 Hva er
+E: Den vanligste årsaken til blødning fra øvre del av mage-tarmkanalen er et magesår som har spist seg inn i en blodåre. Det gir blodig oppkast, kaffegrut eller svart avføring.
+H: Øvre mage-tarmblødning: oftest magesår.
+## 2 Hvilke legemidler
+E: NSAID og acetylsalisylsyre fjerner prostaglandinene som beskytter slimhinnen i magesekken. Sammen med kortison eller blodfortynnende øker risikoen for både sår og blødning.
+H: NSAID + kortison eller blodfortynnende = høy blødningsrisiko.
+## 3 Hva skyldes
+E: Ved skrumplever kommer ikke blodet gjennom leveren og tar omveier via venene nederst i spiserøret. Venene blir store og tynne som ballonger og kan sprekke.
+H: Varicer = omkjøringsvei for blodet ved levercirrhose.
+## 4 Hva er
+E: En svulst i spiserøret gjør røret gradvis trangere. Først setter fast føde seg fast, senere også flytende. Pasienten går ned i vekt.
+H: Tiltakende svelgevansker, først for fast føde: utred spiserøret.
+## 5 Hvilke symptomer
+E: Kreft i magesekken gir ofte uklare plager: vondt i magen, rask metthet og vekttap, og svulsten kan blø litt, så pasienten får jernmangel.
+H: Rask metthet + vekttap + jernmangel: tenk magekreft.
+## 6 Hva er
+E: Et perforert magesår har gått hull gjennom veggen, så mageinnhold lekker ut i bukhulen. Bukhinnen blir betent, og magen blir hard som et brett. Det må opereres akutt.
+H: Plutselig sterk smerte + bretthard buk = perforasjon.
+## 7 Hvilket symptom
+E: Ulcerøs kolitt gir betente sår i slimhinnen i tykktarmen og endetarmen. Det gir blodig, slimete diaré og hyppig trang til å gå på do.
+H: Ulcerøs kolitt = blodig diaré med slim.
+## 8 Hva er
+E: Ved alvorlig betennelse kan tykktarmen slutte å bevege seg og blåses opp som en ballong. Veggen blir tynn og kan sprekke, og pasienten blir septisk.
+H: Toksisk megacolon: oppblåst tykktarm som kan sprekke.
+## 9 Hva er
+E: Muskelen i utgangen av magesekken blir så tykk at maten ikke kommer gjennom. Barnet kaster opp med kraft rett etter måltidet, men er fortsatt sultent. Oppkastet har ikke galle fordi det kommer fra før tolvfingertarmen.
+H: Spedbarn på 3–6 uker med prosjektiloppkast: pylorusstenose.
+## 10 Hvorfor opereres
+E: Eggstokker og eggledere ligger nær blindtarmen. Cyster og betennelser der gir smerter som ligner appendisitt, så flere kvinner opereres uten at blindtarmen er betent.
+H: Smerter nede til høyre hos kvinner: husk gynekologiske årsaker.
+## 11 Hvilket smitteverntiltak
+E: Norovirus og sporene til C. difficile tåler sprit. Håndvask med såpe og vann fjerner dem mekanisk, så det er det viktigste tiltaket.
+H: Noro og C. difficile: såpe og vann, ikke bare sprit.
+## 12 Hva utløser
+E: Antibiotika fjerner mange av de gode tarmbakteriene. Da får C. difficile plass til å vokse og lage giftstoffer som gir diaré.
+H: Antibiotika + diaré: tenk C. difficile.
+## 13 Hvilket organ
+E: Blodet fra tarmen går via portvenen rett til leveren. Kreftceller som løsner fra tykktarmen, havner derfor oftest der.
+H: Tykktarmskreft sprer seg oftest til leveren.
+## 14 Hvorfor er
+E: Med lite fiber blir avføringen hard og liten, og tarmen må presse hardere. Trykket presser slimhinnen ut gjennom svake punkter i veggen og danner små lommer.
+H: Lite fiber → høyt trykk → divertikler.
+## 15 Hva skiller
+E: Ved mekanisk ileus er det noe som stenger, for eksempel sammenvoksninger, og tarmen jobber hardt for å presse forbi. Ved paralytisk ileus er det ingen hindring, men tarmen har sluttet å bevege seg.
+H: Mekanisk = stengt. Paralytisk = lammet.
+## 16 Hva er
+E: Ved strangulasjon er en tarmslynge klemt så hardt at blodtilførselen stopper. Tarmen begynner å dø, og pasienten får sterke, konstante smerter og blir dårlig. Det krever akutt operasjon.
+H: Konstant sterk smerte ved ileus: tenk strangulasjon.
+## 17 Hva betyr
+E: Et inkarserert brokk sitter fast og kan ikke presses tilbake. Da kan blodtilførselen til tarmen i brokket bli klemt av, så pasienten må vurderes raskt.
+H: Brokk som er vondt og ikke går tilbake: til lege straks.
+## 18 Du skal
+E: Hepatitt A smitter via mat og vann som er forurenset med avføring, og er vanlig i land med dårlig sanitær standard. Vaksine og god hygiene beskytter.
+H: På reise: hepatitt A via mat og vann. Ta vaksinen.
+## 19 Hvor stor
+E: Hepatitt B finnes i store mengder i blodet, så risikoen for smitte etter stikk er høy, opptil rundt 30 % hvis du ikke er vaksinert. Det er mye høyere enn for hepatitt C og HIV.
+H: Stikkskade: hepatitt B smitter lettest. Vær vaksinert.
+## 20 Hva får
+E: Barnet får vaksine og ferdige antistoffer (immunglobulin) rett etter fødselen. Antistoffene beskytter straks, og vaksinen bygger opp varig beskyttelse.
+H: Mor med hepatitt B: barnet får vaksine og immunglobulin ved fødsel.
+## 21 Hvilket funn
+E: Et gallesteinsanfall er kolikksmerter som går over når steinen løsner. Ved kolecystitt er galleblæren betent, så pasienten får feber og vedvarende smerte og ømhet under høyre ribbeinsbue.
+H: Gallesmerte + feber som ikke går over = kolecystitt.
+## 22 Hva er
+E: Ved posthepatisk gulsott er gallegangen tett, for eksempel av en stein eller svulst, så gallen kommer ikke ut i tarmen. Bilirubin går i stedet ut i blodet. Avføringen blir lys og urinen mørk.
+H: Tett galleveg: lys avføring, mørk urin og kløe.
+## 23 Hva er
+E: Pankreashodet ligger rundt gallegangen. En svulst der klemmer gangen, så pasienten blir gul uten smerter. Det kan være det første tegnet.
+H: Smertefri gulsott: tenk kreft i pankreashodet.
+## 24 Hva skjer
+E: Ved kronisk pankreatitt blir bukspyttkjertelen gradvis erstattet av arrvev, oftest etter mange år med høyt alkoholforbruk. Pasienten får smerter, dårlig fordøyelse av fett og etter hvert diabetes.
+H: Kronisk pankreatitt: smerter, fettdiaré og diabetes.
+## 25 Hva er
+E: Når en underernært pasient plutselig får mye mat, stiger insulin og drar fosfat, kalium og magnesium inn i cellene. Nivåene i blodet kan falle farlig lavt og gi hjertesvikt og arytmier.
+H: Underernært pasient: start ernæringen forsiktig.
+## 26 Hvorfor foretrekkes
+E: Når tarmen får mat, holder slimhinnen seg sunn og fungerer som en barriere mot bakterier. Intravenøs ernæring gir risiko for kateterinfeksjon og sepsis.
+H: Fungerer tarmen, så bruk den.
+## 27 Hvilke kriterier
+E: Tre spørsmål fanger opp de fleste i risiko: har pasienten gått ned i vekt uten å ville det, er KMI lav, og spiser hun mindre enn før?
+H: Ufrivillig vekttap, lav KMI og lite matinntak.
+## 28 Hvordan virker
+E: Loperamid virker på opioidreseptorer i tarmen, så tarmen beveger seg saktere og avføringen blir fastere. Det skal ikke brukes ved feber eller blodig diaré, fordi bakteriene da holdes inne.
+H: Loperamid: ikke ved feber eller blod i avføringen.

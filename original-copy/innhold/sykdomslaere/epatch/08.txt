@@ -1,0 +1,90 @@
+## 1 Hvilke tre
+E: Ved astma er luftveiene betente og overfølsomme. Når de reagerer, trekker musklene rundt bronkiene seg sammen og slimhinnen hovner opp, så luftveiene blir trange.
+H: Astma: betent, overfølsom og trang.
+## 2 Hvilke celler
+E: Ved allergisk astma styrer T-hjelpeceller en betennelse der eosinofile og mastceller er hovedaktørene. Mastcellene tømmer ut histamin og andre stoffer som trekker sammen luftveiene og gir slim.
+H: Allergisk betennelse: eosinofile og mastceller.
+## 3 Hvilke faktorer
+E: Astma oppstår når arv møter miljø: barn av foreldre med astma eller allergi er mer utsatt. Anfallene utløses av det som irriterer luftveiene, som allergener, røyk, kald luft, trening og virusinfeksjoner.
+H: Arv og allergi + utløsere i miljøet.
+## 4 Hva er
+E: Astma er en betennelse, og kortison demper betennelse. Inhalert kortison som budesonid tas hver dag og forebygger anfall, mens anfallsmedisin bare åpner luftveiene der og da.
+H: Inhalasjonssteroid forebygger. Salbutamol åpner ved anfall.
+## 5 Hvilket legemiddel
+E: Salbutamol stimulerer beta2-reseptorer i musklene rundt bronkiene, så de slapper av og luftveiene åpner seg i løpet av minutter. Derfor er det anfallsmedisinen.
+H: Salbutamol = rask åpner av luftveiene.
+## 6 Hvilket funn
+E: Når pasienten ikke klarer å snakke hele setninger, får hun for lite luft. Et stille bryst betyr at nesten ingen luft beveger seg, så ingenting piper. Utmattelse betyr at pustemusklene snart gir opp.
+H: Stille bryst er farligere enn mye piping.
+## 7 Hva skiller
+E: Piping ved utpust kommer fra trange små luftveier nede i lungene, som ved astma og KOLS. Stridor ved innpust er en hard lyd fra trangt strupehode eller luftrør, øverst i luftveiene.
+H: Stridor = øvre luftvei, innpust. Piping = nedre, utpust.
+## 8 Hva er
+E: Røyken gir langvarig betennelse som ødelegger luftveier og lungeblærer. De aller fleste med KOLS har røykt i mange år.
+H: KOLS skyldes røyking i de aller fleste tilfeller.
+## 9 Hva er
+E: Ved KOLS har lungene mistet støttevevet som holder de små luftveiene åpne. Når pasienten puster ut, klapper de sammen, og luft blir stengt inne. Lungene blir overfylte, og det blir tungt å puste.
+H: Air trapping: luft stenges inne ved utpust.
+## 10 Hva skiller
+E: Ved astma blir luftveiene omtrent normale igjen med medisin. Ved KOLS er skaden varig, så trangheten går ikke helt bort og blir gradvis verre.
+H: Astma = reversibel. KOLS = varig og forverres.
+## 11 Hvilke symptomer
+E: KOLS kommer snikende: først tungpust ved anstrengelse, morgenhoste med slim og infeksjoner som varer lenge. Etter hvert blir pasienten tungpust også i hvile.
+H: Røyker med slimhoste og tungpust: tenk KOLS.
+## 12 Hva er
+E: Lungefunksjonen synker for hvert år en røyker fortsetter. Røykeslutt er det eneste som bremser fallet. Medisiner lindrer symptomene, men stopper ikke sykdommen.
+H: Røykeslutt er det eneste som bremser KOLS.
+## 13 Hvilken behandling
+E: Ved en forverring trengs tre ting: medisin som åpner luftveiene, kortison som demper betennelsen, og antibiotika hvis en bakterie står bak. Oksygen gis forsiktig.
+H: KOLS-forverring: åpne, dempe og eventuelt antibiotika.
+## 14 Hvorfor må
+E: Noen KOLS-pasienter har vent seg til høy CO2. Får de mye oksygen, kan pustedriven og blodstrømmen i lungene endres slik at CO2 hoper seg opp og blodet blir surt. Derfor sikter man ofte mot metning på 88–92 %.
+H: KOLS med høy CO2: sikt mot 88–92 % metning.
+## 15 Hvilket spirometrifunn
+E: FEV1 er hvor mye du blåser ut det første sekundet, og FVC er hvor mye du klarer totalt. Ved obstruksjon er luftveiene trange, så det tar lengre tid å tømme lungene, og FEV1 blir lav i forhold til FVC.
+H: FEV1/FVC under 0,7 = obstruksjon.
+## 16 Hvilken type
+E: Ved lungefibrose blir lungevevet stivt av arrvev, som en ballong av lær. Lungene klarer ikke å utvide seg og rommer mindre luft. Det kalles restriktiv lungesykdom.
+H: Restriktiv = lungene får ikke utvidet seg.
+## 17 Hvilke funn
+E: Bakteriene fyller lungeblærene med betennelsesvæske og puss. Det gir feber, hoste med oppspytt, tungpust og stikkende smerte ved innpust. Eldre kan bare bli forvirret eller falle.
+H: Feber + hoste med oppspytt + tungpust: lungebetennelse.
+## 18 Hvem er
+E: Når svelget ikke fungerer eller pasienten er lite våken, kan mat, spytt eller oppkast havne i lungene og gi betennelse. Slagpasienter og ruspåvirkede er særlig utsatt.
+H: Svelgvansker eller nedsatt bevissthet gir aspirasjon.
+## 19 Hvilke symptomer
+E: En propp i lungearterien hindrer blodet i å hente oksygen. Pasienten blir plutselig tungpust, får høy puls og ofte stikkende smerte ved innpust. Store propper kan gi sjokk.
+H: Plutselig tungpust + høy puls: husk lungeemboli.
+## 20 Hva er
+E: Luft lekker inn i pleurahulen ved hvert åndedrag, men slipper ikke ut. Trykket stiger, klemmer lungen sammen og presser på hjertet og de store venene, så blodet ikke kommer tilbake til hjertet.
+H: Trykkpneumothorax = obstruktivt sjokk. Nåldekompresjon.
+## 21 Hvem får
+E: Høye, slanke unge menn kan ha små luftblærer i lungetoppene som sprekker uten noen ytre skade. Røyking øker risikoen. De får plutselig smerte på én side og tungpust.
+H: Høy, slank ung mann med plutselig brystsmerte: pneumothorax.
+## 22 Hva skiller
+E: Type 1 betyr lavt oksygen, men normal CO2: lungene tar opp oksygen dårlig. Type 2 betyr at pasienten puster for lite, så CO2 også hoper seg opp.
+H: Type 1 = lav O2. Type 2 = lav O2 og høy CO2.
+## 23 Hva er
+E: De fleste tilfeller av lungekreft skyldes røyking. Kreftfremkallende stoffer i røyken skader cellene i luftveiene år etter år.
+H: Lungekreft skyldes oftest røyking.
+## 24 Hva er
+E: Når vi sover, slapper musklene i svelget av. Hos noen, særlig overvektige, faller svelget sammen så pusten stopper. Personen våkner kort mange ganger hver natt og blir trøtt på dagtid.
+H: Snorking + pustestopp + dagtretthet = søvnapné.
+## 25 Hvilke funn
+E: Væske legger seg nederst i pleurahulen. Når du banker på brystet der, høres det dempet, som å banke på en full tønne, og du hører lite pustelyd fordi væsken stenger for lyden.
+H: Væske = dempning nederst. Luft = hypersonor lyd.
+## 26 Hva er
+E: Når flere ribbein er brukket på to steder, løsner et stykke av brystveggen. Det stykket suges inn når pasienten puster inn og presses ut når han puster ut, motsatt av resten av brystkassen.
+H: Slagbryst: et parti som beveger seg feil vei.
+## 27 Hvorfor kan
+E: Kullos fester seg på hemoglobinet og gir samme farge som oksygen. Pulsoksymeteret ser bare fargen og viser høy metning, selv om blodet bærer lite oksygen.
+H: CO-forgiftning: metningen lyver. Gi mye oksygen.
+## 28 Hvilken stilling
+E: Når pasienten sitter og lener seg litt fram med støtte for armene, får mellomgulvet bedre plass, og hjelpemusklene i nakke og skuldre kan jobbe. Å ligge flatt gjør pusten tyngre.
+H: Tungpust: la pasienten sitte foroverlent.
+## 29 Hva er
+E: CPAP gir et jevnt overtrykk i luftveiene som holder lungeblærene åpne og presser væsken tilbake. Overtrykket i brystet gir også mindre blod tilbake til hjertet, så hjertet avlastes.
+H: CPAP holder alveolene åpne og avlaster hjertet.
+## 30 Hvorfor bruker
+E: Når pasienten puster ut gjennom sammenpressede lepper, bygges det opp et lite trykk i luftveiene. Det holder de små luftveiene åpne lenger, så mer luft kommer ut.
+H: Leppepust holder luftveiene åpne ved utpust.

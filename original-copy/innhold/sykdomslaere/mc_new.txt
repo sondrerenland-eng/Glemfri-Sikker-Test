@@ -1,0 +1,513 @@
+@topic immunrevma
+
+## - | - | -
+Q: Hvilken pasient passer best med Bekhterevs sykdom (aksial spondyloartritt)?
+A: Ung mann med ryggsmerter og stivhet om morgenen som bedres ved aktivitet
+D: Eldre kvinne med smerter i knærne som forverres ved belastning
+D: Middelaldrende kvinne med hovne fingerledd på begge hender
+D: Eldre mann med akutt rødt og hovent stortåledd om natten
+E: Bekhterev gir betennelse i ryggsøylen og bekkenleddene, oftest hos unge menn. Inflammatoriske smerter bedres med bevegelse og forverres i hvile. Mange er positive for vevstypen HLA-B27.
+
+## - | - | -
+Q: Hva skiller inflammatoriske leddsmerter fra mekaniske (slitasje)?
+A: Inflammatoriske smerter gir lang morgenstivhet og bedres ved aktivitet
+D: Inflammatoriske smerter forverres ved belastning og bedres i hvile
+D: Mekaniske smerter gir høy CRP og hovne, varme ledd
+D: Det er ingen forskjell i hvordan smertene oppfører seg
+E: Morgenstivhet over 30–60 minutter, hevelse og forhøyet CRP tyder på betennelse. Slitasjesmerter forverres ved bruk og har kort morgenstivhet.
+
+## - | - | -
+Q: En 72-åring får stivhet og smerter i skuldre og hofter, og CRP er høy. Hvilken tilstand må man tenke på, og hvilken komplikasjon er fryktet?
+A: Polymyalgia revmatika, med fare for temporalisarteritt og synstap
+D: Artrose i skuldrene, med fare for leddprotese
+D: Urinsyregikt, med fare for nyrestein
+D: Bekhterevs sykdom, med fare for stiv rygg
+E: Polymyalgia revmatika rammer eldre og gir god effekt av kortison. Hodepine, ømhet over tinningen, tyggesmerter eller synsforstyrrelser kan tyde på kjempecellearteritt, som må behandles raskt for å unngå blindhet.
+
+## - | - | -
+Q: Hvilken overfølsomhetsreaksjon ligger bak en akutt transfusjonsreaksjon ved feil blodtype (ABO)?
+A: Type II, der antistoffer binder seg til de tilførte røde blodcellene
+D: Type I, der IgE på mastceller frigjør histamin
+D: Type III, der immunkomplekser avleires i nyrene
+D: Type IV, der T-celler gir en forsinket reaksjon
+E: Antistoffene aktiverer komplement, og de røde blodcellene brytes ned (hemolyse). Det kan gi feber, ryggsmerter, sjokk og nyresvikt. Derfor er identitetskontroll før transfusjon så viktig.
+
+## - | - | -
+Q: Hva er primær immunsvikt?
+A: Medfødt svikt i en del av immunforsvaret, som gir hyppige og alvorlige infeksjoner
+D: Immunsvikt som skyldes HIV eller cellegift
+D: En allergisk reaksjon mot pollen og husstøvmidd
+D: At immunforsvaret angriper kroppens egne ledd
+E: Sekundær (ervervet) immunsvikt er langt vanligere og skyldes for eksempel HIV, cellegift, kortison, underernæring eller høy alder.
+
+@topic blod
+
+## - | - | -
+Q: Hvilke funn er typiske ved lymfom?
+A: Forstørrede, smertefrie lymfeknuter og eventuelt feber, nattesvette og vekttap
+D: Små, ømme lymfeknuter som forsvinner etter en forkjølelse
+D: Petekkier og blødning fra tannkjøttet som eneste funn
+D: Blodig diaré og magesmerter
+E: Lymfom er kreft i lymfatisk vev. Feber, nattesvette og vekttap kalles B-symptomer. Lymfeknuter som er harde, smertefrie og vokser over uker skal utredes.
+
+## - | - | -
+Q: En pasient som får cellegift har feber på 38,8 °C. Hvorfor er dette en akutt tilstand?
+A: Pasienten kan ha nøytropeni og raskt utvikle sepsis
+D: Feber betyr alltid at cellegiften virker
+D: Cellegift gir alltid feber som en ufarlig bivirkning
+D: Pasienten har trolig fått for lite væske
+E: Ved nøytropen feber har kroppen lite forsvar mot bakterier, og symptomene kan være få. Pasienten skal raskt på sykehus for blodprøver og intravenøs antibiotika.
+
+## - | - | -
+Q: Hva er typisk ved hemolytisk anemi?
+A: Anemi sammen med gulsott, fordi røde blodceller brytes ned for raskt
+D: Anemi med små, blekfargede røde blodceller etter blødning
+D: Anemi fordi nyrene lager for lite erytropoietin
+D: Anemi med nevrologiske symptomer og store røde blodceller
+E: Når røde blodceller brytes ned frigjøres hemoglobin, som omdannes til bilirubin. Derfor ses ofte gulsott, mørk urin og forhøyet LD.
+
+## - | - | -
+Q: Hva er polycytemi, og hvilken risiko gir det?
+A: For mange røde blodceller, som gjør blodet tyktflytende og øker risikoen for blodpropp
+D: For få røde blodceller, som gir tretthet og tungpust
+D: For få blodplater, som gir blødninger
+D: For mange hvite blodceller ved infeksjon
+E: Polycytemi kan være primær (polycythemia vera) eller sekundær til kronisk oksygenmangel, for eksempel ved KOLS, røyking eller opphold i høyden.
+
+## - | 301-H26 oppg. 4 | -
+Q: Hvilken behandling er en vanlig årsak til trombocytopeni?
+A: Cellegift som hemmer beinmargen
+D: Inhalasjonssteroider mot astma
+D: Paracetamol i vanlig dose
+D: Fuktighetskrem ved eksem
+E: Cellegift hemmer produksjonen i beinmargen. Andre årsaker er leukemi, alkohol, ITP, DIC, sepsis og forstørret milt.
+
+@topic lunge
+
+## - | - | -
+Q: Hvilke funn passer med væske i pleurahulen (pleuraeffusjon)?
+A: Tungpust, dempning ved perkusjon og svekket respirasjonslyd basalt
+D: Hypersonor perkusjonslyd og manglende respirasjonslyd på toppen
+D: Bjeffende hoste og inspiratorisk stridor
+D: Ekspiratorisk piping over begge lunger
+E: Pleuraeffusjon kan skyldes hjertesvikt, lungebetennelse, kreft og lungeemboli. Hypersonor lyd og manglende respirasjonslyd passer bedre med pneumothorax.
+
+## - | - | -
+Q: Hva er en «flail chest» (slagbryst)?
+A: Flere ribbein er brukket flere steder, slik at et parti av brystveggen beveger seg innover ved innpust
+D: Et enkelt ribbeinsbrudd uten pustevansker
+D: Luft i pleurahulen etter et stikk
+D: Hevelse i brystveggen etter et insektstikk
+E: Den paradoksale bevegelsen gir dårlig ventilasjon og ofte underliggende lungekontusjon. Smertelindring, oksygen og overvåking er sentralt, og noen trenger respiratorstøtte.
+
+## - | - | -
+Q: Hvorfor kan pulsoksymeteret vise normal metning ved kullosforgiftning (CO)?
+A: Apparatet skiller dårlig mellom hemoglobin bundet til CO og til oksygen
+D: CO øker oksygenbindingen, så pasienten har nok oksygen
+D: Pulsoksymeteret måler bare pulsen ved CO-forgiftning
+D: CO forsvinner fra blodet før målingen gjøres
+E: Ved CO-forgiftning er oksygeninnholdet i blodet lavt selv om metningen ser normal ut. Pasienten skal ha høy konsentrasjon oksygen. Lav perfusjon og kalde fingre kan også gi feilmålinger.
+
+## - | - | -
+Q: Hvilken stilling hjelper oftest en våken pasient med akutt tungpust?
+A: Sittende og litt foroverlent, med støtte for armene
+D: Flatt ryggleie med bena hevet
+D: Stabilt sideleie med hodet lavt
+D: Mageleie med armene langs siden
+E: Sittende stilling gir mellomgulvet bedre plass og lar hjelpemuskulaturen arbeide. Flatt leie forverrer tungpust, særlig ved hjertesvikt og KOLS.
+
+## - | - | -
+Q: Hva er hensikten med CPAP (kontinuerlig positivt luftveistrykk) ved akutt lungeødem?
+A: Det holder alveolene åpne og reduserer blodets tilbakestrømning til hjertet
+D: Det tørker opp væsken i lungene ved hjelp av varm luft
+D: Det gir pasienten mer CO2 slik at pustedriven øker
+D: Det erstatter behovet for oksygen helt
+E: Overtrykket presser væske tilbake fra alveolene, bedrer oksygeneringen og avlaster hjertet. CPAP brukes også ved obstruktiv søvnapné.
+
+## - | - | -
+Q: Hvorfor bruker mange KOLS-pasienter leppepust?
+A: Motstanden ved utpust holder de små luftveiene åpne lenger, så mindre luft blir fanget
+D: Det øker CO2-nivået i blodet og gir bedre pustedrive
+D: Det hindrer at slim kommer opp fra bronkiene
+D: Det får hjertet til å slå langsommere
+E: Leppepust gir et lite overtrykk i luftveiene under utpust og motvirker air trapping. Det er et enkelt tiltak som lindrer tungpust.
+
+@topic endo
+
+## diabetes | - | -
+Q: Hva viser HbA1c?
+A: Gjennomsnittlig blodsukker de siste 2–3 månedene
+D: Blodsukkeret akkurat nå
+D: Hvor mye insulin bukspyttkjertelen lager
+D: Om pasienten har ketoner i blodet
+E: Glukose binder seg til hemoglobin i de røde blodcellene, som lever i omtrent 120 dager. HbA1c brukes både til diagnose og til å følge behandlingen av diabetes.
+
+## diabetes | - | -
+Q: Hva kjennetegner hyperosmolær hyperglykemisk tilstand?
+A: Svært høyt blodsukker og uttalt dehydrering, oftest hos eldre med type 2-diabetes, med lite ketoner
+D: Lavt blodsukker med svette og skjelving
+D: Ketoacidose hos unge med type 1-diabetes
+D: Normalt blodsukker og store mengder fortynnet urin
+E: Tilstanden utvikler seg over dager med økende tørste, stor urinmengde og etter hvert forvirring. Behandlingen er væske, insulin og korrigering av elektrolytter. Dødeligheten er høyere enn ved ketoacidose.
+
+## - | 401-V26s oppg. 3 | s. 382
+Q: Hvilke funn kan ses ved Addisons sykdom (primær binyrebarksvikt)?
+A: Tretthet, vekttap, lavt blodtrykk, saltsug og mørkere hud
+D: Vektøkning, høyt blodtrykk og månefjes
+D: Høyt blodsukker og stor urinmengde
+D: Høy puls, skjelving og varmeintoleranse
+E: Mangel på kortisol og aldosteron gir lavt blodtrykk, lavt natrium og høyt kalium. Høy ACTH stimulerer pigmentering av huden. Vektøkning, høyt blodtrykk og månefjes passer med for mye kortisol (Cushing).
+
+@topic ford
+
+## - | - | -
+Q: Hvilke funn gir mistanke om underernæring?
+A: Ufrivillig vekttap, lav kroppsmasseindeks og redusert matinntak
+D: Høyt blodtrykk og høyt kolesterol
+D: Vektøkning med ødemer i bena
+D: Normal vekt og normal appetitt
+E: Underernæring svekker immunforsvaret, sårtilhelingen og muskelkraften og øker risikoen for fall og komplikasjoner. Eldre og kronisk syke bør screenes jevnlig.
+
+## - | - | -
+Q: Hva tyder oppkast med kaffegrutlignende innhold på?
+A: Blødning fra øvre del av mage-tarmkanalen, der blodet har vært i kontakt med magesyre
+D: Infeksjon med norovirus
+D: Tett galleveg
+D: Blødning fra tykktarmen
+E: Magesyre gjør blodet mørkt og grynete. Vanlige årsaker er magesår og øsofagusvaricer. Pasienten kan raskt bli hypovolem og må vurderes akutt.
+
+## - | 301-H26 oppg. 9 | -
+Q: Hva er hepatisk encefalopati?
+A: Forvirring og nedsatt bevissthet fordi en sviktende lever ikke fjerner ammoniakk og andre giftstoffer
+D: Betennelse i hjernehinnene hos alkoholikere
+D: Hjerneslag som skyldes høyt blodtrykk ved cirrhose
+D: En vitaminmangel som bare skyldes lavt inntak av B12
+E: Tilstanden kan utløses av blødning, infeksjon, forstoppelse og legemidler. Behandlingen er blant annet laktulose, som reduserer opptaket av ammoniakk fra tarmen.
+
+@topic nevro
+
+## - | - | -
+Q: Hva er ALS (amyotrofisk lateralsklerose)?
+A: En nevrodegenerativ sykdom der de motoriske nervecellene gradvis går til grunne
+D: En autoimmun sykdom som angriper myelinet i sentralnervesystemet
+D: En infeksjon i ryggmargen som kureres med antibiotika
+D: En sykdom der dopaminproduserende celler går tapt
+E: ALS gir økende muskelsvakhet, muskelsvinn, muskelrykninger og etter hvert tale-, svelge- og pustevansker. Sansene er som regel bevart. De fleste dør av respirasjonssvikt innen få år.
+
+## - | - | -
+Q: Hvilke problemer er sentrale i oppfølgingen av en pasient med langtkommen ALS?
+A: Svelgvansker, ernæring og svikt i pustemuskulaturen
+D: Høyt blodsukker og ketoacidose
+D: Gjentatte urinveisinfeksjoner og nyrestein
+D: Hukommelsessvikt som første og viktigste problem
+E: Mange får ernæring via sonde (PEG) og pustestøtte med maske. Planlegging av behandlingsnivå og hjelpemidler er en viktig del av oppfølgingen.
+
+## - | - | -
+Q: Hva er riktig førstehjelp ved et generalisert krampeanfall?
+A: Beskytte hodet, ikke legge noe i munnen, og legge pasienten i sideleie når krampene stopper
+D: Holde armer og ben fast for å stoppe krampene
+D: Legge noe hardt mellom tennene for å beskytte tungen
+D: Helle vann i munnen for å vekke pasienten
+E: De fleste anfall går over på et par minutter. Varer anfallet over fem minutter, eller kommer det nye anfall uten oppvåkning, er det status epilepticus som krever legemidler.
+
+## - | 401-V26s oppg. 10 | s. 334
+Q: Hva er førstevalg i behandlingen av status epilepticus?
+A: Benzodiazepiner, for eksempel midazolam eller diazepam
+D: Paracetamol og kalde omslag
+D: Antibiotika intravenøst
+D: Insulin og glukose
+E: Benzodiazepiner forsterker hemmende signaler i hjernen og stopper anfallet. Samtidig sikres luftvei, oksygen og blodsukker. Respirasjonen må overvåkes nøye.
+
+## - | - | -
+Q: En pasient får plutselig den verste hodepinen han noen gang har hatt. Hva må mistenkes?
+A: Subaraknoidalblødning
+D: Migrene uten aura
+D: Spenningshodepine
+D: Bihulebetennelse
+E: Plutselig, ekstremt kraftig («tordenskrall»-)hodepine, ofte med nakkestivhet og oppkast, skal gi mistanke om blødning fra et aneurisme. Pasienten skal raskt til CT.
+
+## - | - | -
+Q: Hvorfor må CT tas før trombolyse ved hjerneslag?
+A: For å utelukke hjerneblødning, der trombolyse kan være livsfarlig
+D: For å se om pasienten har lungebetennelse
+D: For å måle blodsukkeret i hjernen
+D: For å bekrefte at pasienten har atrieflimmer
+E: Hjerneinfarkt og hjerneblødning kan ikke skilles sikkert på symptomene alene. Trombolyse ved blødning ville forverre blødningen.
+
+## - | K-V26 oppg. 9 | s. 320–322
+Q: Hvilket symptom er ofte et av de første tegnene på MS?
+A: Synsforstyrrelser på ett øye eller nummenhet i en del av kroppen
+D: Hviletremor i den ene hånden
+D: Gradvis hukommelsessvikt over mange år
+D: Plutselig kraftig hodepine og nakkestivhet
+E: Optikusnevritt gir tåkesyn og smerter ved øyebevegelser. Mange debuterer med attakker som går helt eller delvis tilbake. MR viser typiske forandringer i hjerne og ryggmarg.
+
+## - | 401-V26s oppg. 12 | s. 331–332
+Q: Hvilke symptomer kjennetegner Wernickes encefalopati?
+A: Forvirring, ustø gange og forstyrrede øyebevegelser
+D: Feber, nakkestivhet og lysskyhet
+D: Hviletremor, stivhet og langsomme bevegelser
+D: Ensidig lammelse og afasi
+E: Tilstanden skyldes tiaminmangel, oftest ved alkoholoverforbruk og underernæring. Den behandles med tiamin, og ubehandlet kan den gi varig hukommelsessvikt (Korsakoff).
+
+@topic bevegelse
+
+## - | - | -
+Q: Hva er typisk for et kompartmentsyndrom etter et leggbrudd?
+A: Smerte som er sterkere enn forventet og forverres når musklene strekkes passivt
+D: Smerte som bedres når foten heves og beveges
+D: Varm og rød hud med feber etter flere dager
+D: Smertefri hevelse i begge ankler
+E: Økt trykk i en muskellosje stenger blodforsyningen. Losjen kjennes hard, og nummenhet og manglende puls er sene tegn. Behandlingen er akutt kirurgisk avlastning (fasciotomi).
+
+## - | - | -
+Q: Hvordan ligger benet typisk hos en pasient med hoftebrudd?
+A: Forkortet og utadrotert
+D: Forlenget og innadrotert
+D: Helt normalt, uten feilstilling
+D: Bøyd i kneet og innadrotert
+E: Hoftebrudd rammer særlig eldre med osteoporose etter fall. Pasienten klarer ofte ikke å belaste benet. Smertelindring, skånsom forflytning og rask operasjon er viktig.
+
+## - | - | -
+Q: Hvilke symptomer gir mistanke om cauda equina-syndrom?
+A: Ryggsmerter med nummenhet i setet og underlivet, og problemer med å tømme blæren
+D: Ryggsmerter som bedres i hvile og ved varme
+D: Smerter i begge knær ved trappegang
+D: Kløende utslett langs ryggen
+E: Prolaps eller annen trykk på nerverøttene nederst i ryggmargskanalen kan gi ridebukseanestesi, urinretensjon eller inkontinens og svakhet i bena. Det krever akutt MR og eventuelt kirurgi.
+
+## - | - | -
+Q: Hva er viktig ved behandling av et åpent brudd?
+A: Dekke såret sterilt, stabilisere bruddet og gi antibiotika tidlig
+D: Skylle såret med springvann og vente med antibiotika til dagen etter
+D: Presse beinet tilbake gjennom huden med en gang
+D: La såret ligge åpent og ubehandlet for at det skal drenere
+E: Åpne brudd har høy risiko for infeksjon og osteomyelitt. Sirkulasjon, følelse og bevegelse nedenfor bruddet kontrolleres, og pasienten trenger kirurgisk revisjon.
+
+## - | 401-V26s oppg. 14 | s. 487–488
+Q: Hva skal alltid kontrolleres nedenfor et brudd etter at det er stabilisert?
+A: Sirkulasjon, følelse og bevegelse
+D: Bare temperaturen i huden
+D: Bare pulsen ved halsen
+D: Bare om pasienten har smerter
+E: En skinne eller bandasje som strammer, eller et brudd som skader kar og nerver, kan gi alvorlig iskemi. Kontrollen gjentas regelmessig, særlig ved økende smerter.
+
+## - | 401-V26s oppg. 17 | -
+Q: Hvorfor anbefales vitamin D-tilskudd til spedbarn i Norge?
+A: Morsmelk inneholder lite vitamin D, og det er lite sol store deler av året
+D: Vitamin D hindrer øreinfeksjoner
+D: Vitamin D erstatter jern i kosten
+D: Spedbarn kan ikke ta opp kalsium uten fluor
+E: Vitamin D trengs for opptak av kalsium og fosfat. Mangel gir rakitt med bløtt og deformert skjelett.
+
+@topic hud
+
+## - | - | -
+Q: Hva kjennetegner et venøst leggsår sammenlignet med et arterielt sår?
+A: Venøse sår sitter ofte på innsiden av ankelen med ødem og brunfarget hud; arterielle sår er smertefulle og sitter på tær og fot
+D: Venøse sår er alltid smertefrie og sitter på tærne
+D: Arterielle sår har mye ødem og god puls i foten
+D: Det er ingen forskjell, og begge behandles med stram kompresjon
+E: Venøse sår behandles med kompresjon og høyleie. Ved arterielle sår kan kompresjon være skadelig fordi blodforsyningen allerede er dårlig, og pasienten må utredes for karsykdom.
+
+## - | - | -
+Q: Hvorfor får personer med diabetes lett fotsår?
+A: Nerveskade gjør at de ikke kjenner skader, og dårlig blodsirkulasjon gir langsom tilheling
+D: Insulin gjør huden tynn og skjør
+D: Høyt blodsukker gir alltid soppinfeksjon mellom tærne
+D: De bruker mer fuktighetskrem enn andre
+E: Nevropati, karsykdom og økt infeksjonstendens gjør at små sår kan utvikle seg til alvorlige infeksjoner og amputasjon. Daglig inspeksjon av føttene og godt fottøy forebygger.
+
+## - | - | -
+Q: Hvordan ser en dyp (fullhuds) brannskade typisk ut?
+A: Hvit eller læraktig og nesten uten følelse
+D: Rød og svært smertefull uten blærer
+D: Rød med store, væskefylte blærer
+D: Lyserød og kløende etter et døgn
+E: Ved dype brannskader er nerveendene ødelagt. Overfladiske skader er røde og smertefulle, og delvis dype skader gir ofte blærer. Store brannskader gir stort væsketap og fare for hypovolemisk sjokk.
+
+@topic onh
+
+## - | - | -
+Q: Hvilke symptomer passer med akutt trangvinkelglaukom?
+A: Rødt, smertefullt øye med tåkesyn, ringer rundt lys, hodepine og kvalme
+D: Kløe og puss i begge øyne uten smerter
+D: Gradvis synstap uten smerter over mange år
+D: Smertefritt utfall av halve synsfeltet etter hjerneslag
+E: Trykket i øyet stiger brått fordi væsken ikke dreneres. Øyeeplet kan kjennes hardt. Det er en øyeakutt tilstand som kan gi varig synstap.
+
+## - | - | -
+Q: Hva er typisk for akutt mellomørebetennelse (otitis media) hos barn?
+A: Øresmerter og feber, ofte etter en forkjølelse, og den går ofte over av seg selv
+D: Smertefri hørselsnedsettelse hos eldre
+D: Kløe i øregangen etter bading
+D: Svimmelhet uten smerter hos voksne
+E: De fleste blir bra uten antibiotika, men små barn, barn med høy feber eller rennende ører vurderes for behandling. Hevelse bak øret kan tyde på mastoiditt.
+
+## - | - | -
+Q: Hva er riktig førstehjelp ved neseblødning?
+A: Sitte foroverbøyd og klemme over den bløte delen av nesen i 10–15 minutter
+D: Legge seg ned på ryggen med hodet bakover
+D: Putte is i munnen og svelge blodet
+D: Blåse kraftig i nesen hvert minutt
+E: De fleste neseblødninger kommer fra fremre del av neseskilleveggen. Hodet bakover gjør at blodet renner ned i svelget og gir kvalme. Langvarig blødning kan gi betydelig blodtap, særlig hos eldre på blodfortynnende.
+
+## - | SL-H25 kortsvar 11 | -
+Q: Hva er typisk for en abscess ved mandlene (peritonsillær abscess)?
+A: Sterke, ensidige halssmerter, problemer med å gape og «grøtete» stemme
+D: Bjeffende hoste og stridor om natten
+D: Smertefri hevelse på begge sider av halsen
+D: Kløe i halsen og nysing
+E: Abscessen kommer ofte etter en streptokokkhalsbetennelse. Den må tømmes og behandles med antibiotika, og den kan true luftveien.
+
+## barneluftveier | 401-V26s oppg. 16 | s. 362
+Q: Hvilke tiltak lindrer akutt laryngitt hos barn?
+A: Holde barnet rolig, kald luft og kortison, og racemisk adrenalin ved alvorlige tilfeller
+D: Antibiotika i to uker
+D: Legge barnet flatt og undersøke svelget grundig med spatel
+D: Varm, fuktig badstue og hostedempende legemidler
+E: Uro øker luftbehovet og forverrer stridor. Kortison demper hevelsen i timene etter, og inhalert adrenalin gir rask, men kortvarig effekt.
+
+@topic kvinne
+
+## - | - | -
+Q: Hva skiller placenta previa fra morkakeløsning (abruptio placentae)?
+A: Placenta previa gir smertefri, lysrød blødning; morkakeløsning gir smerter og hard livmor
+D: Placenta previa gir alltid sterke smerter og sjokk
+D: Morkakeløsning gir aldri blødning eller smerter
+D: Begge gir bare blødning i første trimester
+E: Ved morkakeløsning kan blødningen være skjult bak morkaken, så sjokket kan være større enn den synlige blødningen tilsier. Begge tilstander er akutte og truer mor og barn.
+
+## - | - | -
+Q: En ung kvinne får plutselige, kraftige smerter på den ene siden nederst i magen med kvalme. Hvilken gynekologisk tilstand må mistenkes i tillegg til ekstrauterin graviditet?
+A: Eggstokktorsjon
+D: Livmorhalskreft
+D: Overgangsalder
+D: Brystbetennelse
+E: Eggstokken vrir seg og mister blodtilførselen, ofte på grunn av en cyste. Det krever rask operasjon for å redde eggstokken.
+
+## - | - | -
+Q: Hva er en viktig senkomplikasjon av underlivsbetennelse (salpingitt) med klamydia?
+A: Nedsatt fruktbarhet og økt risiko for ekstrauterin graviditet
+D: Livmorhalskreft innen et år
+D: Høyt blodtrykk i svangerskapet
+D: Brystkreft
+E: Betennelsen kan gi arr i eggledere. Typiske symptomer er smerter nederst i magen, feber, utflod og blødningsforstyrrelser, men mange klamydiainfeksjoner gir lite symptomer.
+
+## - | - | -
+Q: Hvilket funn i brystet bør gi mistanke om brystkreft?
+A: En fast kul, inndratt hud eller brystvorte, eller blodig sekresjon fra brystvorten
+D: Ømme bryster før menstruasjon på begge sider
+D: Rødme og feber hos en kvinne som ammer
+D: Strekkmerker på huden etter graviditet
+E: Brystkreft er den vanligste kreftformen hos kvinner. Mammografiscreening oppdager svulster før de kjennes. Rødme og feber ved amming tyder heller på mastitt.
+
+## fodsel | 401-V26 oppg. 1; K-V26 oppg. 13 | s. 432
+Q: Hva kjennetegner latensfasen i fødselen?
+A: Tidlig del av åpningsfasen der livmorhalsen modnes og åpner seg langsomt
+D: Fasen der barnet presses ut gjennom fødselskanalen
+D: Fasen der morkaken løsner og kommer ut
+D: Tiden etter fødselen da livmoren trekker seg sammen
+E: I latensfasen er riene ofte uregelmessige. I den aktive fasen blir riene sterkere og hyppigere, og åpningen går raskere.
+
+## - | K-V26 oppg. 4 | s. 427
+Q: Hvorfor bør kvinner med langvarig hyperemesis gravidarum få tiamin?
+A: Langvarig oppkast og lite matinntak kan gi tiaminmangel og Wernickes encefalopati
+D: Tiamin stopper oppkastet umiddelbart
+D: Tiamin forebygger preeklampsi
+D: Tiamin erstatter behovet for væske
+E: Kroppens tiaminlager er lite. Glukose uten tiamin kan forverre tilstanden hos en underernært pasient.
+
+@topic barn
+
+## - | - | -
+Q: Hvorfor skal et spedbarn under tre måneder med feber alltid vurderes av lege?
+A: De har økt risiko for alvorlig bakteriell infeksjon og kan ha få andre symptomer
+D: Feber er alltid ufarlig hos spedbarn
+D: Spedbarn kan ikke få feber av virus
+D: Feber hos spedbarn skyldes oftest tannfrembrudd
+E: Det umodne immunforsvaret gjør at sepsis, urinveisinfeksjon og hjernehinnebetennelse kan utvikle seg raskt og med uspesifikke tegn som slapphet og dårlig matlyst.
+
+## - | - | -
+Q: Hva er typisk for invaginasjon hos småbarn?
+A: Anfall med kraftige magesmerter der barnet blir blekt, gråter og trekker opp bena
+D: Bjeffende hoste og stridor om natten
+D: Kløende utslett og feber
+D: Smertefri, vannig diaré i flere uker
+E: En del av tarmen skyves inn i seg selv og kan gi ileus og avklemt blodforsyning. Blod og slim i avføringen er et sent tegn. Tilstanden krever rask behandling på sykehus.
+
+## - | - | -
+Q: Hva bestemmer riktig dose paracetamol til barn?
+A: Barnets vekt
+D: Bare barnets alder
+D: Hvor høy feberen er
+D: Foreldrenes vekt
+E: Dosen beregnes i milligram per kilo kroppsvekt. Feil dose, for eksempel ved å kombinere flere preparater med paracetamol, kan gi leverskade.
+
+## - | - | -
+Q: Hva kjennetegner vannkopper?
+A: Kløende blæreutslett i ulike stadier, ofte med lett feber, som smitter lett
+D: Bjeffende hoste og inspiratorisk stridor
+D: Petekkier som ikke blekner ved trykk
+D: Skjellende plakk på albuer og knær
+E: Vannkopper skyldes varicella-zoster-virus. Utslettet kommer i bølger, så man ser røde prikker, blærer og skorper samtidig. Senere kan viruset gi helvetesild.
+
+## - | 401-V26 oppg. 10 | -
+Q: Hvordan sjekker du om et utslett hos et febersykt barn blekner ved trykk?
+A: Presser et glass mot huden og ser om flekkene forsvinner
+D: Varmer huden med en hårføner
+D: Drar i huden til flekkene blir borte
+D: Smører på fuktighetskrem og venter en time
+E: Petekkier og purpura forsvinner ikke ved trykk (glassprøven). Et febersykt barn med slikt utslett kan ha meningokokksepsis og trenger akutt hjelp.
+
+@topic geriatri
+
+## - | - | -
+Q: Hva menes med skrøpelighet hos eldre?
+A: Redusert reservekapasitet i flere organer, slik at små påkjenninger gir stort funksjonsfall
+D: At personen er over 80 år
+D: At personen har én kronisk sykdom
+D: At personen bor på sykehjem
+E: Skrøpelige eldre har svakere muskler, langsommere gange, lav vekt og nedsatt utholdenhet. Ved akutt sykdom får de lett delirium, fall og akutt funksjonssvikt.
+
+## eldre | 401-V26s oppg. 9 | -
+Q: Hvorfor er det viktig å vite hvordan en eldre pasient fungerer til vanlig?
+A: Det gjør det mulig å oppdage akutt funksjonsfall, som kan være eneste tegn på alvorlig sykdom
+D: Det er bare viktig for å planlegge sykehjemsplass
+D: Det har ingen betydning for vurderingen av akutt sykdom
+D: Fordi eldre alltid fungerer dårligere om kvelden
+E: Pårørende og hjemmetjeneste kan fortelle om vanlig funksjon. En pasient som plutselig ikke klarer å gå eller er forvirret, skal utredes for akutt årsak.
+
+## - | - | -
+Q: Hva er et viktig tiltak når en skrøpelig eldre bruker mange legemidler?
+A: En systematisk legemiddelgjennomgang for å fjerne unødvendige og uheldige legemidler
+D: Å legge til et nytt legemiddel mot hver bivirkning
+D: Å doble dosene fordi eldre bryter ned legemidler raskt
+D: Å stoppe alle legemidler samtidig uten vurdering
+E: Polyfarmasi gir risiko for interaksjoner, fall, delirium og nyresvikt. Legemidler med antikolinerg effekt, benzodiazepiner og NSAIDs er særlig uheldige hos eldre.
+
+## - | 401-V26s oppg. 8 | -
+Q: Hva skiller demens fra delirium?
+A: Demens utvikler seg gradvis over måneder til år; delirium kommer akutt og svinger gjennom døgnet
+D: Demens kommer alltid akutt etter en infeksjon
+D: Delirium er en varig tilstand som ikke går over
+D: Det er ingen forskjell, begrepene betyr det samme
+E: Pasienter med demens har økt risiko for delirium. En akutt forverring hos en person med demens skal derfor utredes for utløsende årsak.
+
+@topic farma
+
+## - | - | -
+Q: Hvorfor gis glukagon intramuskulært ved alvorlig hypoglykemi uten venetilgang?
+A: Glukagon frigjør glukose fra leverens glykogenlager
+D: Glukagon inneholder sukker som tas opp i muskelen
+D: Glukagon øker insulinproduksjonen
+D: Glukagon gjør at nyrene holder tilbake glukose
+E: Glukagon virker dårligere når glykogenlagrene er tomme, for eksempel ved alkoholpåvirkning eller underernæring. Når pasienten våkner, skal han spise for å fylle lagrene.
+
+## - | - | -
+Q: Hva er riktig om antibiotikavalg ved penicillinallergi?
+A: Man velger et annet antibiotikum, for eksempel en makrolid eller klindamycin, etter infeksjonstype
+D: Man gir penicillin likevel, bare i lavere dose
+D: Man gir antihistamin og penicillin samtidig
+D: Man unngår all antibiotikabehandling
+E: Mange som oppgir penicillinallergi har ikke ekte allergi, men ved kjent alvorlig reaksjon skal penicilliner unngås. Valget styres av hvilken bakterie som er sannsynlig.

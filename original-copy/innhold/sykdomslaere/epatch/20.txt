@@ -1,0 +1,99 @@
+## 1 Hva skiller
+E: Ved diffusjon sprer oppløste stoffer seg fra der det er mye til der det er lite, som en dråpe saft i et glass vann. Ved osmose er det vannet som flytter seg gjennom en membran, mot siden med flest oppløste partikler.
+H: Diffusjon = stoffet flytter seg. Osmose = vannet flytter seg.
+## 2 Hva kjennetegner
+E: Isoton betyr samme konsentrasjon som blodet. Da trekker væsken verken vann ut av eller inn i cellene. NaCl 9 mg/ml og Ringer-acetat blir derfor værende i blodbanen og vevet rundt.
+H: Isoton = samme som plasma, cellene påvirkes ikke.
+## 3 En pasient
+E: Pasienten har mistet væske, og blodbanen er for tom. En isoton krystalloid som Ringer-acetat fyller blodbanen raskest, fordi den blir værende utenfor cellene.
+H: Hypovolemi: gi isoton krystalloid som Ringer-acetat.
+## 4 Hvilke blodprøver
+E: Oppkast tømmer kroppen for vann, natrium, kalium og saltsyre (klorid). Disse må måles, og kreatinin viser om nyrene har tatt skade av dehydreringen.
+H: Oppkast: mål natrium, kalium, klorid og kreatinin.
+## 5 En eldre
+E: Når en eldre drikker for lite, mister kroppen mer vann enn salt. Natrium i blodet blir da for høyt. Det kalles hyperton dehydrering, og cellene skrumper, særlig i hjernen.
+H: Drikker for lite → høyt natrium → hyperton dehydrering.
+## 6 Hva kalles
+E: Kuleformede bakterier kalles kokker. Ligger de i kjeder, er det streptokokker, og i klaser er det stafylokokker.
+H: Kule = kokk. Kjede = strepto. Klase = stafylo.
+## 7 Hva er
+E: Infeksjon betyr at mikrober har trengt inn og formerer seg. Inflammasjon er kroppens betennelsesreaksjon, og den kan også komme uten mikrober, for eksempel etter et slag, en brannskade eller ved autoimmun sykdom.
+H: Infeksjon = mikrober. Inflammasjon = kroppens reaksjon.
+## 8 Hva betyr
+E: Virulens sier hvor farlig en mikrobe er, altså hvor lett den gir sykdom og hvor alvorlig. En svært virulent bakterie kan gjøre friske folk alvorlig syke.
+H: Virulens = hvor sykdomsfremkallende mikroben er.
+## 9 Hva er
+E: Petekkier er små røde eller lilla prikker i huden fra små blødninger. Fordi blodet ligger utenfor blodårene, forsvinner de ikke når du trykker. Sammen med feber kan det være meningokokksepsis.
+H: Petekkier blekner ikke ved trykk.
+## 10 Hva betyr
+E: MIC er den laveste konsentrasjonen av et antibiotikum som stopper veksten av bakterien. Lav MIC betyr at bakterien er følsom, høy MIC at den tåler mye og kan være resistent.
+H: MIC = minste konsentrasjon som stopper veksten.
+## 11 Hvorfor er
+E: Transplanterte må bruke medisiner som demper immunforsvaret, så det nye organet ikke avstøtes. Men det er T-cellene som holder virus og kreftceller i sjakk, så risikoen for virusinfeksjoner og noen krefttyper øker.
+H: Dempede T-celler gir mer virus og kreft.
+## 12 Hva er
+E: Basale smitteverntiltak, som håndhygiene og hostehygiene, bruker du hos alle pasienter, hele tiden. Isolering kommer i tillegg når en pasient har eller kan ha en smitte som må holdes inne.
+H: Basale tiltak: alltid og for alle. Isolering: i tillegg ved smitte.
+## 13 Hva avgjør
+E: Hvordan mikroben smitter, bestemmer beskyttelsen. Kontaktsmitte krever frakk og hansker, dråpesmitte krever i tillegg munnbind nær pasienten, og luftsmitte krever undertrykksrom og åndedrettsvern.
+H: Smittemåten bestemmer isoleringen.
+## 14 Hva er
+E: CRP lages i leveren når kroppen har en betennelse eller infeksjon, og stiger etter 6–12 timer. CRP viser at noe er galt, men ikke hva, så det må tolkes sammen med pasienten.
+H: CRP fra leveren viser betennelse, ikke årsaken.
+## 15 Hva er
+E: Stivkrampebakterien finnes i jord og kommer inn gjennom skitne sår. Den lager et giftstoff som gir stive, smertefulle kramper, først i kjeven. Vaksine beskytter, så sjekk vaksinestatus ved skitne sår.
+H: Skittent sår: sjekk stivkrampevaksinen.
+## 16 Hva betyr
+E: Antibiotikastyring betyr å bruke antibiotika riktig: riktig middel, riktig dose og så kort tid som mulig. Målet er å behandle pasienten godt uten å skape mer resistens.
+H: Riktig middel, riktig dose, kortest mulig.
+## 17 Hvilken påstand
+E: Bakterier er prokaryote: enkle celler uten cellekjerne. Sopp og parasitter er eukaryote med cellekjerne, som våre egne celler. Virus er ikke celler i det hele tatt.
+H: Bakterie = prokaryot, uten cellekjerne.
+## 18 Hva er
+E: NEWS er et skåringssystem for alle pasienter som fanger opp når noen blir dårligere. qSOFA brukes når du mistenker infeksjon, for å se om pasienten har høy risiko for sepsis.
+H: NEWS = alle pasienter. qSOFA = mistenkt infeksjon.
+## 19 Hvilket tiltak
+E: Smittemåten er hvordan smitten flytter seg fra én til en annen, ofte via hender. God håndhygiene og riktig bruk av hansker og frakk bryter kjeden akkurat der.
+H: Håndhygiene bryter smittemåten i smittekjeden.
+## 20 En 70-åring
+E: Høy respirasjonsfrekvens, lav metning, høy puls og sløvhet sammen med infeksjon betyr høy risiko for sepsis. Han trenger oksygen, blodkulturer og antibiotika raskt.
+H: Infeksjon + rask pust + sløvhet = sepsisfare. Antibiotika raskt.
+## 21 Hvilken bivirkning
+E: Gentamicin kan skade nyrene og hørselen hvis nivået i blodet blir for høyt. Derfor måles konsentrasjonen i blodet og kreatinin under behandlingen.
+H: Gentamicin: følg med på nyrer og hørsel.
+## 22 Hvilke helsetjenesteassosierte
+E: Kateteret er en motorvei for bakterier inn i blæra. Sengeleie gir også dårlig ventilasjon av lungene (lungebetennelse) og trykk på huden (trykksår). Fjern kateteret tidlig og mobiliser pasienten.
+H: Kateter og sengeleie: urinveier, lunger og trykksår.
+## 23 En inneliggende
+E: MRSA smitter mest via kontakt med hender, utstyr og flater. Pasienten skal derfor ha enerom med kontaktsmitteregime, og personalet bruker frakk og hansker og har god håndhygiene.
+H: MRSA = kontaktsmitte: enerom, frakk, hansker og håndhygiene.
+## 24 Hvilke celler
+E: Nerveceller og hjertemuskelceller deler seg nesten ikke etter fødselen. Dør de, kan de ikke erstattes, så skaden heler med arrvev, for eksempel etter hjerteinfarkt.
+H: Nerveceller og hjertemuskelceller er permanente.
+## 25 Hvilke kreftformer
+E: Prostatakreft er den vanligste kreftformen hos menn i Norge, og brystkreft hos kvinner.
+H: Menn: prostata. Kvinner: bryst.
+## 26 Hva betyr
+E: Kreft oppstår sjelden av én årsak. Flere genskader hoper seg opp over tid, og både arv, alder, røyking, stråling og andre miljøfaktorer bidrar.
+H: Kreft = mange skader over tid, arv og miljø sammen.
+## 27 Hvilke typer
+E: Tre typer gener rammes: onkogener som gir gass til celledeling, tumorsuppressorgener som skulle bremset, og reparasjonsgener som skulle rettet opp feil i arvestoffet.
+H: Gassen står fast, bremsen og reparasjonen svikter.
+## 28 Hvorfor har
+E: De som har hatt kreft, har ofte fortsatt de samme risikofaktorene, som røyking eller arvelige genfeil. I tillegg kan cellegift og stråling selv skade arvestoffet og gi ny kreft.
+H: Samme risikofaktorer, og behandlingen kan gi ny kreft.
+## 29 Hva er
+E: Ved Downs syndrom har personen tre kopier av kromosom 21 i stedet for to (trisomi 21). Det er en kromosomfeil, og risikoen øker med mors alder.
+H: Downs syndrom = trisomi 21.
+## 30 Hva betyr
+E: Ved recessiv arv må barnet få det syke genet fra både mor og far for å bli sykt. Foreldrene er som regel friske bærere, og hvert barn har 25 % risiko.
+H: Recessiv = trenger to syke gener. To bærere gir 25 % risiko.
+## 31 Hvilken faktor
+E: Et sår trenger blod for å få oksygen, næring og forsvarsceller. Dårlig sirkulasjon, for eksempel hos røykere og diabetikere, er derfor det som hemmer tilhelingen mest.
+H: Et sår trenger blod for å gro.
+## 32 Hva betyr
+E: Fullstendig heling betyr at skadet vev erstattes av det samme vevet, så det blir som før. Det skjer når cellene kan dele seg og skaden er liten, som ved et lite kutt.
+H: Restitusjon = som før. Arr = reparasjon med bindevev.
+## 33 Hva kjennetegner
+E: Kronisk betennelse varer i uker til år fordi årsaken ikke forsvinner. Den drives av lymfocytter og makrofager, ødelegger vev og gir arr.
+H: Kronisk betennelse: varer lenge, lymfocytter og makrofager, arr.

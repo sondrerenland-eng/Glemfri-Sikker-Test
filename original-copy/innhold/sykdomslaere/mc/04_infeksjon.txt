@@ -1,0 +1,323 @@
+@topic infeksjon
+
+## - | - | -
+Q: Hvilken celle er hovedmålet for HIV?
+V: Hvilke immunceller ødelegges gradvis ved ubehandlet HIV-infeksjon?
+A: T-hjelpecellen (CD4+)
+D: Den cytotoksiske T-cellen (CD8+)
+D: B-lymfocytten
+D: Den røde blodcellen
+D: Nøytrofile granulocytter
+E: HIV angriper T-hjelpecellene (CD4), som er dirigentene i immunforsvaret. Når de blir få, svikter forsvaret, og pasienten får infeksjoner som friske sjelden får. Da kalles det AIDS.
+H: HIV → færre CD4-celler → AIDS.
+M: Når CD4-tallet faller, svikter både cellulær og humoral immunitet. Pasienten blir utsatt for opportunistiske infeksjoner, og sykdommen kalles da AIDS.
+
+## infeksjon | SL-H25 Del 8 oppg. 1; 301-H25 oppg. 12 | s. 50–73
+Q: Hva er en viktig forskjell mellom bakterier og virus?
+V: Hva skiller virus fra bakterier?
+A: Bakterier kan dele seg på egen hånd, mens virus bare kan formere seg inne i en levende celle
+D: Virus er større enn bakterier og kan ses i vanlig mikroskop
+D: Både bakterier og virus kan behandles effektivt med antibiotika
+D: Virus har eget stoffskifte og cellevegg som antibiotika angriper
+D: Bakterier finnes bare i tarmen, mens virus finnes overalt
+E: En bakterie er en hel, levende celle som kan formere seg selv, og antibiotika kan angripe den. Et virus er bare arvestoff i en kappe og må kapre en av kroppens celler for å lage kopier av seg selv.
+H: Bakterie = egen celle. Virus = trenger vertscelle.
+M: En bakterie er én celle med eget stoffskifte og en cellevegg som antibiotika kan angripe. Et virus er bare arvestoff (DNA eller RNA) i en proteinkappe, og må kapre en vertscelle for å lage nye viruspartikler.
+
+## infeksjon | SL-H25 Del 8 oppg. 1; 301-H25 oppg. 12 | -
+Q: Hvilken av disse infeksjonene skyldes et virus?
+V: Hvilken infeksjon vil ikke ha effekt av antibiotika fordi den skyldes virus?
+A: Influensa
+D: Tuberkulose
+D: Streptokokk-halsbetennelse
+D: Urinveisinfeksjon med E. coli
+D: Borreliose
+E: Influensa skyldes influensavirus. Tuberkulose, streptokokk-halsbetennelse og de fleste urinveisinfeksjoner skyldes bakterier.
+H: Influensa = virus.
+
+## infeksjon | 301-H25 oppg. 12 | -
+Q: Hvorfor skal ikke en vanlig forkjølelse behandles med antibiotika?
+V: En pasient med forkjølelse ber om antibiotika. Hvorfor hjelper det ikke?
+A: Den skyldes virus, og antibiotika virker bare mot bakterier
+D: Antibiotika virker for sterkt mot virus og skader slimhinnene
+D: Forkjølelse skyldes sopp, som antibiotika ikke virker på
+D: Antibiotika er ikke godkjent for bruk mot luftveisplager
+D: Forkjølelsen går over før antibiotikaen rekker å virke
+E: Forkjølelse skyldes virus, og antibiotika virker bare på bakterier. Antibiotika gir da bare bivirkninger og mer resistens, uten å gjøre pasienten friskere.
+H: Antibiotika virker ikke på virus.
+M: Unødvendig antibiotika gir bivirkninger og resistens uten å påvirke virusinfeksjonen. Noen virusinfeksjoner kan behandles med antivirale midler, for eksempel influensa, herpes og HIV.
+
+## - | SL-H25 kortsvar 9 | -
+Q: Hvilken bakterie er den vanligste årsaken til urinveisinfeksjon?
+V: Hvilken mikrobe finner man oftest i urinen ved blærebetennelse?
+A: Escherichia coli
+D: Staphylococcus aureus
+D: Streptococcus pneumoniae
+D: Haemophilus influenzae
+D: Candida albicans
+E: E. coli er en vanlig tarmbakterie. Hos kvinner er urinrøret kort og ligger nær endetarmen, så bakterien lett kan vandre opp i blæra.
+H: Urinveisinfeksjon: oftest E. coli fra egen tarm.
+M: E. coli fra tarmfloraen står for de fleste ukompliserte urinveisinfeksjonene. Kvinner er mer utsatt fordi urinrøret er kort og ligger nær endetarmsåpningen.
+
+## - | SL-H25 kortsvar 11 | -
+Q: Hvilken komplikasjon kan følge en ubehandlet streptokokkinfeksjon i halsen?
+V: Hvilke senkomplikasjoner kan en streptokokkhalsbetennelse gi uten behandling?
+A: Revmatisk feber eller glomerulonefritt
+D: Diabetes type 2 og høyt kolesterol i blodet
+D: Multippel sklerose eller myasthenia gravis
+D: Parkinsons sykdom eller Alzheimers sykdom
+D: Astma og kronisk bronkitt
+E: Noen uker etter en halsbetennelse med streptokokker kan immunforsvaret angripe kroppens eget vev. Det kan gi revmatisk feber (ledd og hjerte) eller betennelse i nyrene (glomerulonefritt).
+H: Streptokokker i halsen → senkomplikasjoner i hjerte, ledd og nyrer.
+M: Gruppe A-streptokokker kan gi immunologiske senkomplikasjoner i ledd, hjerte og nyrer. Lokalt kan det også oppstå en abscess ved mandlene (peritonsillær abscess).
+
+## - | - | -
+Q: Hvilken bakterie er den vanligste årsaken til lungebetennelse utenfor sykehus?
+V: Hvilken mikrobe gir oftest lungebetennelse hos personer som ikke er innlagt på sykehus?
+A: Streptococcus pneumoniae (pneumokokker)
+D: Escherichia coli (tarmbakterie)
+D: Clostridioides difficile (sporedannende tarmbakterie)
+D: Neisseria meningitidis (meningokokker)
+D: Pseudomonas aeruginosa (sykehusbakterie)
+E: Pneumokokker er den vanligste årsaken til bakteriell lungebetennelse hos folk som blir syke hjemme. De er fortsatt følsomme for penicillin i Norge, så det er førstevalget.
+H: Lungebetennelse utenfor sykehus: pneumokokker og penicillin.
+M: Pneumokokker er den hyppigste årsaken til bakteriell pneumoni og behandles i Norge oftest med penicillin.
+
+## - | SL-H25 Del 8 oppg. 2 | -
+Q: Hvordan gjør β-laktamase bakterier resistente?
+V: Hva gjør enzymet β-laktamase, som hjelper bakterier å overleve penicillin?
+A: Det kløyver β-laktamringen, slik at penicilliner og cefalosporiner mister virkningen
+D: Det pumper antibiotika aktivt ut av bakterien gjennom cellemembranen
+D: Det endrer bakteriens ribosomer så antibiotika ikke binder
+D: Det gjør cellemembranen tett slik at ingen stoffer slipper inn
+D: Det gjør bakterien om til en sporeform som tåler antibiotika
+E: Penicilliner og cefalosporiner har en ring (β-laktamringen) som er selve våpenet. Bakterier med β-laktamase lager et enzym som klipper opp ringen, så antibiotikumet ikke virker.
+H: β-laktamase klipper i stykker penicillinet.
+M: Enzymatisk inaktivering er én av flere resistensmekanismer. De andre er effluxpumper, endret målmolekyl, redusert permeabilitet og alternative metabolske veier.
+
+## - | SL-H25 Del 8 oppg. 2 | -
+Q: Hva er en effluxpumpe?
+V: Hvordan virker en effluxpumpe som resistensmekanisme?
+A: Et protein i bakteriens membran som pumper antibiotika ut av cellen
+D: Et enzym som bryter ned penicillin før det når målet sitt
+D: En pumpe som henter næring inn i bakterien fra omgivelsene
+D: Et antistoff som binder seg til bakterier og merker dem for fagocytose
+D: Et protein som endrer bindingsstedet for antibiotika på ribosomet
+E: En effluxpumpe er som en lensepumpe i bakteriens vegg: antibiotika som kommer inn, pumpes ut igjen før det rekker å virke. Én pumpe kan fjerne flere typer antibiotika.
+H: Effluxpumpe pumper antibiotika ut av bakterien.
+M: Effluxpumper senker konsentrasjonen av antibiotika inne i bakterien, slik at virkningen blir svakere. Mange pumper kan fjerne flere ulike antibiotika og gi multiresistens.
+
+## - | - | -
+Q: Hva er MRSA?
+V: Hva står MRSA for?
+A: Staphylococcus aureus som er resistent mot meticillin og andre β-laktamer
+D: En virusvariant av influensa som ikke svarer på vaksine
+D: En gruppe A-streptokokk som gir halsbetennelse og skarlagensfeber
+D: En sopp som vokser på huden hos pasienter på sykehus
+D: En tarmbakterie som lager enzymer som bryter ned cefalosporiner
+E: MRSA er gule stafylokokker som har endret låsen der penicillin skal feste seg. Derfor virker ikke meticillin eller andre penicillinlignende midler, og pasienten trenger egne smitteverntiltak.
+H: MRSA = gule stafylokokker som tåler penicillingruppen.
+M: MRSA har et endret penicillinbindende protein, så β-laktamene ikke fester seg. Det er et eksempel på resistens ved endret målmolekyl og krever egne smittevernrutiner.
+
+## - | - | -
+Q: Hva betyr det at en bakterie er ESBL-produserende?
+V: En urinprøve viser ESBL-produserende E. coli. Hva betyr det?
+A: Den lager enzymer som bryter ned penicilliner og cefalosporiner
+D: Den er resistent mot alle vanlige desinfeksjonsmidler
+D: Den lager toksiner som gir alvorlig, blodig diaré
+D: Den mangler cellevegg og påvirkes derfor ikke av noen penicilliner
+D: Den er resistent mot meticillin
+E: ESBL er enzymer som bryter ned både penicilliner og mange cefalosporiner. Tarmbakterier med ESBL gir ofte urinveisinfeksjoner som er vanskelige å behandle med vanlige tabletter.
+H: ESBL = tarmbakterier som bryter ned mange β-laktamer.
+M: ESBL betyr «extended spectrum beta-lactamase». ESBL-produserende tarmbakterier gir infeksjoner som er vanskeligere å behandle, ofte urinveisinfeksjoner.
+
+## - | SL-H25 Del 8 oppg. 2 | -
+Q: Hvordan bidrar vi best til å bremse utviklingen av antibiotikaresistens?
+V: Hva er det viktigste vi kan gjøre for å hindre at bakterier blir resistente?
+A: Bruke antibiotika bare når det trengs, og velge smalspektrede midler når det er mulig
+D: Gi bredspektrede antibiotika ved alle luftveisinfeksjoner for sikkerhets skyld
+D: Behandle virusinfeksjoner med antibiotika for å hindre komplikasjoner
+D: Bytte antibiotikum hver dag så bakteriene ikke rekker å tilpasse seg
+D: Gi lavere doser over lengre tid så bakteriene venner seg gradvis til det
+E: Hver gang vi bruker antibiotika, overlever de mest motstandsdyktige bakteriene. Derfor bør vi bare bruke antibiotika når det trengs, og helst smalspektret penicillin som rammer få bakterier.
+H: Bare når det trengs, og så smalt som mulig.
+M: All antibiotikabruk gir seleksjonspress. Smalspektret penicillin er førstevalg ved mange infeksjoner i Norge nettopp for å begrense resistens. God hygiene hindrer spredning av resistente bakterier.
+
+## - | 301-H26 oppg. 5 | -
+Q: Hva skiller en abscess fra cellulitt?
+V: Hva er riktig om abscess og cellulitt?
+A: Abscess er en avgrenset pussansamling; cellulitt er en diffus infeksjon i huden
+D: Cellulitt skyldes alltid virus, mens abscesser alltid skyldes sopp
+D: Abscess behandles bare med antibiotika, cellulitt bare med drenasje
+D: Cellulitt er en betennelse i fettvevet uten at det er infeksjon
+D: Abscess er en blodansamling, cellulitt er en væskeansamling under huden
+E: En abscess er en avgrenset lomme med puss, som en kul du kan kjenne. Cellulitt er en infeksjon som brer seg utover i huden uten tydelig grense, med rødme, varme og hevelse.
+H: Abscess = pusslomme. Cellulitt = utbredt rødme i huden.
+M: Abscesser skyldes ofte Staphylococcus aureus, cellulitt oftest streptokokker (noen ganger S. aureus). Typisk ved cellulitt er rødme, varme, hevelse og ofte feber.
+
+## - | 301-H26 oppg. 5 | -
+ID: infeksjon-51ceb19
+Q: Hvilket tiltak er avgjørende når en pasient har en abscess?
+V: En pasient har en stor, fluktuerende byll. Hva er viktigst i behandlingen?
+A: Drenasje: åpne abscessen og tømme ut pussen
+D: Kalde omslag og hvile til den går over av seg selv
+D: Antivirale midler i en til to uker
+D: Antihistamin og steroidkrem på huden
+D: Steroidtabletter i en uke
+E: Antibiotika kommer dårlig inn i en lukket pusslomme. Derfor må abscessen åpnes og tømmes. Antibiotika gis i tillegg hvis infeksjonen sprer seg eller pasienten har feber.
+H: Puss skal ut: abscessen må dreneres.
+M: Antibiotika trenger dårlig inn i en pusshule. Drenasje er hovedbehandlingen, og antibiotika gis i tillegg ved spredning, feber eller hos utsatte pasienter. Cellulitt behandles med antibiotika, typisk penicillin.
+
+## - | 301-H26 oppg. 6 | -
+Q: Hva er en opportunistisk infeksjon?
+V: Hva kjennetegner en opportunistisk infeksjon?
+A: En infeksjon som sjelden rammer friske, men gir sykdom ved svekket immunforsvar
+D: En infeksjon som smitter via blod og sprøyter mellom rusbrukere
+D: En infeksjon som oppstår etter innleggelse på sykehus
+D: En infeksjon som kommer tilbake fordi antibiotikakuren ble avsluttet for tidlig
+D: En infeksjon som bare rammer barn under fem år
+E: Opportunistiske mikrober benytter sjansen når forsvaret er svekket. Hos friske gjør de lite skade, men hos for eksempel HIV-pasienter eller transplanterte kan de gi alvorlig sykdom.
+H: Opportunistisk = utnytter et svakt immunforsvar.
+M: Eksempler er Pneumocystis-pneumoni og candidainfeksjon i spiserøret hos pasienter med HIV/AIDS, og sopp- og CMV-infeksjoner etter transplantasjon.
+
+## - | 301-H26 oppg. 6 | -
+Q: Hvilken pasient er mest utsatt for opportunistiske infeksjoner?
+V: Hos hvilken pasient må du være mest på vakt for uvanlige infeksjoner?
+A: En pasient som får cellegift og har lave nøytrofile granulocytter
+D: En frisk 25-åring som trener mye og sover lite
+D: En gravid kvinne med et normalt og ukomplisert svangerskap
+D: En pasient med velregulert høyt blodtrykk på ACE-hemmer
+D: En eldre mann med godt behandlet lavt stoffskifte
+E: Nøytrofile er førstelinjeforsvaret mot bakterier og sopp. Cellegift kan slå dem nesten helt ut, og da kan selv harmløse mikrober gi livstruende infeksjoner.
+H: Cellegift + feber = mulig nøytropen sepsis. Det haster.
+M: Nøytropeni etter cellegift, HIV/AIDS, immundempende behandling etter transplantasjon og høydose kortison svekker forsvaret, slik at ellers harmløse mikrober kan gi alvorlig sykdom.
+
+## - | 301-H26 oppg. 11 | -
+Q: Hva er sepsis?
+V: Hvilken definisjon av sepsis er riktig?
+A: Livstruende organsvikt forårsaket av kroppens respons på en infeksjon
+D: Bakterier i blodet hos en pasient uten noen symptomer
+D: En lokal infeksjon i huden med rødme, varme og hevelse
+D: En allergisk reaksjon på antibiotika med utslett og feber
+D: En infeksjon som har spredt seg til lymfeknutene
+E: Ved sepsis reagerer kroppen så kraftig på en infeksjon at den skader egne organer. Tegn er rask pust, lavt blodtrykk, forvirring, lav metning og lite urin. Antibiotika og væske må gis tidlig.
+H: Sepsis = infeksjon + organsvikt.
+
+## - | - | -
+Q: Hvorfor kan infeksjon med gramnegative bakterier lettere gi septisk sjokk?
+V: Hva gjør at gramnegative bakterier som E. coli lett gir septisk sjokk?
+A: Celleveggen inneholder endotoksin som utløser en kraftig betennelsesreaksjon
+D: Gramnegative bakterier er alltid resistente mot alle antibiotika
+D: Gramnegative bakterier kan bare formere seg inne i blodbanen
+D: Gramnegative bakterier produserer store mengder histamin
+D: De har en tykk cellevegg som immunforsvaret ikke kan angripe
+E: Gramnegative bakterier, som E. coli, har giftstoffet endotoksin i celleveggen. Når bakteriene dør, frigjøres det og setter i gang en voldsom betennelse som gjør blodårene vide og lekke.
+H: Gramnegative → endotoksin → septisk sjokk.
+M: Endotoksin frigjøres når bakteriene dør og aktiverer store mengder cytokiner. Det gir vasodilatasjon, kapillærlekkasje og aktivert koagulasjon. Typiske eksempler er E. coli og Klebsiella.
+
+## - | - | -
+Q: Hvilken beskrivelse av smitteveier er riktig?
+V: Hvilken kombinasjon av mikrobe og smittevei er riktig?
+A: Norovirus smitter fekalt-oralt; hepatitt B via blod og seksuell kontakt
+D: Tuberkulose smitter via mat; HIV smitter via hoste og nysing
+D: Influensa smitter først og fremst via blodoverføring
+D: Hepatitt A smitter via blod; norovirus via myggstikk
+D: Norovirus smitter via blod; hepatitt B via mat
+E: Norovirus smitter fra avføring til munn, via skitne hender, mat og flater. Hepatitt B smitter via blod og seksuell kontakt. Hver smittevei krever egne tiltak.
+H: Noro = fekalt-oralt. Hepatitt B = blod og sex.
+M: Kontakt-, dråpe-, luft-, blod-, fekal-oral- og vektorsmitte krever ulike smitteverntiltak. Tuberkulose, meslinger og vannkopper smitter som luftsmitte over lengre avstander.
+
+## - | - | -
+Q: Hva er det viktigste enkelttiltaket for å hindre smitte i helsetjenesten?
+V: Hvilket tiltak forebygger mest smitte mellom pasienter på sykehus?
+A: God håndhygiene
+D: Antibiotika til alle pasienter
+D: Å bruke munnbind på alle pasienter alltid
+D: Å isolere alle med feber
+D: Å skifte sengetøy hver dag
+E: Hendene er den vanligste veien smitte går mellom pasienter. Hånddesinfeksjon før og etter pasientkontakt stopper det meste. Ved norovirus og C. difficile må du i tillegg vaske med såpe og vann.
+H: Hendene er smittevei nummer én.
+M: Hånddesinfeksjon før og etter pasientkontakt er kjernen i basale smittevernrutiner. Ved Clostridioides difficile og norovirus brukes i tillegg såpe og vann, fordi sprit virker dårlig.
+
+## - | - | -
+Q: Hva er typisk for infeksjon med Clostridioides difficile?
+V: Hvilken beskrivelse passer med Clostridioides difficile?
+A: Diaré etter antibiotikabruk, med sporer som tåler sprit
+D: Lungebetennelse hos unge, som smitter med dråper og hoste
+D: Urinveisinfeksjon hos kvinner, oftest etter samleie
+D: Halsbetennelse med høy feber og belegg på mandlene
+D: Blodig diaré etter å ha spist lite stekt kjøttdeig
+E: Antibiotika tar knekken på den vanlige tarmfloraen, så C. difficile får fritt spillerom og lager giftstoffer som gir diaré. Sporene tåler sprit, så hendene må vaskes med såpe og vann.
+H: Antibiotika + diaré: tenk C. difficile. Såpe og vann.
+M: Antibiotika forstyrrer normalfloraen, slik at C. difficile får vokse og lage toksiner. Tilstanden kan gi alvorlig kolitt. Håndvask med såpe og vann og kontaktsmitteregime er viktig.
+
+## - | - | -
+Q: Hva er normalfloraens viktigste funksjon?
+V: Hvordan beskytter normalfloraen oss?
+A: Den beskytter mot farlige mikrober ved å ta plass og næring
+D: Den produserer antistoffer som beskytter slimhinnene
+D: Den gir alltid sykdom når immunforsvaret er normalt
+D: Den finnes bare i tarmen, der den bryter ned maten vi spiser
+D: Den dreper alle virus som kommer inn i kroppen
+E: Normalfloraen er gode bakterier som opptar plassen og næringen, så farlige mikrober ikke slipper til. Når antibiotika fjerner dem, kan sopp eller C. difficile ta over.
+H: Normalfloraen holder plassen opptatt.
+M: Normalfloraen på hud og slimhinner hindrer kolonisering av farlige mikrober og lager blant annet vitamin K i tarmen. Antibiotika kan forstyrre den og gi soppinfeksjoner eller C. difficile-diaré.
+
+## - | - | -
+Q: Hva kjennetegner tuberkulose?
+V: Hvilken beskrivelse passer med tuberkulose?
+A: Luftsmitte, granulomer og langvarig behandling med flere antibiotika
+D: Rask virusinfeksjon som går over av seg selv på en uke
+D: Smitte via mat, og behandling med én kort antibiotikakur
+D: En autoimmun lungesykdom som behandles med kortison
+D: Dråpesmitte og behandling med penicillin i ti dager
+E: Tuberkulose smitter gjennom luften ved hoste. Kroppen kapsler bakteriene inn i små knuter (granulomer), der de kan ligge i dvale i mange år. Behandlingen krever flere antibiotika samtidig i minst et halvt år.
+H: TB: langvarig hoste, nattesvette og vekttap. Lang behandling.
+M: Symptomer kan være langvarig hoste, nattesvette, vekttap og feber. Infeksjonen kan ligge latent i mange år og blusse opp ved svekket immunforsvar.
+
+## - | - | -
+Q: Hvilket utsagn om hepatitt er riktig?
+V: Hvilke hepatittvirus kan gi kronisk leversykdom?
+A: Hepatitt B og C kan bli kroniske og gi cirrhose og leverkreft
+D: Hepatitt A blir oftest kronisk og gir levercirrhose etter få år
+D: Hepatitt C smitter først og fremst via mat og vann
+D: Det finnes ingen vaksine mot hepatitt B i Norge
+D: Hepatitt A og E blir nesten alltid kroniske
+E: Hepatitt B og C kan sitte i leveren i mange år og gi kronisk betennelse, skrumplever og leverkreft. Hepatitt A smitter via mat og vann og går over av seg selv.
+H: A = mat og vann, går over. B og C = blod, kan bli kroniske.
+M: Hepatitt A smitter fekalt-oralt og blir ikke kronisk. Hepatitt B og C smitter via blod (og B også seksuelt og fra mor til barn). Det finnes vaksine mot A og B, og effektiv behandling mot C.
+
+## - | - | -
+Q: Hva er inkubasjonstid?
+V: Hva menes med inkubasjonstiden for en infeksjon?
+A: Tiden fra smitte til de første symptomene
+D: Tiden fra de første symptomene til friskmelding
+D: Tiden en pasient må være isolert
+D: Tiden det tar før antibiotika virker
+D: Tiden pasienten er smittsom etter at symptomene er borte
+E: Inkubasjonstid er ventetiden fra du blir smittet til du merker symptomer. Den kan være noen timer ved matforgiftning eller flere år ved HIV, og mange smitter andre i denne perioden.
+H: Inkubasjonstid = fra smitte til første symptom.
+M: Inkubasjonstiden varierer fra timer (matforgiftning med toksiner) til år (HIV, tuberkulose). Mange smitter andre allerede før symptomene kommer.
+
+## - | - | -
+Q: Hvorfor gir vaksiner beskyttelse?
+V: Hvordan virker en vaksine?
+A: De gir immunologisk hukommelse uten at man må gjennomgå sykdommen
+D: De dreper virus og bakterier direkte i blodet
+D: De virker som antibiotika og hindrer at bakteriene formerer seg i kroppen
+D: De gir antistoffer som varer livet ut fra første dag
+D: De gjør at kroppen slutter å lage hvite blodceller
+E: Vaksinen viser immunforsvaret et ufarlig bilde av mikroben. Kroppen lager minneceller som kjenner den igjen, så den slås raskt ned hvis du blir smittet senere.
+H: Vaksine = trening for immunforsvaret uten å bli syk.
+M: Vaksiner aktiverer det ervervede immunforsvaret til å danne B- og T-minneceller. Når mange nok er vaksinert, beskyttes også uvaksinerte (flokkimmunitet).
+
+## - | - | -
+Q: Hvem får lettest soppinfeksjon med Candida (trøske)?
+V: Hvilke pasienter er mest utsatt for trøske i munnen?
+A: Pasienter på antibiotika eller inhalasjonssteroider, og immunsvekkede
+D: Friske unge idrettsutøvere som trener og svetter mye hver dag
+D: Pasienter med høyt blodtrykk som bruker ACE-hemmer daglig
+D: Pasienter med nyrestein som drikker lite vann
+D: Pasienter som drikker mye melk
+E: Candida er en sopp som normalt holdes i sjakk av bakteriefloraen og immunforsvaret. Antibiotika, inhalasjonssteroider eller et svekket forsvar gir soppen plass til å vokse.
+H: Skyll munnen etter inhalasjonssteroider.

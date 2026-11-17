@@ -1,0 +1,203 @@
+@topic blod
+
+## - | - | -
+Q: Hva er riktig rekkefølge i stansingen av en blødning (hemostasen)?
+V: I hvilken rekkefølge skjer trinnene når kroppen stopper en blødning?
+A: Karkontraksjon, blodplateplugg, koagulasjon med fibrin og til slutt fibrinolyse
+D: Fibrinolyse, karkontraksjon, koagulasjon med fibrin og til slutt blodplateplugg
+D: Koagulasjon med fibrin, karkontraksjon, plateplugg og til slutt fibrinolyse
+D: Blodplateplugg, fibrinolyse, karkontraksjon og til slutt koagulasjon
+D: Blodplateplugg, karkontraksjon, fibrinolyse og til slutt koagulasjon
+E: Tenk deg en lekk slange: først trekker karet seg sammen, så legger blodplatene seg som en plugg, så forsterkes pluggen med fibrintråder som et nett. Når karet er reparert, løses proppen opp igjen (fibrinolyse).
+H: Klem, plugg, fibrinnett, rydd opp.
+M: Blodplatene lager den første proppen (primær hemostase), og koagulasjonssystemet forsterker den med fibrin (sekundær hemostase). Fibrinolysen løser opp proppen når karet er reparert.
+
+## - | 301-H26 oppg. 7 | -
+Q: Hvorfor kan DIC gi både blodpropper og blødning samtidig?
+V: Hvordan kan en pasient med DIC både danne propper og blø?
+A: Koagulasjonen aktiveres overalt, og blodplater og faktorer brukes opp
+D: Leveren slutter å produsere fibrin, så propper løses opp
+D: Pasienten får alltid heparin, som både gir propp og blødning
+D: Blodplatene blir for mange og klumper seg, men virker ikke
+D: Antistoffer angriper bare de røde blodcellene
+E: Ved DIC settes koagulasjonen i gang overalt i små blodårer. Det gir mange små propper, men samtidig brukes blodplater og koagulasjonsfaktorer opp, så det ikke er noe igjen til å stoppe blødninger.
+H: DIC: propper overalt bruker opp alt, og pasienten blør.
+M: Ved disseminert intravaskulær koagulasjon dannes mikrotromber i små kar og gir organsvikt. Samtidig brukes blodplater og faktorer opp, så pasienten blør. Det kalles forbrukskoagulopati.
+
+## - | 301-H26 oppg. 7 | -
+Q: Hvilke tilstander kan utløse DIC?
+V: Hos hvilke pasienter må du tenke på DIC?
+A: Sepsis, store traumer og alvorlige fødselskomplikasjoner
+D: Forkjølelse, influensa og lette virusinfeksjoner
+D: Hypotyreose, hypertensjon og høyt kolesterol
+D: Stabil angina, astma og ukomplisert KOLS
+D: Jernmangel, B12-mangel og folatmangel
+E: DIC kommer aldri av seg selv. Den utløses av en alvorlig sykdom som setter i gang koagulasjonen, som sepsis, store skader eller alvorlige komplikasjoner ved fødsel. Behandlingen er å behandle årsaken.
+H: DIC følger alltid noe annet: sepsis, traume, fødsel.
+M: DIC er alltid sekundær til en alvorlig sykdom som aktiverer koagulasjonen, for eksempel sepsis, store traumer, kreft, morkakeløsning, fostervannsemboli eller HELLP-syndrom. Behandlingen er å behandle årsaken.
+
+## - | 301-H26 oppg. 4 | -
+Q: Hva er trombocytopeni?
+V: Hva betyr det at en pasient har trombocytopeni?
+A: For lavt antall blodplater i blodet
+D: For høyt antall blodplater
+D: For få røde blodceller
+D: For få hvite blodceller
+D: For lite fibrinogen i blodet
+E: Trombocytt betyr blodplate, og -peni betyr for lite. Trombocytopeni er altså for få blodplater i blodet.
+H: -peni = for lite. Trombocytopeni = for få blodplater.
+M: Årsaken kan være nedsatt produksjon i beinmargen (cellegift, leukemi, alkohol) eller økt forbruk og nedbrytning (ITP, DIC, sepsis, forstørret milt).
+
+## - | 301-H26 oppg. 4 | -
+Q: Hvilken type blødning er typisk ved trombocytopeni?
+V: Hvilke blødningstegn ser du typisk når blodplatene er lave?
+A: Petekkier, blåmerker og slimhinneblødninger
+D: Isolerte, dype blødninger i store ledd og muskler
+D: Blødning bare etter store operasjoner
+D: Blod i urinen som eneste blødningstegn
+D: Store blødninger inn i bukhulen uten forutgående skade
+E: Blodplatene tetter små hull i de minste blodårene. Mangler de, blir det små prikkblødninger i huden (petekkier), blåmerker og blødninger fra nese og tannkjøtt.
+H: Lave blodplater: prikkblødninger og slimhinneblødninger.
+M: Blodplatene stanser blødninger i små kar. Ved mangel ses neseblødning, tannkjøttblødning og petekkier, og ved svært lave verdier fare for alvorlig indre blødning. Leddblødninger er typisk for hemofili.
+
+## - | - | -
+Q: Hva kjennetegner hemofili?
+V: En gutt får store blødninger i kneleddet etter små støt. Hva er sannsynlig årsak?
+A: Arvelig mangel på faktor VIII eller IX med blødninger i ledd og muskler
+D: Mangel på blodplater fordi autoantistoffer angriper overflaten av platene
+D: For mange røde blodceller som gjør blodet tyktflytende
+D: Mangel på vitamin B12 som gir blødning fra slimhinner
+D: Leukemi som har spredt seg til leddene
+E: Ved hemofili mangler en koagulasjonsfaktor (VIII eller IX), så proppen ikke blir stabil. Det blør inn i ledd og muskler, ofte etter små støt. Genet sitter på X-kromosomet, så det rammer nesten bare gutter.
+H: Hemofili: gutter med ledd- og muskelblødninger.
+M: Hemofili A og B arves X-bundet og rammer nesten bare gutter. Behandlingen er tilførsel av den manglende faktoren.
+
+## anemi | K-V26 oppg. 15 | s. 198–200
+ID: blod-e4c391a
+Q: Hva gjør lav hemoglobin med oksygentransporten i blodet?
+V: Hvorfor blir en pasient med anemi fort andpusten?
+A: Mindre hemoglobin gir mindre oksygen i blodet og til vevet
+D: Anemi gjør at hemoglobinet binder mer oksygen enn normalt i lungene
+D: Anemi påvirker bare transporten av CO2, ikke oksygen
+D: Anemi gir alltid lav oksygenmetning på pulsoksymeter
+D: Anemi gjør blodet tykkere, så det flyter langsommere
+E: Hemoglobin er lastebilene som frakter oksygen. Ved anemi er det færre lastebiler, så blodet bærer mindre oksygen, selv om metningen (hvor fulle bilene er) kan være normal.
+H: Anemi = færre lastebiler. Metningen kan likevel være normal.
+M: Hemoglobin bærer oksygenet. Metningen kan være normal selv om oksygeninnholdet er lavt. Symptomer er tretthet, blekhet, tungpust ved anstrengelse, hjertebank og svimmelhet.
+
+## anemi | 401-V26 oppg. 5 | -
+Q: Hva er den vanligste årsaken til jernmangelanemi hos menn og eldre?
+V: En eldre mann har jernmangelanemi. Hva må man først og fremst lete etter?
+A: Kronisk blodtap fra mage-tarmkanalen
+D: For høyt jerninntak
+D: Mangel på vitamin B12
+D: Nedbrytning av røde blodceller (hemolyse)
+D: Kronisk nyresvikt
+E: Menn og kvinner etter overgangsalderen mister normalt ikke blod. Jernmangel hos dem skyldes derfor ofte en skjult blødning fra mage eller tarm, som magesår eller tarmkreft, og skal alltid utredes.
+H: Jernmangel hos mann eller eldre: let etter blødning i mage-tarm.
+M: Jernmangel hos menn og kvinner etter overgangsalderen skal alltid utredes for blødning fra mage-tarm, som magesår, polypper eller kreft. Hos kvinner i fertil alder er menstruasjon den vanligste årsaken.
+
+## anemi | 401-V26 oppg. 5 | -
+Q: Hvordan ser de røde blodcellene ut ved jernmangelanemi?
+V: Hva viser blodutstryket typisk ved jernmangel?
+A: Små og blekfargede (mikrocytære)
+D: Store og mørkt fargede (makrocytære)
+D: Sigdformede og stive (sigdceller)
+D: Normale i størrelse, men for mange
+D: Kuleformede celler uten blek midtsone (sfærocytter)
+E: Uten nok jern klarer ikke cellene å lage nok hemoglobin, så de røde blodcellene blir små og bleke. På blodprøven ses lav MCV og lav ferritin.
+H: Jernmangel = små og bleke celler (lav MCV).
+M: Lav MCV og lav ferritin er typisk for jernmangel. Store røde blodceller (makrocytose) ses ved mangel på B12 eller folat og ved høyt alkoholforbruk.
+
+## anemi | 401-V26 oppg. 5 | -
+Q: Hva er riktig behandlingsprinsipp ved jernmangelanemi?
+V: Hvordan behandles jernmangelanemi?
+A: Finne og behandle årsaken, og gi jerntilskudd
+D: Gi vitamin B12-injeksjoner hver tredje måned
+D: Gi blodfortynnende legemidler for å bedre sirkulasjonen
+D: Bare øke væskeinntaket til to liter per dag
+D: Blodoverføring til alle med lav hemoglobin
+E: Jern fyller opp lagrene, men løser ikke problemet hvis pasienten fortsatt blør. Derfor må man både finne årsaken, for eksempel et magesår, og gi jern.
+H: Finn årsaken og gi jern.
+M: Jern gis vanligvis som tabletter, og intravenøst ved dårlig opptak eller stort behov. Blodoverføring er aktuelt ved alvorlig anemi med symptomer.
+
+## anemi | - | -
+Q: Hva er typisk for perniciøs anemi?
+V: Hva er årsaken til perniciøs anemi?
+A: B12-mangel fordi magesekken mangler intrinsic factor (autoimmunt)
+D: Jernmangel etter langvarig blødning fra tarmen
+D: Arvelig feil i hemoglobinet som gir sigdformede celler
+D: Mangel på erytropoietin fra nyrene ved nyresvikt
+D: Folatmangel hos personer som spiser lite grønnsaker
+E: For å ta opp B12 fra maten trenger vi intrinsic factor fra magesekken. Ved perniciøs anemi ødelegger immunforsvaret cellene som lager det, så B12 ikke tas opp. Det gir store røde blodceller og kan skade nervene.
+H: Perniciøs anemi = autoimmun B12-mangel. Behandles med B12.
+M: B12 trengs til celledeling og myelin. Mangel gir anemi med store røde blodceller og kan gi nummenhet, balansesvikt og kognitiv svikt. Behandlingen er B12-injeksjoner eller høydose tabletter.
+
+## - | - | -
+Q: Hvorfor får pasienter med akutt leukemi ofte anemi, infeksjoner og blødninger?
+V: Hvorfor blir en pasient med akutt leukemi blek, får infeksjoner og blåmerker?
+A: Kreftcellene fortrenger normal bloddannelse i beinmargen
+D: Leukemi gir alvorlig jernmangel og B12-mangel
+D: Milten bryter ned alle typer blodceller mye raskere enn normalt
+D: Pasienten får for mange blodplater som tetter karene
+D: Leukemicellene lager giftstoffer som ødelegger huden
+E: Beinmargen er fabrikken for alle blodceller. Ved akutt leukemi fylles den av umodne kreftceller, så det blir for lite plass til normale celler: for få røde (anemi), hvite (infeksjoner) og blodplater (blødninger).
+H: Leukemi: kreftcellene tar plassen i beinmargen.
+
+## - | - | -
+Q: Hvilke funn er typiske ved lymfom?
+V: Hva bør få deg til å tenke på lymfom?
+A: Forstørrede, smertefrie lymfeknuter og feber, nattesvette og vekttap
+D: Små, ømme lymfeknuter som forsvinner etter en forkjølelse
+D: Petekkier og blødning fra tannkjøttet som eneste funn
+D: Blodig diaré, magesmerter og vekttap over flere måneder
+D: Hovne, røde og varme ledd i hendene
+E: Lymfom er kreft i lymfeknutene. De vokser seg store, faste og smertefrie over uker. Mange får også feber, nattesvette og vekttap (B-symptomer).
+H: Smertefrie, voksende lymfeknuter + nattesvette: tenk lymfom.
+
+## - | - | -
+Q: En pasient som får cellegift har feber på 38,8 °C. Hvorfor er dette en akutt tilstand?
+V: Hvorfor er feber hos en pasient som får cellegift et hastetilfelle?
+A: Pasienten kan ha nøytropeni og raskt utvikle sepsis
+D: Feber betyr alltid at cellegiften virker
+D: Cellegift gir alltid feber som en ufarlig bivirkning
+D: Pasienten har trolig fått for lite væske
+D: Fordi feber gjør at cellegiften må stoppes for godt
+E: Cellegift slår ut de nøytrofile, som er forsvaret mot bakterier. Feber kan da være det eneste tegnet på en infeksjon som raskt blir til sepsis. Pasienten skal straks på sykehus for antibiotika.
+H: Cellegift + feber = nøytropen feber. Det haster.
+
+## - | - | -
+Q: Hva er typisk ved hemolytisk anemi?
+V: Hvorfor får pasienter med hemolytisk anemi ofte gulsott?
+A: Anemi sammen med gulsott, fordi røde blodceller brytes ned for raskt
+D: Anemi med små, blekfargede røde blodceller etter blødning
+D: Anemi fordi nyrene lager for lite erytropoietin
+D: Anemi med nevrologiske symptomer og store røde blodceller
+D: Fordi leveren slutter å lage galle
+E: Hemolyse betyr at røde blodceller sprekker for tidlig. Hemoglobinet brytes ned til bilirubin, som gir gul hud og mørk urin, i tillegg til anemi.
+H: Anemi + gulsott: tenk hemolyse.
+M: Når røde blodceller brytes ned frigjøres hemoglobin, som omdannes til bilirubin. Derfor ses ofte gulsott, mørk urin og forhøyet LD.
+
+## - | - | -
+Q: Hva er polycytemi, og hvilken risiko gir det?
+V: Hva betyr polycytemi, og hva er faren?
+A: For mange røde blodceller, som gir tykt blod og fare for blodpropp
+D: For få røde blodceller, som gir tretthet og tungpust
+D: For få blodplater, som gir blødninger fra slimhinnene
+D: For mange hvite blodceller, som skyldes en akutt infeksjon
+D: For mye jern i leveren, med fare for cirrhose
+E: Ved polycytemi er det for mange røde blodceller, så blodet blir tykt som sirup. Det flyter tregt og lager lettere propper. Det kan skyldes en beinmargssykdom eller langvarig oksygenmangel, som ved KOLS.
+H: For mange røde blodceller = tykt blod = propprisiko.
+M: Polycytemi kan være primær (polycythemia vera) eller sekundær til kronisk oksygenmangel, for eksempel ved KOLS, røyking eller opphold i høyden.
+
+## - | 301-H26 oppg. 4 | -
+Q: Hvilken behandling er en vanlig årsak til trombocytopeni?
+V: Hvilken behandling gir ofte lave blodplater?
+A: Cellegift som hemmer beinmargen
+D: Inhalasjonssteroider mot astma og KOLS
+D: Paracetamol i vanlig dose
+D: Fuktighetskrem ved eksem
+D: Jerntabletter ved jernmangel
+E: Cellegift angriper celler som deler seg raskt, og beinmargen er blant de raskeste. Derfor faller produksjonen av blodplater og andre blodceller under behandlingen.
+H: Cellegift hemmer beinmargen.
+M: Cellegift hemmer produksjonen i beinmargen. Andre årsaker er leukemi, alkohol, ITP, DIC, sepsis og forstørret milt.

@@ -1,0 +1,386 @@
+@topic endo
+## diabetes | SP tema 7 | -
+Q: Ved hvilket blodsukker får de fleste med diabetes føling (hypoglykemi)?
+V: Hvilken blodsukkerverdi regnes som føling hos de fleste med diabetes?
+A: Under ca. 4 mmol/l
+D: Under ca. 7 mmol/l
+D: Under ca. 1 mmol/l
+D: Over ca. 10 mmol/l
+D: Under ca. 6 mmol/l
+E: De fleste kjenner føling når blodsukkeret faller under omtrent 4 mmol/l. Hjernen er helt avhengig av sukker, så lavt blodsukker kan raskt gi forvirring, kramper og bevisstløshet.
+H: Under 4 mmol/l = føling. Gi sukker.
+M: Hypoglykemi er farlig fordi hjernen er avhengig av glukose. Alvorlig føling gir forvirring, kramper og bevisstløshet, og kan gi ulykker og hjerterytmeforstyrrelser.
+
+## diabetes | SP tema 7 | -
+Q: Hva er et vanlig behandlingsmål for blodsukker før måltid hos personer med diabetes?
+V: Hvilket blodsukker sikter man ofte mot før måltider ved diabetes?
+A: 4–7 mmol/l
+D: 1–3 mmol/l
+D: 8–12 mmol/l
+D: 12–15 mmol/l
+D: 15–20 mmol/l
+E: Et vanlig mål er 4–7 mmol/l før måltid: høyt nok til å unngå føling og lavt nok til å skåne blodårene. Hos skrøpelige eldre godtas ofte litt høyere verdier.
+H: Mål før mat: 4–7 mmol/l.
+M: Målene tilpasses den enkelte. Hos skrøpelige eldre godtas ofte høyere verdier for å unngå føling. HbA1c viser gjennomsnittlig blodsukker de siste 2–3 månedene.
+
+## diabetes | SP tema 7 | -
+Q: Hvordan påvirker fysisk aktivitet insulinbehovet hos en person med diabetes type 1?
+V: Hva skjer med insulinbehovet når en person med type 1-diabetes trener?
+A: Behovet synker fordi musklene tar opp glukose, og risikoen for føling øker
+D: Behovet øker kraftig de neste dagene, fordi musklene trenger mer insulin for å bygge seg opp
+D: Behovet påvirkes ikke av fysisk aktivitet i det hele tatt
+D: Insulin slutter å virke så lenge treningen pågår
+D: Blodsukkeret stiger alltid, så insulindosen må dobles
+E: Musklene tar opp sukker når de jobber, også uten insulin. Da trengs mindre insulin, og blodsukkeret kan falle for mye, både under og flere timer etter trening.
+H: Trening senker blodsukkeret: mindre insulin eller mer mat.
+M: Ved trening kan insulindosen reduseres eller karbohydratinntaket økes, og føling kan komme timer etterpå. Alkohol hemmer leverens glukoseproduksjon og øker også faren for føling.
+
+## diabetes | SP tema 7 | -
+Q: Hvorfor øker insulinbehovet ofte ved feber og infeksjon?
+V: Hvorfor trenger mange med diabetes mer insulin når de har feber?
+A: Stresshormoner som kortisol og adrenalin øker blodsukkeret
+D: Feber gjør at nyrene skiller ut insulinet raskere
+D: Infeksjoner øker opptaket av glukose fra tarmen
+D: Bakterier bryter ned insulin som sirkulerer i blodet
+D: Fordi de spiser mye mer når de er syke
+E: Ved infeksjon skiller kroppen ut stresshormoner som kortisol og adrenalin, som presser blodsukkeret opp. Derfor trenger pasienten ofte mer insulin når hun er syk, selv om hun spiser lite.
+H: Syk diabetiker: mål oftere, ikke stopp insulinet.
+M: Ved sykdom skal personer med diabetes måle blodsukkeret oftere, fortsette med insulin og sjekke ketoner ved type 1, selv om de spiser lite.
+
+## diabetes | SP tema 7 | -
+Q: Hvordan skal insulin oppbevares?
+V: Hvordan oppbevares insulinpenner som er i bruk, og ubrukte pakninger?
+A: Ubrukte pakninger i kjøleskap; pennen i bruk tåler romtemperatur i noen uker
+D: I fryseren, fordi kulde gir lengst holdbarhet både for ubrukte og åpnede penner
+D: Alltid i romtemperatur, også ubrukte pakninger
+D: I varmt vann en stund før bruk, slik at insulinet tas raskere opp fra underhuden
+D: Alt insulin skal ligge i solen for å holde seg varmt
+E: Insulin er et protein som ødelegges av frost og sterk varme. Uåpnede pakninger skal stå i kjøleskap, mens pennen som er i bruk, tåler romtemperatur i noen uker.
+H: Ubrukt insulin i kjøleskap, aldri i fryseren.
+M: Insulin ødelegges av frost og sterk varme. Uklart eller klumpete hurtigvirkende insulin skal ikke brukes. Middels langtidsvirkende insulin (NPH) er en suspensjon som må blandes før bruk.
+
+## diabetes | SP tema 7 | -
+Q: Hvorfor skal personer med diabetes variere stikkstedet for insulin?
+V: Hvorfor bør insulin ikke settes på samme sted hver gang?
+A: For å unngå fettputer i huden (lipohypertrofi) som gir ujevnt opptak
+D: Fordi insulin bare virker når det settes i muskelen, og stikkstedet derfor må byttes for å treffe
+D: For å unngå å utvikle allergi mot insulinet
+D: Fordi samme stikksted gir infeksjon i blodet
+D: Fordi huden blir varig blå
+E: Hvis insulin settes på samme sted hele tiden, dannes fettputer i huden. Fra disse tas insulinet opp ujevnt, så blodsukkeret blir uforutsigbart.
+H: Bytt stikksted for å unngå fettputer.
+M: Insulin settes subkutant, vanligvis i magen eller låret. Injeksjon i fettputer gir uforutsigbart blodsukker. Opptaket er raskest fra magen.
+
+## diabetes | SP tema 7 | -
+Q: Hva kjennetegner et hurtigvirkende insulin?
+V: Når tas et hurtigvirkende insulin, og hvor raskt virker det?
+A: Det virker etter 10–20 minutter og tas i forbindelse med måltidene
+D: Det virker etter 2–4 timer og varer i over et døgn
+D: Det tas én gang om kvelden og dekker basalbehovet gjennom hele natten og dagen
+D: Det kan bare gis intravenøst på sykehus
+D: Det tas bare ved føling for å heve blodsukkeret
+E: Hurtigvirkende insulin begynner å virke etter 10–20 minutter og tas til måltidene, for å ta toppen av blodsukkeret etter maten.
+H: Hurtigvirkende insulin = til maten.
+M: Langtidsvirkende insulin dekker basalbehovet gjennom døgnet, mens hurtigvirkende dekker måltidene og korrigerer høyt blodsukker. Blandingsinsuliner inneholder begge typer.
+
+## diabetes | SP tema 7 | -
+Q: Hvilke pasienter er metformin særlig godt egnet for?
+V: Hvilken pasient er metformin et godt førstevalg for?
+A: Overvektige med type 2-diabetes og normal nyrefunksjon
+D: Barn og unge med nyoppdaget type 1-diabetes og vekttap
+D: Pasienter med pågående ketoacidose
+D: Pasienter med alvorlig nyresvikt
+D: Gravide med type 1-diabetes
+E: Metformin senker blodsukkeret uten å gi vektøkning eller føling, så det passer godt for overvektige med type 2. Det skilles ut gjennom nyrene, så nyrefunksjonen må være god.
+H: Metformin: overvekt + type 2 + gode nyrer.
+M: Metformin reduserer leverens glukoseproduksjon og øker insulinfølsomheten uten å gi vektøkning eller føling. Ved alvorlig nyresvikt er det fare for laktacidose. Vanlige bivirkninger er mage-tarmplager.
+
+## diabetes | SP tema 7 | -
+Q: Hvorfor har mange med type 2-diabetes komplikasjoner allerede når diagnosen stilles?
+V: Hvorfor oppdages type 2-diabetes ofte sent?
+A: Sykdommen utvikler seg langsomt med få symptomer, så blodsukkeret kan ha vært høyt i flere år
+D: Type 2-diabetes gir komplikasjoner i blodårer og nerver før blodsukkeret i det hele tatt begynner å stige
+D: Komplikasjonene skyldes legemidlene som pasientene allerede bruker
+D: Komplikasjonene skyldes alltid en annen sykdom enn diabetes
+D: Fordi blodsukkeret ikke kan måles før man har symptomer
+E: Type 2-diabetes utvikler seg sakte og gir lite plager. Blodsukkeret kan derfor ha vært for høyt i flere år og skadet blodårene før noen oppdager sykdommen.
+H: Type 2 er stille i årevis.
+M: Derfor anbefales undersøkelse for diabetes hos personer med risikofaktorer, og ved diagnose sjekkes øyne, føtter, nyrer, blodtrykk og kolesterol.
+
+## diabetes | SP tema 7; SP tema 14 | -
+Q: Hva er førstevalg ved svangerskapsdiabetes?
+V: Hvordan behandles svangerskapsdiabetes i første omgang?
+A: Kostendring og fysisk aktivitet, og insulin hvis blodsukkeret fortsatt er for høyt
+D: Tabletter som øker insulinproduksjonen, startet samme dag som diagnosen er stilt
+D: Igangsetting av fødsel straks diagnosen er stilt
+D: Ingen behandling, fordi tilstanden går over etter fødselen
+D: Faste og væskerestriksjon
+E: Først prøver man sunnere kost og mer aktivitet, som ofte er nok. Hvis blodsukkeret fortsatt er for høyt, gis insulin, som er trygt for fosteret.
+H: Svangerskapsdiabetes: kost og aktivitet først, så insulin.
+M: Ubehandlet svangerskapsdiabetes gir stort barn, fødselskomplikasjoner og lavt blodsukker hos barnet etter fødselen. Mor har økt risiko for type 2-diabetes senere og bør følges opp.
+
+## - | SP tema 7 | -
+Q: Hvilket blodprøvesvar passer med høyt stoffskifte (hypertyreose)?
+V: Hvilke prøvesvar passer med Graves sykdom?
+A: Lav TSH og høy fritt T4
+D: Høy TSH og lav fritt T4
+D: Høy kortisol og lav ACTH
+D: Lav kalsium og høy PTH
+D: Normal TSH og lav fritt T4
+E: Når skjoldbruskkjertelen lager for mye hormon (høy T4), skrur hypofysen ned signalet sitt (TSH). Derfor er TSH lav og T4 høy ved høyt stoffskifte.
+H: Høyt stoffskifte: lav TSH og høy T4.
+M: Ved hypertyreose bremser høye tyroksinnivåer hypofysens TSH-produksjon. Vanligste årsaker er Graves sykdom og toksisk knute. Behandlingen er tyreostatika, radioaktivt jod eller kirurgi.
+
+## - | SP tema 7 | -
+Q: Hvilken alvorlig bivirkning kan tyreostatika gi?
+V: Hvorfor må en pasient som bruker tyreostatika, ta kontakt ved feber og sår hals?
+A: Agranulocytose, det vil si svært få nøytrofile granulocytter
+D: Hyperkalemi med alvorlige hjerterytmeforstyrrelser og hjertestans
+D: Nyrestein og kolikksmerter
+D: Hjerneblødning
+D: Fordi det kan være tegn på at stoffskiftet er blitt for høyt
+E: Tyreostatika kan i sjeldne tilfeller nesten slå ut de nøytrofile. Da mangler kroppen forsvar mot bakterier, så feber eller sår hals må undersøkes straks.
+H: Tyreostatika + feber eller sår hals: blodprøve straks.
+M: Agranulocytose gir stor risiko for alvorlige infeksjoner. Pasienten må kontakte lege straks ved feber eller sår hals, og da tas blodprøver før videre bruk.
+
+## - | SP tema 7 | -
+Q: Hvilket blodprøvesvar passer med primær hypotyreose?
+V: Hvilke prøvesvar passer med lavt stoffskifte fra skjoldbruskkjertelen?
+A: Høy TSH og lav fritt T4
+D: Lav TSH og høy fritt T4
+D: Høy kortisol og lav ACTH
+D: Høy kalsium og lav PTH
+D: Normal TSH og høy fritt T4
+E: Når skjoldbruskkjertelen lager for lite hormon (lav T4), prøver hypofysen å piske den i gang ved å øke TSH. Derfor er TSH høy og T4 lav.
+H: Lavt stoffskifte: høy TSH og lav T4.
+M: Hypotyreose gir tretthet, frysing, vektøkning, forstoppelse, tørr hud og langsom puls. Vanligste årsak er autoimmun betennelse (Hashimoto). Behandlingen er levotyroksin.
+
+## - | SP tema 7 | -
+Q: Hvorfor screenes alle nyfødte for medfødt hypotyreose?
+V: Hvorfor testes alle nyfødte for medfødt lavt stoffskifte?
+A: Ubehandlet gir tilstanden varig skade på hjernen, mens tidlig behandling gir normal utvikling
+D: Tilstanden er smittsom, og barnet må isoleres raskt
+D: Tilstanden gir alltid en alvorlig hjertefeil som må opereres i løpet av den første leveuken
+D: Tilstanden går over av seg selv hvis den oppdages tidlig
+D: For å finne barn som trenger ekstra jern
+E: Stoffskiftehormon trengs for at hjernen skal utvikle seg normalt. Uten behandling får barnet varig hjerneskade, men med tabletter fra de første levedagene blir utviklingen normal.
+H: Medfødt hypotyreose: oppdag tidlig og behandle, så blir utviklingen normal.
+M: Stoffskiftehormon er nødvendig for utvikling av hjernen. Barn med medfødt hypotyreose får tyroksin daglig fra de første levedagene.
+
+## - | SP tema 7 | -
+Q: Hva regulerer parathyreoideahormon (PTH)?
+V: Hvilken oppgave har parathyreoideahormon?
+A: Kalsiumnivået i blodet, blant annet ved å frigjøre kalsium fra skjelettet
+D: Blodsukkeret mellom måltidene, ved å frigjøre glukose fra leveren
+D: Natriumutskillelsen i nyrene
+D: Stoffskiftet i kroppens celler, sammen med hormonene fra skjoldbruskkjertelen
+D: Det styrer pubertetsutviklingen
+E: PTH hever kalsium i blodet. Når kalsium er lavt, henter PTH kalsium fra skjelettet, øker opptaket fra tarmen (via vitamin D) og sparer kalsium i nyrene.
+H: PTH hever kalsium.
+M: PTH øker kalsium ved å frigjøre det fra skjelettet, øke opptaket fra tarmen via aktivert vitamin D og redusere utskillelsen i nyrene.
+
+## - | SP tema 7 | -
+Q: Hvilke symptomer kan sees ved hyperkalsemi?
+V: Hvilke plager gir for høyt kalsium i blodet?
+A: Tørste, store urinmengder, forstoppelse, kvalme og forvirring
+D: Kramper i hender og føtter, prikking rundt munnen og i fingertuppene
+D: Høy feber, utslett og leddsmerter
+D: Skjelving, hjertebank og varmeintoleranse
+D: Økt matlyst og vektøkning
+E: Høyt kalsium demper nerver og muskler og påvirker nyrene. Pasienten blir tørst, tisser mye, får treg mage og kvalme, og kan bli forvirret.
+H: Høyt kalsium: tørst, mye urin, forstoppelse og forvirring.
+M: Hyperkalsemi skyldes oftest for mye PTH eller kreft (skjelettmetastaser, myelomatose). Lavt kalsium gir motsatt bilde, med tetani: muskelkramper og prikking rundt munnen og i fingrene.
+
+## - | SP tema 7 | -
+Q: Hva er typisk for hypokalsemi?
+V: Hvilke symptomer gir for lavt kalsium i blodet?
+A: Prikking rundt munnen og i fingrene og muskelkramper
+D: Tørste, store urinmengder og forvirring
+D: Forstoppelse, kvalme og nyrestein med kolikksmerter
+D: Kraftig vekttap og diaré
+D: Søvnighet og nedsatte reflekser
+E: Lavt kalsium gjør nervene overfølsomme, så de fyrer av for lett. Det gir prikking rundt munnen og i fingrene og muskelkramper (tetani).
+H: Lavt kalsium: prikking og kramper.
+M: Lavt kalsium gjør nerver og muskler overirritable (tetani). Det kan oppstå etter operasjon i halsen der biskjoldbruskkjertlene skades, og behandles med kalsium og vitamin D.
+
+## - | SP tema 7 | -
+ID: endo-c17c9a5
+Q: En pasient har fått måneansikt og tynn hud. Hva er den vanligste forklaringen?
+V: Hva gir oftest Cushings syndrom?
+A: Langvarig behandling med glukokortikoider (kortison)
+D: En hormonproduserende svulst i binyremargen
+D: Mangel på ACTH fra hypofysen
+D: Autoimmun ødeleggelse av binyrebarken
+D: For lite kortisol fra binyrene
+E: Cushings syndrom skyldes for mye kortisol, og den vanligste årsaken er kortisonmedisin over lang tid. Det gir måneansikt, fett på magen, tynn hud, høyt blodtrykk og høyt blodsukker.
+H: Cushing = for mye kortisol, oftest fra medisin.
+M: Cushings syndrom gir sentral fedme, måneansikt, tynn hud med strekkmerker, høyt blodtrykk, høyt blodsukker, osteoporose og ofte depresjon. Autoimmun ødeleggelse av binyrebarken gir Addisons sykdom.
+
+## - | SP tema 7 | -
+Q: Hva kjennetegner akromegali hos voksne?
+V: Hvilke forandringer gir for mye veksthormon hos en voksen?
+A: Forstørrede hender, føtter og ansiktstrekk på grunn av for mye veksthormon
+D: Kortvoksthet og forsinket pubertet på grunn av for lite veksthormon
+D: Vekttap, høy puls, skjelving og utstående øyne på grunn av høyt stoffskifte
+D: Brunfarget hud og lavt blodtrykk
+D: Økt kroppshøyde fordi vekstskivene åpner seg igjen
+E: Ved akromegali lager en svulst i hypofysen for mye veksthormon hos en voksen. Beinene kan ikke lenger vokse i lengden, men hender, føtter, nese og kjeve blir større.
+H: Akromegali: store hender, føtter og ansiktstrekk.
+M: Akromegali skyldes oftest en godartet svulst i hypofysen. Hos barn før vekstsonene lukkes gir det gigantisme. Komplikasjoner er diabetes, hypertensjon, hjertesykdom og synsfeltutfall. Behandlingen er operasjon.
+
+@topic geriatri
+## eldre | SP tema 8 | -
+Q: Hva er typisk for aldersbetinget hørselstap?
+V: Hvilke lyder blir først vanskelige å høre ved aldershørsel?
+A: De høye frekvensene forsvinner først, så tale i støy blir vanskelig å oppfatte
+D: De lave frekvensene forsvinner først, så dype stemmer og bakgrunnsstøy blir vanskelige å høre
+D: Hørselen forsvinner brått på ett øre i løpet av en dag
+D: Hørselstapet skyldes nesten alltid ørevoks
+D: Alle lyder forsvinner likt og samtidig
+E: Med alderen forsvinner de lyse tonene først. Konsonantene i talen er lyse, så det blir særlig vanskelig å skille ord i støy. Snakk tydelig, ansikt til ansikt.
+H: Aldershørsel: lyse toner forsvinner først.
+M: Aldershørsel er sensorinevral og symmetrisk. Snakk tydelig og ikke for fort, ansikt mot ansikt, og reduser bakgrunnsstøy. Hørselstap kan gi isolasjon og misoppfattes som kognitiv svikt.
+
+## eldre | SP tema 8 | -
+Q: Hva er alderssynthet (presbyopi)?
+V: Hvorfor trenger mange over 45 år lesebriller?
+A: Linsen blir stivere, så det blir vanskelig å se skarpt på nært hold
+D: Netthinnen løsner gradvis fra underlaget
+D: Trykket inne i øyet stiger gradvis og skader synsnerven, slik at synsfeltet blir smalere
+D: Hornhinnen blir uklar etter en infeksjon
+D: Fordi øyet blir lengre med alderen
+E: Linsen i øyet blir stivere med alderen og klarer ikke å krumme seg nok til å se skarpt på nært hold. Derfor trenger de fleste lesebriller etter hvert.
+H: Alderssynthet = stiv linse, trenger lesebriller.
+M: Presbyopi korrigeres med lesebriller. Andre vanlige synsendringer hos eldre er grå stær (katarakt), aldersrelatert makuladegenerasjon og grønn stær (glaukom).
+
+## eldre | SP tema 8 | -
+Q: Hvilket tiltak har best dokumentert effekt for å forebygge fall hos hjemmeboende eldre?
+V: Hva forebygger fall best hos eldre som bor hjemme?
+A: Trening av styrke og balanse, gjerne sammen med gjennomgang av legemidler
+D: Sengeleie i en periode etter første fall
+D: Sovemedisin om kvelden, slik at personen sover bedre og er mer opplagt om dagen
+D: Å fjerne alle hjelpemidler så personen trener mer
+D: Å slutte å gå ut
+E: Trening av styrke og balanse gir sterkere bein og bedre balanse, og har best dokumentert effekt. Det kombineres gjerne med å fjerne medisiner som gir svimmelhet.
+H: Fallforebygging: styrke- og balansetrening.
+M: Andre tiltak er å fjerne snublefeller, god belysning, sklisikre sko, synskorreksjon og å redusere legemidler som øker fallrisikoen, som benzodiazepiner og antipsykotika.
+
+## eldre | SP tema 8 | -
+Q: Hva er det beste førstevalget ved søvnvansker hos eldre?
+V: Hva bør prøves først når en eldre sover dårlig?
+A: Søvnhygiene og aktivitet på dagtid før eventuelle sovemedisiner
+D: Et langtidsvirkende benzodiazepin hver kveld i en begrenset periode
+D: Fast bruk av sederende antihistamin
+D: Mer søvn på dagtid for å ta igjen søvnmangelen
+D: Alkohol om kvelden
+E: Sovemedisiner gir lett fall, forvirring og avhengighet hos eldre. Prøv først gode søvnvaner og mer aktivitet om dagen, og finn årsaker som smerter eller nattlig vannlating.
+H: Søvnvansker hos eldre: søvnhygiene før sovemedisin.
+
+## delirium | SP tema 8 | -
+Q: Hvilke kriterier inngår i CAM (Confusion Assessment Method)?
+V: Hvilke tegn må være til stede for at CAM skal tyde på delirium?
+A: Akutt debut og svingende forløp, uoppmerksomhet, og enten usammenhengende tenkning eller endret bevissthet
+D: Hukommelsestap over minst seks måneder og svikt i språk eller orienteringsevne
+D: Nedstemthet, søvnvansker og tap av interesse i minst to uker
+D: Synshallusinasjoner, parkinsonisme og hyppige fall
+D: Lav temperatur, lav puls og lavt blodsukker
+E: CAM sjekker fire ting: 1) akutt start og svingende forløp, 2) uoppmerksomhet, 3) usammenhengende tenkning og 4) endret bevissthet. Delirium er sannsynlig når 1 og 2 er til stede, sammen med 3 eller 4.
+H: CAM: 1 + 2 + (3 eller 4) = delirium.
+M: Delirium foreligger når kriterium 1 og 2 er til stede, sammen med 3 eller 4. CAM brukes til å oppdage delirium, også den stille, hypoaktive formen.
+
+## delirium | SP tema 8 | -
+Q: Hvorfor blir hypoaktivt delirium ofte oversett?
+V: Hvorfor er det lett å overse et stille (hypoaktivt) delirium?
+A: Pasienten er stille, trett og tilbaketrukket og virker ikke urolig
+D: Det varer noen sekunder om gangen og er derfor vanskelig å se
+D: Det rammer først og fremst unge pasienter på intensivavdelinger
+D: Det gir høy feber, så forvirringen feiltolkes som en vanlig infeksjon
+D: Fordi pasienten alltid er aggressiv
+E: Ved hypoaktivt delirium er pasienten stille, trøtt og tilbaketrukket i stedet for urolig. Det ligner tretthet eller depresjon og blir derfor lett oversett.
+H: Stille delirium er lett å overse.
+M: Hypoaktivt delirium har dårligere prognose enn det urolige, hyperaktive delirium, nettopp fordi det oppdages sent. Blandet delirium veksler mellom formene.
+
+## delirium | SP tema 8 | -
+Q: Hva menes med samspillet mellom sårbarhet og utløsende faktorer ved delirium?
+V: Hvordan henger sårbarhet og utløsende årsak sammen ved delirium?
+A: Jo mer sårbar pasienten er, jo mindre skal til for å utløse delirium
+D: Delirium oppstår bare når både sårbarheten og den utløsende faktoren er alvorlig
+D: Sårbare pasienter får sjeldnere delirium fordi de er vant til å være syke
+D: Utløsende faktorer har ingen betydning hos personer som har demens
+D: Delirium skyldes bare legemidler, aldri sårbarhet
+E: Tenk på en vektskål: jo skrøpeligere pasienten er, jo mindre ekstra belastning skal til før det tipper over i delirium. En urinveisinfeksjon kan være nok hos en med demens.
+H: Sårbar pasient: lite skal til for delirium.
+M: Hos en skrøpelig person med demens kan en urinveisinfeksjon, forstoppelse eller et nytt legemiddel være nok, mens en ung og frisk person trenger alvorlig sykdom.
+
+## eldre | SP tema 8 | -
+Q: Hvilken aldersforandring har størst betydning for doseringen av mange legemidler hos eldre?
+V: Hvilken endring med alderen gjør at mange legemiddeldoser må reduseres?
+A: Redusert nyrefunksjon, som gir langsommere utskillelse
+D: Økt magesyre, som hindrer opptak av legemidler
+D: Raskere omsetning av legemidler i leveren, så effekten blir kortere
+D: Økt andel vann i kroppen
+D: Økt hjertefrekvens
+E: Mange legemidler skilles ut gjennom nyrene. Nyrefunksjonen synker med alderen, så legemidlene blir liggende lenger i kroppen. Start lavt og øk sakte.
+H: Eldre: start lavt og øk sakte.
+M: Eldre har også mer fett og mindre vann i kroppen og ofte lavere albumin. Prinsippet er å starte lavt, øke sakte og gjennomgå legemidlene jevnlig.
+
+## eldre; delirium | SP tema 8 | -
+Q: Hvilke legemidler bør i størst mulig grad unngås hos eldre?
+V: Hvilke legemidler er særlig uheldige for eldre?
+A: Langtidsvirkende benzodiazepiner og legemidler med sterk antikolinerg effekt
+D: Paracetamol i vanlige doser, fordi det gir leverskade hos de fleste eldre
+D: Kalsium og vitamin D, fordi de øker risikoen for hjerteinfarkt og fall
+D: Laktulose mot forstoppelse
+D: Fuktighetskrem og øyedråper med saltvann
+E: Langtidsvirkende benzodiazepiner og sterkt antikolinerge legemidler gir lett fall, forvirring, forstoppelse og urinretensjon hos eldre. De bør derfor unngås så langt det går.
+H: Eldre: unngå langtidsvirkende benzodiazepiner og antikolinerge midler.
+M: Disse legemidlene gir fall, forvirring og delirium, forstoppelse, urinretensjon og munntørrhet. NORGEP-kriteriene viser legemidler som er potensielt uheldige for eldre.
+
+## eldre | SP tema 8 | -
+Q: Hvorfor kan nitroglyserin-sublingualtabletter virke dårlig hos eldre?
+V: En eldre pasient sier at nitroglyserintabletten bare blir liggende under tungen. Hva er forklaringen?
+A: Munntørrhet gjør at tabletten løses dårlig opp; munnspray er et godt alternativ
+D: Eldre bryter ned nitroglyserin i tarmen før det rekker å bli tatt opp i blodet
+D: Eldre har ikke reseptorer for nitroglyserin i koronarkarene
+D: Tabletten svelges alltid og må derfor tygges
+D: Fordi tabletten må svelges med vann for å virke
+E: En sublingualtablett må løses opp i spytt for å virke. Mange eldre er munntørre, så tabletten løses dårlig. Nitroglyserin munnspray virker uansett spyttmengde.
+H: Munntørr eldre: bruk nitrospray.
+M: Sublingualtabletten må løses i spytt. Mange eldre er munntørre på grunn av alder og legemidler. Nitroglyserin munnspray virker raskt uavhengig av spyttmengden.
+
+## eldre | SP tema 8; SP tema 5 | -
+Q: Hvor får eldre oftest osteoporotiske brudd?
+V: Hvilke brudd er typiske ved beinskjørhet hos eldre?
+A: Hofte, håndledd, ryggvirvler og overarm
+D: Kranie, kjeve og kragebein
+D: Fingre, tær og kneskål
+D: Skulderblad, brystbein og hælbein
+D: Ribbeinsbrudd hos barn
+E: Skjørt bein brekker typisk i hoften, håndleddet, ryggvirvlene og overarmen, ofte etter et lite fall.
+H: Osteoporose: hofte, håndledd, rygg og overarm.
+M: Osteoporosefaren øker med alderen på grunn av lavere østrogen hos kvinner, mindre fysisk aktivitet, lite vitamin D og kalsium og bruk av kortison. Fallforebygging er like viktig som behandling av beinskjørheten.
+
+## eldre | SP tema 8 | -
+Q: Hva er vanlige årsaker til forstoppelse hos eldre?
+V: Hvorfor får mange eldre forstoppelse?
+A: Lite væske og fiber, lite aktivitet og legemidler som opioider og jern
+D: Mye frukt, grønnsaker og grove kornprodukter i kosten
+D: Høy fysisk aktivitet og mye trening som gir væsketap gjennom svette
+D: Daglig bruk av laktulose
+D: For mye vann i kosten
+E: Eldre drikker ofte lite, spiser lite fiber og beveger seg lite, og mange bruker medisiner som gjør tarmen treg, særlig opioider og jern. Derfor er forstoppelse vanlig.
+H: Opioider skal alltid ha avføringsmiddel.
+M: Behandlingen er væske, fiber, aktivitet, faste toalettrutiner og osmotiske avføringsmidler (laktulose, makrogol). Opioider bør alltid kombineres med avføringsmiddel. Forstoppelse kan utløse delirium og urinretensjon.
+
+## eldre; delirium | SP tema 8 | -
+ID: geriatri-47f7f63
+Q: En kvinne i slutten av 80-årene ligger på gulvet hjemme, forvirret og uten å huske hva som skjedde. Hva vurderer du først?
+V: En forvirret eldre kvinne er funnet på gulvet. Hva skal vurderes først?
+A: Vitale funksjoner etter ABCDE, med blodsukker og temperatur, og skader som hoftebrudd
+D: Om hun har tatt legemidlene i dosetten riktig den siste uken, og om noen doser mangler
+D: Om boligen bør tilpasses med trappeheis og dørterskler
+D: Om det bør sendes søknad om korttidsopphold eller sykehjemsplass samme dag
+D: Hvem som skal ringes for å rydde i leiligheten
+E: Start med det som kan drepe først: sjekk vitale funksjoner etter ABCDE, mål blodsukker og temperatur, og let etter skader som hoftebrudd. Lang liggetid gir fare for nedkjøling, trykksår og muskelnedbrytning.
+H: Eldre på gulvet: ABCDE, blodsukker, temperatur og skader.
+M: Lang liggetid gir risiko for nedkjøling, trykksår, dehydrering og muskelnedbrytning (rabdomyolyse). Akutt forvirring hos eldre er akutt funksjonssvikt og krever undersøkelse for en underliggende årsak.

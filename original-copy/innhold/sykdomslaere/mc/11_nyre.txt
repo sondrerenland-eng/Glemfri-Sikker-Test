@@ -1,0 +1,276 @@
+@topic nyre
+
+## nyresvikt | SL-H25 Del 6 oppg. 1; SL-H25 kortsvar 3; 301-H25 oppg. 10 | s. 309–311
+Q: Hva er en prerenal årsak til akutt nyreskade?
+V: Hvilken av disse gir prerenal nyresvikt?
+A: Lavt blodvolum på grunn av blødning eller dehydrering
+D: Forstørret prostata som hindrer urinavløpet
+D: Akutt tubulær nekrose etter giftstoffer og legemidler
+D: Glomerulonefritt etter streptokokkinfeksjon
+D: Nyrestein i begge urinlederne
+E: Pre betyr før. Ved prerenal nyreskade er det ikke noe galt med selve nyrene, men de får for lite blod å filtrere, for eksempel ved blødning, dehydrering eller sjokk.
+H: Pre = før nyren (for lite blod). Post = etter nyren (tett avløp).
+M: Prerenal betyr redusert blodtilførsel til nyrene: hypovolemi, hjertesvikt og sjokk. Renal betyr skade i selve nyrevevet, og postrenal betyr hinder for urinavløpet.
+
+## nyresvikt | SL-H25 Del 6 oppg. 1; 301-H25 oppg. 10 | s. 309–311
+Q: Hvilken av disse er en postrenal årsak til akutt nyreskade?
+V: Hvilken tilstand gir nyreskade fordi urinen ikke kommer ut?
+A: Forstørret prostata med urinretensjon
+D: Kardiogent sjokk
+D: Betennelse i nyrevevet utløst av legemidler
+D: Alvorlig diaré
+D: Rabdomyolyse etter langvarig liggetid
+E: Post betyr etter. Her lager nyrene urin, men den kommer ikke ut, for eksempel fordi en forstørret prostata klemmer urinrøret. Trykket hoper seg opp bakover og skader nyrene.
+H: Postrenal = urinen kommer ikke ut. Løsning: fjern hinderet.
+M: Postrenale årsaker hindrer urinen i å renne ut: prostataforstørrelse, nyrestein, svulster og forsnevringer. Behandlingen er å fjerne hinderet, for eksempel med kateter.
+
+## nyresvikt | SL-H25 Del 6 oppg. 1; 301-H25 oppg. 10 | s. 309–311
+Q: Hvilken av disse er en renal årsak til akutt nyreskade?
+V: Hvilken årsak til akutt nyreskade sitter i selve nyrevevet?
+A: Akutt tubulær nekrose etter langvarig iskemi eller giftstoffer
+D: Dehydrering etter flere døgn med oppkast og diaré
+D: Nyrestein som blokkerer begge urinlederne samtidig
+D: Hjertesvikt med lavt minuttvolum og lavt blodtrykk over lang tid
+D: Blæreutløpshinder etter en stor blærestein
+E: Ved renal nyreskade er selve nyrevevet skadet, for eksempel når rørsystemet (tubuli) dør etter lang tid uten blod eller av giftstoffer.
+H: Renal = skade i selve nyren.
+M: Renale årsaker rammer glomeruli (glomerulonefritt), tubuli (akutt tubulær nekrose) eller vevet mellom (interstitiell nefritt). Langvarig prerenal svikt kan gå over i renal skade.
+
+## nyresvikt | 301-H26 oppg. 8 | -
+Q: Hva skiller akutt nyreskade fra kronisk nyresykdom?
+V: Hva er riktig om forløpet ved akutt nyreskade sammenlignet med kronisk nyresykdom?
+A: Akutt nyreskade kommer over timer til dager og kan gå tilbake; kronisk er varig
+D: Kronisk nyresykdom gir aldri symptomer før dialyse trengs
+D: Akutt nyreskade skyldes alltid diabetes, kronisk alltid infeksjon
+D: Begrepene betyr det samme og brukes om hverandre
+D: Akutt nyreskade utvikler seg over flere år, kronisk over noen timer
+E: Akutt nyreskade kommer i løpet av timer til dager, for eksempel ved dehydrering, og kan ofte gå tilbake. Kronisk nyresykdom utvikler seg over måneder til år, oftest av diabetes eller høyt blodtrykk, og er varig.
+H: Akutt = raskt og ofte reversibelt. Kronisk = sakte og varig.
+M: De vanligste årsakene til kronisk nyresykdom er diabetes og høyt blodtrykk. Ved kronisk sykdom ses ofte anemi og forstyrrelser i kalsium, fosfat og D-vitamin.
+
+## nyresvikt | 301-H26 oppg. 8 | -
+Q: Hvorfor får mange med kronisk nyresvikt anemi?
+V: Hvilket hormon mangler når pasienter med kronisk nyresykdom blir anemiske?
+A: Nyrene lager for lite erytropoietin (EPO)
+D: Nyrene skiller ut for mye jern i urinen
+D: Nyrene bryter ned røde blodceller raskere
+D: Nyrene lager for mye renin og angiotensin
+D: Nyrene lager for mye ADH
+E: Nyrene lager hormonet EPO, som sier til beinmargen at den skal lage røde blodceller. Syke nyrer lager for lite EPO, så det blir for få røde blodceller.
+H: Syke nyrer → lite EPO → anemi.
+M: EPO stimulerer beinmargen til å lage røde blodceller. Ved kronisk nyresvikt kan EPO gis som legemiddel.
+
+## nyresvikt | 301-H26 oppg. 8 | -
+Q: Hvilke biokjemiske funn er typiske ved nyresvikt?
+V: Hvilke blodprøvesvar passer med nedsatt nyrefunksjon?
+A: Høyt kreatinin, lav eGFR, høyt kalium og acidose
+D: Lavt kreatinin, høy eGFR og høyt natrium i blodet
+D: Lavt kalium, metabolsk alkalose og høy eGFR
+D: Høyt troponin, høy CK og forhøyet CRP
+D: Høy hemoglobin, lavt kalium og normal eGFR
+E: Når nyrene filtrerer dårlig, blir avfallsstoffer som kreatinin, kalium og syre liggende igjen i blodet. Derfor stiger kreatinin og kalium, eGFR faller, og blodet blir surt.
+H: Nyresvikt: høyt kreatinin og kalium, lav eGFR og acidose.
+M: Når filtrasjonen faller, hoper avfallsstoffer, kalium og syre seg opp. Ved kronisk sykdom kommer i tillegg anemi og forstyrret kalsium-fosfat-balanse.
+
+## nyresvikt | - | -
+Q: Hvilke blodprøver brukes for å vurdere nyrefunksjonen?
+V: Hvilke prøver forteller mest om hvor godt nyrene fungerer?
+A: Kreatinin og eGFR
+D: Troponin og CK
+D: ALAT og bilirubin
+D: TSH og fritt T4
+D: CRP og leukocytter
+E: Kreatinin er et avfallsstoff fra musklene som skilles ut gjennom nyrene. Når nyrene filtrerer dårlig, stiger kreatinin. eGFR regnes ut fra kreatinin og viser hvor mye nyrene filtrerer.
+H: Høyt kreatinin og lav eGFR = dårlig nyrefunksjon.
+M: Kreatinin stiger når filtrasjonen faller. eGFR er estimert glomerulær filtrasjonsrate og regnes ut fra kreatinin, alder og kjønn.
+
+## nyresvikt | 301-H26 oppg. 8 | -
+Q: Hvilke symptomer kan uremi ved alvorlig nyresvikt gi?
+V: Hvilke plager kan avfallsstoffer i blodet gi ved alvorlig nyresvikt?
+A: Kvalme, kløe, tretthet, forvirring og eventuelt perikarditt
+D: Økt appetitt, mer energi og bedre nattesøvn
+D: Lavt blodtrykk og stor urinproduksjon som de eneste tegnene
+D: Hviletremor, stivhet og langsomme bevegelser
+D: Svie og hyppig vannlating
+E: Uremi betyr urinstoffer i blodet. Avfallsstoffer som vanligvis tisses ut, hoper seg opp og forgifter kroppen: kvalme, kløe, tretthet, forvirring og i verste fall betennelse rundt hjertet.
+H: Uremi = kroppen forgiftes av sitt eget avfall.
+M: Avfallsstoffer som normalt skilles ut i urinen hoper seg opp og påvirker mange organer. Alvorlig uremi, høyt kalium, acidose og væskeoverskudd er grunner til å starte dialyse.
+
+## nyresvikt | - | -
+Q: Når er dialyse aktuelt ved akutt nyresvikt?
+V: Hvilke situasjoner gjør at en pasient med akutt nyresvikt trenger dialyse?
+A: Ved livstruende hyperkalemi, acidose, væskeoverskudd eller uremi
+D: Ved alle urinveisinfeksjoner med feber og flankesmerter
+D: Når kreatinin er lett forhøyet i én enkelt blodprøve
+D: Ved nyrestein under 5 mm, også uten avløpshinder
+D: Når pasienten har lett høyt blodtrykk
+E: Dialyse renser blodet når nyrene ikke klarer det selv. Det trengs når farlige ting hoper seg opp: livstruende høyt kalium, mye syre, for mye væske i kroppen eller alvorlig uremi.
+H: Dialyse ved farlig kalium, syre, væskeoverskudd eller uremi.
+M: Dialyse overtar nyrenes rensefunksjon midlertidig eller varig. Ved kronisk terminal nyresvikt er alternativene dialyse eller nyretransplantasjon.
+
+## - | 301-H25 oppg. 11 | s. 304
+Q: Hva er det mest karakteristiske symptomet ved nyrestein?
+V: Hvordan beskriver pasienter med nyrestein oftest smertene?
+A: Takvise smerter fra flanken mot lysken (nyrekolikk)
+D: Konstant, murrende smerte rundt navlen
+D: Smertefritt blod i urinen som eneste symptom
+D: Trykkende brystsmerter med utstråling
+D: Brennende smerte bak brystbeinet etter måltider
+E: Når en stein kiler seg fast i urinlederen, prøver muskelen å presse den videre i bølger. Det gir ekstreme smerter som kommer og går, fra flanken ned mot lysken. Pasienten klarer ofte ikke å ligge stille.
+H: Bølgende smerter fra flanken mot lysken: nyrestein.
+M: Ofte kommer kvalme, oppkast, uro og blod i urinen. Feber og frysninger ved samtidig avløpshinder tyder på infisert, tett urinvei, som er en akutt tilstand.
+
+## - | 301-H25 oppg. 11 | s. 304
+Q: Hva er behandlingen av en liten nyrestein (under 5 mm) uten komplikasjoner?
+V: En pasient har en nyrestein på 3 mm og ingen feber. Hva er behandlingen?
+A: NSAIDs mot smerter, rikelig væske og vente på spontan avgang
+D: Akutt åpen kirurgi for å fjerne steinen samme dag
+D: Antibiotika i to uker, også uten tegn på infeksjon
+D: Dialyse en periode til steinen har løst seg helt opp
+D: Kateter i blæren og streng væskerestriksjon
+E: En stein under 5 mm går som regel ut av seg selv. NSAIDs demper smerten og trykket i urinlederen, og rikelig drikke hjelper til å skylle steinen ut.
+H: Liten stein: smertestillende, drikke og vente.
+M: Små steiner går ofte spontant, og alfablokkere kan lette passasjen. Store steiner eller steiner med komplikasjoner behandles med sjokkbølger (ESWL) eller ureteroskopi.
+
+## - | 301-H25 oppg. 11 | s. 304
+Q: Hvilken faktor øker risikoen for nyrestein?
+V: Hva gjør at man lettere får nyrestein?
+A: Lavt væskeinntak
+D: Høyt væskeinntak
+D: Lavt saltinntak
+D: Mye frukt og grønnsaker
+D: Mye fysisk aktivitet
+E: Når du drikker lite, blir urinen konsentrert, og saltene krystalliserer lettere, som sukker som felles ut i for sterk saft. Krystallene vokser til stein.
+H: Drikk nok vann for å forebygge nyrestein.
+M: Konsentrert urin gjør at salter lettere krystalliserer. Andre risikofaktorer er mye salt og animalsk protein, arv, urinsyregikt, høyt kalsium og urinveisinfeksjoner.
+
+## - | SL-H25 kortsvar 9 | -
+Q: Hvilke symptomer er typiske ved nedre urinveisinfeksjon (blærekatarr)?
+V: Hvilke plager passer med blærebetennelse?
+A: Svie ved vannlating, hyppig vannlating og sterk vannlatingstrang
+D: Høy feber, frysninger og bankeømhet over nyrelosjen
+D: Smertefritt, synlig blod i urinen hos en eldre røyker
+D: Ødemer rundt øynene, skummende urin og proteinuri
+D: Smerter i nedre del av ryggen etter tunge løft
+E: Når blæreslimhinnen er betent, svir det når pasienten tisser, og blæren føles full selv om det er lite urin. Pasienten må derfor tisse ofte og plutselig.
+H: Svie + hyppig vannlating = blærekatarr.
+M: Ved øvre urinveisinfeksjon (pyelonefritt) kommer feber, frysninger og flankesmerter. Hos eldre kan urinveisinfeksjon vise seg som akutt forvirring og funksjonssvikt.
+
+## - | SL-H25 kortsvar 9 | -
+Q: Hvorfor får kvinner oftere urinveisinfeksjon enn menn?
+V: Hvorfor er blærebetennelse vanligere hos kvinner?
+A: De har kortere urinrør som munner ut nær endetarmsåpningen
+D: De har lavere pH i urinen, som bakterier trives i
+D: De har større nyrer med mer urin i nyrebekkenet
+D: De drikker mer vann, som fortynner urinen
+D: De har svakere immunforsvar i blæreveggen
+E: Kvinner har et kort urinrør som munner ut nær endetarmen. Tarmbakterier har dermed kort vei opp til blæren.
+H: Kort urinrør nær endetarmen gir kort vei for bakteriene.
+M: Tarmbakterier som E. coli når lettere blæren. Hos menn er urinveisinfeksjon sjeldnere og ofte komplisert, for eksempel ved prostataforstørrelse.
+
+## - | - | -
+Q: Hvilke funn tyder på pyelonefritt fremfor blærekatarr?
+V: Hva tyder på at en urinveisinfeksjon har nådd nyrene?
+A: Feber, frysninger og bankeømhet over nyrelosjen
+D: Bare svie og ubehag ved vannlating, uten feber
+D: Bare hyppig vannlating og sterk trang om natten
+D: Kløe og utflod fra skjeden uten feber eller smerter
+D: Uklar og illeluktende urin som eneste funn
+E: Når infeksjonen går fra blæren opp i nyrene, blir pasienten mye sykere: høy feber, frysninger og vondt når du banker over nyren. Det kan utvikle seg til sepsis.
+H: Feber + flankesmerter = infeksjonen har nådd nyren.
+M: Pyelonefritt er infeksjon i nyrebekken og nyrevev og krever ofte antibiotika intravenøst. Den kan utvikle seg til urosepsis.
+
+## - | - | -
+Q: Hva kjennetegner akutt glomerulonefritt, for eksempel etter en streptokokkinfeksjon?
+V: Hvilke funn passer med akutt glomerulonefritt?
+A: Blod og protein i urinen, ødemer og høyt blodtrykk
+D: Kraftige, takvise flankesmerter som stråler mot lysken
+D: Store mengder fortynnet urin
+D: Svie ved vannlating uten andre funn
+D: Feber og frysninger med bankeømhet over nyrene
+E: Etter en streptokokkinfeksjon kan immunkomplekser sette seg fast i nyrenes filter og gi betennelse. Filteret lekker blod og protein og filtrerer dårligere, så kroppen holder på salt og vann.
+H: Blod i urinen + ødem + høyt blodtrykk etter halsbetennelse.
+M: Immunkomplekser avleires i glomeruli og gir betennelse. Filtrasjonen faller, og pasienten holder på salt og vann.
+
+## - | - | -
+Q: Hva kjennetegner nefrotisk syndrom?
+V: Hvilke funn passer med nefrotisk syndrom?
+A: Stort proteintap i urinen, lavt albumin, ødemer og høyt kolesterol
+D: Synlig blod i urinen uten protein, ødemer eller smerter
+D: Store mengder fortynnet urin, stor tørste og helt normalt blodsukker
+D: Lavt blodtrykk, bradykardi og varm, tørr hud etter et fall
+D: Kraftige kolikksmerter og blod i urinen
+E: Ved nefrotisk syndrom har nyrefilteret fått store hull, så mye protein (albumin) lekker ut i urinen. Lite albumin i blodet gjør at væske siver ut i vevet og gir ødemer.
+H: Nefrotisk = mye protein i urinen og ødemer.
+M: Skadet filter i glomeruli slipper albumin ut i urinen. Lavt albumin gir lavt onkotisk trykk og ødemer, og pasienten får økt tendens til blodpropp.
+
+## - | - | -
+Q: Hva bør gi mistanke om blærekreft?
+V: Hvilken pasient bør utredes for blærekreft?
+A: Smertefritt blod i urinen hos en eldre person, særlig en røyker
+D: Svie ved vannlating hos en ung kvinne etter samleie
+D: Feber, frysninger og flankesmerter hos en gravid kvinne
+D: Hyppig vannlating om natten hos en eldre mann
+D: En ung mann med svie og utflod fra urinrøret
+E: Blærekreft gir ofte blod i urinen uten smerter. Røyking er den viktigste risikofaktoren fordi giftstoffene skilles ut gjennom urinen og blir liggende i blæren.
+H: Smertefritt blod i urinen hos eldre røyker: utred blæren.
+
+## - | SL-H25 Del 6 oppg. 2 | -
+Q: Hvilke symptomer er typiske ved benign prostatahyperplasi (BPH)?
+V: Hvilke vannlatingsplager er typiske for en godartet forstørret prostata?
+A: Svak stråle, startvansker, etterdrypp og vannlating om natten
+D: Blod i sæden, smerter i testiklene og hevelse i pungen
+D: Høy feber, frysninger og bankeømhet over nyrene
+D: Kraftige, takvise smerter fra flanken mot lysken
+D: Ufrivillig urinlekkasje ved hoste og nysing
+E: Prostata ligger rundt urinrøret som en ring. Når den vokser, klemmer den på røret, så strålen blir svak, det er vanskelig å starte, det drypper etterpå, og mannen må opp om natten.
+H: Eldre mann med svak stråle og nattlig vannlating: BPH.
+M: Prostata vokser rundt urinrøret og gir avløpshinder. Ufullstendig tømming øker risikoen for urinveisinfeksjon og akutt urinretensjon.
+
+## - | SL-H25 Del 6 oppg. 2 | -
+Q: Hvordan virker alfablokkere, for eksempel tamsulosin, ved BPH?
+V: Hva er virkningen av tamsulosin ved forstørret prostata?
+A: De slapper av glatt muskulatur i blærehalsen og prostata
+D: De krymper prostata ved å hemme omdanningen av testosteron
+D: De dreper bakterier i prostata og urinveiene
+D: De øker urinproduksjonen så blæren skylles bedre
+D: De senker PSA ved å hemme prostatakreft
+E: Alfablokkere får den glatte muskulaturen i blærehalsen og prostata til å slappe av, så urinrøret blir videre og urinen renner lettere. Effekten kommer raskt, men prostata krymper ikke.
+H: Alfablokker slapper av. 5-alfa-reduktasehemmer krymper.
+M: 5-alfa-reduktasehemmere (finasterid, dutasterid) krymper prostata over måneder. Kirurgisk behandling er blant annet transuretral reseksjon av prostata (TURP).
+
+## - | SL-H25 Del 6 oppg. 2 | -
+Q: Hva er typisk for akutt urinretensjon?
+V: Hvordan arter akutt urinretensjon seg?
+A: Klarer ikke å late vannet, har sterke smerter og en utspilt blære
+D: Lager ikke urin fordi nyrene har sviktet akutt etter sjokk
+D: Lekker urin ved hoste, nysing, latter og fysisk aktivitet
+D: Har svie ved vannlating, men tømmer blæren normalt
+D: Lekker små mengder urin, men har ingen smerter eller ubehag
+E: Ved akutt urinretensjon er blæren full, men urinen kommer ikke ut, oftest på grunn av forstørret prostata. Blæren blir utspilt og svært vond. Et kateter tømmer den.
+H: Full, vond blære uten vannlating: tøm med kateter.
+M: Vanligste årsak hos menn er forstørret prostata. Legemidler med antikolinerg effekt og opioider kan utløse det. Behandlingen er å tømme blæren med kateter.
+
+## - | - | -
+Q: Hva kjennetegner prostatakreft?
+V: Hva er typisk for prostatakreft?
+A: Ofte symptomfri tidlig, følges med PSA og sprer seg ofte til skjelettet
+D: Rammer mest unge menn og gir tidlig smerter i testiklene
+D: Gir alltid akutt urinretensjon som første symptom
+D: Skyldes en bakteriell infeksjon og kureres med antibiotika
+D: Den gir alltid høy feber og frysninger
+E: Prostatakreft gir ofte ingen plager tidlig. PSA i blodet kan stige og brukes til å følge sykdommen. Når den sprer seg, går den gjerne til skjelettet og kan gi ryggsmerter.
+H: Prostatakreft: PSA og spredning til skjelettet.
+M: Prostatakreft er den vanligste kreftformen hos menn i Norge. Mange vokser langsomt, men noen er aggressive. Skjelettmetastaser kan gi ryggsmerter.
+
+## - | - | -
+Q: En 14 år gammel gutt får plutselig sterke smerter i den ene testikkelen. Hva må man mistenke?
+V: Hva må mistenkes når en tenåringsgutt får brå, sterk smerte i pungen?
+A: Testikkeltorsjon, som må opereres innen få timer
+D: Ufarlig vekstsmerte som går over av seg selv
+D: Prostatakreft med spredning til testikkelen
+D: Nyrestein som har satt seg fast i nedre del av urinlederen
+D: Lyskebrokk som trygt kan vente til neste dag
+E: Testikkelen har vridd seg rundt sædstrengen, så blodårene klemmes av. Uten blod dør testikkelen i løpet av få timer, så gutten må opereres raskt.
+H: Plutselig testikkelsmerte hos gutt: torsjon til det motsatte er bevist.
+M: Testikkelen vrir seg rundt sædstrengen og mister blodforsyningen. Uten rask kirurgi kan testikkelen gå tapt. Kvalme og oppkast er vanlig.

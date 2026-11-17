@@ -1,0 +1,429 @@
+## Hvilken type nekrose ses typisk i hjertet
+R: Kolliksjonsnekrose
+N: Kolliksjonsnekrose (likvefaksjon)
+## Hvordan skiller diabetes insipidus seg fra diabetes mellitus
+R: Begge skyldes mangel på insulin, men insipidus er en mildere form
+N: Begge skyldes mangel på insulin, men diabetes insipidus er en mildere form
+## Hvordan kompenserer kroppen for metabolsk acidose
+R: Ved å hypoventilere og holde på CO2
+N: Ved å hypoventilere og holde på mer CO2 i blodet
+## Hvilken bakterie er den vanligste årsaken til lungebetennelse
+R: Clostridioides difficile (sporedanner)
+N: Clostridioides difficile (sporedannende tarmbakterie)
+## Hva skjer ved en type I-hypersensitivitetsreaksjon
+R: Sensibiliserte T-celler gir en forsinket reaksjon etter 2–3 døgn
+N: Sensibiliserte T-celler gir en forsinket hudreaksjon etter 2–3 døgn
+## Hvordan påvirker anemi blodets evne
+R: Anemi gjør at hemoglobinet binder mer oksygen enn normalt
+N: Anemi gjør at hemoglobinet binder mer oksygen enn normalt i lungene
+## Hvilken behandling er en vanlig årsak til trombocytopeni
+R: Inhalasjonssteroider mot astma
+N: Inhalasjonssteroider mot astma og KOLS
+## Hvilke er viktige risikofaktorer for aterosklerose
+R: Lavt blodtrykk, lavt kolesterol og mye fysisk aktivitet
+N: Lavt blodtrykk, lavt kolesterol og mye fysisk aktivitet i hverdagen
+## Hvilke organskader kan langvarig ubehandlet hypertensjon
+R: Bare hodepine og neseblødning, ingen varige skader
+N: Bare hodepine og neseblødning, men ingen varige organskader
+## Hvilket legemiddel er klassisk anfallsmedisin
+R: Tiotropium, en langtidsvirkende antikolinerg
+N: Tiotropium, et langtidsvirkende antikolinergt legemiddel
+## Hvem er særlig utsatt for aspirasjonspneumoni
+R: Personer med høyt blodtrykk som bruker betablokker
+N: Personer med høyt blodtrykk som bruker betablokker hver dag
+## Hva kjennetegner diabetes type 2?
+R: Autoimmun ødeleggelse av alle betacellene i barneårene
+N: Autoimmun ødeleggelse av alle betacellene allerede i barneårene
+## Hva er vanligste årsak til hypotyreose i Norge
+R: Virusinfeksjon i kjertelen, behandlet med antivirale midler
+N: Virusinfeksjon i skjoldbruskkjertelen, behandlet med antivirale midler
+## Hva skiller ulcerøs kolitt fra Crohns sykdom
+R: Ulcerøs kolitt gir fistler fordi betennelsen går gjennom veggen
+N: Ulcerøs kolitt gir ofte fistler fordi betennelsen går gjennom veggen
+## Hvorfor gir slimhinnehevelse mer pustebesvær
+R: Barn har flere alveoler enn voksne og bruker mer oksygen
+N: Barn har flere alveoler enn voksne og bruker derfor mer oksygen
+## Hvilke tegn tyder på dehydrering hos et spedbarn
+R: Rask vektøkning, ødemer og utspent fontanelle
+N: Rask vektøkning, ødemer og utspent, buktende fontanelle
+## Hvilken bivirkning ved opioider
+R: Diaré og magekramper
+N: Diaré og kraftige magekramper
+## Hva er metaplasi?
+R: At atypiske celler vokser ukontrollert og invaderer vevet
+N: At atypiske celler vokser ukontrollert og invaderer vevet rundt
+## Hvilke tilstander gir obstruktivt sjokk
+R: Hjerteinfarkt, arytmi og hjertemuskelbetennelse
+N: Hjerteinfarkt, alvorlig arytmi og hjertemuskelbetennelse
+## Hva er et infarkt?
+R: En betennelse i et organ forårsaket av bakterier
+N: En betennelse i et organ som er forårsaket av bakterier
+## Hva kan skje hvis en pasient med diabetes insipidus
+R: Hyponatremi og hjerneødem
+N: Hyponatremi og hjerneødem med kramper
+## Hva er den hyppigste årsaken til hypokalemi
+R: Nyresvikt med redusert kaliumutskillelse
+N: Nyresvikt med redusert kaliumutskillelse i urinen
+## Hvordan påvirker insulin kalium i blodet
+R: Insulin flytter kalium ut av cellene og øker plasma-kalium
+N: Insulin flytter kalium ut av cellene og øker plasma-kalium raskt
+## Hvorfor får pasienter med akutt leukemi
+R: Milten bryter ned alle blodcellene raskere enn normalt
+N: Milten bryter ned alle typer blodceller mye raskere enn normalt
+## Hva er den vanligste mekanismen bak et akutt hjerteinfarkt
+R: Spasme i aorta som stenger blodtilførselen til hjertet
+N: Langvarig spasme i aorta som stenger blodtilførselen til hjertet
+## Hva er hovedprinsippet i behandlingen av STEMI
+R: Å vente og se an symptomutviklingen i et døgn før behandling
+N: Å vente og se an symptomutviklingen i et døgn før behandling startes
+## Hva er den farligste komplikasjonen de første timene
+R: Nyrestein på grunn av dehydrering
+N: Nyrestein på grunn av dehydrering og immobilisering
+## Hva skiller KOLS fra astma
+R: KOLS gir aldri slim eller hoste, bare tungpust ved anstrengelse
+N: KOLS gir aldri slim eller hoste, bare tungpust ved fysisk anstrengelse
+## Hvorfor kan pulsoksymeteret vise normal metning
+R: CO øker oksygenbindingen, så pasienten har egentlig nok oksygen
+N: CO øker oksygenbindingen, så pasienten har egentlig nok oksygen i vevet
+## Hva er førstevalg i behandlingen av diabetes type 2
+R: Kortison for å dempe betennelsen i pankreas
+N: Kortison for å dempe betennelsen i bukspyttkjertelen
+## Hvilke av disse er mikrovaskulære senkomplikasjoner
+R: Hjerteinfarkt, hjerneslag og perifer arteriell karsykdom
+N: Hjerteinfarkt, hjerneslag og perifer arteriell karsykdom i bena
+## Hvilke funn passer med høyt stoffskifte
+R: Lav puls, kuldefølelse, vektøkning og tretthet
+N: Lav puls, kuldefølelse, vektøkning og uttalt tretthet
+## En pasient har svart, tjæreaktig avføring
+R: Blødning fra endetarmen, for eksempel hemoroider
+N: Blødning fra endetarmen, for eksempel fra hemoroider
+## Hvilket smertemønster er typisk ved akutt blindtarmbetennelse
+R: Smerter i venstre skulder og øverst i magen etter måltid
+N: Smerter i venstre skulder og øverst i magen rett etter et måltid
+## Hva er hepatisk encefalopati
+R: Betennelse i hjernehinnene hos personer med alkoholskade
+N: Betennelse i hjernehinnene hos personer med langvarig alkoholskade
+## Hva skiller et TIA (drypp) fra et hjerneslag
+R: TIA skyldes alltid en liten blødning som stopper av seg selv
+N: TIA skyldes alltid en liten hjerneblødning som stopper av seg selv
+## Hva er førstevalg i behandlingen av status epilepticus
+R: Paracetamol og kalde omslag mot feber
+N: Paracetamol, kalde omslag og ro mot feberen
+## Hva er urticaria (elveblest)
+R: En langvarig bakteriell infeksjon i hårsekkene
+N: En langvarig bakteriell infeksjon i hårsekkene i huden
+## Hva er eklampsi
+R: Kraftig blødning etter fødselen på grunn av atoni
+N: Kraftig blødning etter fødselen på grunn av uterusatoni
+## Hvilke funn bør gi mistanke om sprukket ekstrauterin
+R: Gravid kvinne med kløe i hender og føtter i siste trimester
+N: Gravid kvinne med sterk kløe i hender og føtter i siste trimester
+## Hvordan sjekker du om et utslett hos et febersykt barn
+R: Varmer huden med en hårføner og ser om den blir rød
+N: Varmer huden med en hårføner og ser om flekkene blir røde
+## Hvordan virker salbutamol
+R: Det demper betennelsen i luftveiene som et steroid
+N: Det demper betennelsen i luftveiene på samme måte som et steroid
+## Hvorfor gis glukagon intramuskulært
+R: Glukagon inneholder sukker som tas opp i muskelen
+N: Glukagon inneholder sukker som tas raskt opp i muskelen
+## Hvordan skiller en arteriell blødning seg fra en venøs
+R: Arteriell er jevn og mørkerød; venøs er pulserende og lysrød
+N: Arteriell er jevn og mørkerød; venøs er pulserende og klart lysrød
+## Hvorfor er alvorlig hyperkalemi livstruende
+R: Den gir akutt leversvikt og gulsott i løpet av få dager
+N: Den gir akutt leversvikt og gulsott i løpet av få dager eller uker
+## Hvordan gjør β-laktamase bakterier resistente
+R: Det pumper antibiotika aktivt ut av bakterien gjennom membranen
+N: Det pumper antibiotika aktivt ut av bakterien gjennom cellemembranen
+## Hvorfor gir vaksiner beskyttelse
+R: De virker som antibiotika og hindrer at bakterier formerer seg
+N: De virker som antibiotika og hindrer at bakteriene formerer seg i kroppen
+## Hvilke funn passer med væske i pleurahulen
+R: Hypersonor perkusjonslyd og manglende respirasjonslyd på toppen
+N: Hypersonor perkusjonslyd og manglende respirasjonslyd over lungetoppen
+## Hvilken legemiddelgruppe er mest effektiv mot GERD
+R: Kalsiumblokkere, som amlodipin
+N: Kalsiumblokkere, som amlodipin og nifedipin
+## Hva er typiske symptomer ved gallestein
+R: Halsbrann og sure oppstøt om natten i liggende stilling
+N: Halsbrann og sure oppstøt om natten, verst i liggende stilling
+## Hvilken av disse er en renal årsak
+R: Hjertesvikt med lavt minuttvolum og lavt blodtrykk over tid
+N: Hjertesvikt med lavt minuttvolum og lavt blodtrykk over lang tid
+## Hva kjennetegner nefrotisk syndrom
+R: Store mengder fortynnet urin, stor tørste og normalt blodsukker
+N: Store mengder fortynnet urin, stor tørste og helt normalt blodsukker
+## En 14 år gammel gutt får plutselig sterke smerter
+R: Nyrestein som har satt seg fast i urinlederen
+N: Nyrestein som har satt seg fast i nedre del av urinlederen
+## Hvilke problemer er sentrale i oppfølgingen
+R: Hukommelsessvikt som første og viktigste problem
+N: Hukommelsessvikt og demens som første og viktigste problem
+## Hvordan oppstår osteomyelitt hos barn
+R: Ved et autoimmunt angrep på beinvevet i vekstsonen
+N: Ved et autoimmunt angrep på beinvevet i vekstsonen hos barnet
+## Hvordan ser typiske psoriasisutslett ut
+R: Kløende vabler som flytter seg i løpet av timer
+N: Kløende vabler som kommer og flytter seg i løpet av noen timer
+## Hvilket funn sammen med elveblest tyder på anafylaksi
+R: Lett hodepine og tretthet noen timer etter reaksjonen
+N: Lett hodepine og tretthet noen timer etter at reaksjonen startet
+## Hva er helvetesild (herpes zoster)
+R: En soppinfeksjon i hudfoldene med rødt, fuktig utslett
+N: En soppinfeksjon i hudfoldene med rødt, fuktig og kløende utslett
+## Hva er epiglottitt, og hva er klassisk årsak
+R: Virusinfeksjon i stemmebåndene som gir bjeffende hoste om natten
+N: Virusinfeksjon i stemmebåndene som gir bjeffende hoste og heshet om natten
+## Hva er typisk for en abscess ved mandlene
+R: Smertefri, myk hevelse på begge sider av halsen over flere uker
+N: Smertefri, myk hevelse på begge sider av halsen som har vokst over uker
+## Når starter utdrivningsfasen
+R: Når de første riene kommer
+N: Når de første regelmessige riene kommer
+## Hva kjennetegner preeklampsi
+R: Et svangerskap som har festet seg utenfor livmoren
+N: Et svangerskap der egget har festet seg utenfor livmoren
+## Hva er hyperemesis gravidarum
+R: Svangerskapsforgiftning med høyt blodtrykk og protein i urinen
+N: Svangerskapsforgiftning med høyt blodtrykk og protein i urinen etter uke 20
+## Hva er den vanligste årsaken til stor blødning etter fødsel
+R: For mange blodplater som tetter karene i livmoren
+N: For mange blodplater som tetter de små karene i livmoren
+## Hva skiller placenta previa fra morkakeløsning
+R: Begge gir bare blødning i første trimester av svangerskapet
+N: Begge gir bare blødning i første trimester av svangerskapet, aldri senere
+## Hvordan virker trombolytiske legemidler
+R: De hemmer produksjonen av koagulasjonsfaktorer i leveren
+N: De hemmer produksjonen av vitamin K-avhengige faktorer i leveren
+## Hvordan virker NSAIDs, for eksempel ibuprofen
+R: De binder seg til opioidreseptorer i hjernen og ryggmargen
+N: De binder seg til opioidreseptorer i hjernen og demper smerteimpulser
+## Hva er effekten av natriuretiske peptider
+R: De øker reabsorpsjonen av natrium og vann i nyrene
+N: De øker reabsorpsjonen av natrium og vann i nyrenes tubuli
+## Hva er SIADH, og hva fører det til
+R: For mye aldosteron, som gir høyt blodtrykk og lavt kalium
+N: For mye aldosteron, som gir høyt blodtrykk og lavt kalium i blodet
+## Hvorfor gir sjokk og hjertestans metabolsk acidose
+R: Leveren produserer for mye bikarbonat når blodtrykket faller
+N: Leveren produserer for mye bikarbonat når blodtrykket faller kraftig
+## Hva skjer med kalium i blodet ved metabolsk acidose
+R: Kalium flyttes inn i cellene, og pasienten får hypokalemi
+N: Kalium flyttes inn i cellene, og pasienten får alvorlig hypokalemi
+## Hva betyr det at en bakterie er ESBL-produserende
+R: Den mangler cellevegg og påvirkes derfor ikke av penicillin
+N: Den mangler cellevegg og påvirkes derfor ikke av noen penicilliner
+## Hva kjennetegner artrose (slitasjegikt)
+R: En autoimmun sykdom som rammer små ledd på begge sider likt
+N: En autoimmun sykdom som rammer små ledd på begge sider av kroppen likt
+## Hva skiller inflammatoriske leddsmerter fra mekaniske
+R: Inflammatoriske smerter forverres ved belastning og bedres i hvile
+N: Inflammatoriske smerter forverres ved belastning og bedres alltid i hvile
+## Hva er riktig rekkefølge i stansingen av en blødning
+R: Fibrinolyse, karkontraksjon, koagulasjon med fibrin og til slutt plateplugg
+N: Fibrinolyse, karkontraksjon, koagulasjon med fibrin og til slutt blodplateplugg
+## Hva er typiske tegn på at et aortaaneurisme
+R: Langsomt økende hodepine og synsforstyrrelser over dager
+N: Langsomt økende hodepine og synsforstyrrelser over flere dager
+## Hva er claudicatio intermittens
+R: Kramper i leggen om natten ved lavt kalium eller magnesium
+N: Kramper i leggen om natten på grunn av lavt kalium eller magnesium
+## Hva er typisk for perikarditt
+R: Trykkende smerte som utløses av anstrengelse og går over i hvile
+N: Trykkende smerte som utløses av anstrengelse og går over etter hvile
+## Hvilket spirometrifunn viser obstruktiv lungesykdom
+R: Normal FEV1 og redusert FVC i samme forhold
+N: Normal FEV1 og redusert FVC, slik at forholdet øker
+## Hva skiller respirasjonssvikt type 1 fra type 2
+R: Type 2 gir alltid lav CO2 fordi pasienten hyperventilerer
+N: Type 2 gir alltid lav CO2 fordi pasienten hyperventilerer kraftig
+## Hvorfor puster en pasient med ketoacidose
+R: Fordi blodsukkeret er for lavt og hjernen mangler energi
+N: Fordi blodsukkeret er for lavt og hjernen mangler energi og oksygen
+## Hvorfor skal ikke langvarig kortisonbehandling stoppes
+R: Det gir alltid høyt blodsukker og ketoacidose i løpet av dager
+N: Det gir alltid svært høyt blodsukker og ketoacidose i løpet av få dager
+## Hvilken tilstand gir typisk paralytisk ileus
+R: Tykktarmskreft som vokser gradvis og til slutt tetter tarmen
+N: Tykktarmskreft som vokser gradvis og til slutt tetter hele tarmen
+## Hvilke komplikasjoner skyldes sviktende leverfunksjon
+R: Øsofagusvaricer, forstørret milt og hemoroider
+N: Øsofagusvaricer, forstørret milt og blødende hemoroider
+## Hvilke symptomer er klassiske ved bakteriell meningitt
+R: Langsomt økende hukommelsessvikt over flere år
+N: Langsomt økende hukommelsessvikt og forvirring over flere år
+## En pasient får plutselig den verste hodepinen
+R: Migrene uten aura
+N: Vanlig migrene uten aura
+## Hva skal alltid kontrolleres nedenfor et brudd
+R: Bare om pasienten har smerter
+N: Bare om pasienten fortsatt har smerter
+## Hva kan utløse eller forverre psoriasis
+R: Fet mat og sukker som den eneste årsaken
+N: Fet mat og mye sukker i kosten som eneste årsak
+## Hva kjennetegner latensfasen i fødselen
+R: Fasen der barnet presses ut gjennom fødselskanalen med rier
+N: Fasen der barnet presses ut gjennom fødselskanalen med kraftige rier
+## Hva kjennetegner vannkopper
+R: Bjeffende hoste og inspiratorisk stridor om natten
+N: Bjeffende hoste og inspiratorisk stridor om natten hos småbarn
+## Hvorfor blir eldre lettere dehydrert
+R: Eldre svetter mye mer enn yngre ved vanlig aktivitet
+N: Eldre svetter mye mer enn yngre ved vanlig daglig aktivitet
+## Hva er sarkopeni
+R: Betennelse i musklene etter en virusinfeksjon
+N: Betennelse i musklene som kommer etter en virusinfeksjon
+## Hva er ortostatisk hypotensjon
+R: Høyt blodtrykk om natten med hodepine om morgenen
+N: Høyt blodtrykk om natten med hodepine og kvalme om morgenen
+## Hvordan virker slyngediuretika (furosemid)
+R: De blokkerer aldosteronreseptoren i samlerørene og sparer kalium
+N: De blokkerer aldosteronreseptoren i nyrenes samlerør og sparer kalium
+## Hvilke pasienter bør særlig unngå NSAIDs
+R: Unge kvinner med vanlige, plagsomme menstruasjonssmerter
+N: Unge, friske kvinner med vanlige, men plagsomme menstruasjonssmerter
+## Hvilke allmennsymptomer er typiske ved avansert kreftsykdom
+R: Lav puls som eneste symptom
+N: Lav puls og lavt blodtrykk som eneste symptom
+## Hvilke tilstander gir distributivt sjokk
+R: Lungeemboli og trykkpneumothorax
+N: Lungeemboli, hjertetamponade og trykkpneumothorax
+## Hva skjer i kroppen ved anafylaktisk sjokk
+R: Hjertet slutter å pumpe effektivt på grunn av et infarkt
+N: Hjertet slutter å pumpe effektivt på grunn av et stort infarkt
+## Hva er en effluxpumpe
+R: Et antistoff som binder bakterier og merker dem for fagocytose
+N: Et antistoff som binder seg til bakterier og merker dem for fagocytose
+## Hva er den viktigste behandlingen av en abscess
+R: Kalde omslag og hvile til den går over
+N: Kalde omslag og hvile til den går over av seg selv
+## Hva er normalfloraens viktigste funksjon
+R: Den finnes bare i tarmen og bryter ned maten vi spiser
+N: Den finnes bare i tarmen, der den bryter ned maten vi spiser
+## Hva er inkubasjonstid
+R: Tiden fra symptomer til friskmelding
+N: Tiden fra de første symptomene til friskmelding
+## Hva kjennetegner det ervervede immunforsvaret
+R: Det mangler hukommelse og må lære på nytt ved hver infeksjon
+N: Det mangler hukommelse og må lære alt på nytt ved hver ny infeksjon
+## Hvilket leddmønster og symptom er typisk ved revmatoid
+R: Ensidig smerte i ett kne hos en eldre person, verst etter belastning
+N: Ensidig smerte i ett kne hos en eldre person, som er verst etter belastning
+## Hvilke symptomer er typiske ved systemisk lupus
+R: Halsbrann, sure oppstøt og svelgvansker etter måltider
+N: Halsbrann, sure oppstøt og svelgvansker etter store måltider
+## Hvilken type blødning er typisk ved trombocytopeni
+R: Isolerte, dype blødninger i store ledd
+N: Isolerte, dype blødninger i store ledd og muskler
+## Hva er typisk for atrieflimmer
+R: Ingen risiko for blodpropp fordi blodet strømmer raskt
+N: Ingen risiko for blodpropp fordi blodet strømmer raskt gjennom hjertet
+## Hvilke symptomer er typiske ved KOLS
+R: Anfall med tungpust som går helt over mellom anfallene
+N: Anfall med tungpust som går helt over mellom anfallene hos unge
+## Hvorfor må man være forsiktig med høye oksygendoser
+R: Oksygen virker ikke fordi alveolene er ødelagt
+N: Oksygen virker ikke fordi alle alveolene er ødelagt av sykdommen
+## Hvilke funn kan ses ved Addisons sykdom
+R: Vektøkning, høyt blodtrykk, månefjes og strekkmerker
+N: Vektøkning, høyt blodtrykk, månefjes og blårøde strekkmerker
+## Hvilke tegn tyder på dehydrering ved gastroenteritt
+R: Høyt blodtrykk, rødme i ansiktet og bankende hodepine
+N: Høyt blodtrykk, rødme i ansiktet og bankende hodepine om kvelden
+## Hva er cøliaki
+R: Mangel på enzymet laktase i tynntarmens slimhinne
+N: Medfødt mangel på enzymet laktase i tynntarmens slimhinne
+## Hva kjennetegner akutt glomerulonefritt
+R: Kraftige flankesmerter som stråler mot lysken
+N: Kraftige, takvise flankesmerter som stråler mot lysken
+## Hvilket symptom er ofte et av de første tegnene på MS
+R: Plutselig kraftig hodepine med nakkestivhet og oppkast
+N: Plutselig kraftig hodepine med nakkestivhet, oppkast og feber
+## Hva er prinsippene for behandling av osteomyelitt
+R: En kort kur med antivirale midler i fem til sju dager
+N: En kort kur med antivirale midler i fem til sju dager hjemme
+## Hva er de vanligste årsakene til eksem
+R: Bakterier i blodet som setter seg i huden og formerer seg
+N: Bakterier fra blodet som setter seg fast i huden og formerer seg
+## Hva er den vanligste formen for hudkreft
+R: Malignt melanom, som vokser lokalt og aldri sprer seg
+N: Malignt melanom, som vokser lokalt og aldri sprer seg videre
+## Hva er riktig førstehjelp ved neseblødning
+R: Legge seg ned på ryggen med hodet langt bakover og vente
+N: Legge seg ned på ryggen med hodet langt bakover og vente rolig
+## Hva skjer i etterbyrdsfasen
+R: Fosteret snur seg fra seteleie til hodeleie før fødselen
+N: Fosteret snur seg fra seteleie til hodeleie like før fødselen starter
+## Hva er en viktig senkomplikasjon av underlivsbetennelse
+R: Økt risiko for brystkreft og eggstokkreft senere i livet
+N: Økt risiko for brystkreft og eggstokkreft mange år senere i livet
+## Hvorfor bør kvinner med langvarig hyperemesis
+R: Tiamin forebygger preeklampsi og eklampsi senere i svangerskapet
+N: Tiamin forebygger preeklampsi og eklampsi senere i det samme svangerskapet
+## Hvilke legemidler øker særlig risikoen for delirium
+R: Paracetamol i vanlig dose, gitt fast mot smerter
+N: Paracetamol i vanlig dose, gitt fast mot smerter hver dag
+## Hvorfor er eldre mer utsatt for bivirkninger
+R: Eldre bryter ned legemidler raskere og trenger høyere doser
+N: Eldre bryter ned legemidler raskere og trenger derfor høyere doser
+## Hva menes med skrøpelighet hos eldre
+R: At personen har minst én kronisk sykdom, for eksempel diabetes
+N: At personen har minst én kronisk sykdom, for eksempel diabetes type 2
+## Hva er nalokson
+R: Et kvalmestillende legemiddel som gis med opioider
+N: Et kvalmestillende legemiddel som gis sammen med opioider
+## Hvordan virker statiner
+R: De senker blodsukkeret ved å øke insulinfølsomheten
+N: De senker blodsukkeret ved å øke insulinfølsomheten i musklene
+## Hva er forskjellen på insidens og prevalens
+R: Insidens: alle som har sykdommen nå. Prevalens: nye tilfeller per år
+N: Insidens: alle som har sykdommen nå. Prevalens: nye tilfeller per år i landet
+## Hva kjennetegner hemofili
+R: For få blodplater på grunn av autoantistoffer mot plateoverflaten
+N: Mangel på blodplater fordi autoantistoffer angriper overflaten av platene
+## Hvordan starter utviklingen av et aterosklerotisk plakk
+R: Blodplater fester seg på friske karvegger uten forutgående skade
+N: Blodplater fester seg på helt friske karvegger uten noen forutgående skade
+## Hva er riktig tiltak for en pasient med akutt lungeødem
+R: Mye væske intravenøst for å holde blodtrykket stabilt oppe
+N: Mye væske intravenøst for å holde blodtrykket stabilt oppe hele tiden
+## Hva er hensikten med CPAP
+R: Det tørker opp væsken i lungene ved hjelp av varm luft
+N: Det tørker opp væsken i lungene ved hjelp av varm og tørr luft
+## Hva er typiske symptomer på lavt blodsukker
+R: Kuldefølelse, vektøkning, forstoppelse og tørr hud
+N: Kuldefølelse, vektøkning, forstoppelse og tørr hud over uker
+## Hvorfor har mange med langvarig diabetes type 1
+R: Leveren slutter å lagre glykogen etter mange års sykdom
+N: Leveren slutter helt å lagre glykogen etter mange års diabetes
+## Hvilke symptomer er typiske ved inflammatorisk tarmsykdom
+R: Halsbrann, sure oppstøt og svelgvansker etter måltider
+N: Halsbrann, sure oppstøt og svelgvansker etter store, fete måltider
+## Hvorfor får pasienter med levercirrhose ofte lave blodplater
+R: Leveren lager så mange blodplater at de klumper seg sammen
+N: Leveren lager så mange blodplater at de klumper seg sammen i milten
+## Hvilke funn gir mistanke om underernæring
+R: Høyt blodtrykk, høyt kolesterol og hodepine
+N: Høyt blodtrykk, høyt kolesterol og hyppig hodepine
+## Hvilke symptomer kan uremi ved alvorlig nyresvikt gi
+R: Lavt blodtrykk og stor urinproduksjon som eneste tegn
+N: Lavt blodtrykk og stor urinproduksjon som de eneste tegnene
+## Hvorfor er det viktig å oppdage svelgvansker
+R: Svelgvansker øker blodtrykket og dermed risikoen for nytt slag
+N: Svelgvansker øker blodtrykket og dermed risikoen for et nytt hjerneslag
+## Hva er status epilepticus
+R: Ett enkelt kortvarig anfall hos en pasient med kjent epilepsi
+N: Ett enkelt og kortvarig anfall hos en pasient som har kjent epilepsi
+## Hva kan utløse urticaria
+R: Alltid kontakt med nikkel, og reaksjonen kommer etter 2–3 døgn
+N: Alltid kontakt med nikkel i smykker, og reaksjonen kommer etter 2–3 døgn
+## Hva er impetigo (brennkopper)
+R: En type kontakteksem som skyldes nikkel i smykker og belter
+N: En type allergisk kontakteksem som skyldes nikkel i smykker og belter
+## Hvem er mest utsatt for trykksår
+R: Pasienter med høyt blodtrykk som bruker betablokker
+N: Pasienter med høyt blodtrykk som bruker betablokker og diuretika
+## Hvorfor skal et spedbarn under tre måneder
+R: Feber hos så små barn skyldes nesten alltid at tennene kommer
+N: Feber hos så små barn skyldes nesten alltid at de første tennene kommer

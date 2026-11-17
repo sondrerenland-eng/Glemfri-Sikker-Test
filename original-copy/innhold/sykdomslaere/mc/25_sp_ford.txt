@@ -1,0 +1,339 @@
+@topic ford
+## - | SP tema 9 | -
+Q: Hva er den vanligste årsaken til blødning fra øvre del av mage-tarmkanalen?
+V: Hva er den hyppigste kilden til blødning i spiserør, magesekk eller tolvfingertarm?
+A: Magesår i magesekken eller tolvfingertarmen
+D: Øsofagusvaricer ved levercirrhose
+D: Kreft i magesekken eller spiserøret
+D: Hemoroider
+D: Rifter i spiserøret etter kraftig oppkast (Mallory-Weiss)
+E: Den vanligste årsaken til blødning fra øvre del av mage-tarmkanalen er et magesår som har spist seg inn i en blodåre. Det gir blodig oppkast, kaffegrut eller svart avføring.
+H: Øvre mage-tarmblødning: oftest magesår.
+M: Magesår skyldes oftest Helicobacter pylori eller NSAID og acetylsalisylsyre. Hematemese er blodig oppkast (eller kaffegrut), melena er svart, tjæreaktig avføring. Øsofagusvaricer gir ofte massiv blødning hos pasienter med levercirrhose.
+
+## - | SP tema 9 | -
+Q: Hvilke legemidler gir økt risiko for magesår og blødning?
+V: Hvilke legemidler øker risikoen for blødende magesår mest?
+A: NSAID og acetylsalisylsyre, særlig sammen med kortison eller blodfortynnende
+D: Paracetamol og protonpumpehemmere, særlig hos eldre
+D: Laktulose og makrogol
+D: Antihistaminer og nesespray med kortison, særlig ved langvarig bruk
+D: Betablokkere og kalsiumblokkere
+E: NSAID og acetylsalisylsyre fjerner prostaglandinene som beskytter slimhinnen i magesekken. Sammen med kortison eller blodfortynnende øker risikoen for både sår og blødning.
+H: NSAID + kortison eller blodfortynnende = høy blødningsrisiko.
+M: NSAID hemmer prostaglandiner som beskytter slimhinnen i magesekken. Hos eldre og ved tidligere magesår gis ofte protonpumpehemmer som beskyttelse.
+
+## - | SP tema 9 | -
+Q: Hva skyldes øsofagusvaricer?
+V: Hvorfor kan en pasient med skrumplever få åreknuter i spiserøret?
+A: Høyt trykk i portvenesystemet, oftest ved levercirrhose
+D: Mangel på vitamin B12 over lang tid
+D: Gallestein som blokkerer gallegangen
+D: Langvarig infeksjon med Helicobacter pylori i magesekken
+D: Fordi magesyre etser hull i venene i spiserøret
+E: Ved skrumplever kommer ikke blodet gjennom leveren og tar omveier via venene nederst i spiserøret. Venene blir store og tynne som ballonger og kan sprekke.
+H: Varicer = omkjøringsvei for blodet ved levercirrhose.
+M: Når blodet ikke kommer gjennom den arrete leveren, tar det omveier via vener i nedre del av spiserøret. Venene blir utvidet og kan briste med livstruende blødning.
+
+## - | SP tema 9 | -
+ID: ford-fb857d9
+Q: Hvilket symptom er oftest det første ved kreft i spiserøret?
+V: Hvilket symptom gjør at mange med kreft i spiserøret oppsøker lege?
+A: Tiltakende svelgevansker, først for fast føde
+D: Blodig diaré og magesmerter
+D: Gulsott uten smerter og kløe
+D: Halsbrann som lindres av mat og melk
+D: Hoste med grønt oppspytt
+E: En svulst i spiserøret gjør røret gradvis trangere. Først setter fast føde seg fast, senere også flytende. Pasienten går ned i vekt.
+H: Tiltakende svelgevansker, først for fast føde: utred spiserøret.
+M: Risikofaktorer er røyking, alkohol og langvarig refluks (Barretts øsofagus). Svulsten kan gi underernæring og fistel til luftveiene med aspirasjon.
+
+## - | SP tema 9 | -
+Q: Hvilke symptomer kan tyde på kreft i magesekken?
+V: Hvilke plager bør få deg til å mistenke magekreft?
+A: Diffuse magesmerter, tidlig metthetsfølelse, vekttap og jernmangelanemi
+D: Brå, sterke magesmerter med bretthard buk og påvirket allmenntilstand
+D: Gulsott, kløe og lys avføring uten smerter
+D: Vandig diaré etter en antibiotikakur
+D: Kraftig kløe i hele kroppen etter dusj
+E: Kreft i magesekken gir ofte uklare plager: vondt i magen, rask metthet og vekttap, og svulsten kan blø litt, så pasienten får jernmangel.
+H: Rask metthet + vekttap + jernmangel: tenk magekreft.
+M: Diagnosen stilles med gastroskopi og vevsprøve. Den viktigste behandlingen er kirurgi, ofte kombinert med cellegift.
+
+## - | SP tema 9 | -
+Q: Hva er ulcus perforatum?
+V: Hva menes med et perforert magesår?
+A: Et magesår som har gått hull gjennom veggen, med plutselige sterke smerter og bretthard buk
+D: Et magesår som har grodd med arrvev og gitt trang passasje, slik at maten ikke kommer forbi
+D: Et magesår som blør sakte over tid og gir jernmangel
+D: Et magesår som har gått over uten noen behandling
+D: Et magesår som har spredt seg til leveren
+E: Et perforert magesår har gått hull gjennom veggen, så mageinnhold lekker ut i bukhulen. Bukhinnen blir betent, og magen blir hard som et brett. Det må opereres akutt.
+H: Plutselig sterk smerte + bretthard buk = perforasjon.
+M: Mageinnhold lekker ut i bukhulen og gir peritonitt. Behandlingen er akutt operasjon og antibiotika.
+
+## - | SP tema 9 | -
+Q: Hvilket symptom er mest typisk for ulcerøs kolitt?
+V: Hvilket symptom passer best med ulcerøs kolitt?
+A: Blodig diaré med slim og hyppige, små avføringer
+D: Smertefri gulsott med mørk urin og lys avføring
+D: Svelgevansker for fast føde og vekttap
+D: Hard avføring og blod på papiret etter toalettbesøk
+D: Fet, lys avføring som flyter
+E: Ulcerøs kolitt gir betente sår i slimhinnen i tykktarmen og endetarmen. Det gir blodig, slimete diaré og hyppig trang til å gå på do.
+H: Ulcerøs kolitt = blodig diaré med slim.
+M: Ulcerøs kolitt behandles med 5-ASA, kortison, immundempende og biologiske legemidler, og ved alvorlig sykdom med fjerning av tykktarmen. Komplikasjoner er toksisk megacolon, blodmangel og økt risiko for tykktarmskreft.
+
+## - | SP tema 9 | -
+Q: Hva er toksisk megacolon?
+V: Hva kjennetegner toksisk megakolon?
+A: Kraftig utvidelse av tykktarmen ved alvorlig betennelse, med fare for perforasjon
+D: Medfødt mangel på nerveceller i endetarmen, som gir forstoppelse fra fødselen
+D: Kronisk forstoppelse hos eldre som har lite fiber og lite væske i kosten
+D: Store hemoroider som blør ved avføring
+D: En stor, godartet svulst i tykktarmen
+E: Ved alvorlig betennelse kan tykktarmen slutte å bevege seg og blåses opp som en ballong. Veggen blir tynn og kan sprekke, og pasienten blir septisk.
+H: Toksisk megacolon: oppblåst tykktarm som kan sprekke.
+M: Toksisk megacolon er en komplikasjon til ulcerøs kolitt og alvorlig Clostridioides difficile-infeksjon. Pasienten får høy feber, oppblåst buk og sepsis og kan trenge kolektomi.
+
+## - | SP tema 9 | -
+Q: Hva er typisk for pylorusstenose hos spedbarn?
+V: Hvilket spedbarn passer best med pylorusstenose?
+A: Kraftig prosjektiloppkast uten galle hos et sultent barn, oftest i 3–6 ukers alder
+D: Gallefarget oppkast allerede det første levedøgnet, før barnet har fått mat
+D: Blodig slim i avføringen og gråt i anfall, med blekhet mellom anfallene
+D: Gulsott og lys, kittfarget avføring
+D: Et barn på åtte måneder som kaster opp etter å ha begynt med fast føde
+E: Muskelen i utgangen av magesekken blir så tykk at maten ikke kommer gjennom. Barnet kaster opp med kraft rett etter måltidet, men er fortsatt sultent. Oppkastet har ikke galle fordi det kommer fra før tolvfingertarmen.
+H: Spedbarn på 3–6 uker med prosjektiloppkast: pylorusstenose.
+M: Fortykket muskulatur i magesekkens utgang hindrer tømmingen. Barnet blir dehydrert og får metabolsk alkalose. Behandlingen er operasjon.
+
+## - | SP tema 9 | -
+ID: ford-4840b35
+Q: Hvorfor blir flere unge kvinner enn menn operert for antatt appendisitt der blindtarmen viser seg å være frisk?
+V: Hvorfor er appendisitt vanskeligere å skille fra andre tilstander hos unge kvinner?
+A: Gynekologiske tilstander som eggstokkcyste og salpingitt kan gi lignende smerter
+D: Kvinner har en lengre blindtarm som oftere tettes av avføring og blir betent
+D: Kvinner tåler ikke antibiotika mot blindtarmbetennelse
+D: Kvinner har oftere blindtarmen på venstre side
+D: Fordi kvinner har mindre smertesans i buken
+E: Eggstokker og eggledere ligger nær blindtarmen. Cyster og betennelser der gir smerter som ligner appendisitt, så flere kvinner opereres uten at blindtarmen er betent.
+H: Smerter nede til høyre hos kvinner: husk gynekologiske årsaker.
+M: Appendisitt er vanligst hos barn og unge (10–30 år). Hos små barn og eldre er symptomene ofte uklare, slik at perforasjon er hyppigere og mer alvorlig.
+
+## - | SP tema 9; QZ case 1 | -
+Q: Hvilket smitteverntiltak er viktigst ved norovirus og Clostridioides difficile?
+V: Hvordan bør helsepersonell rengjøre hendene etter kontakt med en pasient med norovirus?
+A: Håndvask med såpe og vann, fordi hånddesinfeksjon med alkohol virker dårlig
+D: Munnbind og visir til alle besøkende på posten
+D: Forebyggende antibiotika til alle nærkontakter
+D: Hånddesinfeksjon med alkohol alene etter hver kontakt, fordi det dreper både virus og sporer
+D: Bare bruke hansker, uten håndhygiene etterpå
+E: Norovirus og sporene til C. difficile tåler sprit. Håndvask med såpe og vann fjerner dem mekanisk, så det er det viktigste tiltaket.
+H: Noro og C. difficile: såpe og vann, ikke bare sprit.
+M: Norovirus og sporene fra C. difficile tåler alkohol. Pasienten isoleres med kontaktsmitteregime på enerom med eget toalett, og flater vaskes med klorpreparat.
+
+## - | SP tema 9 | -
+Q: Hva utløser oftest diaré med Clostridioides difficile?
+V: Hva er den viktigste risikofaktoren for diaré med Clostridioides difficile?
+A: Antibiotikabehandling som forstyrrer normalfloraen i tarmen
+D: Kjøtt og kylling som ikke er gjennomstekt
+D: Forurenset drikkevann eller is på utenlandsreise
+D: Stress og uregelmessige måltider
+D: Mye fiber i kosten
+E: Antibiotika fjerner mange av de gode tarmbakteriene. Da får C. difficile plass til å vokse og lage giftstoffer som gir diaré.
+H: Antibiotika + diaré: tenk C. difficile.
+M: Behandlingen er å stoppe det utløsende antibiotikumet og gi vankomycin eller fidaksomicin. Ved gjentatte tilbakefall kan fekal transplantasjon brukes.
+
+## - | SP tema 9 | -
+Q: Hvilket organ sprer tykktarmskreft seg oftest til?
+V: Hvor oppstår metastaser fra tykktarmskreft hyppigst?
+A: Leveren
+D: Hjernen
+D: Huden
+D: Milten
+D: I skjelettet
+E: Blodet fra tarmen går via portvenen rett til leveren. Kreftceller som løsner fra tykktarmen, havner derfor oftest der.
+H: Tykktarmskreft sprer seg oftest til leveren.
+M: Blod fra tarmen går via portvenen til leveren. Symptomer er endrede avføringsvaner, blod i avføringen, jernmangelanemi og vekttap. Strålebehandling før operasjon har bedret overlevelsen ved endetarmskreft.
+
+## - | SP tema 9 | -
+Q: Hvorfor er divertikler i tykktarmen vanligere i vestlige land?
+V: Hvorfor får mange i Norge divertikler i tykktarmen?
+A: Fiberfattig kost gir hard avføring og høyt trykk i tarmen, som presser ut slimhinnen
+D: Mye fiber i kosten gir gassdannelse som blåser opp tarmveggen og lager utposninger
+D: Høyt saltinntak gjør tarmveggen stiv og skjør
+D: Bakterier i drikkevannet angriper tarmveggen og lager små hull som blir til lommer
+D: Fordi kald mat gjør tarmveggen skjør
+E: Med lite fiber blir avføringen hard og liten, og tarmen må presse hardere. Trykket presser slimhinnen ut gjennom svake punkter i veggen og danner små lommer.
+H: Lite fiber → høyt trykk → divertikler.
+M: Divertikler er utposninger, oftest i colon sigmoideum, og blir vanligere med alderen. Når de blir betent (divertikulitt), gir de smerter i venstre side av nedre buk, feber og høy CRP.
+
+## - | SP tema 9 | -
+Q: Hva skiller mekanisk ileus fra paralytisk ileus?
+V: Hvordan skiller du mellom de to hovedformene for ileus?
+A: Ved mekanisk ileus stenger et hinder tarmen; ved paralytisk ileus har tarmen sluttet å bevege seg
+D: Mekanisk ileus gir alltid diaré, mens paralytisk ileus gir forstoppelse
+D: Mekanisk ileus skyldes alltid kreft i tarmen, mens paralytisk ileus alltid skyldes en infeksjon
+D: Ved paralytisk ileus øker tarmlydene kraftig på grunn av økt aktivitet
+D: Paralytisk ileus skyldes alltid en svulst
+E: Ved mekanisk ileus er det noe som stenger, for eksempel sammenvoksninger, og tarmen jobber hardt for å presse forbi. Ved paralytisk ileus er det ingen hindring, men tarmen har sluttet å bevege seg.
+H: Mekanisk = stengt. Paralytisk = lammet.
+M: Vanligste årsak til mekanisk tynntarmsileus er sammenvoksninger etter tidligere operasjoner. Paralytisk ileus («stille buk») ses etter operasjoner, ved peritonitt og elektrolyttforstyrrelser. Behandlingen er ventrikkelsonde, væske og eventuelt operasjon.
+
+## - | SP tema 9 | -
+Q: Hva er strangulasjonsileus?
+V: Hvorfor er strangulasjonsileus ekstra farlig?
+A: Tarmen er avsnørt slik at blodforsyningen stopper, med fare for at tarmen dør
+D: Forstoppelse på grunn av hard avføring som har satt seg fast i endetarmen hos eldre
+D: Krampe i tarmen etter fet mat
+D: Betennelse i tarmslimhinnen etter antibiotika
+D: Fordi den alltid gir blodig oppkast
+E: Ved strangulasjon er en tarmslynge klemt så hardt at blodtilførselen stopper. Tarmen begynner å dø, og pasienten får sterke, konstante smerter og blir dårlig. Det krever akutt operasjon.
+H: Konstant sterk smerte ved ileus: tenk strangulasjon.
+M: Strangulasjon kan skje ved inneklemt brokk, tarmslyng (volvulus) eller sammenvoksninger. Konstante, sterke smerter, feber og påvirket allmenntilstand krever akutt operasjon.
+
+## - | SP tema 9 | -
+Q: Hva betyr det at et brokk er inkarserert?
+V: Hva betyr det at et brokk er inkarserert, og hvorfor haster det?
+A: Brokkinnholdet sitter fast og kan ikke presses tilbake, og pasienten må vurderes raskt
+D: Brokket har forsvunnet av seg selv etter en periode med fysisk hvile og bandasje
+D: Brokket er medfødt og trenger aldri behandling
+D: Brokket har vokst inn i bukveggen og gått over til en ondartet svulst
+D: At brokket er smertefritt og kan presses tilbake
+E: Et inkarserert brokk sitter fast og kan ikke presses tilbake. Da kan blodtilførselen til tarmen i brokket bli klemt av, så pasienten må vurderes raskt.
+H: Brokk som er vondt og ikke går tilbake: til lege straks.
+M: Et inneklemt brokk kan gi strangulasjon. Personer med brokk skal søke lege straks hvis brokket blir smertefullt, rødt eller ikke kan presses tilbake.
+
+## - | SP tema 9 | -
+Q: Du skal reise til Latin-Amerika. Hvilken hepatitt er du særlig utsatt for, og hvordan beskytter du deg?
+V: Hvilken hepatitt er en typisk risiko på reise til land med dårlig hygiene, og hva beskytter?
+A: Hepatitt A, som smitter via mat og vann; vaksine og god hygiene beskytter
+D: Hepatitt C, som smitter via mygg; myggnett beskytter
+D: Hepatitt B, som smitter via mat og vann; kokt vann og skrelt frukt beskytter
+D: Hepatitt E, som smitter ved håndhilsing; munnbind beskytter
+D: Hepatitt D, som smitter via fluer; insektmiddel beskytter
+E: Hepatitt A smitter via mat og vann som er forurenset med avføring, og er vanlig i land med dårlig sanitær standard. Vaksine og god hygiene beskytter.
+H: På reise: hepatitt A via mat og vann. Ta vaksinen.
+M: Det finnes vaksine mot hepatitt A og B. Hepatitt B og C smitter via blod (og B også seksuelt og fra mor til barn).
+
+## - | SP tema 9 | -
+Q: Hvor stor er omtrent risikoen for smitte etter stikk med en kanyle fra en pasient med hepatitt B, hvis du ikke er vaksinert?
+V: Hvor høy er smitterisikoen for hepatitt B ved et stikkuhell, sammenlignet med hiv og hepatitt C, hvis du ikke er vaksinert?
+A: Opptil ca. 30 %, langt høyere enn for hepatitt C og hiv
+D: Omtrent 0,3 %, det samme som for hiv
+D: Omtrent 2 %, det samme som for hepatitt C
+D: Nesten 100 %, uansett om du er vaksinert eller ikke
+D: Omtrent 0,03 %, lavere enn for hiv
+E: Hepatitt B finnes i store mengder i blodet, så risikoen for smitte etter stikk er høy, opptil rundt 30 % hvis du ikke er vaksinert. Det er mye høyere enn for hepatitt C og HIV.
+H: Stikkskade: hepatitt B smitter lettest. Vær vaksinert.
+M: Etter stikkskade: la det blø, vask med såpe og vann og kontakt lege raskt for vurdering av forebyggende behandling. Vaksinerte med god antistoffrespons er beskyttet.
+
+## - | SP tema 9 | -
+Q: Hva får nyfødte barn av mødre med smittebærende hepatitt B?
+V: Hvordan beskyttes en nyfødt når mor har smittebærende hepatitt B?
+A: Hepatitt B-vaksine og hepatitt B-immunglobulin rett etter fødselen
+D: Antibiotika de første fem levedagene
+D: Ingen behandling, fordi viruset ikke smitter ved fødsel
+D: Interferonbehandling i sprøyteform gjennom hele det første leveåret
+D: Barnet skal ikke ammes de første to årene
+E: Barnet får vaksine og ferdige antistoffer (immunglobulin) rett etter fødselen. Antistoffene beskytter straks, og vaksinen bygger opp varig beskyttelse.
+H: Mor med hepatitt B: barnet får vaksine og immunglobulin ved fødsel.
+M: Uten profylakse blir mange av barna smittet og får kronisk hepatitt B med risiko for cirrhose og leverkreft senere i livet.
+
+## - | SP tema 9 | -
+Q: Hvilket funn skiller akutt kolecystitt fra et vanlig gallesteinsanfall?
+V: Hva tyder på at en pasient med gallestein har fått betent galleblære?
+A: Feber og vedvarende smerte og ømhet under høyre ribbensbue
+D: At smerten kommer etter et fett måltid og varer i noen timer
+D: At smerten stråler mot høyre skulderblad og ryggen
+D: At pasienten er kvalm og kaster opp
+D: At smerten forsvinner av seg selv etter en time
+E: Et gallesteinsanfall er kolikksmerter som går over når steinen løsner. Ved kolecystitt er galleblæren betent, så pasienten får feber og vedvarende smerte og ømhet under høyre ribbeinsbue.
+H: Gallesmerte + feber som ikke går over = kolecystitt.
+M: Et gallesteinsanfall gir kolikksmerter som går over. Kolecystitt er betennelse i galleblæren med feber og høy CRP. Ved gjentatte anfall fjernes galleblæren (laparoskopisk kolecystektomi).
+
+## - | SP tema 9 | -
+ID: ford-e871090
+Q: Hva ligger bak gulsott som skyldes at gallen ikke kommer ut (posthepatisk gulsott)?
+V: Hva gir obstruktiv gulsott?
+A: Hindret avløp av galle, for eksempel gallestein eller svulst i bukspyttkjertelen
+D: Økt nedbrytning av røde blodceller, for eksempel ved hemolytisk anemi
+D: Betennelse i levercellene ved hepatitt eller alkoholskade
+D: Umodne leverenzymer hos nyfødte
+D: For lite bilirubin i blodet
+E: Ved posthepatisk gulsott er gallegangen tett, for eksempel av en stein eller svulst, så gallen kommer ikke ut i tarmen. Bilirubin går i stedet ut i blodet. Avføringen blir lys og urinen mørk.
+H: Tett galleveg: lys avføring, mørk urin og kløe.
+M: Obstruktiv gulsott gir mørk urin, lys avføring og kløe. Prehepatisk gulsott skyldes hemolyse, hepatisk gulsott skyldes sykdom i selve leveren.
+
+## - | SP tema 9 | -
+Q: Hva er et typisk debutsymptom ved kreft i pankreashodet?
+V: Hvordan oppdages kreft i bukspyttkjertelens hode ofte?
+A: Smertefri gulsott
+D: Blodig oppkast
+D: Hevelse i den ene leggen
+D: Blodig oppspytt
+D: Ved kraftig blodig diaré
+E: Pankreashodet ligger rundt gallegangen. En svulst der klemmer gangen, så pasienten blir gul uten smerter. Det kan være det første tegnet.
+H: Smertefri gulsott: tenk kreft i pankreashodet.
+M: Pankreaskreft oppdages ofte sent fordi symptomene er vage, og bare rundt 10–20 % kan opereres. Røyking, diabetes og kronisk pankreatitt disponerer.
+
+## - | SP tema 9 | -
+Q: Hva skjer ved kronisk pankreatitt?
+V: Hvilke følger kan kronisk pankreatitt gi?
+A: Bukspyttkjertelen erstattes gradvis av arrvev, med smerter, fordøyelsesbesvær og ofte diabetes
+D: Bukspyttkjertelen produserer for mye insulin, så blodsukkeret faller og pasienten får føling
+D: Betennelsen går over av seg selv uten varige skader etter noen uker
+D: Gallen renner baklengs inn i leveren og gir leversvikt
+D: Økt produksjon av fordøyelsesenzymer og vektøkning
+E: Ved kronisk pankreatitt blir bukspyttkjertelen gradvis erstattet av arrvev, oftest etter mange år med høyt alkoholforbruk. Pasienten får smerter, dårlig fordøyelse av fett og etter hvert diabetes.
+H: Kronisk pankreatitt: smerter, fettdiaré og diabetes.
+M: Vanligste årsak er høyt alkoholforbruk. Mangel på fordøyelsesenzymer gir fettrik diaré og vekttap. Langvarige smerter gjør smertebehandlingen krevende, med risiko for opioidavhengighet.
+
+## - | SP tema 9 | -
+Q: Hva er refeeding-syndrom?
+V: Hvorfor må en sterkt underernært pasient få næring gradvis?
+A: Farlige elektrolyttforstyrrelser, særlig lavt fosfat, når en underernært får næring for raskt
+D: Kvalme, oppkast og magesmerter når en underernært person spiser for fort etter lang faste
+D: En allergisk reaksjon mot sondeernæring
+D: Vektøkning de første dagene etter innleggelse, som skyldes væske og ikke ny muskelmasse
+D: Fordi magesekken sprekker hvis den fylles raskt
+E: Når en underernært pasient plutselig får mye mat, stiger insulin og drar fosfat, kalium og magnesium inn i cellene. Nivåene i blodet kan falle farlig lavt og gi hjertesvikt og arytmier.
+H: Underernært pasient: start ernæringen forsiktig.
+M: Insulin driver fosfat, kalium og magnesium inn i cellene. Det forebygges ved å starte forsiktig, gi tiamin og følge elektrolyttene tett.
+
+## - | SP tema 9 | -
+Q: Hvorfor foretrekkes enteral ernæring fremfor parenteral når tarmen fungerer?
+V: Hvorfor velger man sondeernæring fremfor intravenøs ernæring når tarmen virker?
+A: Den holder tarmslimhinnen intakt og gir færre infeksjoner og komplikasjoner
+D: Den gir raskere vektøkning og muskeloppbygging enn alle andre former for ernæring
+D: Den kan gis uten noen form for opplæring av personalet
+D: Den gir ingen risiko for aspirasjon eller diaré
+D: Fordi intravenøs ernæring alltid gir lavt blodsukker
+E: Når tarmen får mat, holder slimhinnen seg sunn og fungerer som en barriere mot bakterier. Intravenøs ernæring gir risiko for kateterinfeksjon og sepsis.
+H: Fungerer tarmen, så bruk den.
+M: Parenteral (intravenøs) ernæring gir risiko for kateterinfeksjon, sepsis og metabolske komplikasjoner. Ved sondeernæring må sonden ligge riktig, og hodeenden heves for å forebygge aspirasjon.
+
+## - | SP tema 9 | -
+Q: Hvilke kriterier brukes ofte for å vurdere ernæringsmessig risiko?
+V: Hvilke tre forhold sjekker man for å finne pasienter i ernæringsmessig risiko?
+A: Ufrivillig vekttap, lav KMI og redusert matinntak
+D: Blodtrykk, puls og temperatur
+D: Kolesterol, blodsukker, HbA1c og blodtrykk
+D: Høyde, alder og skostørrelse
+D: Hemoglobin, jern og ferritin
+E: Tre spørsmål fanger opp de fleste i risiko: har pasienten gått ned i vekt uten å ville det, er KMI lav, og spiser hun mindre enn før?
+H: Ufrivillig vekttap, lav KMI og lite matinntak.
+M: Helsedirektoratet anbefaler at pasienter vurderes ved innleggelse og deretter jevnlig, for eksempel med NRS 2002 eller MNA. Pasienter i risiko skal ha en ernæringsplan.
+
+## - | SP tema 9 | -
+Q: Hvordan virker loperamid ved diaré?
+V: Hvordan demper loperamid diaré?
+A: Det bremser tarmbevegelsene via opioidreseptorer i tarmveggen
+D: Det dreper bakteriene i tarmen som gir diaré
+D: Det binder vann i tarmen slik at avføringen blir fastere
+D: Det nøytraliserer magesyren
+D: Det fyller tarmen med fiber
+E: Loperamid virker på opioidreseptorer i tarmen, så tarmen beveger seg saktere og avføringen blir fastere. Det skal ikke brukes ved feber eller blodig diaré, fordi bakteriene da holdes inne.
+H: Loperamid: ikke ved feber eller blod i avføringen.
+M: Loperamid passerer i liten grad inn i hjernen. Det kan brukes ved ukomplisert turistdiaré, men ikke ved feber, blodig diaré eller C. difficile-infeksjon, og ikke til små barn.

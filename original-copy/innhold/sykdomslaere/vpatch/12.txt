@@ -1,0 +1,287 @@
+## geriatri-3c2ca53
+V: Hva gjør at eldre lettere blir dehydrert?
+D+: Eldre har mer fettvev som suger opp vann
+
+## geriatri-6733cba
+V: Hvorfor får eldre oftere bivirkninger av legemidler enn yngre?
+D+: Fordi eldre har høyere puls
+
+## geriatri-579292c
+V: Hva menes med sarkopeni hos eldre?
+D+: Tap av beinmasse i ryggen
+
+## geriatri-e22ace4
+V: Hva skjer ved ortostatisk hypotensjon?
+D+: Pulsen faller når man legger seg ned
+
+## geriatri-dd57e47
+V: Hvorfor faller eldre oftest?
+D+: Først og fremst at de går for fort
+
+## geriatri-d75ef57
+V: Hva kjennetegner en skrøpelig eldre person?
+D+: At personen er tynn, men har god kondisjon
+
+## geriatri-6b73951
+V: Hva bør gjøres når en skrøpelig eldre bruker mange legemidler?
+D+: Å bytte alle tabletter til flytende form
+
+## geriatri-d5544b5
+V: Hvilke lyder blir først vanskelige å høre ved aldershørsel?
+D+: Alle lyder forsvinner likt og samtidig
+
+## geriatri-fbc806f
+V: Hvorfor trenger mange over 45 år lesebriller?
+D+: Fordi øyet blir lengre med alderen
+
+## geriatri-0bfd86d
+V: Hva forebygger fall best hos eldre som bor hjemme?
+D+: Å slutte å gå ut
+
+## geriatri-28c197b
+V: Hva bør prøves først når en eldre sover dårlig?
+D+: Alkohol om kvelden
+
+## geriatri-3863a03
+V: Hvilke tegn må være til stede for at CAM skal tyde på delirium?
+D+: Lav temperatur, lav puls og lavt blodsukker
+
+## geriatri-fee68c3
+V: Hvorfor er det lett å overse et stille (hypoaktivt) delirium?
+D+: Fordi pasienten alltid er aggressiv
+
+## geriatri-b1d4df4
+V: Hvordan henger sårbarhet og utløsende årsak sammen ved delirium?
+D+: Delirium skyldes bare legemidler, aldri sårbarhet
+
+## geriatri-ef8f108
+V: Hvilken endring med alderen gjør at mange legemiddeldoser må reduseres?
+D+: Økt hjertefrekvens
+
+## geriatri-4d21c9c
+V: Hvilke legemidler er særlig uheldige for eldre?
+D+: Fuktighetskrem og øyedråper med saltvann
+
+## geriatri-f9c1da7
+V: En eldre pasient sier at nitroglyserintabletten bare blir liggende under tungen. Hva er forklaringen?
+D+: Fordi tabletten må svelges med vann for å virke
+
+## geriatri-fe5f292
+V: Hvilke brudd er typiske ved beinskjørhet hos eldre?
+D+: Ribbeinsbrudd hos barn
+
+## geriatri-83a8c5a
+V: Hvorfor får mange eldre forstoppelse?
+D+: For mye vann i kosten
+
+## geriatri-47f7f63
+V: En forvirret eldre kvinne er funnet på gulvet. Hva skal vurderes først?
+D+: Hvem som skal ringes for å rydde i leiligheten
+
+## farma-90d2cd7
+V: Hva er virkningsmekanismen til metoprolol?
+D+: De blokkerer kalsiumkanaler i karveggen
+
+## farma-146a1ff
+V: Hvilken plagsom bivirkning gir enalapril ofte?
+D+: Hårtap
+
+## farma-fe1cc56
+V: Hvilke bivirkninger er vanlige ved amlodipin?
+D+: Lav puls og tretthet
+
+## farma-c2442c8
+V: Hvilket diuretikum kan gi hyperkalemi?
+D+: Acetazolamid
+
+## farma-249a3ff
+V: Hvorfor forebygger Albyl-E blodpropp?
+D+: Den gjør blodet tynnere ved å fortynne det med vann
+
+## farma-a4fc534
+V: Hva er virkningsmekanismen til warfarin?
+D+: Det hemmer faktor Xa direkte
+
+## farma-c7799ab
+V: Hvordan hemmer dalteparin blodets levring?
+D+: Det blokkerer ADP-reseptoren på blodplatene
+
+## farma-03ef272
+V: Hvordan løser alteplase opp en blodpropp?
+D+: De hemmer faktor Xa direkte
+
+## farma-82bdc13
+V: Hvordan demper ibuprofen smerte og betennelse?
+D+: De blokkerer natriumkanaler i nervene
+
+## farma-e7f230a
+V: Hvilke pasienter tåler NSAIDs dårlig?
+D+: Pasienter med hodepine ved forkjølelse
+
+## farma-884c55d
+V: Hva er faren ved overdose av paracetamol, og hvilken motgift gis?
+D+: Lungeødem; motgiften er furosemid
+
+## farma-e6cc0ed
+V: Hvilken bivirkning av morfin er farligst?
+D+: Kløe
+
+## farma-af17a9e
+V: Hva slags legemiddel er nalokson?
+D+: Et legemiddel mot lavt blodsukker
+
+## farma-c43edb3
+V: Hva er virkningsmekanismen til benzodiazepiner, og hvilken motgift finnes?
+D+: De blokkerer histamin; motgiften er adrenalin
+
+## farma-0b04cf2
+V: Hvordan åpner salbutamol luftveiene?
+D+: Det løser opp slimet i bronkiene
+
+## farma-b8c6689
+V: Hvilket legemiddel gis først ved anafylaksi?
+D+: Kortison intravenøst
+
+## farma-d111595
+V: Hvordan lindrer nitroglyserin brystsmerter ved angina?
+D+: Det bedøver nervene i hjertet
+
+## farma-6240271
+V: Hva gjør statiner i kroppen?
+D+: De øker kolesterolproduksjonen i leveren
+
+## farma-eb28a65
+V: Hvordan reduserer omeprazol magesyren?
+D+: De blokkerer histaminreseptorer i magesekken
+
+## farma-61721c8
+V: Hva er vanligste førstevalg av antibiotikum ved lungebetennelse og rosen i Norge?
+D+: Doksysyklin
+
+## farma-1c5e5c4
+V: Hvorfor dør bakterier av penicillin?
+D+: Det tørker ut bakteriene
+
+## farma-03b8ad6
+V: Hvilke bivirkninger gir prednisolon ved langvarig bruk?
+D+: Lav puls og hårtap
+
+## farma-1eb6ae9
+V: Hvordan demper cetirizin allergiplager?
+D+: De demper betennelsen på samme måte som kortison
+
+## farma-d295ca2
+V: Hva menes med at et legemiddel har en halveringstid på seks timer?
+D+: At det må tas hver sjette time i en uke
+
+## farma-b758a9d
+V: Hvorfor blir en del av noen legemidler borte før de når blodet, når de svelges?
+D+: Fordi magesyren gjør legemidlet om til vann
+
+## farma-67d4555
+V: Hvordan hever glukagon blodsukkeret?
+D+: Ved å hemme opptaket av glukose i hjernen
+
+## farma-5c7ce8f
+V: Hva gjør du når en pasient med penicillinallergi trenger antibiotika?
+D+: Gir amoksicillin i stedet
+
+## farma-ad0e78a
+V: Hvilket legemiddel opphever virkningen av heroin og morfin?
+D+: Glukagon
+
+## farma-69a894f
+V: Hvilket legemiddel beskytter leveren etter en paracetamoloverdose?
+D+: Atropin
+
+## farma-2b6722a
+V: Hvilket legemiddel kan reversere en benzodiazepinoverdose?
+D+: Acetylcystein
+
+## farma-2e14d5b
+V: Hva gis for å reversere warfarin ved en alvorlig blødning?
+D+: Adrenalin
+
+## farma-bb3e7f2
+V: Hvilken motgift reverserer heparin?
+D+: Nalokson
+
+## farma-ca95ff9
+V: Hvor mye adrenalin gis i muskelen til en voksen med anafylaksi?
+D+: 1 mg
+
+## farma-2d3978e
+V: Hvilken adrenalindose gis til en voksen i hjertestans?
+D+: 0,01 mg intravenøst
+
+## farma-da40671
+V: I hvilken situasjon gis glukagon i muskelen?
+D+: Ved hjertestans
+
+## farma-033afb1
+V: Hvilken tablett skal pasienten tygge ved mistanke om hjerteinfarkt?
+D+: Metoprolol
+
+## farma-8d2b339
+V: Hva legges under tungen ved et angina-anfall?
+D+: Paracetamol
+
+## farma-e96fd58
+V: Hvilket diuretikum virker i Henles sløyfe?
+D+: Amilorid
+
+## farma-5a35b5f
+V: Hvilket legemiddel blokkerer beta-reseptorer?
+D+: Furosemid
+
+## farma-4ab14ad
+V: Hvilket legemiddel hemmer angiotensinkonverterende enzym (ACE)?
+D+: Spironolakton
+
+## farma-7a1c794
+V: Hvilket blodtrykksmiddel blokkerer kalsiumkanaler?
+D+: Losartan
+
+## farma-4291119
+V: Hva gis midazolam oftest for i ambulansen?
+D+: Å senke blodsukkeret
+
+## farma-625eada
+V: Når brukes ipratropium?
+D+: Ved anafylaksi
+
+## farma-ac0599f
+V: Hvilket symptom behandles med ondansetron?
+D+: Hoste
+
+## farma-244c3d9
+V: Hvorfor gis tranexamsyre ved store skader?
+D+: Å øke blodtrykket
+
+## farma-06f873d
+V: Ved hvilken tilstand gis atropin?
+D+: Hjertestans med ventrikkelflimmer
+
+## farma-cafb4d2
+V: Ved hvilken rytme gis amiodaron under HLR?
+D+: Ved sinusrytme med god puls
+
+## farma-ecfae69
+V: Hvilket legemiddel hemmer faktor Xa direkte?
+D+: Warfarin
+
+## farma-3fd6b8f
+V: Hvilken legemiddelgruppe tilhører klopidogrel?
+D+: Kalsiumblokker
+
+## farma-4e968b5
+V: Hvilket smertestillende skal ikke gis til barn under 12 år?
+D+: Lidokainkrem
+
+## farma-1149652
+V: Hvilket legemiddel hører til gruppen NSAID?
+D+: Oksykodon
+
+## farma-7f568d0
+V: Hvilket legemiddel krever jevnlig måling av INR?
+D+: Klopidogrel

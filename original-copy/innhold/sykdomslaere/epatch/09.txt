@@ -1,0 +1,66 @@
+## 1 Hva er
+E: Ved diabetes type 1 angriper immunforsvaret betacellene i bukspyttkjertelen, som lager insulin. Når de fleste er ødelagt, lager kroppen nesten ikke insulin, og pasienten må ha insulin resten av livet.
+H: Type 1 = autoimmun, insulinet mangler.
+## 2 Hvilke symptomer
+E: Når blodsukkeret blir høyt, lekker sukker ut i urinen og drar vann med seg, så pasienten tisser mye og blir tørst. Uten insulin kan ikke cellene bruke sukkeret, så kroppen bryter ned fett og muskler, og vekten faller.
+H: Tisser mye, tørst, vekttap og trøtt: mål blodsukkeret.
+## 3 Hva skjer
+E: Uten insulin kommer ikke sukkeret inn i cellene, så kroppen forbrenner fett og lager ketonsyrer. Blodet blir surt, og det høye sukkeret drar med seg mye vann i urinen, så pasienten blir dehydrert.
+H: Ketoacidose: høyt sukker + syre + dehydrering.
+## 4 Ved hvilken
+E: Selv litt insulin bremser fettforbrenningen og ketondannelsen. De fleste med type 2 har fortsatt noe insulin, så ketoacidose er typisk for type 1, der insulinet mangler helt.
+H: Ketoacidose = type 1. Hyperosmolær tilstand = type 2.
+## 5 Hvorfor puster
+E: Ketonsyrene gjør blodet surt. Kroppen prøver å kvitte seg med syre ved å puste ut mer CO2, så pasienten puster dypt og raskt. Pusten kan lukte aceton, som neglelakkfjerner.
+H: Dyp, rask pust + acetonlukt: tenk ketoacidose.
+## 6 Hva kjennetegner
+E: Ved type 2 lager kroppen insulin, men cellene reagerer dårlig på det (insulinresistens). Bukspyttkjertelen prøver å lage mer, men blir etter hvert sliten, og blodsukkeret stiger.
+H: Type 2 = insulinresistens + sliten bukspyttkjertel.
+## 7 Hvorfor har
+E: Moderat høyt blodsukker gir lite plager, så type 2 kan gå uoppdaget i mange år. I mellomtiden skader sukkeret blodårene, så mange har komplikasjoner allerede når diagnosen stilles.
+H: Type 2 er stille, men skader karene i mellomtiden.
+## 8 Hva er
+E: Grunnmuren er sunnere kost, mer aktivitet og vektnedgang, som gjør cellene mer følsomme for insulin. Metformin er som regel første tablett.
+H: Type 2: livsstil først, så metformin.
+## 9 Hvordan virker
+E: Metformin får leveren til å lage mindre sukker og gjør cellene mer følsomme for insulin. Det gir sjelden lavt blodsukker alene, men bør pauses ved dehydrering og alvorlig nyresvikt.
+H: Metformin: mindre sukker fra leveren.
+## 10 Hvilke av
+E: Høyt blodsukker skader de minste blodårene i øyne, nyrer og nerver. Det kan gi synstap, nyresvikt og nummenhet i føttene. Store blodårer skades også og gir infarkt og hjerneslag.
+H: Mikro = øyne, nyrer, nerver. Makro = hjerte, hjerne, bein.
+## 11 Hvorfor kan
+E: Høyt blodsukker kan skade nervene som sender smertesignaler fra hjertet. Da kan et infarkt komme uten brystsmerter, bare som tungpust, slapphet eller kvalme.
+H: Diabetiker med uforklart slapphet eller tungpust: ta EKG.
+## 12 Hva er
+E: Når blodsukkeret faller, slipper kroppen ut adrenalin: svette, skjelving, hjertebank og sult. Faller det mer, får hjernen for lite sukker, og pasienten blir forvirret og kan bli bevisstløs.
+H: Først svette og skjelving, så forvirring. Gi sukker.
+## 13 Hvorfor har
+E: Glukagon er hormonet som hever blodsukkeret. Ved langvarig type 1 slutter glukagoncellene å reagere riktig på lavt blodsukker, så kroppens egen nødbrems mot lavt sukker blir svakere.
+H: Langvarig type 1: svakere forsvar mot lavt blodsukker.
+## 14 Hva er
+E: Kroppen trenger litt insulin hele døgnet og en ekstra dose når vi spiser. Langtidsvirkende insulin dekker grunnbehovet, og hurtigvirkende tas til måltidene. Insulin må gis som sprøyte fordi det fordøyes i magen.
+H: Langtidsvirkende = grunnbehov. Hurtigvirkende = måltid.
+## 15 Hva skiller
+E: Ved primær svikt (Addison) er selve binyrebarken ødelagt, så både kortisol og aldosteron mangler. Ved sekundær svikt er det hypofysen som ikke sender signal (ACTH), og da er det bare kortisol som mangler.
+H: Primær = kortisol og aldosteron mangler. Sekundær = bare kortisol.
+## 16 Hvorfor skal
+E: Når kroppen får kortison utenfra i lang tid, slutter binyrene å lage sitt eget og skrumper. Stoppes behandlingen brått, mangler kroppen kortisol. Derfor må dosen trappes ned gradvis.
+H: Langvarig kortison: trapp ned, ikke stopp brått.
+## 17 Hvilke symptomer
+E: Stoffskiftehormonet er kroppens gasspedal. Når det mangler, går alt saktere: pasienten blir trøtt, fryser, legger på seg, får treg mage og langsom puls.
+H: Lavt stoffskifte = alt går saktere.
+## 18 Hva er
+E: Ved Hashimoto angriper immunforsvaret skjoldbruskkjertelen, så den lager for lite hormon. Behandlingen er å erstatte hormonet med tabletter (levotyroksin), justert etter TSH.
+H: Hashimoto gir for lite hormon og behandles med levotyroksin.
+## 19 Hvilke funn
+E: Høyt stoffskifte er som å trykke gasspedalen i bånn: høy puls, vekttap, svetting, varmeintoleranse og skjelving. Ved Graves sykdom kan øynene også bli utstående.
+H: Høyt stoffskifte = alt går fortere.
+## 20 Hva viser
+E: Sukker fester seg til hemoglobinet i de røde blodcellene, og cellene lever i omtrent tre måneder. HbA1c viser derfor gjennomsnittet av blodsukkeret de siste 2–3 månedene, ikke bare i dag.
+H: HbA1c = blodsukkerets karakterkort for 2–3 måneder.
+## 21 Hva kjennetegner
+E: Ved type 2 er det litt insulin, så det blir ikke ketoacidose, men blodsukkeret kan stige svært høyt over flere dager. Sukkeret drar ut store mengder vann, og pasienten blir sterkt dehydrert og forvirret.
+H: Type 2 + svært høyt sukker + dehydrering: hyperosmolær tilstand.
+## 22 Hvilke funn
+E: Uten aldosteron mister kroppen salt og vann: lavt blodtrykk, lavt natrium og saltsug. Uten kortisol blir pasienten trøtt og går ned i vekt. Høy ACTH gjør huden mørkere.
+H: Addison: lavt blodtrykk, saltsug, mørk hud og høyt kalium.

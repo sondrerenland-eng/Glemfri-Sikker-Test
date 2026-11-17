@@ -1,0 +1,480 @@
+@topic nevro
+## - | SP tema 4 | -
+Q: Hvem rammes oftest av MS, og hvordan stilles diagnosen?
+V: Hvem får oftest multippel sklerose, og hvilke undersøkelser brukes for å stille diagnosen?
+A: Oftest kvinner mellom 20 og 40 år; diagnosen stilles med MR og undersøkelse av spinalvæsken
+D: Oftest eldre menn over 70 år; diagnosen stilles med en blodprøve som viser høy CRP og SR
+D: Oftest barn under fem år; diagnosen stilles med EEG som tas under søvn
+D: Oftest gravide kvinner; diagnosen stilles med ultralyd av blodårene på halsen
+D: Oftest ungdom under 15 år; diagnosen stilles med røntgen av ryggen
+E: MS rammer oftest unge voksne kvinner. Diagnosen stilles med MR, som viser betennelsesflekker i hjerne og ryggmarg, og med prøve av spinalvæsken.
+H: MS: ung kvinne, MR og spinalvæske.
+M: MS gir attakker med for eksempel synsnervebetennelse, nummenhet eller kraftsvikt, som kan gå helt eller delvis tilbake. Formene er attakkvis og progressiv. Behandlingen er sykdomsmodulerende legemidler, kortison ved attakker og rehabilitering.
+## parkinson | SP tema 4 | -
+Q: Hva brukes ofte i stedet for levodopa hos yngre pasienter med Parkinsons sykdom?
+V: Hvilke legemidler velges ofte først hos unge med Parkinsons sykdom?
+A: Dopaminagonister eller MAO-B-hemmere
+D: Benzodiazepiner mot stivhet og uro
+D: Antipsykotika mot ufrivillige bevegelser
+D: Betablokkere mot skjelving i hendene
+D: Antiepileptika mot skjelvingen
+E: Levodopa virker godt, men etter noen år kan effekten svinge og gi ufrivillige bevegelser. Hos yngre starter man derfor ofte med medisiner som ligner dopamin eller bremser nedbrytningen av det, for å spare levodopa til senere.
+H: Ung Parkinsonpasient: ofte dopaminagonist først.
+
+## - | SP tema 4 | -
+Q: Hva er poliomyelitt?
+V: Hvordan gir polioviruset lammelser?
+A: En virusinfeksjon som kan angripe motoriske nerveceller i ryggmargen og gi lammelser
+D: En bakteriell infeksjon i hjernehinnene som rammer spedbarn
+D: En autoimmun sykdom i musklene som gir tretthet ved bruk og hengende øyelokk utover dagen
+D: En arvelig sykdom der myelinet brytes ned
+D: Det skader musklene direkte gjennom en bakterie
+E: Poliovirus smitter via avføring og munn. Hos noen få angriper det nervecellene i ryggmargen som styrer musklene, og gir slappe lammelser. Vaksine forebygger.
+H: Polio = virus som kan gi lammelser. Vaksine forebygger.
+M: Poliovirus smitter fekal-oralt. De fleste får lette eller ingen symptomer, men noen får slappe lammelser. Det finnes ingen kurativ behandling; vaksine i barnevaksinasjonsprogrammet forebygger.
+
+## - | SP tema 4 | -
+Q: Hvilket funn er typisk for nevroborreliose?
+V: Hvilke symptomer kan komme noen uker etter et flåttbitt ved nevroborreliose?
+A: Ansiktslammelse og nervesmerter noen uker etter et flåttbitt
+D: Gradvis hukommelsessvikt over flere år, særlig for nye hendelser
+D: Hviletremor, stivhet og små skritt
+D: Plutselig smertefullt synstap på ett øye
+D: Høy feber og blødning fra tannkjøttet
+E: Borreliabakterien fra flåttbitt kan noen uker senere angripe nervene. Typisk er lammelse av ansiktet på én side og nervesmerter. Antibiotika hjelper.
+H: Flåttbitt + ansiktslammelse: tenk borrelia.
+M: Borrelia overføres med flått. Nevroborreliose kan gi rotsmerter, facialisparese og hjernehinnebetennelse. Diagnosen stilles med spinalvæske og antistoffer, og behandlingen er antibiotika (f.eks. doksysyklin).
+
+## - | SP tema 4; SP tema 8 | -
+Q: Hvilken demenstype kjennetegnes av synshallusinasjoner, svingende våkenhet og parkinsonisme?
+V: En pasient med demens ser dyr i rommet, har svingende våkenhet og stiv gange. Hvilken demenstype passer?
+A: Demens med lewylegemer
+D: Frontotemporal demens
+D: Vaskulær demens
+D: Alzheimers sykdom
+D: Alkoholutløst demens
+E: Demens med lewylegemer gir svingende våkenhet, synshallusinasjoner (ofte av mennesker eller dyr) og parkinsonsymptomer. Pasientene tåler antipsykotika dårlig.
+H: Hallusinasjoner + svingninger + parkinsonisme = lewylegemedemens.
+M: Personer med lewylegemedemens kan reagere kraftig på antipsykotika. Frontotemporal demens gir tidlig endring i personlighet og atferd. Vaskulær demens forverres ofte trinnvis etter nye små infarkter.
+
+## - | SP tema 4; SP tema 8 | -
+Q: Hvilken demenstype gir ofte tidlig endring i personlighet, hemningsløshet og atferd, før hukommelsen svikter?
+V: Hvilken demensform starter ofte med at personen blir hemningsløs og endrer personlighet?
+A: Frontotemporal demens
+D: Alzheimers sykdom
+D: Demens med lewylegemer
+D: Vaskulær demens
+E: Frontallappene styrer personlighet og atferd. Når de rammes, endrer personen seg tidlig og kan bli hemningsløs eller likegyldig, mens hukommelsen holder seg lenge.
+H: Personlighetsendring før hukommelsessvikt = frontotemporal demens.
+M: Frontotemporal demens debuterer ofte før 65 år. Alzheimers sykdom starter typisk med svikt i nærhukommelsen.
+
+## - | SP tema 4 | -
+Q: Hva er spennvidden i Glasgow Coma Scale (GCS)?
+V: Hva er laveste og høyeste mulige poengsum på GCS?
+A: Fra 3 til 15 poeng
+D: Fra 0 til 10 poeng
+D: Fra 0 til 15 poeng
+D: Fra 1 til 20 poeng
+D: Fra 5 til 25 poeng
+E: GCS gir poeng for øyeåpning (1–4), verbal respons (1–5) og motorisk respons (1–6). Det laveste er 1 på alle tre, altså 3, og det høyeste er 15.
+H: GCS går fra 3 til 15.
+M: GCS vurderer øyeåpning (1–4), verbal respons (1–5) og beste motoriske respons (1–6). Laveste mulige skår er derfor 3, også hos en død pasient.
+
+## - | SP tema 4 | -
+Q: Hva forteller en GCS-skår på 8 eller lavere?
+V: Hvorfor er GCS 8 eller lavere et alarmsignal?
+A: Pasienten er bevisstløs og har høy risiko for ikke å klare å holde frie luftveier
+D: Pasienten er våken, men litt forvirret og trenger bare observasjon
+D: Pasienten har en lett hodeskade og kan sendes hjem med skriftlig informasjon om faretegn
+D: Pasienten er hjernedød, og videre behandling er nytteløs
+D: Fordi pasienten da alltid har høyt blodsukker
+E: Med GCS 8 eller lavere er pasienten så bevisstløs at tungen og slim kan blokkere luftveiene. Pasienten klarer ikke å beskytte luftveien selv og trenger at den sikres.
+H: Åtte – intubere.
+M: «Åtte – intubere» er en huskeregel. Pasienten må ha sikrede luftveier og rask vurdering av årsaken. Endring i GCS over tid er viktigere enn ett enkelt tall.
+
+## - | SP tema 4 | -
+Q: Hva er den viktigste enkeltfaktoren ved vurdering av hvor alvorlig en hodeskade er?
+V: Hva er viktigst å følge med på hos en pasient med hodeskade?
+A: Bevissthetsnivået og hvordan det endrer seg over tid
+D: Hvor stort kuttet i hodebunnen er
+D: Hvor mye pasienten husker fra dagen før skaden
+D: Hvor høyt blodtrykket er ved ankomst
+D: Hvor mye pasienten blør fra nesen
+E: Det viktigste er hvordan bevisstheten utvikler seg. Synker GCS, kan en blødning i hodet vokse og presse på hjernen. Derfor måles bevisstheten gjentatte ganger.
+H: Fallende bevissthet etter hodeskade = alarm.
+M: Fallende bevissthet tyder på økende intrakraniell blødning eller hjerneødem. Andre viktige tegn er pupilleforskjell, halvsidige utfall, kramper og oppkast.
+
+## - | SP tema 4 | -
+Q: Hva kjennetegner hjernerystelse (commotio cerebri)?
+V: Hva er typisk for en hjernerystelse?
+A: Kortvarig bevissthetstap eller hukommelsestap, uten påvisbare skader i hjernen
+D: Påvist blødning på CT og kramper i timene etter skaden
+D: Bevisstløshet som varer i mer enn ett døgn, med lammelser etterpå
+D: Brudd i kraniet og lammelser i armer og bein
+D: Varig lammelse i den ene kroppshalvdelen
+E: Ved hjernerystelse blir hjernen ristet uten synlig skade på bildene. Pasienten kan være kort bevisstløs eller ikke huske hendelsen, og får ofte hodepine, kvalme og svimmelhet.
+H: Hjernerystelse: kort bevissthets- eller hukommelsestap, normal CT.
+M: Typisk er kort bevissthetstap og/eller hukommelsestap, hodepine, kvalme og svimmelhet. Behandlingen er observasjon, informasjon om faretegn og gradvis tilbakevending til aktivitet.
+
+## - | SP tema 4 | -
+Q: Hva er typisk for et epiduralt hematom?
+V: Hvilket forløp passer med epiduralt hematom?
+A: Arteriell blødning etter slag mot tinningen, ofte med et klart intervall før rask forverring
+D: Langsom venøs blødning som utvikler seg over flere uker hos eldre som bruker blodfortynnende
+D: Blødning fra et medfødt aneurisme med plutselig, ekstrem hodepine
+D: Blødning i hjernestammen hos pasienter med høyt blodtrykk i mange år
+D: Hodepine som har vart i mange år uten forverring
+E: Et slag mot tinningen kan rive over en arterie under skallen. Pasienten kan virke helt fin en stund, men arterieblødningen vokser raskt, og bevisstheten faller plutselig.
+H: Slag mot tinningen, fin en stund, så rask forverring = epiduralt hematom.
+M: Epiduralt hematom skyldes ofte skade på en arterie (a. meningea media) ved skallebrudd. Pasienten kan virke bra før bevisstheten raskt faller og pupillen utvider seg. Det krever akutt operasjon.
+
+## - | SP tema 4 | -
+Q: Hvorfor kan et kronisk subduralt hematom være vanskelig å oppdage hos eldre?
+V: Hvorfor blir kronisk subduralt hematom hos eldre ofte oversett?
+A: Blødningen er venøs og langsom, så forvirring og andre symptomer kommer gradvis
+D: Det gir alltid så sterke smerter at andre symptomer, som forvirring, blir oversett
+D: Det kan ikke ses på CT før det har gått seks måneder etter skaden
+D: Det gir bare symptomer hos personer under 40 år
+D: Fordi det alltid gir høy feber som forveksles med infeksjon
+E: Hos eldre har hjernen skrumpet, så venene mellom hjernen og hinnene strekkes og ryker lett, selv ved et lite fall. Blødningen er langsom, så forvirring og andre symptomer kommer snikende over dager til uker.
+H: Eldre + fall + gradvis forvirring: tenk subduralt hematom.
+M: Hjernen skrumper med alderen og strekker venene mellom hjernen og hjernehinnene, slik at de lett ryker. Blodfortynnende og alkohol øker risikoen. Symptomer er hodepine, forvirring, svingende bevissthet og halvsidige utfall.
+
+## - | SP tema 4 | -
+ID: nevro-94e8297
+Q: Hvorfor behandler du en pasient med alvorlig skademekanisme som om ryggmargen kan være skadet, selv uten tydelige tegn?
+V: Hvorfor stabiliseres nakken hos pasienter med alvorlige skader?
+A: En ustabil skade i nakke eller rygg kan gi varig lammelse hvis pasienten flyttes feil
+D: Fordi en alvorlig skademekanisme alltid gir brudd i ryggsøylen
+D: Fordi smertelindring ellers ikke virker, og pasienten får mer smerter under transport
+D: Fordi det forebygger lungebetennelse etter skaden
+D: For å hindre at pasienten fryser under transporten
+E: Du kan ikke se om nakken eller ryggen er brukket. Hvis bruddet er ustabilt og pasienten flyttes feil, kan beinbiter skade ryggmargen og gi lammelse. Derfor stabiliseres pasienten etter gjeldende prosedyre.
+H: Alvorlig traume: håndter som nakkeskade til det motsatte er vist.
+M: En ustabil columnaskade kan ikke utelukkes på skadestedet. Hode og nakke stabiliseres i nøytral stilling (manuelt eller med vakuummadrass og hodeblokker), og pasienten flyttes som en enhet, i tråd med gjeldende prosedyre.
+
+## - | SP tema 4 | -
+Q: Hvordan bør triptaner brukes ved migrene?
+V: Når og hvorfor tas triptaner ved migrene?
+A: Tidlig i hodepinefasen; de motvirker utvidelsen av blodkar i hodet
+D: Daglig som forebyggende behandling, uavhengig av om pasienten har anfall
+D: Bare i aurafasen, før hodepinen har startet
+D: Sammen med nitroglyserin for å forsterke effekten
+D: Etter at hodepinen har gått over, for å hindre nye anfall
+E: Triptaner virker best når de tas tidlig, så snart hodepinen starter. De trekker sammen utvidede blodårer i hodet og skal ikke brukes ved hjertekarsykdom.
+H: Triptan: ta tidlig i anfallet.
+M: Triptaner er serotoninagonister som tas når hodepinen starter. De skal ikke brukes ved koronarsykdom. Forebyggende behandling kan være betablokker eller andre legemidler ved hyppige anfall.
+
+## - | SP tema 4 | -
+Q: Hva betyr migrene med aura?
+V: Hva kjennetegner migrene med aura?
+A: Forbigående nevrologiske symptomer, ofte synsforstyrrelser, som kommer før hodepinen
+D: At hodepinen sitter på begge sider av hodet og føles som et stramt bånd rundt pannen
+D: At anfallet alltid utløses av sterkt lys eller lyd
+D: At hodepinen varer sammenhengende i mer enn tre døgn
+D: At pasienten besvimer før hodepinen kommer
+E: Aura er forbigående nevrologiske symptomer før hodepinen, oftest flimrende sikksakklinjer i synet eller nummenhet. De utvikler seg over minutter og går over igjen.
+H: Aura = synsflimmer eller nummenhet før migrenen.
+M: Aura utvikler seg over minutter og varer vanligvis under en time, for eksempel flimrende sikksakk-linjer eller nummenhet. Nye aurasymptomer hos eldre må skilles fra TIA.
+
+## - | SP tema 4 | -
+Q: Hvordan behandles hydrocephalus med økt intrakranielt trykk?
+V: Hvilken behandling får pasienter med hydrocephalus og økt trykk i hodet?
+A: Med en shunt som leder spinalvæske fra hjernens ventrikler, for eksempel til bukhulen
+D: Med vanndrivende tabletter i flere måneder til trykket er normalt
+D: Med antibiotika mot infeksjonen som har gitt opphopning av væske
+D: Med strålebehandling som får ventriklene til å skrumpe
+D: Hvile i mørkt rom og smertestillende
+E: Ved hydrocephalus hoper spinalvæske seg opp i hjernens hulrom og presser på hjernen. En shunt er en tynn slange som leder væsken bort, for eksempel ned i bukhulen.
+H: Hydrocephalus: shunten leder væsken bort.
+M: Hydrocephalus er økt mengde spinalvæske i ventriklene, oftest fordi avløpet er blokkert. Hos spedbarn vokser hodet, hos voksne stiger trykket raskt med hodepine, oppkast og sløvhet.
+
+## diabetes | SP tema 4 | -
+ID: nevro-5c255ac
+Q: En pasient har fått nummenhet i begge føttene, gradvis over lang tid. Hvilken underliggende sykdom er mest sannsynlig?
+V: Hvilken sykdom er den vanligste årsaken til nerveskader i føttene (polynevropati)?
+A: Diabetes mellitus
+D: Hjerneslag
+D: Multippel sklerose
+D: Migrene
+D: Astma
+E: Høyt blodsukker over tid skader de lengste nervene først, altså nervene til føttene. Derfor starter nummenheten i føttene, som en sokk.
+H: Polynevropati: oftest diabetes, starter i føttene.
+M: Polynevropati gir symmetrisk nedsatt følelse og smerter, først i føttene (sokkeutbredelse). Andre årsaker er høyt alkoholforbruk, B12-mangel, cellegift og nyresvikt.
+
+## - | SP tema 4; SP tema 15 | -
+ID: nevro-88ea8af
+Q: En kvinne planlegger å bli gravid. Hva kan hun gjøre for å redusere risikoen for ryggmargsbrokk hos barnet?
+V: Hvilket tilskudd forebygger ryggmargsbrokk og andre nevralrørsdefekter hos fosteret?
+A: Ta folsyretilskudd fra før graviditet og de første ukene av svangerskapet
+D: Ta jerntilskudd i siste trimester av svangerskapet
+D: Unngå vitamin D så lenge de er gravide
+D: Spise mye lever og leverpostei fra svangerskapets start, fordi det inneholder mye jern
+D: Omega-3 fra uke 30 i svangerskapet
+E: Ryggmargen dannes i de første ukene av svangerskapet, ofte før kvinnen vet at hun er gravid. Folsyre fra før graviditeten og til uke 12 reduserer risikoen for ryggmargsbrokk.
+H: Folsyre før og tidlig i svangerskapet.
+M: Folsyre 0,4 mg daglig fra minst én måned før befruktning og til uke 12 reduserer risikoen for nevralrørsdefekter. Myelomeningocele gir lammelser, blære- og tarmforstyrrelser og ofte hydrocephalus. Lever bør begrenses i svangerskapet på grunn av mye vitamin A.
+
+## - | SP tema 4 | -
+Q: Hva er typisk for myasthenia gravis?
+V: Hvilke symptomer passer med myasthenia gravis?
+A: Muskeltretthet som forverres ved bruk, for eksempel hengende øyelokk og dobbeltsyn utover dagen
+D: Konstant muskelsvinn med små rykninger i musklene under huden, særlig i armer og tunge
+D: Hviletremor, stivhet og små skritt ved gange
+D: Følelsestap i strømpe- og hanskeutbredelse og brennende smerter i føttene om natten
+D: Plutselig lammelse i den ene ansiktshalvdelen
+E: Ved myasteni ødelegger antistoffer mottakerne for signalet fra nerve til muskel. Musklene blir slitne jo mer de brukes, så øyelokkene henger og pasienten ser dobbelt utover dagen.
+H: Muskeltretthet som blir verre utover dagen: myasteni.
+M: Antistoffer mot acetylkolinreseptorer svekker overføringen fra nerve til muskel. Behandlingen er kolinesterasehemmer (pyridostigmin), immundempende legemidler og ofte fjerning av thymus. Muskelsvinn med rykninger passer med ALS.
+
+## - | SP tema 4 | -
+Q: Hvorfor kan en godartet hjernesvulst være livstruende?
+V: Hvorfor kan også en godartet svulst i hjernen være farlig?
+A: Kraniet kan ikke utvide seg, så svulsten kan gi økt trykk og klemme på hjernevev
+D: Godartede hjernesvulster sprer seg ofte til lungene og leveren
+D: Godartede svulster i hjernen blir ondartede etter kort tid og sprer seg raskt
+D: Godartede svulster gir hjerneblødning fordi de har skjøre blodårer
+D: Fordi den alltid gir høy feber
+E: Skallen er en lukket boks som ikke kan utvide seg. Selv en godartet svulst tar plass og øker trykket, så den kan klemme på livsviktige deler av hjernen.
+H: I skallen er det ikke plass til noe ekstra.
+M: Typiske debutsymptomer for hjernesvulst er hodepine (ofte verst om morgenen), kvalme, kramper, personlighetsendring og fokale utfall. Behandlingen er oftest kirurgi, eventuelt med stråling og cellegift.
+
+## - | SP tema 4 | -
+Q: Når oppstår delirium tremens typisk?
+V: Når etter siste drink kommer delirium tremens vanligvis?
+A: Etter 2–4 døgn uten alkohol hos personer med langvarig høyt alkoholforbruk
+D: Etter første gangs kraftige beruselse hos unge som ikke er vant til alkohol
+D: Etter flere måneder uten alkohol, når kroppen har tilpasset seg avholdenhet
+D: Bare hos personer som samtidig bruker opioider
+D: Etter noen timer, mens pasienten fortsatt er beruset
+E: Når en person med langvarig høyt alkoholforbruk slutter brått, kan hjernen bli overaktiv etter 2–4 døgn. Det gir forvirring, hallusinasjoner, svette, høy puls og kramper.
+H: Delirium tremens: 2–4 døgn etter siste drink.
+M: Delirium tremens er alvorlig abstinens med forvirring, hallusinasjoner, uro, svette, høy puls og kramper. Behandlingen er benzodiazepiner, væske og tiamin (vitamin B1) for å forebygge Wernickes encefalopati.
+
+## hjerneslag | SP tema 4 | -
+Q: Hva må gjøres før en pasient med akutt hjerneslag får drikke eller mat?
+V: Hva skal vurderes før en pasient med hjerneslag får mat eller drikke?
+A: En svelgtest for å vurdere om pasienten kan svelge trygt
+D: CT av halsen for å utelukke at en svulst i svelget forklarer symptomene
+D: Spirometri for å måle lungefunksjonen
+D: Innleggelse av urinkateter for å måle diuresen
+D: Blodtrykket i begge armer
+E: Etter hjerneslag fungerer svelget ofte dårlig, og mat og drikke kan havne i lungene. En svelgtest viser om pasienten kan svelge trygt før han får noe.
+H: Hjerneslag: svelgtest før mat og drikke.
+M: Dysfagi er vanlig etter hjerneslag og gir risiko for aspirasjonspneumoni, dehydrering og underernæring. Pasienten skal sitte godt oppreist. Hoste, gurglete stemme eller fall i metning ved svelging tyder på aspirasjon.
+
+@topic bevegelse
+## - | SP tema 5 | -
+Q: Hvordan behandles hofteleddsdysplasi hos nyfødte?
+V: Hvilken behandling får nyfødte med hofteleddsdysplasi?
+A: Med en skinne eller pute som holder hoftene bøyd og spredt i noen uker
+D: Med operasjon i løpet av den første leveuken
+D: Med gips fra hoftene til tærne i seks måneder, slik at leddet ikke beveger seg
+D: Med daglig tøyning hos fysioterapeut alene
+D: Ingen behandling før barnet kan gå
+E: Ved hofteleddsdysplasi sitter lårbeinshodet løst i en for grunn hofteskål. En spreskinne holder hoftene bøyd og spredt, så lårbeinshodet ligger riktig mens leddet vokser seg stabilt.
+H: Løs hofte hos nyfødt: spreskinne.
+M: Hoftene undersøkes ved nyfødtundersøkelsen. Spredeskinnen holder lårbeinshodet inne i hofteskålen slik at leddet utvikles normalt. Tidlig behandling gir god prognose.
+
+## - | SP tema 5 | -
+Q: Hva kjennetegner osteogenesis imperfecta?
+V: Hva er typisk for osteogenesis imperfecta?
+A: Arvelig feil i kollagen som gir brudd etter små traumer, ofte med blålige øyehvite
+D: Mangel på vitamin D som gir bløte og bøyde knokler hos ammede barn uten tilskudd av tran
+D: Bakteriell infeksjon i beinvev med feber og hevelse
+D: Ondartet svulst i skjelettet hos tenåringer
+D: Kalkavleiringer i musklene etter skader
+E: Ved osteogenesis imperfecta er kollagenet i beinet feil, så skjelettet blir skjørt og brekker etter små støt. Mange har blålige øyehvite.
+H: Skjøre bein + blålige øyehvite = osteogenesis imperfecta.
+M: Sykdommen kalles også medfødt beinskjørhet. Behandlingen er forsiktig håndtering, fysioterapi, bisfosfonater og ofte kirurgi med stag i lange rørknokler. Alvorlighetsgraden varierer mye.
+
+## - | SP tema 5 | -
+Q: Hva er Calvé-Legg-Perthes sykdom?
+V: Hva skjer ved Calvé-Legg-Perthes sykdom?
+A: Sviktende blodforsyning til lårbeinshodet hos barn, oftest gutter mellom 4 og 8 år
+D: Bakteriell infeksjon i hofteleddet hos spedbarn
+D: Glidning av lårbeinshodet i vekstsonen hos overvektige tenåringer, særlig gutter
+D: Medfødt for grunn hofteskål som oppdages ved fødselen
+D: Betennelse i hofteleddets slimpose hos eldre
+E: Ved Perthes får toppen av lårbeinet (lårbeinshodet) for lite blod, og beinet blir svakt. Det rammer oftest gutter på 4–8 år, som halter og har vondt i hofta eller kneet.
+H: Gutt på 4–8 år som halter: tenk Perthes.
+M: Barnet halter og har smerter i hofte eller kne. Behandlingen er ofte avlastning og fysioterapi, og prognosen er best når sykdommen starter i ung alder.
+
+## - | SP tema 5 | -
+Q: Hvem rammes hyppigst av idiopatisk skoliose?
+V: Hvem får oftest skoliose uten kjent årsak?
+A: Jenter i puberteten
+D: Eldre menn
+D: Spedbarn
+D: Gravide kvinner
+D: Gutter i barnehagealder
+E: Idiopatisk skoliose betyr skjev rygg uten kjent årsak. Den oppstår oftest hos jenter i puberteten, når ryggen vokser raskt.
+H: Skoliose: jenter i puberteten.
+M: Skoliose er en sideveis krumning av ryggsøylen med rotasjon av virvlene. Lett skjevhet følges med kontroller, moderat skjevhet behandles med korsett under veksten, og stor skjevhet kan opereres.
+
+## - | SP tema 5 | -
+Q: Hvordan skal bisfosfonattabletter mot osteoporose (for eksempel alendronat) tas?
+V: Hva er riktig måte å ta alendronat på?
+A: Fastende med et helt glass vann, og pasienten skal sitte eller stå oppreist i 30 minutter
+D: Sammen med frokost og et glass melk, fordi melken beskytter slimhinnen i magesekken
+D: Ved sengetid, liggende, for å unngå svimmelhet om natten
+D: Knust og rørt ut i yoghurt sammen med kalktablettene
+D: Tygget sammen med appelsinjuice
+E: Mat, melk og kalsium hindrer at tabletten tas opp, og tabletten kan skade spiserøret hvis den blir liggende. Derfor tas den fastende med et helt glass vann, og pasienten skal være oppreist i 30 minutter.
+H: Fastende, et glass vann og oppreist i 30 minutter.
+M: Mat, melk og kalsium hemmer opptaket. Oppreist stilling hindrer at tabletten irriterer spiserøret. Sjeldne bivirkninger er kjevebeinsnekrose og atypiske lårbeinsbrudd.
+
+## - | SP tema 5 | -
+Q: Hva er det beste rådet til en pasient med akutte korsryggsmerter (lumbago) uten alvorlige tegn?
+V: Hva bør en pasient med vanlige, akutte korsryggsmerter gjøre?
+A: Hold deg i aktivitet så langt smertene tillater
+D: Hold sengen i en uke til smertene er borte
+D: Bruk korsett hele døgnet den neste måneden
+D: Unngå all bøying og løfting i et halvt år
+D: Ta sterke opioider fast i flere måneder
+E: Akutte korsryggsmerter går som regel over av seg selv. Å være i aktivitet så langt smertene tillater gir raskere bedring enn sengeleie.
+H: Vondt i ryggen: hold deg i bevegelse.
+M: Akutte korsryggsmerter går som regel over i løpet av uker. Aktivitet gir raskere bedring enn sengeleie. Røde flagg er blant annet lammelser, nummenhet i setet, vannlatingsproblemer, feber og vekttap.
+
+## - | SP tema 5 | -
+Q: Hva er årsaken til isjiassmerter ved lumbalt prolaps?
+V: Hvorfor kan et prolaps i korsryggen gi smerter ned i benet?
+A: Utbuling av en mellomvirvelskive trykker på en nerverot
+D: Betennelse i kneleddet som stråler opp i låret
+D: Blodpropp i en dyp vene i leggen
+D: Forkalkning i arterien til hofteleddet
+D: Fordi ryggmusklene trekker seg sammen og klemmer blodårene
+E: Ved prolaps buler den myke kjernen i en mellomvirvelskive ut og trykker på en nerverot. Det gir smerte som stråler ned i beinet, ofte nedenfor kneet.
+H: Isjias = nerverot klemt av prolaps.
+M: Smerten stråler typisk ned i beinet nedenfor kneet, ofte med nummenhet og svakhet i området til én nerverot (oftest L5 eller S1). De fleste blir bedre uten operasjon.
+
+## - | SP tema 5 | -
+Q: Hva er typisk for lumbal spinal stenose?
+V: Hvilke plager passer med spinal stenose i korsryggen?
+A: Smerter og svakhet i beina ved gange som lindres når pasienten bøyer seg forover eller setter seg
+D: Ryggsmerter hos unge menn som er verst om morgenen, med stivhet som bedres ved bevegelse og trening
+D: Akutt smerte etter et tungt løft med utstråling ned i det ene beinet
+D: Brennende smerter i fotsålene som er verst i hvile om natten
+D: Kraftige ryggsmerter om natten med feber
+E: Ved spinal stenose er ryggmargskanalen trang. Når pasienten går oppreist, blir den enda trangere, og beina blir vonde og svake. Når han bøyer seg fram eller setter seg, åpnes kanalen litt, og plagene letter.
+H: Bedre ved foroverbøying eller sykling: spinal stenose.
+M: Innsnevring av ryggmargskanalen hos eldre klemmer på nerverøttene. Symptomene ligner claudicatio, men skyldes nervene. Sykling går ofte bedre enn gange. Behandlingen er trening og eventuelt operasjon.
+
+## - | SP tema 5 | -
+Q: Hvilket råd gis ofte de første ukene etter innsetting av hofteprotese med bakre tilgang?
+V: Hvilke bevegelser bør unngås rett etter hofteprotese med bakre tilgang?
+A: Unngå å bøye hoften mer enn 90 grader og å krysse beina
+D: Hold sengen de første to ukene etter operasjonen
+D: Ikke belast beinet i det hele tatt de neste tre månedene
+D: Sitt helst i lave og myke sofaer for å avlaste hoften
+D: Å gå med krykker
+E: Rett etter operasjonen er hofteleddet ustabilt. Hvis hoften bøyes mye eller beina krysses, kan protesen gli ut av ledd. Høye stoler og hjelpemidler gjør hverdagen tryggere.
+H: Ny hofteprotese: ikke bøy over 90 grader, ikke kryss beina.
+M: Store bøyninger og innoverrotasjon kan få protesen til å gå ut av ledd. Høye stoler, toalettforhøyer og gripeklype hjelper. Andre komplikasjoner er infeksjon og dyp venetrombose.
+
+## - | SP tema 5 | -
+Q: Hvor lang tid tar det vanligvis før et brudd hos en voksen er grodd?
+V: Omtrent hvor lang tid trenger et brudd hos en voksen for å gro?
+A: Vanligvis 6–8 uker, men det varierer med bruddsted, alder og behandling
+D: Vanligvis 1–2 uker, så lenge bruddet er gipset og pasienten ikke belaster det
+D: Vanligvis 4–6 måneder, også ved små brudd
+D: Vanligvis mer enn ett år, uansett type brudd
+D: Vanligvis 2–3 dager
+E: De fleste brudd hos voksne gror på omtrent 6–8 uker. Det tar lengre tid ved dårlig blodforsyning, høy alder, røyking eller bevegelse i bruddet.
+H: Brudd gror på omtrent 6–8 uker.
+M: God bruddtilheling krever god blodforsyning, ro i bruddet, god ernæring og fravær av infeksjon. Røyking forsinker tilhelingen.
+
+## - | SP tema 5 | -
+Q: Hva kalles det når et brudd ikke gror sammen?
+V: Hva heter komplikasjonen der et brudd ikke vokser sammen, men danner et falskt ledd?
+A: Pseudartrose
+D: Osteomyelitt
+D: Kontraktur
+D: Artrose
+D: Fettemboli
+E: Når et brudd ikke gror sammen, blir det et falskt ledd (pseudartrose) der bruddendene beveger seg mot hverandre. Det skyldes ofte dårlig blodforsyning, bevegelse i bruddet, infeksjon eller røyking.
+H: Pseudartrose = bruddet gror ikke, falskt ledd.
+
+## - | SP tema 5 | -
+Q: Hvorfor er skulderleddsluksasjon relativt vanlig?
+V: Hvorfor går skulderen lettere ut av ledd enn andre ledd?
+A: Leddskålen er grunn, så leddet er svært bevegelig, men lite stabilt
+D: Skulderleddet har flere leddbånd enn noe annet ledd, og de ryker lett ved fall
+D: Skulderen har dårlig blodforsyning og svakt brusk
+D: Overarmsbeinet er kortere enn de andre lange knoklene
+D: Fordi skulderen har mest brusk av alle ledd
+E: Skulderleddet er som en golfball på en tee: den grunne skålen gir stor bevegelighet, men lite stabilitet. Derfor går skulderen lettere ut av ledd enn andre ledd.
+H: Grunn skål: bevegelig, men ustabil skulder.
+M: De fleste skulderluksasjoner går fremover. De reponeres, og nerve- og karfunksjonen sjekkes før og etter. Gjentatte luksasjoner hos unge kan kreve operasjon.
+
+## - | SP tema 5 | -
+Q: Hvorfor regnes kneleddsluksasjon som en alvorlig skade?
+V: Hva er den største faren ved kneleddsluksasjon?
+A: Den gir ofte skade på arterien bak kneet og kan true blodforsyningen til leggen
+D: Den gir artrose i løpet av det første året, selv med god behandling
+D: Den må reponeres med åpen operasjon i narkose
+D: Den gir samtidig brudd i lårbeinet hos de fleste pasientene
+D: At kneskålen alltid knuses
+E: Det skal mye kraft til for å få kneet ut av ledd, og arterien bak kneet ligger tett inntil. Den skades ofte, så blodforsyningen til leggen kan være truet selv om foten virker fin.
+H: Kneluksasjon: sjekk sirkulasjonen i foten.
+M: Kneluksasjon krever høy energi og skader ofte leddbånd, a. poplitea og nerver. Puls og sirkulasjon i foten må undersøkes, og det gjøres ofte karundersøkelse selv om pulsen er til stede.
+
+## - | SP tema 5 | -
+Q: Hvorfor må en hofteleddsluksasjon reponeres så raskt som mulig?
+V: Hvorfor haster det å sette en hofte tilbake i ledd?
+A: Blodforsyningen til lårbeinshodet kan skades, med fare for at beinvevet dør
+D: Fordi musklene rundt hoften blir varig lammet hvis leddet står ute av ledd i mer enn seks timer
+D: Fordi hoftesmerter ikke kan lindres med vanlige smertestillende
+D: Fordi hofteleddet fylles av puss hvis det står ute av ledd
+D: Fordi pasienten ellers får lungebetennelse
+E: Når hoften er ute av ledd, strekkes og klemmes blodårene til lårbeinshodet. Jo lenger det varer, jo større er faren for at beinet dør. Derfor må den settes på plass raskt.
+H: Hofte ut av ledd: sett den på plass raskt.
+M: Jo lenger hoften står ute av ledd, jo større er risikoen for caputnekrose og senere artrose. Isjiasnerven kan også bli skadet.
+
+## - | SP tema 5 | -
+Q: Hva er osteomyelitt?
+V: Hva kjennetegner osteomyelitt?
+A: En bakteriell infeksjon i beinvev, ofte med gule stafylokokker
+D: En arvelig sykdom med skjøre knokler
+D: En svulst som utgår fra beinmargen
+D: En betennelse i senefestene ved overbelastning, ofte hos idrettsutøvere
+D: En virusinfeksjon i leddene etter en vaksine
+E: Osteomyelitt er en bakterieinfeksjon i beinet, oftest med gule stafylokokker. Bakteriene kommer via blodet eller gjennom åpne sår og gir smerte, hevelse og feber.
+H: Osteomyelitt = beininfeksjon, oftest gule stafylokokker.
+M: Bakteriene kan komme via blodet (særlig hos barn) eller gjennom åpne brudd og operasjoner. Det gir smerte, hevelse og feber. Behandlingen er langvarig antibiotika og eventuelt kirurgisk opprensking. Tilstanden kan bli kronisk.
+
+## - | SP tema 5 | -
+Q: Fra hvilke organer kommer skjelettmetastaser oftest?
+V: Hvilke kreftformer sprer seg oftest til skjelettet?
+A: Bryst, prostata, lunge, nyre og skjoldbruskkjertel
+D: Hud, øyne og tynntarm
+D: Hjerne, milt, galleblære og spiserør
+D: Testikler, livmor og spyttkjertler
+D: Basalcellekarsinom og annen hudkreft i ansiktet
+E: Noen kreftformer sprer seg gjerne til skjelettet: bryst, prostata, lunge, nyre og skjoldbruskkjertel. Nye ryggsmerter hos en kreftpasient skal derfor tas på alvor.
+H: Bryst, prostata, lunge, nyre og skjoldbrusk sprer seg til skjelettet.
+M: Skjelettmetastaser gir smerter, patologiske brudd, hyperkalsemi og fare for ryggmargskompresjon. Nye ryggsmerter hos en pasient med kjent kreft skal alltid tas alvorlig.
+
+## - | SP tema 5 | -
+Q: Hvordan behandles Ewings sarkom hos barn og unge vanligvis?
+V: Hvilken behandling får barn og unge med Ewings sarkom?
+A: Med cellegift kombinert med kirurgi og/eller strålebehandling
+D: Med antibiotika i seks uker
+D: Med observasjon og kontroller, fordi svulsten er godartet og ofte går tilbake
+D: Med gips og avlastning til smertene går over
+D: Bare smertestillende
+E: Ewings sarkom er en ondartet beinsvulst hos barn og unge. Den behandles med cellegift sammen med operasjon og/eller stråling på et spesialsenter.
+H: Ewings sarkom: cellegift + kirurgi og/eller stråling.
+M: Ewings sarkom er en ondartet beinsvulst hos barn og unge. Behandlingen er omfattende og gis ved spesialiserte sentre. Osteosarkom er den andre vanlige ondartede beinsvulsten i denne aldersgruppen.
+
+## - | SP tema 5 | -
+Q: Hva er riktig førstehjelp ved akutt overtråkk i ankelen?
+V: Hva gjør du først etter et akutt overtråkk i ankelen?
+A: Kompresjon, høyleie og kulde, og deretter tidlig belastning etter evne
+D: Varme omslag og massasje det første døgnet
+D: Gips i seks uker uansett hvor alvorlig skaden er
+D: Full avlastning med krykker uten belastning i minst en måned for å beskytte leddbåndene
+D: Fortsetter å gå på foten uten tiltak
+E: Kompresjon, høyleie og kulde begrenser hevelsen. Deretter er det best å bruke foten så snart smertene tillater, fordi tidlig belastning og balansetrening gir raskere bedring.
+H: Overtråkk: kompresjon, høyleie og kulde, så tidlig belastning.
+M: Kompresjon og høyleie begrenser hevelsen. Tidlig funksjonell behandling og balansetrening forebygger nye skader, og tape eller ankelstøtte kan brukes ved idrett. Ved stor hevelse, feilstilling eller manglende evne til å belaste må brudd utelukkes.

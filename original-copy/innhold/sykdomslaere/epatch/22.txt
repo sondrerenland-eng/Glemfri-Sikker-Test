@@ -1,0 +1,99 @@
+## 1 Hva er
+E: Ved endokarditt vokser bakterier på en hjerteklaff. Det gir feber som varer, klaffen blir skadet så det kommer en ny bilyd, og små klumper som løsner, kan gi små blødninger i huden og under neglene.
+H: Langvarig feber + ny bilyd: tenk endokarditt.
+## 2 Hvilken brystsmerte
+E: Ved perikarditt gnisser de betente hinnene rundt hjertet mot hverandre. Smerten er stikkende, blir verre når pasienten ligger flatt og bedre når han sitter og lener seg fram.
+H: Brystsmerte som lindres foroverlent: perikarditt.
+## 3 Hvorfor får
+E: Kulde trekker sammen blodårene i huden og øker blodtrykket, så hjertet må pumpe hardere. Når kransårene allerede er trange, får hjertet for lite oksygen, og smerten kommer.
+H: Kulde + anstrengelse, som snømåking, utløser angina.
+## 4 Hvordan arter
+E: Kvinner har oftere uklare symptomer ved hjerteinfarkt, som tungpust, kvalme, slapphet eller smerter i rygg og kjeve, i stedet for klassisk trykk i brystet. Derfor bør terskelen for EKG være lav.
+H: Kvinner, eldre og diabetikere: infarkt uten typiske brystsmerter.
+## 5 Hvorfor kan
+E: Når infarktet svekker venstre ventrikkel, klarer den ikke å pumpe ut alt blodet. Blodet hoper seg opp bakover i lungene, og væske siver ut i lungevevet.
+H: Svak venstre ventrikkel gir væske i lungene.
+## 6 Hvilken komplikasjon
+E: Hjertemuskel som mangler oksygen, blir elektrisk ustabil og kan gå over i ventrikkelflimmer. Det er den vanligste årsaken til at infarktpasienter dør før de når sykehus.
+H: Ferskt infarkt: overvåk rytmen og ha hjertestarteren klar.
+## 7 Hvilken behandling
+E: Når kransårene er trange på for mange steder til å blokkes, kan kirurgen lage en omkjøringsvei. Et blodkar fra leggen eller brystveggen sys på forbi forsnevringene.
+H: Bypass = ny vei forbi de trange kransårene.
+## 8 Hvorfor er
+E: Ved ventrikkelflimmer dirrer hjertekamrene kaotisk og pumper ikke noe blod. Det er hjertestans. Bare rask HLR og elektrisk støt (defibrillering) kan få rytmen tilbake.
+H: Ventrikkelflimmer = hjertestans. HLR og støt raskt.
+## 9 Hva er
+E: Med alderen avleires kalk på aortaklaffen, så den blir stiv og trang. Hjertet må presse blodet gjennom en for liten åpning, og pasienten kan bli tungpust, få brystsmerter og besvime.
+H: Aortastenose hos eldre = forkalket klaff.
+## 10 Hvilke to
+E: En klaff kan enten være for trang, så den ikke åpner seg nok (stenose), eller lekk, så den ikke lukker tett (insuffisiens). Begge gir ekstra arbeid for hjertet.
+H: Stenose = trang. Insuffisiens = lekk.
+## 11 Hva er
+E: Hos bare noen få prosent skyldes det høye blodtrykket en annen sykdom, for eksempel i nyrene eller hormonsystemet. Det kalles sekundær hypertensjon, og da behandler man årsaken.
+H: Sekundær hypertensjon = påvisbar årsak, men sjelden.
+## 12 Hvilken faktor
+E: Hjertet dannes tidlig i svangerskapet. Kromosomavvik som Downs syndrom og røde hunder hos mor i denne perioden kan forstyrre utviklingen og gi hjertefeil.
+H: Downs syndrom og røde hunder → medfødt hjertefeil.
+## 13 Hvordan følger
+E: Væske som samles i kroppen, veier: én liter er ett kilo. Daglig veiing til samme tid avslører væskeopphopning før det blir synlige ødemer.
+H: Rask vektøkning ved hjertesvikt = væske.
+## 14 Hvilke tiltak
+E: Pasienten skal sitte med beina ned, så mindre blod renner tilbake til hjertet. Oksygen hjelper pusten, nitroglyserin avlaster hjertet, og furosemid skiller ut væske.
+H: Lungeødem: sitt opp, oksygen, nitro og furosemid.
+## 15 Hva er
+E: En utposning på hovedpulsåren i magen merkes sjelden før den sprekker. Da blør det kraftig inn i buken, og pasienten får plutselige smerter i magen eller ryggen og går i sjokk.
+H: Aortaaneurisme er ofte stille til det sprekker.
+## 16 Hvorfor er
+E: Både sildenafil og nitroglyserin utvider blodårene. Sammen kan de få blodtrykket til å falle så mye at pasienten besvimer eller får hjertestans.
+H: Aldri nitro etter potensmiddel.
+## 17 Hva skjer
+E: Ved emfysem brytes veggene mellom lungeblærene ned, så mange små blærer blir til få store. Da blir flaten for gassutveksling mindre, og lungene mister spensten.
+H: Emfysem = ødelagte alveolevegger og mindre flate.
+## 18 Hvilke bivirkninger
+E: Salbutamol virker ikke bare i lungene, men også litt på hjertet og musklene. Derfor kan det gi skjelving, hjertebank og uro, særlig ved høye doser.
+H: Salbutamol: skjelving og hjertebank.
+## 19 Hva skal
+E: Litt av kortisonet blir liggende i munnen og svelget og kan gi soppinfeksjon og heshet. Skyll munnen og spytt ut etter hver dose.
+H: Skyll munnen etter inhalasjonssteroid.
+## 20 Hvilken legemiddelgruppe
+E: Beta2-reseptorene holder bronkiene åpne. Ikke-selektive betablokkere blokkerer også disse, så hos astmatikere kan luftveiene trekke seg kraftig sammen.
+H: Astma + ikke-selektiv betablokker = fare for bronkospasme.
+## 21 Hvordan behandles
+E: Med sjeldne plager og normal lungefunksjon trengs ikke fast medisin hver dag. Pasienten bruker inhalator ved behov. Nyere retningslinjer anbefaler ofte en inhalator med både steroid og formoterol.
+H: Mild astma: inhalator ved behov.
+## 22 Hva brukes
+E: Kromoglikat gjør mastcellene mer stabile, så de slipper ut mindre histamin. Det må brukes fast før man utsettes for allergenet og hjelper ikke ved et akutt anfall.
+H: Kromoglikat forebygger, men hjelper ikke akutt.
+## 23 Hvilken mikrobe
+E: Mycoplasma gir en lungebetennelse som starter sakte med tørrhoste og hodepine hos unge. Bakterien har ingen cellevegg, så penicillin virker ikke. Den behandles med makrolid eller doksysyklin.
+H: Mykoplasma mangler cellevegg, så penicillin virker ikke.
+## 24 Hvilke kriterier
+E: CRB-65 er en enkel sjekk av hvor syk en pasient med lungebetennelse er: forvirring (C), respirasjonsfrekvens ≥ 30 (R), lavt blodtrykk (B) og alder ≥ 65. Flere poeng betyr mer alvorlig sykdom.
+H: Forvirring, rask pust, lavt blodtrykk og alder ≥ 65.
+## 25 Hva skiller
+E: Blå lepper og tunge betyr at blodet fra lungene har for lite oksygen (sentral cyanose). Blå fingre og tær betyr som regel at blodet flyter for sakte ut i armer og bein (perifer cyanose).
+H: Blå lepper = lav metning. Blå fingre = dårlig sirkulasjon.
+## 26 Hvordan behandles
+E: Empyem er puss i pleurahulen. Som i en abscess kommer antibiotika dårlig inn i pussen, så den må tappes ut med dren, i tillegg til antibiotika.
+H: Puss skal ut: empyem må dreneres.
+## 27 Hva er
+E: Akutt bronkitt skyldes nesten alltid virus, ofte etter en forkjølelse. Hosten kan vare i flere uker, men går over av seg selv, og antibiotika hjelper ikke.
+H: Akutt bronkitt = virus. Ikke antibiotika.
+## 28 Hvordan smitter
+E: Tuberkulose smitter når en person med smittsom lungetuberkulose hoster, og bakteriene svever i luften i små dråper som andre puster inn.
+H: Tuberkulose = luftsmitte fra hoste.
+## 29 Hvilket symptom
+E: Hos en røyker over 40 år kan ny eller forandret hoste, blod i oppspyttet og vekttap være tegn på lungekreft og skal utredes raskt.
+H: Røyker med ny hoste eller blod i oppspyttet: utred lungene.
+## 30 Hvilke kliniske
+E: CO2 utvider blodårene, særlig i hjernen og huden, og gir hodepine og varm, rød hud. Høy CO2 virker også bedøvende, så pasienten blir døsig og forvirret.
+H: Høy CO2: hodepine, varm hud og døsighet.
+## 31 Hva er
+E: Når pasienten blåser mot en motstand, bygges det opp et trykk som holder de små luftveiene åpne under utpusten. Da kommer luft bak slimet, og slimet blir lettere å hoste opp.
+H: PEP holder luftveiene åpne og løsner slim.
+## 32 Hva er
+E: BiPAP gir pustestøtte gjennom en tett maske. Det hjelper en sliten KOLS-pasient å puste dypere, så CO2 blåses ut, uten at pasienten må intuberes.
+H: Maskeventilasjon (BiPAP): KOLS med høy CO2.
+## 33 Hva er
+E: Ved suging fjerner du ikke bare slim, men også luft fra lungene, og du kan skade slimhinnen. Bruk steril teknikk, hold sugingen kort (10–15 sekunder) og følg med på metning og puls.
+H: Suging: sterilt, kort og med overvåking.

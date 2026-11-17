@@ -1,0 +1,363 @@
+@topic hjerte
+
+## - | 301-H26 oppg. 3 | -
+Q: Hvilke er viktige risikofaktorer for aterosklerose?
+V: Hvilke faktorer øker risikoen for åreforkalkning?
+A: Røyking, høyt LDL-kolesterol, høyt blodtrykk og diabetes
+D: Lavt blodtrykk, lavt kolesterol og mye fysisk aktivitet i hverdagen
+D: Astma, eksem og høysnue
+D: Lavt stoffskifte og B12-mangel
+D: Høyt HDL-kolesterol og regelmessig trening
+E: Disse faktorene skader åreveggen eller gir mer fett i blodet, så det lettere bygger seg opp plakk. Røyking og høyt blodtrykk sliter på veggen, mens høyt LDL og diabetes gir mer materiale til avleiringene.
+H: Røyk, LDL, blodtrykk og diabetes: de store fire.
+M: I tillegg kommer høy alder, mannlig kjønn, arv, overvekt og fysisk inaktivitet. Mange av risikofaktorene kan påvirkes med livsstil og legemidler.
+
+## - | 301-H26 oppg. 3 | -
+Q: Hvordan skader røyking endotelet i blodårene?
+V: Hvorfor øker røyking risikoen for hjerteinfarkt?
+A: Frie radikaler gir endotelskade, betennelse og økt tendens til blodpropp
+D: Røyken avleirer tjære direkte på innsiden av koronararteriene
+D: Nikotin løser opp kolesterolplakk så de sprekker lettere
+D: Røyking senker blodtrykket og gir for lite blodstrøm i karene
+D: Røyking gjør at hjertemuskelen vokser og blir stiv
+E: Røyken inneholder stoffer som skader den tynne innerveggen (endotelet) i blodårene. Da slipper fett inn i veggen, det oppstår betennelse, og blodet levrer seg lettere.
+H: Røyk skader innerveggen og gjør blodet klebrig.
+M: Skadet endotel slipper LDL inn i karveggen og tiltrekker seg betennelsesceller. Røyking øker også blodplateaktiveringen og gir vasokonstriksjon.
+
+## - | 301-H26 oppg. 3 | -
+Q: Hvordan starter utviklingen av et aterosklerotisk plakk?
+V: Hva er første trinn i dannelsen av et aterosklerotisk plakk?
+A: LDL trenger inn i en skadet karvegg, oksideres og spises av makrofager
+D: Blodplater fester seg på helt friske karvegger uten noen forutgående skade
+D: Kalk legger seg først i venene og spres derfra til arteriene
+D: Bakterier infiserer karveggen og danner en abscess
+D: Glatt muskulatur i karveggen dør og erstattes av fett
+E: LDL-kolesterol siver inn i en skadet årevegg og harskner (oksideres). Makrofager spiser fettet og blir til skumceller, og slik bygges plakket opp lag på lag.
+H: Skadet vegg + LDL + makrofager = plakk.
+M: Plakket får en fettkjerne med skumceller og en fibrøs kappe. Et ustabilt plakk med tynn kappe kan sprekke og utløse en blodpropp.
+
+## - | - | -
+Q: Hva er forskjellen på LDL- og HDL-kolesterol?
+V: Hvorfor kalles LDL ofte det «farlige» og HDL det «gode» kolesterolet?
+A: LDL frakter kolesterol ut i vevet, HDL frakter det tilbake til leveren
+D: HDL er det «farlige» kolesterolet som avleires i karveggen
+D: LDL og HDL har samme effekt, bare ulik størrelse
+D: LDL lages i nyrene, mens HDL lages i fettvevet
+D: Fordi LDL bare finnes hos personer som spiser mye fett
+E: LDL er lastebilen som kjører kolesterol ut til vevet og kan legge det igjen i åreveggen. HDL er søppelbilen som henter overskuddet tilbake til leveren.
+H: LDL = det lumske. HDL = det hjelpsomme.
+M: Høyt LDL er en hovedrisikofaktor for koronarsykdom og behandles med livsstilsendringer og statiner.
+
+## infarkt | SL-H25 Del 3 oppg. 1; 301-H26 oppg. 10 | -
+Q: Hva er den vanligste mekanismen bak et akutt hjerteinfarkt?
+V: Hva skjer i koronararterien ved de fleste akutte hjerteinfarkter?
+A: Et plakk sprekker, og en trombe tetter en koronararterie
+D: Langvarig spasme i aorta som stenger blodtilførselen til hjertet
+D: Luftemboli som når koronararteriene via venene
+D: Betennelse i hjerteposen som klemmer på hjertet
+D: Kolesterol hoper seg opp over natten til karet tettes helt
+E: Et plakk i en kransåre sprekker, som en skorpe som revner. Blodplatene reagerer som på et sår og lager en propp som tetter åren, og hjertemuskelen bak får ikke oksygen.
+H: Plakk sprekker → propp → infarkt.
+M: Når plakket sprekker, aktiveres blodplatene og koagulasjonen. Tromben blokkerer blodstrømmen, og hjertemuskelcellene begynner å dø etter omtrent 20–40 minutter med iskemi.
+
+## infarkt | 301-H26 oppg. 10 | -
+Q: Hvilken blodprøve er viktigst i diagnostikken av hjerteinfarkt?
+V: Hvilken markør i blodet bekrefter skade på hjertemuskelen ved infarkt?
+A: Troponin T eller I
+D: CRP
+D: Kreatinkinase (CK)
+D: D-dimer
+D: NT-proBNP
+E: Troponin finnes inne i hjertemuskelcellene og lekker ut i blodet når de skades. Fordi det nesten bare kommer fra hjertet, er det den viktigste blodprøven ved hjerteinfarkt.
+H: Troponin = skade på hjertemuskelen.
+M: Troponin lekker ut fra skadde hjertemuskelceller og er svært spesifikt for myokardskade. Det måles flere ganger for å se om verdien stiger eller faller.
+
+## infarkt | SL-H25 Del 3 oppg. 1; 301-H26 oppg. 10 | -
+Q: Hvilke symptomer er typiske ved hjerteinfarkt?
+V: Hvilket symptombilde gjør deg mest bekymret for hjerteinfarkt?
+A: Trykkende brystsmerter med utstråling, kvalme og kaldsvette
+D: Stikkende smerter som forverres når man trykker på brystet
+D: Brennende halsbrann rett etter måltider og ved foroverbøying
+D: Kløende utslett og hevelse i ansiktet etter anstrengelse
+D: Skarpe smerter som forverres ved dyp innånding og bedres når man lener seg fram
+E: Typisk er trykkende smerte midt i brystet som kan stråle ut i armen, kjeven eller ryggen, sammen med kvalme og kaldsvette. Kvinner, eldre og diabetikere kan ha mer diffuse symptomer.
+H: Trykk i brystet + kaldsvette + kvalme: tenk infarkt.
+M: Eldre, kvinner og personer med diabetes kan ha atypiske symptomer som tungpust, slapphet, kvalme eller vondt i magen.
+
+## infarkt | SL-H25 kortsvar 1 | -
+Q: Hva omfatter begrepet akutt koronarsyndrom (AKS)?
+V: Hvilke tilstander regnes som akutt koronarsyndrom?
+A: Ustabil angina, NSTEMI og STEMI
+D: Stabil angina, hjertesvikt og atrieflimmer
+D: Perikarditt, myokarditt og endokarditt
+D: Lungeemboli og aortadisseksjon
+D: Hjertesvikt, kardiomyopati og klaffesykdom
+E: AKS er en samlebetegnelse for akutte tilstander der kransårene plutselig gir for lite blod: ustabil angina (uten celledød), NSTEMI og STEMI (begge med celledød og troponinstigning).
+H: AKS = ustabil angina, NSTEMI og STEMI.
+M: AKS er akutt iskemi i hjertemuskelen, oftest på grunn av plakkruptur og trombose. Ved ustabil angina er troponin ikke forhøyet, mens NSTEMI og STEMI gir myokardskade.
+
+## infarkt | SL-H25 kortsvar 6 | -
+Q: Hva skiller stabil angina fra ustabil angina?
+V: Hvordan skiller du ustabil angina fra stabil angina?
+A: Stabil kommer ved anstrengelse; ustabil er ny, økende eller kommer i hvile
+D: Stabil angina gir alltid forhøyet troponin, ustabil gjør det ikke
+D: Ustabil angina er ufarlig og trenger ikke akutt vurdering
+D: Stabil angina skyldes alltid plakkruptur, ustabil en fast stenose
+D: Stabil angina sitter i venstre arm, ustabil i brystet
+E: Stabil angina er forutsigbar: smerten kommer ved anstrengelse og går over i hvile. Ustabil angina er ny, blir verre eller kommer i hvile, og kan være et infarkt på vei.
+H: Ny, økende eller i hvile = ustabil = akutt.
+M: Stabil angina skyldes en fast forsnevring med et forutsigbart mønster. Ustabil angina er en del av AKS og må vurderes akutt fordi den kan gå over i infarkt.
+
+## infarkt | SL-H25 Del 3 oppg. 1 | -
+Q: Hva er hovedprinsippet i behandlingen av STEMI?
+V: EKG viser ST-hevning. Hva er det viktigste prinsippet i behandlingen?
+A: Rask gjenåpning av karet med PCI (utblokking) eller trombolyse
+D: Å vente og se an symptomutviklingen i et døgn før behandling startes
+D: Bare smertestillende, oksygen og sengeleie
+D: Antibiotika og betablokker intravenøst
+D: Høydose kortison for å dempe betennelsen i hjertemuskelen
+E: Ved STEMI er en kransåre helt tett, og hjertemuskelen dør minutt for minutt. Det viktigste er å åpne åren raskt, med utblokking (PCI) eller proppløsende medisin (trombolyse).
+H: Tid er muskel: åpne åren raskt.
+M: Tid er muskel. I tillegg gis acetylsalisylsyre og andre platehemmere, antikoagulasjon og smertelindring. Prehospital trombolyse brukes der det er langt til PCI-senter.
+
+## infarkt | SL-H25 Del 3 oppg. 1 | -
+Q: Hva er den farligste komplikasjonen de første timene etter et hjerteinfarkt?
+V: Hva er den største trusselen mot livet de første timene etter et hjerteinfarkt?
+A: Ventrikkelflimmer og andre arytmier
+D: Lungebetennelse etter aspirasjon
+D: Nyrestein på grunn av dehydrering og immobilisering
+D: Akutt urinsyregikt i stortåen
+D: Hjerteposebetennelse (Dresslers syndrom)
+E: Hjertemuskel som mangler oksygen, blir elektrisk ustabil. Derfor er ventrikkelflimmer den største faren de første timene, og pasienten skal ha EKG-overvåking og hjertestarter klar.
+H: Ferskt infarkt: ha hjertestarteren klar.
+M: Iskemisk hjertemuskel er elektrisk ustabil. Derfor overvåkes pasienten med EKG og har hjertestarter tilgjengelig. Senere komplikasjoner er hjertesvikt, remodellering og arrdannelse.
+
+## infarkt | SL-H25 Del 3 oppg. 1 | -
+Q: Hva skjer med hjertemuskelen i ukene etter et infarkt?
+V: Hvordan leges hjertet etter et infarkt?
+A: Dødt vev erstattes av arrvev, og hjertet kan remodelleres og svikte
+D: Den døde hjertemuskelen vokser ut igjen som normal muskel
+D: Hjertet blir mer elastisk og pumper bedre enn før
+D: Ingenting, skaden forsvinner av seg selv etter noen dager
+D: Det døde området forkalker og blir like sterkt som før
+E: Dødt muskelvev ryddes bort og erstattes av arrvev. Arret kan ikke trekke seg sammen, så store infarkter kan gi et svakere hjerte og hjertesvikt.
+H: Infarkt gir arr som ikke pumper.
+M: Betennelsen rydder opp i det døde vevet, og arrvev dannes. Arrvevet trekker seg ikke sammen, og store infarkter kan svekke pumpefunksjonen varig.
+
+## hjertesvikt | 301-H25 oppg. 5; SL-H25 kortsvar 5 | s. 167–171
+ID: hjerte-f6656cc
+Q: Hvilken plage passer best med svikt i venstre side av hjertet?
+V: Hvilket symptom tyder mest på at venstre ventrikkel svikter?
+A: Tungpust ved anstrengelse og i liggende stilling
+D: Hevelse i ankler og legger som øker utover dagen
+D: Væske i bukhulen (ascites) og stor mage
+D: Utspilte halsvener når pasienten sitter
+D: Brennende smerter i bena når pasienten går
+E: Når venstre ventrikkel svikter, hoper blodet seg opp bakover i lungene. Væske presses ut i lungevevet og gir tungpust, verst ved anstrengelse og når pasienten ligger flatt.
+H: Venstresvikt → lungene. Høyresvikt → kroppen.
+M: Svikt i venstre ventrikkel gir stuvning bakover til lungekretsløpet, høyt trykk i lungekapillærene og lungeødem. Ødemer, ascites og halsvenestuvning skyldes stuvning i systemkretsløpet ved høyresidig svikt.
+
+## hjertesvikt | 301-H25 oppg. 5 | s. 167–171
+Q: Hvilke funn er typiske for høyresidig hjertesvikt?
+V: Hvilke funn passer best når høyre side av hjertet svikter?
+A: Ødemer i bena, halsvenestuvning, forstørret lever og vektøkning
+D: Lungeødem med rosa, skummende oppspytt og knatrelyder
+D: Bare ortopné og tungpust om natten, uten andre funn
+D: Lavt blodsukker, kramper og nedsatt bevissthet
+D: Hoste med blodig oppspytt og stikkende brystsmerter
+E: Når høyre ventrikkel svikter, hoper blodet seg opp i venene i kroppen. Det gir hovne bein, fylte halsvener, forstørret lever og vektøkning av væske.
+H: Høyresvikt: hovne bein og fylte halsvener.
+M: Svikt i høyre ventrikkel gir stuvning i venene i systemkretsløpet. Leverstuvning kan gi kvalme og dårlig matlyst. Den vanligste årsaken til høyresvikt er venstresvikt.
+
+## hjertesvikt | 301-H25 oppg. 5 | s. 167–171
+Q: Hva kjennetegner systolisk hjertesvikt?
+V: Hva skjer med pumpefunksjonen ved systolisk hjertesvikt?
+A: Redusert kontraksjonskraft og lav ejeksjonsfraksjon
+D: Stiv ventrikkel med normal ejeksjonsfraksjon
+D: Økt slagvolum
+D: For rask fylling av ventrikkelen
+D: Høy ejeksjonsfraksjon og rask puls
+E: Systole er når hjertet trekker seg sammen. Ved systolisk svikt pumper hjertet svakt, så det klemmer ut en mindre andel av blodet per slag (lav ejeksjonsfraksjon).
+H: Systolisk svikt = svak pumpe og lav EF.
+M: Ved diastolisk svikt er ventrikkelen stiv og fylles dårlig, mens ejeksjonsfraksjonen kan være normal. Begge gir tungpust og væskeretensjon.
+
+## hjertesvikt | 301-H25 oppg. 5 | -
+ID: hjerte-9327b9a
+Q: Hva ligger oftest bak at hjertet gradvis svikter over tid?
+V: Hvilke tilstander ligger oftest bak kronisk hjertesvikt?
+A: Tidligere hjerteinfarkt og langvarig høyt blodtrykk
+D: Astma og KOLS hos de aller fleste pasientene
+D: Jernmangel og B12-mangel hos eldre kvinner
+D: Gjentatte urinveisinfeksjoner og nyrestein
+D: Lavt blodtrykk og regelmessig utholdenhetstrening
+E: Et gammelt infarkt etterlater arr som ikke pumper, og høyt blodtrykk tvinger hjertet til å jobbe hardt i mange år til det blir stivt og slitent. Det er de to vanligste årsakene.
+H: Hjertesvikt: oftest etter infarkt eller av høyt blodtrykk.
+M: Andre årsaker er klaffefeil, sykdom i hjertemuskelen (kardiomyopati), atrieflimmer og alkohol. Akutt hjertesvikt kan utløses av infarkt, arytmi eller infeksjon.
+
+## hjertesvikt | 301-H25 oppg. 5 | -
+Q: Hva er riktig tiltak for en pasient med akutt lungeødem?
+V: Pasienten har akutt lungeødem med rosa skum. Hva gjør du?
+A: Sittende stilling, oksygen, furosemid og eventuelt nitroglyserin
+D: Flatt ryggleie med bena hevet og rask væskebolus
+D: Mye væske intravenøst for å holde blodtrykket stabilt oppe hele tiden
+D: Betablokker i høy dose intravenøst som første tiltak
+D: Flatt leie, sug av luftveiene og avvente til legen kommer
+E: Målet er å få væske ut av lungene og lette arbeidet for hjertet. Sittende stilling og nitroglyserin gir mindre blod tilbake til hjertet, furosemid skiller ut væske, og oksygen hjelper pusten.
+H: Lungeødem: sitt opp, oksygen, furosemid, nitro. Ikke væske.
+M: Sittende stilling og nitroglyserin reduserer tilbakestrømmen til hjertet, og furosemid fjerner væske. Væskebolus og flatt leie kan forverre lungeødemet.
+
+## hjertesvikt | - | -
+Q: Hvorfor kan pasienter med hjertesvikt våkne om natten med tungpust?
+V: Hvorfor blir en pasient med hjertesvikt mer tungpusten når hun ligger flatt?
+A: Liggende stilling gir mer væske tilbake til hjertet og lungene
+D: De puster for fort og overfladisk når de sover dypt
+D: Blodsukkeret faller om natten og gir lufthunger og uro
+D: Luftveiene trekker seg sammen av kald soveromsluft
+D: Fordi hjertet slår raskere når man ligger
+E: Når pasienten legger seg, renner væske fra beina tilbake til hjertet. Et svakt venstre hjerte klarer ikke det ekstra volumet, så det hoper seg opp i lungene, og pasienten våkner tungpustet.
+H: Trenger flere puter for å puste: tenk hjertesvikt.
+M: Nattlig paroksysmal dyspné og ortopné er typiske tegn på venstresidig svikt. Mange sover med flere puter eller sittende.
+
+## - | SL-H25 Del 3 oppg. 2 | -
+Q: Hvor stor andel av pasientene med høyt blodtrykk har primær (essensiell) hypertensjon?
+V: Hos hvor mange med høyt blodtrykk finner man ingen bestemt årsak?
+A: Rundt 90–95 %
+D: Rundt 10 %
+D: Rundt 50 %
+D: Under 1 %
+D: Rundt 30 %
+E: Hos de aller fleste med høyt blodtrykk finner man ingen enkelt årsak. Det er en blanding av arv, alder, vekt, salt og livsstil. Bare 5–10 % har en sykdom som forklarer trykket.
+H: Ni av ti med høyt blodtrykk har ingen enkelt årsak.
+M: Ved primær hypertensjon finner man ingen enkelt årsak. Arv, alder, overvekt, salt, alkohol og inaktivitet bidrar. Sekundær hypertensjon utgjør 5–10 %.
+
+## - | SL-H25 Del 3 oppg. 2 | -
+Q: Hvilken av disse er en årsak til sekundær hypertensjon?
+V: Hva kan gi høyt blodtrykk med en konkret, påvisbar årsak?
+A: Forsnevring av nyrearterien
+D: Høy alder over 65 år
+D: Høyt saltinntak i kosten
+D: Arvelig disposisjon i familien
+D: Overvekt og lite mosjon
+E: Når nyrearterien er trang, tror nyren at blodtrykket i kroppen er lavt. Den slipper ut renin og setter i gang RAAS, som presser blodtrykket opp.
+H: Trang nyrearterie → renin → høyt blodtrykk.
+M: Nyrearteriestenose gir dårlig gjennomblødning av nyren, mer renin og aktivering av RAAS. Andre sekundære årsaker er nyresykdom, for mye aldosteron, søvnapné og høyt stoffskifte.
+
+## - | SL-H25 Del 3 oppg. 2 | -
+Q: Hvilke livsstilstiltak senker blodtrykket?
+V: Hvilke råd hjelper mot høyt blodtrykk?
+A: Mindre salt og alkohol, mer trening og vektnedgang
+D: Mer salt for å holde på væsken, og mindre drikke
+D: Mest mulig hvile og sengeleie for å avlaste hjertet
+D: Mer kaffe og energidrikk for å holde blodårene åpne
+D: Mindre trening og mer søvn på dagtid
+E: Salt binder vann i blodbanen, og alkohol og overvekt øker trykket. Mindre salt og alkohol, mer trening og vektnedgang senker blodtrykket, ofte omtrent like mye som en tablett.
+H: Mindre salt og alkohol, mer bevegelse.
+M: Livsstilstiltak er førstelinjebehandling og forsterker effekten av legemidler. Legemidler som brukes er blant annet diuretika, ACE-hemmere, angiotensin II-blokkere, kalsiumblokkere og betablokkere.
+
+## - | SL-H25 Del 3 oppg. 2 | -
+Q: Hvilke organskader kan langvarig ubehandlet hypertensjon gi?
+V: Hvilke følger kan høyt blodtrykk få over mange år hvis det ikke behandles?
+A: Hjerneslag, hjerteinfarkt, hjertesvikt og nyresvikt
+D: Bare hodepine og neseblødning, men ingen varige organskader
+D: Astma, KOLS og gjentatte lungebetennelser
+D: Diabetes type 1 og lavt stoffskifte
+D: Grå stær, tinnitus og hørselstap
+E: Høyt trykk sliter på blodårene over mange år, som høyt vanntrykk på gamle rør. Det gir åreforkalkning og skader i hjerne, hjerte, nyrer og øyne.
+H: Høyt blodtrykk skader hjerne, hjerte og nyrer.
+M: Høyt trykk skader karveggene og akselererer aterosklerose. Hjertet blir hypertrofisk og stivt, og små kar i nyrer, hjerne og øyne skades.
+
+## - | SL-H25 Del 3 oppg. 2 | -
+Q: Hvordan virker en ACE-hemmer?
+V: Hva er virkningsmekanismen til enalapril og ramipril?
+A: Den hemmer omdanningen av angiotensin I til angiotensin II
+D: Den blokkerer beta1-reseptorer i hjertet og senker pulsen
+D: Den blokkerer kalsiumkanaler i glatt muskulatur i karveggen
+D: Den øker utskillelsen av kalium og natrium i Henles sløyfe
+D: Den blokkerer angiotensin II-reseptoren direkte
+E: ACE er enzymet som lager angiotensin II, et stoff som trekker sammen blodårene og øker aldosteron. ACE-hemmeren stopper dette, så årene slapper av og blodtrykket faller. Kjent bivirkning er tørrhoste.
+H: ACE-hemmere slutter på -pril. Typisk bivirkning: tørrhoste.
+M: Mindre angiotensin II gir vasodilatasjon og mindre aldosteron. Typiske bivirkninger er tørrhoste, høyt kalium og nedsatt nyrefunksjon. Legemidlene slutter på -pril, for eksempel enalapril.
+
+## - | - | -
+Q: Hva er typisk for atrieflimmer?
+V: Hva kjennetegner atrieflimmer?
+A: Uregelmessig uregelmessig puls og økt risiko for hjerneslag
+D: Helt regelmessig puls på rundt 40 slag i minuttet
+D: Ingen risiko for blodpropp fordi blodet strømmer raskt gjennom hjertet
+D: Det skyldes alltid et nylig gjennomgått hjerteinfarkt
+D: Helt regelmessig puls på over 150 med tydelige P-bølger
+E: Ved atrieflimmer sender forkamrene ut kaotiske signaler, så pulsen blir helt uregelmessig, uten mønster. Blodet står stille i forkamrene og kan danne propper som gir hjerneslag.
+H: Helt uregelmessig puls + slagrisiko = atrieflimmer.
+M: Forkamrene flimrer og trekker seg ikke effektivt sammen. Pasienten kan ha hjertebank, tungpust og svimmelhet, eller ingen symptomer. Mange får blodfortynnende for å forebygge slag.
+
+## - | - | -
+Q: Hva er typiske tegn på at et aortaaneurisme i buken har sprukket?
+V: Hvilke funn tyder på at et abdominalt aortaaneurisme har sprukket?
+A: Plutselige, sterke smerter i buk eller rygg og tegn på sjokk
+D: Langsomt økende hodepine og synsforstyrrelser over flere dager
+D: Hoste med gult ekspektorat, feber og frysninger
+D: Smerter i leggene ved gange som går over i hvile
+D: Brennende smerter ved vannlating
+E: Når en utposning på hovedpulsåren i magen sprekker, blør det voldsomt innvendig. Pasienten får plutselig sterke smerter i magen eller ryggen og går raskt i sjokk. Det må opereres straks.
+H: Eldre mann med akutte mage- eller ryggsmerter og sjokk: tenk aortaaneurisme.
+M: Rumpert aortaaneurisme gir massiv indre blødning og hypovolemisk sjokk. Det er en tidskritisk tilstand som krever akutt kirurgi.
+
+## - | - | -
+Q: Hva er typisk for aortadisseksjon?
+V: Hvordan beskriver pasienten typisk smerten ved aortadisseksjon?
+A: Plutselig, rivende brystsmerte som stråler mot ryggen
+D: Brennende smerte bak brystbeinet etter et fett måltid
+D: Smerte som bedres når man lener seg fremover
+D: Trykkende smerte som bare kommer ved gange i motbakke
+D: Stikkende smerte som bare kommer når man hoster
+E: Ved disseksjon rives innerveggen i aorta, og blodet presser seg inn i veggen og splitter den. Det gir en plutselig, rivende smerte som stråler mot ryggen, og ofte ulikt blodtrykk i armene.
+H: Rivende brystsmerte mot ryggen: tenk disseksjon.
+
+## - | - | -
+Q: Hva er claudicatio intermittens?
+V: Hva er typisk for røykebein (claudicatio intermittens)?
+A: Gangsmerter i leggen som går over i hvile, ved trange arterier
+D: Hevelse og smerte i leggen ved dyp venetrombose
+D: Kramper i leggen om natten på grunn av lavt kalium eller magnesium
+D: Smerter i kneet ved slitasjegikt etter lang gåtur
+D: Smerter i leggen bare om morgenen, uavhengig av aktivitet
+E: Når arteriene i beinet er trange av åreforkalkning, får musklene for lite blod når de jobber. Pasienten får vondt i leggen etter en viss gangdistanse, og smerten går over når han stopper.
+H: Vondt i leggen ved gange, bedre i hvile: claudicatio.
+M: Claudicatio er typisk for perifer arteriell karsykdom, som skyldes aterosklerose. Røyking og diabetes er sterke risikofaktorer.
+
+## - | - | -
+Q: Hvilke tegn passer med akutt arteriell tilstopping i et ben?
+V: Hvordan ser et ben med akutt tett arterie typisk ut?
+A: Plutselig smerte, blekt og kaldt ben, ingen puls og nummenhet
+D: Varmt, rødt og hovent ben med feber og frysninger i flere dager
+D: Kløende, skjellende utslett på leggen og ankelen
+D: Langsomt økende hevelse i begge ankler utover dagen
+D: Mørkerødt og varmt, med god puls i foten
+E: Når en propp tetter arterien brått, mister beinet blodforsyningen. Det blir vondt, blekt, kaldt og nummt, og det kjennes ingen puls. Uten behandling kan beinet gå tapt i løpet av timer.
+H: Akutt iskemi i beinet: smerte, blekt, kaldt og pulsløst.
+M: Akutt arteriell iskemi skyldes ofte en embolus, for eksempel ved atrieflimmer. Benet kan gå tapt i løpet av få timer uten behandling.
+
+## - | - | -
+Q: Hva er typisk for perikarditt?
+V: Hvordan kjenner du igjen smerten ved perikarditt?
+A: Smerte som forverres ved innpust og liggende, og lindres foroverlent
+D: Trykkende smerte som utløses av anstrengelse og går over etter hvile
+D: Smerte i leggen ved gange som går over når man står stille
+D: Brennende smerte bak brystbeinet etter måltider og om natten
+D: Smerte som bare kommer når man ligger på magen
+E: Perikarditt er betennelse i hjerteposen. De betente hinnene gnisser mot hverandre, så smerten blir verre når pasienten puster inn eller ligger, og bedre når han lener seg fram.
+H: Brystsmerte som lindres foroverlent: tenk perikarditt.
+M: Perikarditt er betennelse i hjerteposen, ofte etter virusinfeksjon. Store væskemengder kan gi hjertetamponade og obstruktivt sjokk.
+
+## - | - | -
+ID: hjerte-e9ac6d9
+Q: Hos hvem bør du særlig tenke på infeksiøs endokarditt når de får feber?
+V: Hvilke pasienter har høyest risiko for infeksjon på hjerteklaffene (endokarditt)?
+A: Personer med kunstige hjerteklaffer eller som injiserer rusmidler
+D: Unge idrettsutøvere med lav hvilepuls og fysiologisk stort hjerte
+D: Personer med astma som bruker inhalasjonssteroider
+D: Personer med lavt blodtrykk og hyppige besvimelser
+D: Personer som nylig har hatt forkjølelse
+E: Bakterier i blodet fester seg lettest på hjerteklaffer som er skadet eller kunstige. De som injiserer rusmidler, får bakterier rett i blodet med sprøyta. Typisk er feber og en ny bilyd på hjertet.
+H: Feber + ny bilyd + kunstig klaff eller sprøytebruk: endokarditt.
+M: Bakterier i blodet kan feste seg på hjerteklaffene. Typisk er feber, ny bilyd og embolier. Behandlingen er langvarig intravenøs antibiotika.

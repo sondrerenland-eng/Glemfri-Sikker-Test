@@ -1,0 +1,303 @@
+## nevro-03dbb05
+V: En pasient hadde talevansker i 20 minutter, men er nå helt normal. Hva skiller dette (TIA) fra et hjerneslag?
+D+: TIA rammer bare synet, mens hjerneslag rammer kraften
+
+## nevro-2fcc9ff
+V: Hvor stor andel av hjerneslagene skyldes en blodpropp?
+D+: Hjerneinfarkt, omtrent 25 %
+
+## nevro-4d90af4
+V: Hvorfor sier man «tid er hjerne» ved akutt hjerneslag?
+D+: Hjernen tåler bare høyt blodtrykk i noen få minutter
+
+## nevro-58e0b04
+V: Hva beskriver afasi etter hjerneslag?
+D+: Utydelig tale fordi munnmusklene er lammet, mens språket er normalt
+
+## nevro-f0dcec2
+V: En pasient har full kraft, men klarer ikke å kle på seg eller bruke tannbørsten. Hva er apraksi?
+D+: Kan ikke bevege armen fordi kraften er borte
+
+## nevro-4ffbc92
+V: Hva betyr det at en pasient har agnosi?
+D+: Kan ikke huske nye ting, men husker godt det som skjedde for lenge siden
+
+## nevro-6466245
+V: En slagpasient legger ikke merke til folk som står på venstre side av sengen. Hva kalles dette?
+D+: Agnosi
+
+## nevro-3ec8c11
+V: Hva betyr hemianopsi etter et hjerneslag?
+D+: Hengende øyelokk på den ene siden
+
+## nevro-8b042e8
+V: Hvorfor skal en slagpasient testes for svelgfunksjon før hen får mat og drikke?
+D+: Svelgvansker gjør at legemidler ikke virker
+
+## nevro-4ad3f7a
+V: Hva skjer i hjernen ved Parkinsons sykdom?
+D+: Opphopning av blod i hjernens ventrikler
+
+## nevro-fef605f
+V: Hvilke funn gjør deg mistenksom på Parkinsons sykdom?
+D+: Plutselig lammelse i den ene kroppshalvdelen
+
+## nevro-9dc3198
+V: Hva betyr parkinsonisme?
+D+: Parkinsonisme er Parkinsons sykdom hos personer under 40 år
+
+## nevro-c305983
+V: Hvilke problemer kan oppstå etter mange år med levodopa?
+D+: Hårtap, tørr hud og sprø negler
+
+## nevro-3e2b9b3
+V: Hvorfor kan man ikke bare gi dopamin som tablett ved Parkinsons sykdom?
+D+: Dopamin gir avhengighet etter få dager
+
+## nevro-98f241a
+V: Hva er sykdomsmekanismen ved MS?
+D+: Arvelig mangel på acetylkolin i muskelendeplaten
+
+## nevro-282e778
+V: Hva er typisk for encefalitt sammenlignet med meningitt?
+D+: Encefalitt gir bare utslett og leddsmerter
+
+## nevro-988e67d
+V: Hvilke symptomer gjør deg redd for bakteriell hjernehinnebetennelse?
+D+: Ensidig, pulserende hodepine og kvalme hos en kjent migrenepasient
+
+## nevro-2994b5d
+V: Når regnes et epileptisk anfall som status epilepticus?
+D+: Når pasienten har hatt tre anfall i løpet av et år
+
+## nevro-2aaba6b
+V: Hvilket vitamin bør gis tidlig til en underernært alkoholiker, og hvorfor?
+D+: Vitamin A, som kan gi nattblindhet og tørre øyne
+
+## nevro-cdc9de7
+V: Hvilket legemiddel gir du først når krampene ikke gir seg etter fem minutter?
+D+: Haloperidol for å roe pasienten
+
+## nevro-b092186
+V: Hvilke plager er vanlige som første tegn på MS?
+D+: Kraftige ryggsmerter etter tunge løft
+
+## nevro-6f4c7bc
+V: Hvilken triade passer med Wernickes encefalopati?
+D+: Hodepine, synsforstyrrelser og kvalme
+
+## bevegelse-a5c67b6
+V: I hvilken rekkefølge skjer tilhelingen av et beinbrudd?
+D+: Remodelleringsfase, betennelsesfase og kallusfase
+
+## bevegelse-aa3fc95
+V: Hvilke celler står for nedbrytningen når skjelettet bygges om?
+D+: Osteocytter
+
+## bevegelse-cf34edb
+V: Hvordan lindrer du smerter best hos en pasient med et brudd?
+D+: Legge is direkte på huden i en time
+
+## bevegelse-7ced78e
+V: Hvordan kommer bakteriene til beinet ved osteomyelitt hos barn?
+D+: Gjennom huden ved et insektstikk over leddet
+
+## bevegelse-32ed0c1
+V: Hvordan behandles osteomyelitt?
+D+: Smertestillende og avvente spontan bedring
+
+## bevegelse-dceff15
+V: Hva er årsaken til rakitt hos barn?
+D+: Mangel på vitamin B12, som gir nerveskader og svake bein
+
+## bevegelse-2ddebf8
+V: Hva må du sjekke distalt for bruddet etter at du har lagt på skinne?
+D+: Blodsukker og oksygenmetning
+
+## bevegelse-4b87dc2
+V: Hvorfor får spedbarn i Norge D-vitamindråper?
+D+: D-vitamin gjør at barnet sover bedre om natten
+
+## hud-2a4994b
+V: Hvilket bilde passer med atopisk eksem?
+D+: Skarpt avgrenset, varmt og ømt rødt område, med feber
+
+## hud-b1a2b7e
+V: Hva bidrar oftest til at eksem oppstår?
+D+: Smitte fra andre som har eksem
+
+## hud-f97833e
+V: Hvordan behandles eksem i hverdagen?
+D+: Hyppige, varme dusjer med mye såpe
+
+## hud-c388815
+V: Hvilken mekanisme gjør at en nikkelallergi først gir utslett etter 1–2 døgn?
+D+: Type I, men med langsom frigjøring av histamin
+
+## hud-fdbc119
+V: Hvorfor blir huden tykk og skjellende ved psoriasis?
+D+: En soppinfeksjon bryter ned det ytterste hudlaget
+
+## hud-ef010b8
+V: Hvordan ser psoriasis typisk ut på albuer og knær?
+D+: Tørre, rødlige og uskarpt avgrensede flekker i albuebøyene
+
+## hud-9cfb04f
+V: Hvilke faktorer gir ofte oppbluss av psoriasis?
+D+: Nikkel i smykker og klokker
+
+## hud-ce9ea65
+V: Hva skjer i huden ved elveblest?
+D+: Små blødninger i huden som ikke blekner ved trykk
+
+## hud-6e132c5
+V: Hvilke faktorer kan gi elveblest?
+D+: Langvarig stillesitting og dårlig sirkulasjon
+
+## hud-6971213
+V: En pasient har fått elveblest etter et vepsestikk. Hvilket funn betyr at dette er anafylaksi?
+D+: Rødme og hevelse rundt selve stikkstedet
+
+## onh-ffedd2d
+V: Hvilket symptombilde passer med falsk krupp hos et småbarn?
+D+: Høy feber, utslett og nakkestivhet
+
+## onh-b329bbe
+V: Hva er epiglottitt, og hvilken mikrobe er den klassiske årsaken?
+D+: Soppinfeksjon i munnhulen, oftest Candida albicans
+
+## onh-abec9f3
+V: Et barn med høy feber sikler og sitter foroverlent. Hvorfor skal du la være å se i halsen med spatel?
+D+: Det gjør at barnet mister tilliten til ambulansepersonellet
+
+## onh-efe2a52
+V: Hvilke synsplager skal få deg til å tenke på netthinneløsning?
+D+: Gradvis tåkesyn over flere år, særlig om kvelden
+
+## onh-67374ac
+V: Hvilke funn passer med halsbyll (peritonsillær abscess)?
+D+: Hoste med gulgrønt slim og feber i to uker
+
+## onh-39639f7
+V: Hvordan kan du lindre pustebesværet hos et barn med falsk krupp?
+D+: Hostedempende saft og varm drikke før sengetid
+
+## kvinne-81551fc
+V: Hvilke faser deles en fødsel inn i?
+D+: Modningsfasen, fødselsfasen og barselfasen
+
+## kvinne-4427ffd
+V: Hva markerer overgangen fra åpningsfasen til utdrivningsfasen?
+D+: Når hodet er synlig i skjedeåpningen
+
+## kvinne-d7cf007
+V: Hva skjer i fødselens siste fase, etter at barnet er født?
+D+: Melkeproduksjonen starter og brystene fylles
+
+## kvinne-322ffaf
+V: Hvilke funn definerer preeklampsi?
+D+: Høyt blodsukker oppdaget ved glukosebelastning i uke 28
+
+## kvinne-83505bb
+V: Hvilke tre funn ligger i navnet HELLP-syndrom?
+D+: Hemoragi, lungeødem og lavt blodtrykk
+
+## kvinne-f789f71
+V: Hva betyr eklampsi?
+D+: Høyt blodtrykk som vedvarer etter fødselen
+
+## kvinne-26261f1
+V: Hva skiller hyperemesis gravidarum fra vanlig svangerskapskvalme?
+D+: Kvalme som bare kommer når den gravide er sulten
+
+## kvinne-dcc1b63
+V: Hva betyr det at en graviditet er ekstrauterin?
+D+: Et svangerskap der morkaken ligger foran livmorhalsen
+
+## kvinne-e77adb8
+V: Hvilken pasient bør du mistenke har en sprukket ekstrauterin graviditet?
+D+: Eldre kvinne med svie ved vannlating og feber
+
+## kvinne-c95d223
+V: Hva er latensfasen i en fødsel?
+D+: Pausen mellom riene i utdrivningsfasen
+
+## kvinne-130e4c9
+V: Hvilken alvorlig komplikasjon forebygger man ved å gi tiamin ved langvarig hyperemesis?
+D+: Tiamin gir barnet bedre vekst i mors liv
+
+## barn-a3c1b81
+V: Hvilke tegn kan være det eneste du ser når et lite barn er alvorlig sykt?
+D+: Kraftige smerter som barnet peker tydelig på
+
+## barn-4ea06bb
+V: Hvilket funn betyr at et barn i sjokk ikke lenger klarer å kompensere?
+D+: Rask respirasjonsfrekvens
+
+## barn-7055faa
+V: Hvorfor blir et lite barn så raskt tungpustent ved luftveisinfeksjoner?
+D+: Barn har mindre lungevev og kan ikke puste dypt
+
+## barn-b005642
+V: Hvilket virus gir oftest bronkiolitt med piping og pustebesvær hos spedbarn om vinteren?
+D+: Rotavirus
+
+## barn-38d6239
+V: Hvorfor er kikhoste farlig for de minste spedbarna?
+D+: Kikhoste gir kraftig feber som utløser feberkramper
+
+## barn-bce14a4
+V: Hvilket hudfunn hos et barn med feber er et faresignal for meningokokksykdom?
+D+: Rød, varm hud over hele kroppen etter et varmt bad
+
+## barn-850474c
+V: Hvilken enkel test viser om flekkene hos et febersykt barn er petekkier?
+D+: Lyser på flekkene med lommelykt og ser om de skinner
+
+## geriatri-eee6cf0
+V: En skrøpelig 90-åring har lungebetennelse. Hvordan viser det seg ofte?
+D+: Med kraftige brystsmerter og høy puls i hvile som eneste tegn
+
+## geriatri-5b1c8f8
+V: Hva betyr det når en eldre pasient har akutt funksjonssvikt?
+D+: At pasienten har vært lite fysisk aktiv over flere år
+
+## geriatri-2f6e3f1
+V: En eldre kvinne med urinveisinfeksjon blir forvirret. Hvorfor viser sykdommen seg i hjernen?
+D+: Fordi bakteriene vandrer fra blæren til hjernen
+
+## geriatri-8f6e72b
+V: En eldre mann med lett demens er plutselig mye mer forvirret og klarer ikke å reise seg. Hva bør du gjøre?
+D+: Øke dosen av demensmedisinen og vurdere sykehjem
+
+## geriatri-0a32a04
+V: Hvilke trekk er typiske for delirium?
+D+: Stabil forvirring som er lik hele døgnet over mange måneder
+
+## geriatri-222b0b8
+V: Hvem av disse pasientene er mest utsatt for delirium?
+D+: En 60-åring med velregulert diabetes som har lett feber
+
+## geriatri-fb66515
+V: Hvilke legemidler bør man være forsiktig med hos eldre fordi de kan gi delirium?
+D+: Blodtrykksmedisiner i lav dose
+
+## geriatri-dbff6f1
+V: Hvordan deles demenssykdommene inn etter årsak?
+D+: Alzheimer, Parkinson og MS
+
+## geriatri-e82478d
+V: Hvilken demenssykdom er klart vanligst?
+D+: Lewylegemedemens
+
+## geriatri-95d1ee3
+V: Hvorfor spør du pårørende hvordan pasienten pleier å fungere?
+D+: For å vurdere om pasienten kan reise hjem med drosje
+
+## geriatri-2053819
+V: Hvordan skiller du delirium fra demens?
+D+: Delirium rammer bare yngre, demens bare eldre
+
+## farma-a884bbd
+V: Hva er virkningsmekanismen til furosemid?
+D+: De hemmer natriumreabsorpsjonen i distale tubuli

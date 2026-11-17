@@ -1,0 +1,81 @@
+## 1 Hvilken celle
+E: HIV angriper T-hjelpecellene (CD4), som er dirigentene i immunforsvaret. Når de blir få, svikter forsvaret, og pasienten får infeksjoner som friske sjelden får. Da kalles det AIDS.
+H: HIV → færre CD4-celler → AIDS.
+## 2 Hva er
+E: En bakterie er en hel, levende celle som kan formere seg selv, og antibiotika kan angripe den. Et virus er bare arvestoff i en kappe og må kapre en av kroppens celler for å lage kopier av seg selv.
+H: Bakterie = egen celle. Virus = trenger vertscelle.
+## 3 Hvilken av
+E: Influensa skyldes influensavirus. Tuberkulose, streptokokk-halsbetennelse og de fleste urinveisinfeksjoner skyldes bakterier.
+H: Influensa = virus.
+## 4 Hvorfor skal
+E: Forkjølelse skyldes virus, og antibiotika virker bare på bakterier. Antibiotika gir da bare bivirkninger og mer resistens, uten å gjøre pasienten friskere.
+H: Antibiotika virker ikke på virus.
+## 5 Hvilken bakterie
+E: E. coli er en vanlig tarmbakterie. Hos kvinner er urinrøret kort og ligger nær endetarmen, så bakterien lett kan vandre opp i blæra.
+H: Urinveisinfeksjon: oftest E. coli fra egen tarm.
+## 6 Hvilken komplikasjon
+E: Noen uker etter en halsbetennelse med streptokokker kan immunforsvaret angripe kroppens eget vev. Det kan gi revmatisk feber (ledd og hjerte) eller betennelse i nyrene (glomerulonefritt).
+H: Streptokokker i halsen → senkomplikasjoner i hjerte, ledd og nyrer.
+## 7 Hvilken bakterie
+E: Pneumokokker er den vanligste årsaken til bakteriell lungebetennelse hos folk som blir syke hjemme. De er fortsatt følsomme for penicillin i Norge, så det er førstevalget.
+H: Lungebetennelse utenfor sykehus: pneumokokker og penicillin.
+## 8 Hvordan gjør
+E: Penicilliner og cefalosporiner har en ring (β-laktamringen) som er selve våpenet. Bakterier med β-laktamase lager et enzym som klipper opp ringen, så antibiotikumet ikke virker.
+H: β-laktamase klipper i stykker penicillinet.
+## 9 Hva er
+E: En effluxpumpe er som en lensepumpe i bakteriens vegg: antibiotika som kommer inn, pumpes ut igjen før det rekker å virke. Én pumpe kan fjerne flere typer antibiotika.
+H: Effluxpumpe pumper antibiotika ut av bakterien.
+## 10 Hva er
+E: MRSA er gule stafylokokker som har endret låsen der penicillin skal feste seg. Derfor virker ikke meticillin eller andre penicillinlignende midler, og pasienten trenger egne smitteverntiltak.
+H: MRSA = gule stafylokokker som tåler penicillingruppen.
+## 11 Hva betyr
+E: ESBL er enzymer som bryter ned både penicilliner og mange cefalosporiner. Tarmbakterier med ESBL gir ofte urinveisinfeksjoner som er vanskelige å behandle med vanlige tabletter.
+H: ESBL = tarmbakterier som bryter ned mange β-laktamer.
+## 12 Hvordan bidrar
+E: Hver gang vi bruker antibiotika, overlever de mest motstandsdyktige bakteriene. Derfor bør vi bare bruke antibiotika når det trengs, og helst smalspektret penicillin som rammer få bakterier.
+H: Bare når det trengs, og så smalt som mulig.
+## 13 Hva skiller
+E: En abscess er en avgrenset lomme med puss, som en kul du kan kjenne. Cellulitt er en infeksjon som brer seg utover i huden uten tydelig grense, med rødme, varme og hevelse.
+H: Abscess = pusslomme. Cellulitt = utbredt rødme i huden.
+## 14 Hva er
+E: Antibiotika kommer dårlig inn i en lukket pusslomme. Derfor må abscessen åpnes og tømmes. Antibiotika gis i tillegg hvis infeksjonen sprer seg eller pasienten har feber.
+H: Puss skal ut: abscessen må dreneres.
+## 15 Hva er
+E: Opportunistiske mikrober benytter sjansen når forsvaret er svekket. Hos friske gjør de lite skade, men hos for eksempel HIV-pasienter eller transplanterte kan de gi alvorlig sykdom.
+H: Opportunistisk = utnytter et svakt immunforsvar.
+## 16 Hvilken pasient
+E: Nøytrofile er førstelinjeforsvaret mot bakterier og sopp. Cellegift kan slå dem nesten helt ut, og da kan selv harmløse mikrober gi livstruende infeksjoner.
+H: Cellegift + feber = mulig nøytropen sepsis. Det haster.
+## 17 Hva er
+E: Ved sepsis reagerer kroppen så kraftig på en infeksjon at den skader egne organer. Tegn er rask pust, lavt blodtrykk, forvirring, lav metning og lite urin. Antibiotika og væske må gis tidlig.
+H: Sepsis = infeksjon + organsvikt.
+## 18 Hvorfor kan
+E: Gramnegative bakterier, som E. coli, har giftstoffet endotoksin i celleveggen. Når bakteriene dør, frigjøres det og setter i gang en voldsom betennelse som gjør blodårene vide og lekke.
+H: Gramnegative → endotoksin → septisk sjokk.
+## 19 Hvilken beskrivelse
+E: Norovirus smitter fra avføring til munn, via skitne hender, mat og flater. Hepatitt B smitter via blod og seksuell kontakt. Hver smittevei krever egne tiltak.
+H: Noro = fekalt-oralt. Hepatitt B = blod og sex.
+## 20 Hva er
+E: Hendene er den vanligste veien smitte går mellom pasienter. Hånddesinfeksjon før og etter pasientkontakt stopper det meste. Ved norovirus og C. difficile må du i tillegg vaske med såpe og vann.
+H: Hendene er smittevei nummer én.
+## 21 Hva er
+E: Antibiotika tar knekken på den vanlige tarmfloraen, så C. difficile får fritt spillerom og lager giftstoffer som gir diaré. Sporene tåler sprit, så hendene må vaskes med såpe og vann.
+H: Antibiotika + diaré: tenk C. difficile. Såpe og vann.
+## 22 Hva er
+E: Normalfloraen er gode bakterier som opptar plassen og næringen, så farlige mikrober ikke slipper til. Når antibiotika fjerner dem, kan sopp eller C. difficile ta over.
+H: Normalfloraen holder plassen opptatt.
+## 23 Hva kjennetegner
+E: Tuberkulose smitter gjennom luften ved hoste. Kroppen kapsler bakteriene inn i små knuter (granulomer), der de kan ligge i dvale i mange år. Behandlingen krever flere antibiotika samtidig i minst et halvt år.
+H: TB: langvarig hoste, nattesvette og vekttap. Lang behandling.
+## 24 Hvilket utsagn
+E: Hepatitt B og C kan sitte i leveren i mange år og gi kronisk betennelse, skrumplever og leverkreft. Hepatitt A smitter via mat og vann og går over av seg selv.
+H: A = mat og vann, går over. B og C = blod, kan bli kroniske.
+## 25 Hva er
+E: Inkubasjonstid er ventetiden fra du blir smittet til du merker symptomer. Den kan være noen timer ved matforgiftning eller flere år ved HIV, og mange smitter andre i denne perioden.
+H: Inkubasjonstid = fra smitte til første symptom.
+## 26 Hvorfor gir
+E: Vaksinen viser immunforsvaret et ufarlig bilde av mikroben. Kroppen lager minneceller som kjenner den igjen, så den slås raskt ned hvis du blir smittet senere.
+H: Vaksine = trening for immunforsvaret uten å bli syk.
+## 27 Hvem får
+E: Candida er en sopp som normalt holdes i sjakk av bakteriefloraen og immunforsvaret. Antibiotika, inhalasjonssteroider eller et svekket forsvar gir soppen plass til å vokse.
+H: Skyll munnen etter inhalasjonssteroider.

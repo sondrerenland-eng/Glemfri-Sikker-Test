@@ -1,0 +1,119 @@
+## normal-61508fa
+V: Hvilket kaliumnivå er normalt i blodet?
+D+: 2,5–3,0 mmol/l
+
+## normal-e1cfbb5
+V: Hvilket natriumnivå er normalt i blodet?
+D+: 120–128 mmol/l
+
+## normal-d742228
+V: Arteriell blodgass: hvilken pH er normal?
+D+: 7,25–7,30
+
+## normal-0dab8e6
+V: Hvilken pCO2 er normal i en arteriell blodgass?
+D+: 6,5–8,0 kPa
+
+## normal-32281ff
+V: Hvilken pO2 er normal i arterieblod hos en frisk voksen?
+D+: 6–8 kPa
+
+## normal-6c175a7
+V: Hvilken bikarbonatverdi er normal i blodgassen?
+D+: 12–16 mmol/l
+
+## normal-6654bb6
+V: Hvilken laktatverdi er normal hos en frisk person i hvile?
+D+: 3–4 mmol/l
+
+## normal-baa0a92
+V: Hvilket blodsukker er normalt når man er fastende?
+D+: 7–8 mmol/l
+
+## normal-b544355
+V: Fra hvilken HbA1c-verdi stilles diagnosen diabetes?
+D+: 42 mmol/mol (6,0 %) eller høyere
+
+## normal-520b005
+V: Hvor mange ganger i minuttet puster en voksen normalt i hvile?
+D+: 22–28 per minutt
+
+## normal-dfdf3e8
+V: Hvilken hvilepuls er normal hos voksne?
+D+: 40–55 slag per minutt
+
+## normal-cc90528
+V: Hvilken SpO2 regnes som normal hos en frisk voksen?
+D+: 90–94 %
+
+## normal-51ced18
+V: Hvor lang er normal kapillær fyllingstid?
+D+: 3–4 sekunder
+
+## normal-6a0d9fb
+V: Fra hvilket blodtrykk snakker man om hypertensjon hos voksne?
+D+: 160/100 mmHg eller høyere
+
+## normal-acb15b1
+V: Ved hvilken kroppstemperatur sier man vanligvis at pasienten har feber?
+D+: Over ca. 39,0 °C
+
+## normal-f307ae9
+V: Hvilken hemoglobinverdi er normal hos en voksen mann?
+D+: 11–12 g/dl
+
+## normal-7ae5502
+V: Hvor mange blodplater er normalt i blodet?
+D+: 60–100 × 10⁹/l
+
+## normal-d66067a
+V: Hvor mange leukocytter er normalt i blodet?
+D+: 15–25 × 10⁹/l
+
+## normal-4a49824
+V: Hvilken CRP-verdi har en frisk person normalt?
+D+: 10–15 mg/l
+
+## normal-d0ae148
+V: Hvilket kreatininnivå er normalt hos en voksen mann?
+D+: 150–200 μmol/l
+
+## normal-6d1a587
+V: Hva er minste normale urinproduksjon per time hos en voksen?
+D+: Ca. 2 ml per kg kroppsvekt
+
+## normal-b310bbe
+V: Hvilket albuminnivå er normalt i blodet?
+D+: 25–30 g/l
+
+## normal-c8be367
+V: Hvilket totalkalsium er normalt i blodet?
+D+: 1,5–1,9 mmol/l
+
+## normal-50ed440
+V: Hvilken INR har en person som ikke bruker blodfortynnende?
+D+: Ca. 1,5–2,0
+
+## normal-07ae036
+V: Hvilket INR-område sikter man vanligvis mot ved warfarinbehandling?
+D+: 1,2–1,8
+
+## normal-c5f9f4c
+V: Omtrent hvor mye blod har en voksen?
+D+: Ca. 40 ml per kg, rundt 3 liter
+
+## normal-07d985c
+V: Hvilken puls er normal hos en nyfødt?
+D+: Ca. 170–190 slag per minutt
+
+## normal-41f13bf
+V: Hvor mange ganger i minuttet puster en nyfødt normalt?
+D+: Ca. 20–25 per minutt
+
+## normal-c2511df
+V: Hvilken GCS-skår er normal?
+D+: 10
+
+## normal-98510f6
+V: Hvilken plasmaosmolalitet er normal?
+D+: 320–340 mosmol/kg

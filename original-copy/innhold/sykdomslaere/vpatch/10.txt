@@ -1,0 +1,235 @@
+## bevegelse-8d3c054
+V: Hva skjer med skjelettet ved osteoporose?
+D+: Leddbrusken slites ned i vektbærende ledd
+
+## bevegelse-0a427a0
+V: Hvilket funn gir mistanke om kompartmentsyndrom etter et leggbrudd?
+D+: Kløe rundt gipsen
+
+## bevegelse-ad0b02d
+V: Hvordan ligger benet til en eldre kvinne som har brukket lårhalsen?
+D+: Forlenget og utadrotert
+
+## bevegelse-2f2b1d3
+V: Hvilke funn hos en pasient med ryggsmerter krever akutt vurdering for cauda equina-syndrom?
+D+: Smerter som stråler ned i den ene leggen, uten andre funn
+
+## bevegelse-02c081a
+V: Hvordan håndteres et åpent brudd før pasienten kommer til sykehus?
+D+: Fjerne alt rusk fra såret med fingrene
+
+## bevegelse-8f6f7f6
+V: Hvilken behandling får nyfødte med hofteleddsdysplasi?
+D+: Ingen behandling før barnet kan gå
+
+## bevegelse-3840460
+V: Hva er typisk for osteogenesis imperfecta?
+D+: Kalkavleiringer i musklene etter skader
+
+## bevegelse-dd617d1
+V: Hva skjer ved Calvé-Legg-Perthes sykdom?
+D+: Betennelse i hofteleddets slimpose hos eldre
+
+## bevegelse-22b421f
+V: Hvem får oftest skoliose uten kjent årsak?
+D+: Gutter i barnehagealder
+
+## bevegelse-44d1905
+V: Hva er riktig måte å ta alendronat på?
+D+: Tygget sammen med appelsinjuice
+
+## bevegelse-8df8b69
+V: Hva bør en pasient med vanlige, akutte korsryggsmerter gjøre?
+D+: Ta sterke opioider fast i flere måneder
+
+## bevegelse-c08365b
+V: Hvorfor kan et prolaps i korsryggen gi smerter ned i benet?
+D+: Fordi ryggmusklene trekker seg sammen og klemmer blodårene
+
+## bevegelse-2cf777d
+V: Hvilke plager passer med spinal stenose i korsryggen?
+D+: Kraftige ryggsmerter om natten med feber
+
+## bevegelse-4e2da79
+V: Hvilke bevegelser bør unngås rett etter hofteprotese med bakre tilgang?
+D+: Å gå med krykker
+
+## bevegelse-50089f7
+V: Omtrent hvor lang tid trenger et brudd hos en voksen for å gro?
+D+: Vanligvis 2–3 dager
+
+## bevegelse-0abcff5
+V: Hva heter komplikasjonen der et brudd ikke vokser sammen, men danner et falskt ledd?
+D+: Fettemboli
+
+## bevegelse-7b9ebee
+V: Hvorfor går skulderen lettere ut av ledd enn andre ledd?
+D+: Fordi skulderen har mest brusk av alle ledd
+
+## bevegelse-2403eb7
+V: Hva er den største faren ved kneleddsluksasjon?
+D+: At kneskålen alltid knuses
+
+## bevegelse-aebb01c
+V: Hvorfor haster det å sette en hofte tilbake i ledd?
+D+: Fordi pasienten ellers får lungebetennelse
+
+## bevegelse-0398512
+V: Hva kjennetegner osteomyelitt?
+D+: En virusinfeksjon i leddene etter en vaksine
+
+## bevegelse-e365193
+V: Hvilke kreftformer sprer seg oftest til skjelettet?
+D+: Basalcellekarsinom og annen hudkreft i ansiktet
+
+## bevegelse-21c27a6
+V: Hvilken behandling får barn og unge med Ewings sarkom?
+D+: Bare smertestillende
+
+## bevegelse-64bc6da
+V: Hva gjør du først etter et akutt overtråkk i ankelen?
+D+: Fortsetter å gå på foten uten tiltak
+
+## hud-9f573af
+V: Hvilke tegn bør få deg til å mistenke føflekkreft?
+D+: Flekken har vært lik siden fødselen og er mindre enn 3 mm
+
+## hud-aa50952
+V: Hvilken hudkreft er hyppigst, og hvordan oppfører den seg?
+D+: Kaposis sarkom, som sprer seg raskt
+
+## hud-07b9f89
+V: Hva kjennetegner rosen (erysipelas)?
+D+: Kløende, skjellende utslett i hodebunnen
+
+## hud-fd884c5
+V: Hva kjennetegner brennkopper (impetigo)?
+D+: Små vabler i munnen hos voksne etter en forkjølelse
+
+## hud-f548dff
+V: Hva skjer ved helvetesild?
+D+: Herpesviruset smitter fra munnen til hendene
+
+## hud-7a57039
+V: Hvilke pasienter får lettest trykksår?
+D+: Pasienter som drikker mye vann
+
+## hud-ae40f70
+V: Hvilke funn passer med skabb?
+D+: Runde, røde ringer med blek midte
+
+## hud-a079b93
+V: Hvordan skiller et venøst leggsår seg fra et arterielt?
+D+: Arterielle sår sitter alltid på innsiden av leggen ved ankelen
+
+## hud-2a6b7de
+V: Hvorfor er fotsår et stort problem ved diabetes?
+D+: Fordi blodsukkeret blir lavt i føttene
+
+## hud-94948dc
+V: Hvordan kjenner du igjen en fullhudsbrannskade?
+D+: Den gjør alltid mest vondt av alle brannskader
+
+## hud-730151d
+V: Hva kjennetegner angioødem?
+D+: Rødme i kinnene etter fysisk anstrengelse
+
+## hud-82b702b
+V: Hva er viktigst i behandlingen av allergisk kontakteksem?
+D+: Vaske huden med sprit flere ganger daglig
+
+## hud-7444347
+V: Hva bedrer ofte psoriasis?
+D+: Mye kaffe og alkohol
+
+## hud-bcbe67c
+V: Hvorfor må fertile kvinner være ekstra forsiktige med acitretin?
+D+: Fordi det gir hårvekst i ansiktet
+
+## hud-e57619b
+V: Hvorfor bør fusidinsalve ikke brukes rutinemessig ved impetigo?
+D+: Fordi den farger huden blå
+
+## hud-ed12e08
+V: Hvordan ser helvetesild typisk ut, og hva skyldes det?
+D+: Utslett med små røde prikker over hele kroppen
+
+## hud-0ca5fa4
+V: Hvilke pasienter får lettest gjærsopp i huden eller slimhinnene?
+D+: Personer som bruker solkrem
+
+## hud-e8396c4
+V: Hvordan behandles skabb riktig?
+D+: Med kald dusj og bomullsklær
+
+## hud-d74f7f1
+V: Hvordan oppfører et basalcellekarsinom seg?
+D+: Det gir alltid metastaser til hjernen
+
+## hud-9b0d172
+V: Hva tyder på at en føflekk kan være et melanom?
+D+: At den er mindre enn 2 mm og helt jevn
+
+## hud-b2bfc50
+V: Hvilke forhold vurderes med TIMES-modellen ved et sår?
+D+: Temperatur, insulin, mat, energi og søvn
+
+## hud-065d9a9
+V: Hvorfor måles ankel-arm-indeks før kompresjonsbehandling av et leggsår?
+D+: For å finne ut hvor stort ødemet er
+
+## onh-f6e0684
+V: Hvilke symptomer bør få deg til å mistenke akutt grønn stær?
+D+: Kløende, røde øyelokk om morgenen
+
+## onh-e0eef70
+V: Hva er vanlig ved mellomørebetennelse hos små barn?
+D+: Ørevoks som tetter øregangen
+
+## onh-2fbe526
+V: Hvordan stopper du en vanlig neseblødning?
+D+: Holde hodet bakover og legge is på pannen
+
+## onh-bc14135
+V: Hvordan skiller du bakteriell og allergisk øyekatarr?
+D+: Bakteriell gir alltid blod i øyet, allergisk gir puss
+
+## onh-a76146c
+V: Hva skjer i øyet ved grå stær (katarakt)?
+D+: Hornhinnen blir tørr og sprekker
+
+## onh-bbfabc3
+V: Hvor lenge er en åpnet flaske med konserverte øyedråper holdbar?
+D+: Inntil seks måneder etter åpning
+
+## onh-b352553
+V: Hvilke pasienter tåler dårlig timolol-øyedråper?
+D+: Pasienter med eksem
+
+## onh-3a633ea
+V: Hvilken bivirkning merker pasienten ofte av pilokarpin-øyedråper?
+D+: Gulfarget syn
+
+## onh-2890447
+V: Hvilken behandling kan forverre en herpesinfeksjon i øyet?
+D+: Kalde omslag
+
+## onh-ac9d352
+V: Hvordan skiller du konduktivt fra sensorinevralt hørselstap?
+D+: Konduktivt gir øresus, mens sensorinevralt aldri gir øresus
+
+## onh-e7d9417
+V: Hvilken beskrivelse passer med Ménières sykdom?
+D+: Svimmelhet bare når man reiser seg raskt
+
+## onh-7e474ff
+V: Hvilket symptom skal utredes med tanke på kreft i strupehodet?
+D+: Halsbrann etter store måltider
+
+## onh-9a46bbd
+V: Når gir hostedempende kodein mest nytte?
+D+: Midt på dagen sammen med alkohol
+
+## onh-002f9a3
+V: Hva bør pasienten vite om kortison-nesespray mot pollenallergi?
+D+: Den skal brukes høyst tre dager om gangen

@@ -1,0 +1,283 @@
+## kvinne-f042419
+V: Hva er hovedårsaken til at kvinner blør mye like etter fødselen?
+D+: At mor har lavt blodsukker
+
+## kvinne-23e7b7f
+V: Hvorfor kan en høygravid kvinne bli svimmel og blek når hun ligger flatt på ryggen?
+D+: Fordi barnet sparker på mellomgulvet
+
+## kvinne-ef8a4f9
+V: Hvordan skiller du morkakeløsning fra placenta previa?
+D+: Previa gir alltid feber, mens morkakeløsning aldri gir blødning
+
+## kvinne-d962aba
+V: Hvilken tilstand i eggstokken kan gi brå, ensidige magesmerter med kvalme hos en ung kvinne?
+D+: Blærekatarr
+
+## kvinne-28f9882
+V: Hvilken langsiktig følge kan klamydia i egglederne gi?
+D+: Varig urininkontinens
+
+## kvinne-f0c299e
+V: Hvilke funn i brystet skal alltid utredes for kreft?
+D+: Melk fra begge bryster under amming
+
+## kvinne-350f79b
+V: Hvorfor er klamydia en viktig kjønnssykdom å teste for?
+D+: Fordi den alltid gir høy feber og må behandles på sykehus
+
+## kvinne-ee4d8b3
+V: Hvordan viser primær syfilis seg?
+D+: Gulsott og leversvikt
+
+## kvinne-09aae7d
+V: Hvordan ser utfloden ut ved soppinfeksjon i skjeden?
+D+: Ingen utflod, bare smerter ved vannlating
+
+## kvinne-a33ff09
+V: Hva beskytter HPV-vaksinen mot?
+D+: Hiv og hepatitt C
+
+## kvinne-4c7492f
+V: Hva er myomer, og hvilke plager kan de gi?
+D+: Svulster i brystet som alltid er ondartede
+
+## kvinne-dfb2313
+V: Hvilken infeksjon står bak nesten alle tilfeller av livmorhalskreft?
+D+: Herpes simplex type 2
+
+## kvinne-c933afd
+V: Hvorfor oppdages eggstokkreft ofte sent?
+D+: Fordi den bare kan påvises ved obduksjon
+
+## kvinne-c8a4199
+V: Hvilken sykdom må utelukkes når en kvinne blør fra skjeden etter overgangsalderen?
+D+: Endometriose
+
+## kvinne-2132e68
+V: Hva skjer ved endometriose?
+D+: Livmoren vokser ut gjennom skjeden
+
+## kvinne-41ee6d0
+V: Hvilke trekk passer med polycystisk ovariesyndrom?
+D+: Kraftige blødninger fordi det mangler blodplater
+
+## kvinne-42a7fcd
+V: Hvilke risikoer må vurderes før østrogenbehandling i overgangsalderen?
+D+: Økt risiko for nyrestein
+
+## kvinne-93e0e9b
+V: Hva skjer ved genitalt framfall?
+D+: Eggstokkene vokser ut i lysken
+
+## kvinne-cd8404d
+V: Hvorfor beskytter p-piller med østrogen og gestagen mot graviditet?
+D+: De gjør egget for stort til å bli befruktet
+
+## kvinne-1f2be9e
+V: Hvordan virker nødprevensjon (angrepille), og når bør den tas?
+D+: Den virker best hvis den tas en uke etter samleiet
+
+## kvinne-2371220
+V: Hvordan behandles brystbetennelse med bakterier hos en som ammer?
+D+: Amming bare fra det friske brystet, og ingen behandling av det syke
+
+## kvinne-09cb4f6
+V: Hvilken arvelig faktor øker risikoen for brystkreft mest?
+D+: Blodtype A
+
+## kvinne-ba8181a
+V: Hvorfor ender mange tidlige svangerskap i spontanabort?
+D+: Fordi mor trener
+
+## kvinne-403fc78
+V: Hvilke symptomer gir et svangerskap utenfor livmoren?
+D+: Kløe og hvit utflod
+
+## kvinne-4f455f1
+V: Hva skjer ved cervixinsuffisiens?
+D+: Livmorhalsen er tett av en slimpropp
+
+## kvinne-1532d81
+V: Når i svangerskapet kan legemidler lettest gi misdannelser?
+D+: Rett før fødselen, når barnet snur seg
+
+## kvinne-9ac3310
+V: Hvorfor kan de fleste mødre bruke legemidler mens de ammer?
+D+: Fordi barnet er immunt mot legemidler
+
+## kvinne-0a033d1
+V: Hvilket hormon kan gis som nesespray for å hjelpe melken å renne ved amming?
+D+: Insulin
+
+## kvinne-0c152ec
+V: Hvilken virusinfeksjon hos mor i første trimester kan gi døvhet, katarakt og hjertefeil hos barnet?
+D+: Herpes simplex på leppen
+
+## kvinne-af955c5
+V: Hvorfor er de første dagene etter fødselen fortsatt farlige ved alvorlig preeklampsi?
+D+: Fordi blodtrykket alltid blir for lavt etter fødselen
+
+## barn-d13ee3a
+V: Hva er typisk for feberkramper?
+D+: Kramper som bare kommer hos spedbarn under tre måneder
+
+## barn-fb35862
+V: Hvilke funn tyder på at et spedbarn er dehydrert?
+D+: Rosa hud og mye spytt
+
+## barn-7c184ed
+V: Hvorfor er feber hos et barn yngre enn tre måneder alltid alvorlig?
+D+: Fordi feber hos små barn alltid skyldes malaria
+
+## barn-bdb42ef
+V: Hva er typisk når tarmen hos et småbarn har krenget seg inn i seg selv (invaginasjon)?
+D+: Konstant, svak magesmerte som bedres av mat
+
+## barn-9a1e5a0
+V: Hva legger du til grunn når du regner ut paracetamoldosen til et barn?
+D+: Barnets høyde alene
+
+## barn-b0ea827
+V: Hvordan ser utslettet ved vannkopper typisk ut?
+D+: Store blå flekker på leggene
+
+## barn-2d9e9b7
+V: Hva er grunnen til å gi febernedsettende til et barn med feber?
+D+: For å få temperaturen helt normal så raskt som mulig
+
+## barn-eeeb9a6
+V: Hvilken alvorlig tilstand kan acetylsalisylsyre utløse hos barn med virusinfeksjon?
+D+: Det kan gi Kawasakis sykdom
+
+## barn-02b970e
+V: Hva gir oftest sår hals hos barn, og når er penicillin aktuelt?
+D+: Bakterier fra tannkjøttet, og penicillin skal alltid gis
+
+## barn-8c9f27d
+V: Hvilke symptomer kommer før utslettet ved meslinger?
+D+: Leddsmerter og hovne lymfeknuter bak ørene
+
+## barn-d1afb6d
+V: Hvorfor er det viktig at barn vaksineres mot meslinger?
+D+: Fordi meslinger bare er farlig for voksne
+
+## barn-3df8bf9
+V: Hvilken mikrobe gir skarlagensfeber, og hva gir utslettet?
+D+: Et virus som gir allergi mot sollys
+
+## barn-99e02de
+V: Hvordan behandles vanligvis ørebetennelse hos et friskt barn på to år?
+D+: Barnet skal alltid ha dren i ørene
+
+## barn-01e6604
+V: Hva er riktig om kikhoste (pertussis)?
+D+: Den skyldes et virus og er farligst for eldre
+
+## barn-ac6b84d
+V: Hvilke barn får lettest alvorlig RS-virusinfeksjon (bronkiolitt)?
+D+: Ungdom med eksem
+
+## barn-fcb754a
+V: Hvilken undersøkelse bekrefter bakteriell hjernehinnebetennelse?
+D+: Røntgen av brystkassen
+
+## barn-b33ff58
+V: Hvilke forberedelser gjøres for å kunne håndtere en alvorlig allergisk reaksjon ved vaksinasjon?
+D+: Vaksinen gis bare mens barnet sover
+
+## barn-8d5eede
+V: Hva kjennetegner cystisk fibrose?
+D+: Medfødt hjertefeil som gir blå lepper
+
+## barn-a62a480
+V: Hvilket spedbarn passer best med kolikk?
+D+: Et barn som ikke legger på seg og har feber
+
+## barn-67ec566
+V: Et barn på seks måneder har brukket armen, og forklaringen virker ikke troverdig. Hva må vurderes?
+D+: At barnet har vokst for fort
+
+## barn-5ad9b51
+V: Hvordan behandles atopisk eksem hos barn i hovedsak?
+D+: Varme bad flere ganger daglig
+
+## barn-4d7dafc
+V: Hvorfor får småbarn som drikker mye melk, ofte jernmangel?
+D+: Fordi melk inneholder for mye jern
+
+## barn-610f74b
+V: Hvilke symptomer hos et barn bør utredes for leukemi?
+D+: Kløe i hodebunnen og lus
+
+## barn-693d4ad
+V: Hvorfor må legemiddeldoser til nyfødte vurderes ekstra nøye?
+D+: Fordi nyfødte tåler mer enn voksne per kilo
+
+## barn-ea9abc0
+V: Hva er en vanlig årsak til at barn får alvorlige doseringsfeil?
+D+: At barn ikke liker smaken
+
+## barn-b6f3d3d
+V: Hvordan gir du best mikstur til et lite barn?
+D+: Mens barnet ligger flatt og gråter
+
+## barn-5631db8
+V: Hvorfor kan stikkpiller gi usikker effekt hos barn?
+D+: Fordi de alltid smelter før de settes inn
+
+## barn-1bbe6c8
+V: Hvilke legemidler bruker norske ungdommer i 15–16-årsalderen mest?
+D+: Hjertemedisiner
+
+## barn-359c8db
+V: I hvilken situasjon skal man alltid ta urinprøve av et barn?
+D+: Ved utslett etter solbading
+
+## barn-9b15202
+V: Hvordan tolkes en urinprøve fra pose hos et spedbarn?
+D+: En positiv prøve beviser alltid urinveisinfeksjon
+
+## barn-be696ff
+V: Hvordan får man et spedbarn til å tisse med Quick-Wee-metoden?
+D+: Ved å gi barnet mye å drikke og vente i to timer
+
+## barn-98f96ac
+V: Hvilket urinstiks-svar taler mest for urinveisinfeksjon hos barn?
+D+: Positiv ketoner
+
+## barn-1b39127
+V: Hvordan kan nyrebekkenbetennelse vise seg hos et spedbarn?
+D+: Med kraftige smerter i begge flanker som barnet peker på
+
+## barn-0e83035
+V: Når er ultralyd av urinveiene aktuelt hos barn med urinveisinfeksjon?
+D+: Aldri hos barn under ett år
+
+## barn-a59a883
+V: Et barn får mørk urin, hovne øyelokk og høyt blodtrykk etter en halsbetennelse. Hva tenker du?
+D+: Leversvikt etter paracetamol
+
+## barn-036146b
+V: Hvilke funn passer med nefrotisk syndrom hos et barn?
+D+: Lavt blodsukker og kramper
+
+## barn-c26aa8b
+V: Hva må du huske når du måler blodtrykket til et barn?
+D+: At blodtrykket alltid måles på leggen
+
+## barn-dfafb2d
+V: Hva er typisk for infantile spasmer?
+D+: Ufarlige rykninger i søvn hos nyfødte
+
+## barn-5ba6c6e
+V: Hva skjer ved et affektanfall?
+D+: Barnet får høy feber og kramper
+
+## barn-869e788
+V: Hvorfor blir nesten bare gutter syke av Duchennes muskeldystrofi?
+D+: Fordi jenter har sterkere muskler
+
+## barn-5966421
+V: Hvilket funn i grovmotorikken bør særlig følges opp hos små barn?
+D+: At barnet går på tå i noen uker når det lærer å gå

@@ -1,0 +1,397 @@
+@topic vaeske
+
+## vaeskebalanse | 301-H25 oppg. 4 | s. 546–567
+Q: Hvilken elektrolytt har størst betydning for regulering av kroppens vannmengde?
+V: Vann følger én elektrolytt mer enn noen annen. Hvilken?
+A: Natrium (Na+)
+D: Kalium (K+)
+D: Kalsium (Ca2+)
+D: Magnesium (Mg2+)
+D: Klorid (Cl-)
+E: Vann følger salt. Natrium er saltet det er mest av utenfor cellene, så der natriumet går, går vannet etter. Derfor styrer natrium hvor mye væske vi har i blodbanen og vevet.
+H: Vann følger natrium.
+M: Natrium er den viktigste osmotisk aktive ionen i ekstracellulærvæsken. Vann følger natrium, så mengden natrium styrer volumet i ekstracellulærrommet.
+
+## vaeskebalanse | 301-H25 oppg. 4; 301-H26 oppg. 12 | -
+Q: Hvor virker ADH (antidiuretisk hormon)?
+V: Hvordan gjør ADH at kroppen holder på vann?
+A: Det øker vannreabsorpsjonen i nyrenes samlerør
+D: Det øker natriumreabsorpsjonen i proksimale tubuli
+D: Det øker kaliumutskillelsen i Henles sløyfe
+D: Det øker filtrasjonen i glomerulus
+D: Det øker vannopptaket fra tykktarmen
+E: ADH setter inn vannkanaler i samlerørene i nyrene, så vannet suges tilbake i stedet for å gå ut i urinen. Resultatet er lite og konsentrert urin.
+H: ADH = spar på vannet. Mye ADH gir lite og mørk urin.
+M: ADH setter inn vannkanaler (akvaporiner) i samlerørene, slik at urinen blir konsentrert. Det frigjøres ved høy osmolalitet i plasma eller lavt blodvolum.
+
+## vaeskebalanse | 301-H26 oppg. 12 | -
+Q: Hvor dannes og hvor frigjøres ADH?
+V: Hvilket svar beskriver riktig hvor ADH produseres og skilles ut?
+A: Det dannes i hypothalamus og frigjøres fra baklappen av hypofysen
+D: Det dannes og frigjøres i binyrebarken
+D: Det dannes i nyrene og frigjøres fra leveren
+D: Det dannes i forlappen av hypofysen og frigjøres fra skjoldbruskkjertelen
+D: Det dannes i hypothalamus og frigjøres fra forlappen av hypofysen
+E: ADH lages i hypothalamus og fraktes langs nervetråder ned til baklappen av hypofysen, som fungerer som et lager. Derfra slippes det ut i blodet ved behov.
+H: Lages i hypothalamus, slippes ut fra bakre hypofyse.
+M: ADH (vasopressin) lages i nerveceller i hypothalamus og fraktes langs aksonene til nevrohypofysen, der det lagres og skilles ut i blodet.
+
+## vaeskebalanse | SL-H25 Del 2 oppg. 2 | -
+Q: Hva er virkningen av aldosteron i nyrene?
+V: Hvilken effekt har aldosteron på natrium og kalium i nyrene?
+A: Økt reabsorpsjon av natrium og økt utskillelse av kalium
+D: Økt utskillelse av natrium og økt reabsorpsjon av kalium
+D: Økt utskillelse av både natrium og vann
+D: Økt reabsorpsjon av glukose
+D: Økt reabsorpsjon av både natrium og kalium
+E: Aldosteron er et byttehormon i nyrene: natrium tas tilbake (og vann følger med), mens kalium sendes ut i urinen. Blodvolumet øker, og kalium i blodet faller.
+H: Aldosteron holder på natrium og kvitter seg med kalium.
+M: Aldosteron fra binyrebarken virker i distale tubuli og samlerør. Natrium og vann holdes tilbake, mens kalium og H+ skilles ut. Høyt kalium stimulerer også aldosteronfrigjøringen.
+
+## vaeskebalanse | SL-H25 Del 2 oppg. 2; 301-H25 oppg. 4 | -
+Q: Hva utløser frigjøring av renin fra nyrene?
+V: Når skiller nyrene ut mer renin?
+A: Lavt blodtrykk eller redusert gjennomblødning av nyrene
+D: Høyt blodtrykk og økt gjennomblødning av nyrene
+D: Høyt natrium i blodet etter et saltrikt måltid
+D: Høyt blodsukker etter et karbohydratrikt måltid
+D: Når pasienten har drukket store mengder vann
+E: Nyrene merker når blodtrykket er lavt eller de får for lite blod, og slipper da ut renin. Det starter en kjede (RAAS) som trekker sammen blodårene og holder på salt og vann, så trykket øker igjen.
+H: Lavt trykk i nyrene → renin → RAAS → trykket opp.
+M: Renin omdanner angiotensinogen til angiotensin I, som ACE omdanner til angiotensin II. Angiotensin II gir vasokonstriksjon og frigjør aldosteron og ADH, slik at blodtrykk og volum øker.
+
+## vaeskebalanse | 301-H25 oppg. 4 | -
+Q: Hva er effekten av natriuretiske peptider (ANP og BNP)?
+V: Hva gjør ANP og BNP når hjertet blir strukket av for mye væske?
+A: De øker utskillelsen av natrium og vann og hemmer RAAS
+D: De øker reabsorpsjonen av natrium og vann i nyrenes tubuli
+D: De stimulerer frigjøring av ADH fra hypofysen
+D: De gir vasokonstriksjon og øker blodtrykket
+D: De øker kaliumreabsorpsjonen i samlerørene
+E: Når hjertet blir strukket av for mye væske, sender det ut ANP og BNP. De får nyrene til å skille ut salt og vann, altså det motsatte av RAAS. Derfor er høy BNP et tegn på hjertesvikt.
+H: ANP og BNP: hjertet sier fra om for mye væske.
+M: ANP fra forkamrene og BNP fra ventriklene frigjøres når hjertet strekkes av stort volum. Forhøyet BNP eller NT-proBNP brukes i diagnostikken av hjertesvikt.
+
+## vaeskebalanse | 301-H25 oppg. 4 | -
+Q: Hvor sitter osmoreseptorene som regulerer tørst og ADH?
+V: Hvor i kroppen registreres det at blodet er for konsentrert, slik at vi blir tørste?
+A: I hypothalamus
+D: I binyrebarken
+D: I glomerulus
+D: I aortabuen
+D: I carotislegemet
+E: Osmoreseptorene i hypothalamus merker når blodet blir for konsentrert. Da blir vi tørste og skiller ut ADH, så vi drikker mer og holder på vannet.
+H: Osmoreseptorer i hypothalamus styrer tørst og ADH.
+M: Osmoreseptorene registrerer økt osmolalitet og utløser tørst og ADH-frigjøring. Baroreseptorene i aortabuen og halspulsåren registrerer blodtrykket.
+
+## - | - | -
+Q: Hvordan er kroppsvannet fordelt hos en voksen?
+V: Hvor finnes det meste av kroppsvannet hos en voksen?
+A: Omtrent to tredeler er intracellulært og én tredel ekstracellulært
+D: Omtrent én tredel er intracellulært og to tredeler ekstracellulært
+D: Alt vannet er i blodet
+D: Halvparten er i interstitiet og halvparten i cellene
+D: Omtrent tre firedeler i blodbanen
+E: Omtrent to tredeler av vannet er inne i cellene. Den siste tredelen er utenfor cellene, mest i vevet mellom cellene og en mindre del i blodet (plasma).
+H: To tredeler inne i cellene, én tredel utenfor.
+M: Ekstracellulærvæsken består av interstitiell væske (størst andel) og plasma. Eldre har lavere andel kroppsvann og dermed mindre reserver ved væsketap.
+
+## - | - | -
+Q: Hvor finnes mesteparten av kroppens kalium?
+V: Hvor er kaliumkonsentrasjonen høyest i kroppen?
+A: Inne i cellene
+D: I blodplasma
+D: I interstitiell væske
+D: I skjelettet
+D: I magesaften
+E: Nesten alt kalium (ca. 98 %) er inne i cellene, holdt der av natrium-kalium-pumpen. Bare litt er i blodet, så en liten forskyvning inn eller ut gir store utslag på blodprøven.
+H: Kalium er inne i cellene, natrium utenfor.
+M: Omtrent 98 % av kaliumet er intracellulært, holdt på plass av Na+/K+-pumpen. Derfor kan små forflytninger mellom cellene og blodet gi store endringer i plasma-kalium.
+
+## vaeskebalanse | 301-H26 oppg. 12 | -
+Q: Hva er diabetes insipidus?
+V: Hva ligger bak diabetes insipidus?
+A: Mangel på ADH eller manglende ADH-virkning, som gir mye fortynnet urin
+D: Høyt blodsukker på grunn av insulinresistens i musklene
+D: Autoimmun ødeleggelse av de insulinproduserende betacellene
+D: For mye ADH, som gir væskeretensjon og lavt natrium
+D: Nedsatt glukoseopptak i nyrene, som gir sukker i urinen
+E: Ved diabetes insipidus mangler ADH, eller nyrene reagerer ikke på det. Nyrene klarer da ikke å spare på vannet, så pasienten tisser store mengder tynn urin og er svært tørst.
+H: Diabetes insipidus = ADH-problem: mye tynn urin.
+M: Sentral diabetes insipidus skyldes for lite ADH, for eksempel etter hodeskade eller hypofysesykdom. Nefrogen diabetes insipidus skyldes at nyrene ikke reagerer på ADH. Begge gir polyuri og tørste.
+
+## vaeskebalanse | 301-H26 oppg. 12 | -
+Q: Hvordan skiller diabetes insipidus seg fra diabetes mellitus?
+V: Begge diabetesformene gir mye urin. Hva er typisk for diabetes insipidus?
+A: Ved diabetes insipidus er blodsukkeret normalt og urinen sukkerfri
+D: Begge skyldes mangel på insulin, men diabetes insipidus er en mildere form
+D: Diabetes insipidus gir alltid ketoacidose og høyt blodsukker
+D: Diabetes mellitus gir fortynnet urin helt uten sukker
+D: Diabetes insipidus gir lite urin, mens diabetes mellitus gir mye
+E: Begge gir mye urin og tørste, men av ulike grunner. Ved diabetes mellitus drar sukkeret i urinen vannet med seg. Ved diabetes insipidus er blodsukkeret normalt, men nyrene holder ikke på vannet.
+H: Mellitus = sukker i urinen. Insipidus = ADH-problem, ikke sukker.
+M: Fellesnevneren er stor urinmengde og tørste. Ved diabetes mellitus drar glukosen vann med seg (osmotisk diurese); ved diabetes insipidus klarer ikke nyrene å holde på vannet.
+
+## vaeskebalanse | 301-H26 oppg. 12 | -
+Q: Hva kan skje hvis en pasient med diabetes insipidus ikke får drukket nok?
+V: En pasient med diabetes insipidus får ikke drikke på flere timer. Hva er faren?
+A: Dehydrering og hypernatremi
+D: Hyponatremi og hjerneødem med kramper
+D: Hyperkalemi
+D: Ketoacidose
+D: Hypokalsemi og tetani
+E: Pasienten mister vann i urinen, men beholder saltet. Når vannet ikke erstattes, blir blodet for salt (hypernatremi), og pasienten blir dehydrert og kan bli forvirret.
+H: Vanntap uten salttap gir for høyt natrium.
+M: Vann går tapt i urinen mens natrium blir igjen, så natriumkonsentrasjonen stiger. Hypernatremi gir tørste, forvirring og i alvorlige tilfeller kramper og koma.
+
+## vaeskebalanse | - | -
+Q: Hva er SIADH, og hva fører det til?
+V: Hva skjer ved syndrom med uhensiktsmessig ADH-sekresjon (SIADH)?
+A: For mye ADH, som gir væskeretensjon og fortynningshyponatremi
+D: For lite ADH, som gir store mengder fortynnet urin
+D: For mye aldosteron, som gir høyt blodtrykk og lavt kalium i blodet
+D: For lite insulin, som gir høyt blodsukker og tørste
+D: For lite kortisol, som gir lavt blodtrykk og høyt kalium
+E: Ved SIADH skilles det ut for mye ADH. Nyrene holder på for mye vann, og natrium i blodet blir uttynnet, som saft blandet med for mye vann.
+H: SIADH: for mye ADH → for mye vann → lavt natrium.
+M: SIADH kan skyldes lungesykdom, hjernesykdom, enkelte kreftformer og legemidler. Kroppen holder på fritt vann, og natrium i blodet faller.
+
+## vaeskebalanse | - | -
+Q: Hva er typiske symptomer ved uttalt, akutt hyponatremi?
+V: Hvilke symptomer gir et raskt fall i natrium i blodet?
+A: Kvalme, hodepine, forvirring og i alvorlige tilfeller kramper
+D: Høyt blodtrykk, neseblødning og rødme i ansiktet
+D: Utslett, kløe og høy feber som kommer og går i anfall
+D: Muskelkramper i leggene om natten som eneste symptom
+D: Tørr hud, tørste og stor urinmengde
+E: Når natrium i blodet faller raskt, trekker vann inn i cellene, også i hjernen. Hjernen hovner opp inne i skallen og gir hodepine, kvalme, forvirring og i verste fall kramper.
+H: Lavt natrium = hjernen hovner: hodepine, forvirring, kramper.
+M: Lavt natrium gjør ekstracellulærvæsken hypoton, og vann trekker inn i hjernecellene. For rask korrigering er også farlig, så natrium rettes opp langsomt.
+
+## vaeskebalanse | - | -
+Q: Hvilket legemiddel er en vanlig årsak til hyponatremi hos eldre?
+V: Hvilket legemiddel bør du tenke på hos en eldre pasient med lavt natrium?
+A: Tiaziddiuretika
+D: Paracetamol
+D: Inhalasjonssteroider
+D: Levotyroksin
+D: Antibiotika av typen penicillin
+E: Tiazider er vanndrivende som får nyrene til å skille ut natrium. Hos eldre, som ofte drikker og spiser lite, faller natrium lett for lavt.
+H: Eldre + tiazid + forvirring: sjekk natrium.
+M: Tiazider øker utskillelsen av natrium og kan gi hyponatremi, særlig hos eldre kvinner. Andre årsaker er SIADH, hjertesvikt, levercirrhose og tap av væske som erstattes med vann.
+
+## acidose | SL-H25 Del 2 oppg. 1; SL-H25 kortsvar 4 | -
+ID: vaeske-5b59491
+Q: Hvilken av disse tilstandene ligger ofte bak en metabolsk acidose?
+V: Hvilken av disse tilstandene gir metabolsk acidose?
+A: Diabetisk ketoacidose
+D: Hyperventilering ved panikkangst
+D: Gjentatte oppkast
+D: Langvarig bruk av tiaziddiuretika
+D: KOLS med opphopning av CO2
+E: Uten insulin forbrenner kroppen fett i stedet for sukker. Da dannes ketonsyrer som hoper seg opp og gjør blodet surt. Det er metabolsk acidose.
+H: Ketonsyrer gir metabolsk acidose.
+M: Andre årsaker er laktacidose ved sjokk, sepsis og hjertestans, nyresvikt, diaré (tap av bikarbonat) og forgiftninger med metanol eller etylenglykol. Hyperventilering gir respiratorisk alkalose, og oppkast gir metabolsk alkalose.
+
+## acidose | SL-H25 Del 2 oppg. 1 | -
+Q: Hvorfor kan alvorlig diaré gi metabolsk acidose?
+V: Hva er mekanismen når store mengder diaré gir metabolsk acidose?
+A: Tarmsekret inneholder mye bikarbonat som går tapt
+D: Man mister mye saltsyre fra magesekken med diaréen
+D: Diaré gir hypoventilering og opphopning av CO2
+D: Diaré øker utskillelsen av CO2 gjennom lungene
+D: Tarmbakteriene lager så mye melkesyre at blodet blir surt
+E: Tarmsaften inneholder mye bikarbonat, som er kroppens base. Ved kraftig diaré tapes basen, og blodet blir surt. Ved oppkast tapes derimot magesyre, og blodet blir basisk.
+H: Diaré = tap av base → acidose. Oppkast = tap av syre → alkalose.
+M: Tap av base gir acidose. Oppkast gir tvert imot tap av saltsyre og dermed metabolsk alkalose.
+
+## acidose | SL-H25 Del 2 oppg. 1 | -
+Q: Hvorfor gir sjokk og hjertestans metabolsk acidose?
+V: Hvorfor blir blodet surt hos en pasient med sirkulasjonssvikt?
+A: For lite oksygen gir anaerob metabolisme og opphopning av laktat
+D: Leveren produserer for mye bikarbonat når blodtrykket faller kraftig
+D: Nyrene skiller ut for mye syre når blodtrykket faller
+D: Kroppen mister store mengder bikarbonat i kaldsvetten
+D: Lungene puster ut for mye CO2 når pasienten er i sjokk
+E: Uten nok oksygen må cellene lage energi på nødaggregat (anaerobt). Det gir mye melkesyre (laktat), og blodet blir surt.
+H: For lite oksygen → laktat → metabolsk acidose.
+M: Laktacidose er et tegn på sviktende vevsperfusjon. Stigende laktat brukes som markør for alvorlighet ved sepsis og sjokk, og behandlingen er å bedre sirkulasjonen og oksygeneringen.
+
+## acidose | SL-H25 Del 2 oppg. 1 | -
+Q: Hvordan kompenserer kroppen for metabolsk acidose?
+V: Hva gjør respirasjonen for å motvirke en metabolsk acidose?
+A: Ved å hyperventilere og blåse ut CO2
+D: Ved å hypoventilere og holde på mer CO2 i blodet
+D: Ved å skille ut bikarbonat i nyrene
+D: Ved å flytte kalium inn i cellene
+D: Ved å senke kroppstemperaturen
+E: CO2 er en syre som vi puster ut. Ved metabolsk acidose puster pasienten derfor dypt og raskt for å kvitte seg med syre (Kussmaul-pust ved ketoacidose). Nyrene hjelper til senere, over timer til dager.
+H: Metabolsk acidose → dyp og rask pust blåser ut CO2.
+M: Lav pH stimulerer respirasjonssenteret, og dype, raske åndedrag (Kussmauls respirasjon ved ketoacidose) senker pCO2. Nyrene skiller ut mer syre og lager nytt bikarbonat over timer til dager.
+
+## acidose; kalium | 301-H25 oppg. 3 | s. 309, 567
+Q: Hva skjer med kalium i blodet ved metabolsk acidose?
+V: Hvorfor må du være obs på kalium hos en pasient med metabolsk acidose?
+A: Kalium flyttes ut av cellene, og pasienten kan få hyperkalemi
+D: Kalium flyttes inn i cellene, og pasienten får alvorlig hypokalemi
+D: Kalium skilles ut i økt grad gjennom huden
+D: Kaliumnivået påvirkes ikke
+D: Kalium bindes til hemoglobin og forsvinner fra blodet
+E: Ved acidose er det mye H+ i blodet. Cellene tar inn H+ og sender ut kalium i bytte, så kalium i blodet stiger. Ved alkalose skjer det motsatte.
+H: Surt blod → kalium ut av cellene → høyt kalium.
+
+## acidose | SL-H25 Del 2 oppg. 1 | -
+Q: Hva er hovedprinsippet i behandlingen av metabolsk acidose?
+V: Hva er viktigst når du behandler en pasient med metabolsk acidose?
+A: Behandle årsaken, for eksempel insulin og væske ved ketoacidose
+D: Alltid gi natriumbikarbonat intravenøst før noe annet
+D: La pasienten puste i en pose for å holde på CO2
+D: Gi vanndrivende for å skille ut syren gjennom nyrene
+D: Gi oksygen og vent til nyrene korrigerer det av seg selv
+E: Syren er et tegn på et annet problem. Derfor behandler man årsaken: insulin og væske ved ketoacidose, bedre sirkulasjon ved sjokk og dialyse ved alvorlig nyresvikt.
+H: Behandle årsaken, ikke bare pH-verdien.
+M: Kausal behandling er hovedregelen: insulin og væske ved ketoacidose, bedre sirkulasjon ved laktacidose og dialyse ved alvorlig nyresvikt. Bikarbonat gis bare i utvalgte tilfeller med svært lav pH.
+
+## - | - | -
+Q: En pasient med opioidoverdose puster fire ganger i minuttet. Hvilken syre-base-forstyrrelse får han?
+V: Hvilken syre-base-forstyrrelse får en pasient som puster svært langsomt og overfladisk?
+A: Respiratorisk acidose
+D: Respiratorisk alkalose
+D: Metabolsk acidose
+D: Metabolsk alkalose
+D: Laktacidose
+E: Når pasienten puster for lite, blir CO2 liggende igjen i kroppen. CO2 er en syre, så blodet blir surt. Fordi årsaken er pusten, kalles det respiratorisk acidose.
+H: Puster for lite → CO2 hoper seg opp → respiratorisk acidose.
+M: Hypoventilering gir opphopning av CO2 og fall i pH. Det samme ses ved alvorlig KOLS-forverring og ved utmattelse under et astmaanfall.
+
+## - | - | -
+Q: En pasient med panikkanfall hyperventilerer og får prikking rundt munnen og i fingrene. Hvorfor?
+V: Hvorfor kan hyperventilering gi kribling i fingrene og rundt munnen?
+A: Respiratorisk alkalose gir mindre fritt kalsium og økt nerveirritabilitet
+D: Respiratorisk acidose gir høyt kalium og økt nerveirritabilitet
+D: Metabolsk acidose gir lavt blodsukker og prikking i huden
+D: For mye oksygen i hjernen irriterer nervene i ansiktet
+D: Fordi blodsukkeret faller kraftig når man puster fort
+E: Ved hyperventilering blåses for mye CO2 ut, og blodet blir basisk. Da binder kalsium seg mer til albumin, så det blir mindre fritt kalsium. Nervene blir lettirriterte og gir prikking og kramper i hender og føtter.
+H: Hyperventilering → alkalose → lite fritt kalsium → prikking.
+M: Ved alkalose binder mer kalsium seg til albumin, slik at fritt kalsium faller. Det kan gi parestesier og kramper i hender og føtter (karpopedale spasmer).
+
+## - | - | -
+ID: vaeske-dcaa57c
+Q: Hvilket pH-område regnes som normalt i en arteriell blodgass?
+V: Innenfor hvilket område ligger pH i arterieblod normalt?
+A: 7,35–7,45
+D: 7,00–7,10
+D: 7,55–7,65
+D: 6,80–7,00
+D: 7,20–7,30
+E: Normal pH i arterieblod er 7,35–7,45. Under 7,35 er acidose (for surt), over 7,45 er alkalose (for basisk). Selv små avvik påvirker enzymer og hjertet.
+H: pH 7,35–7,45. Under = acidose, over = alkalose.
+M: pH under 7,35 er acidose og over 7,45 alkalose. Bikarbonatbufferen demper endringer, lungene justerer CO2 i løpet av minutter og nyrene justerer H+ og bikarbonat over timer til dager.
+
+## acidose | - | -
+Q: En blodgass viser lav pH, lav bikarbonat og lav pCO2. Hva passer best?
+V: pH er lav, bikarbonat er lav og pCO2 er lav. Hvordan tolker du blodgassen?
+A: Metabolsk acidose med respiratorisk kompensasjon
+D: Respiratorisk acidose med metabolsk kompensasjon
+D: Metabolsk alkalose
+D: Respiratorisk alkalose
+D: Respiratorisk acidose uten kompensasjon
+E: Lav pH betyr acidose. Lavt bikarbonat viser at basen er brukt opp, altså et metabolsk problem. Lav pCO2 viser at lungene prøver å hjelpe til ved å blåse ut CO2.
+H: Se på pH først, så hva som forklarer den, så hva som kompenserer.
+
+## - | - | -
+Q: Hvilken tilstand gir typisk metabolsk alkalose?
+V: Hvilken tilstand fører typisk til at blodet blir basisk av metabolsk årsak?
+A: Gjentatte oppkast
+D: Diabetisk ketoacidose
+D: Kronisk nyresvikt
+D: Laktacidose ved sjokk
+D: Hyperventilering
+E: Mageinnholdet er saltsyre. Ved gjentatte oppkast mister kroppen syre, og blodet blir basisk. Samtidig tap av væske og kalium gjør at alkalosen holder seg.
+H: Oppkast = tap av syre → metabolsk alkalose.
+M: Ved oppkast tapes saltsyre fra magesekken. Samtidig væsketap og hypokalemi bidrar til at alkalosen holder seg.
+
+## kalium | K-V26 oppg. 5 | s. 567
+ID: vaeske-0da1194
+Q: Hvilken årsak til høyt kalium i blodet møter du oftest?
+V: Hvilken tilstand ligger oftest bak høyt kalium i blodet?
+A: Nyresvikt, fordi nyrene skiller ut for lite kalium
+D: Slyngediuretika, fordi de holder tilbake kalium
+D: Gjentatte oppkast, fordi magesaften er kaliumfattig
+D: Insulinbehandling, fordi insulin flytter kalium ut
+D: Diaré, fordi tarmen tar opp for mye kalium
+E: Kalium skilles nesten bare ut gjennom nyrene. Når nyrene svikter, hoper kalium seg opp i blodet. Noen blodtrykksmedisiner, som ACE-hemmere, forsterker dette.
+H: Nyresvikt → kalium hoper seg opp.
+M: Kalium skilles i hovedsak ut gjennom nyrene. Ved akutt eller kronisk nyresvikt hoper det seg opp. ACE-hemmere, angiotensin II-blokkere, kaliumsparende diuretika, acidose og vevsskade kan forsterke det.
+
+## kalium | K-V26 oppg. 5 | s. 567
+Q: Hvorfor er alvorlig hyperkalemi livstruende?
+V: Hva er den største faren ved et kalium på 7,5 mmol/l?
+A: Den kan gi farlige hjerterytmeforstyrrelser og hjertestans
+D: Den gir alltid hjerneødem og kramper i løpet av timer
+D: Den gir massiv blødning fordi blodet ikke koagulerer
+D: Den gir akutt leversvikt og gulsott i løpet av få dager eller uker
+D: Den gir kraftig hypertensjon og fare for hjerneblødning
+E: Kalium styrer den elektriske spenningen i hjertecellene. For høyt kalium forstyrrer signalene og kan gi spisse T-takker, bred QRS og til slutt ventrikkelflimmer eller hjertestans.
+H: Høyt kalium: spisse T-takker og fare for hjertestans.
+M: Høyt kalium endrer membranpotensialet i hjertemuskelcellene. EKG kan vise høye, spisse T-takker og bred QRS før ventrikkelflimmer eller asystoli. Muskelsvakhet og parestesier er andre symptomer.
+
+## kalium | - | -
+Q: Hva inngår i akuttbehandlingen av alvorlig hyperkalemi?
+V: Hvordan behandles livstruende høyt kalium akutt?
+A: Kalsium intravenøst for å beskytte hjertet, og insulin med glukose
+D: Kaliumtilskudd intravenøst for å stabilisere membranene
+D: Tiaziddiuretika som eneste behandling i første omgang
+D: ACE-hemmer for å senke aldosteron og øke utskillelsen
+D: Rask infusjon av NaCl 9 mg/ml alene
+E: Kalsium intravenøst beskytter hjertet med en gang, men senker ikke kalium. Insulin med glukose (og salbutamol) flytter kalium inn i cellene. Til slutt må kalium ut av kroppen, eventuelt med dialyse.
+H: Beskytt hjertet (kalsium), flytt kalium inn (insulin), fjern det.
+M: Kalsium stabiliserer hjertemuskelcellenes membran, mens insulin og glukose (og inhalert salbutamol) senker plasma-kalium raskt. Deretter må kalium fjernes fra kroppen, i alvorlige tilfeller med dialyse.
+
+## kalium | 401-V26s oppg. 11 | s. 566
+Q: Hva er den hyppigste årsaken til hypokalemi?
+V: Hvilken behandling er den vanligste årsaken til lavt kalium?
+A: Vanndrivende (tiazider og slyngediuretika)
+D: Nyresvikt med redusert kaliumutskillelse i urinen
+D: Behandling med ACE-hemmer eller ARB
+D: Metabolsk acidose ved ketoacidose
+D: Kaliumsparende diuretika som spironolakton
+E: Tiazider og slyngediuretika får nyrene til å skille ut mer salt og vann, og da følger mye kalium med i urinen. Oppkast og diaré gir også kaliumtap.
+H: Vanndrivende → kalium forsvinner i urinen.
+M: Tiazider og slyngediuretika øker kaliumtapet i urinen. Andre årsaker er oppkast, diaré og insulin eller beta2-agonister som flytter kalium inn i cellene.
+
+## kalium | 401-V26s oppg. 11 | s. 566
+Q: Hvilke symptomer er typiske ved hypokalemi?
+V: Hvilke plager kan en pasient med kalium på 2,5 mmol/l få?
+A: Muskelsvakhet, lammelser, respirasjonssvikt og hjertearytmier
+D: Tetani og prikking rundt munnen som eneste symptom
+D: Stor urinmengde med sukker i urinen og tørste
+D: Kløende utslett og hevelse i lepper og ansikt
+D: Hodepine, synsforstyrrelser og høyt blodtrykk
+E: Muskler og nerver trenger kalium for å fungere. Lavt kalium gir slappe muskler, i verste fall lammelser og pustesvikt, treg tarm og farlige hjerterytmeforstyrrelser.
+H: Lavt kalium: svake muskler, treg tarm og arytmier.
+M: Kalium er avgjørende for nerve- og muskelfunksjon. Hypokalemi kan også gi obstipasjon og paralytisk ileus. Tetani er typisk for lavt kalsium.
+
+## kalium | - | -
+Q: Hvordan påvirker insulin kalium i blodet?
+V: Hva skjer med kalium i blodet når en pasient får insulin?
+A: Insulin flytter kalium inn i cellene og senker plasma-kalium
+D: Insulin øker utskillelsen av kalium i svette og urin
+D: Insulin flytter kalium ut av cellene og øker plasma-kalium raskt
+D: Insulin har ingen effekt på kalium, bare på glukose
+D: Kalium stiger fordi cellene slipper det ut
+E: Insulin åpner cellene for både sukker og kalium. Kalium flyttes inn i cellene, og nivået i blodet faller. Derfor brukes insulin ved høyt kalium, og kalium må følges nøye når ketoacidose behandles med insulin.
+H: Insulin flytter kalium inn i cellene.
+
+## - | - | -
+Q: Hvilken type dehydrering får en pasient som mister mye væske ved diaré og oppkast?
+V: Hvilken type væsketap gir diaré og oppkast?
+A: Tap av både salt og vann, med redusert ekstracellulært volum
+D: Rent vanntap uten salttap, med økt natrium i blodet
+D: Økt ekstracellulært volum, med ødemer i bena
+D: Bare tap av intracellulær væske, mens blodvolumet er normalt
+D: Bare tap av natrium, mens vannet holdes igjen
+E: Diaré og oppkast tømmer kroppen for både salt og vann samtidig. Natriumverdien kan derfor være normal, men det er for lite væske i blodbanen, og sirkulasjonen svikter.
+H: Diaré og oppkast: tap av både salt og vann.
+M: Diaré, oppkast, blødning og brannskader gir tap av både salt og vann, og sirkulerende volum faller. Rent vanntap, som ved feber uten drikke eller diabetes insipidus, gir heller hypernatremi.

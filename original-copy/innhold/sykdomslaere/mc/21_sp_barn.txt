@@ -1,0 +1,419 @@
+@topic barn
+## - | SP tema 2 | -
+Q: Når er det riktig å gi febernedsettende legemiddel til et barn med feber?
+V: Hva er grunnen til å gi febernedsettende til et barn med feber?
+A: Når barnet er slapt og har det ubehagelig, for å bedre allmenntilstanden
+D: Ved temperatur over 38 °C, fordi det forebygger feberkramper hos små barn
+D: Når temperaturen passerer 41 °C, siden feber under dette er nyttig
+D: Fast hver sjette time så lenge infeksjonen varer, også når barnet er i form
+D: For å få temperaturen helt normal så raskt som mulig
+E: Feber er kroppens måte å bekjempe infeksjon på og er ikke farlig i seg selv. Febernedsettende gis for at barnet skal få det bedre, sove og drikke, ikke for å få ned tallet på termometeret.
+H: Behandle barnet, ikke termometeret.
+M: Feber er en normal forsvarsreaksjon. Febernedsettende gis for å lindre ubehag og få barnet til å drikke. Det forebygger ikke feberkramper. Paracetamol er førstevalg, ibuprofen et alternativ.
+
+## - | SP tema 2 | -
+Q: Hvorfor skal barn og ungdom ikke få acetylsalisylsyre ved feber og virusinfeksjoner?
+V: Hvilken alvorlig tilstand kan acetylsalisylsyre utløse hos barn med virusinfeksjon?
+A: Det er knyttet til Reyes syndrom, med alvorlig skade på lever og hjerne
+D: Det har for svak febernedsettende effekt hos barn under 16 år
+D: Det gir feberkramper når temperaturen faller for raskt etter at tabletten er tatt
+D: Det gir utslett som lett forveksles med meslinger
+D: Det kan gi Kawasakis sykdom
+E: Acetylsalisylsyre til barn med virusinfeksjon kan gi Reyes syndrom, en sjelden, men livsfarlig skade på hjerne og lever. Bruk derfor paracetamol eller ibuprofen.
+H: Ikke acetylsalisylsyre til barn og ungdom med feber.
+M: Reyes syndrom er en sjelden, men alvorlig tilstand med akutt encefalopati og leversvikt. Paracetamol og ibuprofen er riktige febernedsettende midler til barn.
+
+## - | SP tema 2 | -
+Q: Hva er riktig om halsbetennelse (tonsillitt) hos barn?
+V: Hva gir oftest sår hals hos barn, og når er penicillin aktuelt?
+A: Den skyldes oftest virus; penicillin er aktuelt ved påvist streptokokk A og uttalte plager
+D: Den skyldes nesten alltid streptokokker, så alle barn skal ha penicillin i ti dager
+D: Den skyldes oftest stafylokokker og behandles derfor med dikloksacillin
+D: Den skyldes oftest sopp etter antibiotikabruk og behandles med nystatin
+D: Bakterier fra tannkjøttet, og penicillin skal alltid gis
+E: De fleste halsbetennelser skyldes virus og går over av seg selv. Penicillin hjelper bare mot bakterien streptokokk A og gis når testen er positiv og barnet er tydelig plaget.
+H: Halsbetennelse: oftest virus. Penicillin bare ved strep A og mye plager.
+M: De fleste halsinfeksjoner er virale og går over av seg selv. Ved betydelig sykdom og positiv streptokokk A-test kan penicillin forkorte forløpet og redusere komplikasjoner som peritonsillær abscess.
+
+## - | SP tema 2 | -
+Q: Hvilket funn er typisk for meslinger (morbilli)?
+V: Hvilke symptomer kommer før utslettet ved meslinger?
+A: Høy feber, hoste, røde øyne og Kopliks flekker i munnen før utslettet kommer
+D: Bringebærtunge og finprikket, ru utslett som starter på halsen og i lyskene
+D: Kløende blemmer i ulike stadier som kommer i puljer over hele kroppen
+D: Høy feber i tre dager hos et spedbarn, deretter utslett når feberen faller
+D: Leddsmerter og hovne lymfeknuter bak ørene
+E: Meslinger starter med høy feber, hoste, rennende nese og røde øyne. Før utslettet kommer, kan du se små hvite prikker inne på kinnslimhinnen (Kopliks flekker).
+H: Kopliks flekker = meslinger.
+M: Kopliks flekker er små hvite prikker på munnslimhinnen. Bringebærtunge passer med skarlagensfeber, blemmer i ulike stadier med vannkopper og utslett etter feberfall med tredagersfeber.
+
+## - | SP tema 2 | -
+Q: Hvorfor anbefales vaksine mot meslinger?
+V: Hvorfor er det viktig at barn vaksineres mot meslinger?
+A: Sykdommen er svært smittsom og kan gi alvorlige komplikasjoner som lungebetennelse og hjernebetennelse
+D: Sykdommen gir alltid varig hørselstap, også hos barn som får et lett forløp
+D: Vaksinen beskytter samtidig mot vannkopper, kikhoste og hjernehinnebetennelse, som gir de alvorligste komplikasjonene
+D: Sykdommen smitter bare via blod og er derfor vanskelig å oppdage i tide
+D: Fordi meslinger bare er farlig for voksne
+E: Meslinger smitter gjennom luften og er blant de mest smittsomme sykdommene som finnes. Den kan gi lungebetennelse og hjernebetennelse. MMR-vaksinen beskytter barnet og hindrer utbrudd.
+H: Meslinger er ekstremt smittsomt og kan gi hjernebetennelse.
+
+## - | SP tema 2 | -
+Q: Hva skyldes skarlagensfeber?
+V: Hvilken mikrobe gir skarlagensfeber, og hva gir utslettet?
+A: Gruppe A-streptokokker som danner et toksin som gir utslett
+D: Et herpesvirus som gir smertefulle blemmer i munnen
+D: Gule stafylokokker som har infisert et atopisk eksem hos barnet
+D: Et parvovirus som gir knallrøde kinn hos skolebarn
+D: Et virus som gir allergi mot sollys
+E: Skarlagensfeber er en halsbetennelse med streptokokk A der bakterien lager et giftstoff. Det gir rødt, finprikket utslett som kjennes som sandpapir, og en knallrød bringebærtunge.
+H: Sandpapirutslett + bringebærtunge = skarlagensfeber.
+M: Skarlagensfeber er oftest en streptokokk A-halsbetennelse der toksin gir finprikket, ru utslett, blekhet rundt munnen og bringebærtunge. Behandles med penicillin.
+
+## - | SP tema 2 | -
+Q: Hva er anbefalt behandling ved akutt mellomørebetennelse hos et ellers friskt barn over ett år?
+V: Hvordan behandles vanligvis ørebetennelse hos et friskt barn på to år?
+A: Smertestillende og eventuelt nesespray; penicillin vurderes hvis plagene varer over 1–3 døgn
+D: Penicillin i ti dager fra første sykdomsdag, for å unngå varig hørselstap og spredning til hjernehinnene
+D: Skylling av øregangen med lunkent vann to ganger daglig til smertene går over
+D: Kortisonholdige øredråper og sengeleie til trommehinnen ser normal ut
+D: Barnet skal alltid ha dren i ørene
+E: De fleste mellomørebetennelser går over av seg selv i løpet av et par dager. Smertestillende gjør barnet bedre i mellomtiden. Penicillin vurderes hvis det ikke blir bedre etter 1–3 døgn.
+H: Øreverk: smertestillende først, så vent og se.
+M: De fleste otitter går over av seg selv. Antibiotika gis ved manglende bedring, pussrenning gjennom perforert trommehinne, alvorlig sykdom eller hos de minste barna.
+
+## - | SP tema 2 | -
+Q: Hva er riktig om kikhoste?
+V: Hva er riktig om kikhoste (pertussis)?
+A: Den skyldes bakterien Bordetella pertussis og er farligst for spedbarn
+D: Den skyldes RS-virus, smitter via dråper og rammer bare barn under seks måneders alder
+D: Den smitter via blod og forebygges best med god håndhygiene
+D: Den gir alltid høy feber de første to ukene av sykdommen
+D: Den skyldes et virus og er farligst for eldre
+E: Kikhoste skyldes bakterien Bordetella pertussis. Den gir lange hosteanfall med et kik når barnet trekker pusten. Spedbarn kan få pustestopp, så de er mest utsatt.
+H: Kikhoste er farligst for spedbarn.
+M: Kikhoste smitter med dråper og gir langvarige hosteanfall med kiking og oppkast. Spedbarn kan få pustestopp. Vaksine til barn og gravide beskytter, og makrolider tidlig i forløpet reduserer smitte.
+
+## barneluftveier | SP tema 2 | -
+Q: Hvilke barn er mest utsatt for alvorlig bronkiolitt?
+V: Hvilke barn får lettest alvorlig RS-virusinfeksjon (bronkiolitt)?
+A: Spedbarn under seks måneder, særlig premature og barn med hjertefeil
+D: Skolebarn med astma som bruker inhalasjonssteroider daglig gjennom vinteren
+D: Barn mellom tre og seks år som går i store barnehager
+D: Ungdom som røyker eller bruker snus regelmessig
+D: Ungdom med eksem
+E: De minste barna har de minste luftveiene, så litt slim og hevelse gir mye pustebesvær. Premature og barn med hjertefeil har i tillegg mindre reserver.
+H: Spedbarn under 6 måneder, premature og hjertebarn er mest utsatt.
+M: Bronkiolitt skyldes oftest RS-virus og gir betennelse i de minste luftveiene. De minste barna får mest pustebesvær og kan trenge oksygen, væske, nesesug og ev. CPAP på sykehus.
+
+## - | SP tema 2 | -
+Q: Hvordan bekreftes diagnosen bakteriell meningitt?
+V: Hvilken undersøkelse bekrefter bakteriell hjernehinnebetennelse?
+A: Med spinalpunksjon og undersøkelse og dyrking av spinalvæsken
+D: Med CT av hodet med kontrast, som viser betennelsen i hjernehinnene
+D: Med EEG som viser typisk mønster under søvn
+D: Med CRP i blodet, som alene er nok til diagnosen
+D: Røntgen av brystkassen
+E: Ved spinalpunksjon tas det ut væske fra rundt ryggmargen, der bakteriene finnes. Væsken undersøkes for betennelsesceller og dyrkes for å finne bakterien. Antibiotika skal likevel ikke vente på svaret.
+H: Meningitt bekreftes med spinalpunksjon, men antibiotika gis uten å vente.
+M: Spinalvæsken viser mange hvite blodceller, høyt protein og lav glukose, og dyrking eller PCR påviser bakterien. Antibiotika skal ikke utsettes ved klinisk mistanke.
+
+## - | SP tema 2 | -
+Q: Hvilken forholdsregel tas ved vaksinasjon for å kunne håndtere anafylaksi?
+V: Hvilke forberedelser gjøres for å kunne håndtere en alvorlig allergisk reaksjon ved vaksinasjon?
+A: Adrenalin skal være lett tilgjengelig, og barnet observeres en stund etter vaksinen
+D: Barnet får antihistamin som tablett en time før vaksinen, slik at reaksjoner forebygges
+D: Vaksinen settes intravenøst, slik at reaksjoner kommer raskere
+D: Barnet skal faste i fire timer før vaksinen settes
+D: Vaksinen gis bare mens barnet sover
+E: Anafylaksi etter vaksine er sjelden, men kommer oftest innen få minutter. Derfor skal adrenalin være klart, og barnet skal bli værende en stund etter stikket.
+H: Vaksinering: adrenalin klart og observasjon etterpå.
+
+## - | SP tema 2 | -
+Q: Hva er riktig om cystisk fibrose (CF)?
+V: Hva kjennetegner cystisk fibrose?
+A: Arvelig sykdom med seigt sekret i lunger og bukspyttkjertel som påvises med svettetest
+D: Smittsom infeksjonssykdom som spres mellom barn i barnehager
+D: Allergisk lungesykdom med pipelyder og tørrhoste som vanligvis går helt over i puberteten
+D: Hormonsykdom som skyldes medfødt mangel på kortisol
+D: Medfødt hjertefeil som gir blå lepper
+E: Ved cystisk fibrose lages seigt slim i lungene og bukspyttkjertelen. Slimet tetter luftveiene og gir infeksjoner, og fordøyelsesenzymene kommer ikke ut, så barnet vokser dårlig. Svetten er ekstra salt, og det brukes i svettetesten.
+H: CF: seigt slim, salt svette og svettetest.
+M: CF er autosomalt recessiv. Seigt sekret gir gjentatte lungeinfeksjoner og bukspyttkjertelsvikt med fettrik avføring og dårlig vekst. Behandling: lungefysioterapi, antibiotika, enzymer og nyere modulatorlegemidler.
+
+## - | SP tema 2 | -
+Q: Hva kjennetegner spedbarnskolikk?
+V: Hvilket spedbarn passer best med kolikk?
+A: Langvarig, utrøstelig gråt hos et ellers friskt spedbarn som vokser normalt
+D: Gallefarget oppkast og oppblåst mage i de første levedagene
+D: Feber, slapphet og nedsatt matlyst hos et barn under tre måneder
+D: Blod i avføringen og gråt i anfall, med blekhet og slapphet mellom anfallene
+D: Et barn som ikke legger på seg og har feber
+E: Kolikk er mye, utrøstelig gråt hos et spedbarn som ellers er friskt og vokser som det skal. Det starter ofte etter 2–3 uker og går over av seg selv innen 3–4 måneder.
+H: Kolikk: frisk baby som gråter mye og vokser normalt.
+M: Kolikk debuterer ofte i 2–3 ukers alder og går over innen 3–4 måneder. Gallefarget oppkast, feber, blod i avføringen eller dårlig vekst tyder på annen sykdom.
+
+## - | SP tema 2 | -
+Q: Hva bør helsepersonell mistenke ved brudd hos et lite barn som ennå ikke går?
+V: Et barn på seks måneder har brukket armen, og forklaringen virker ikke troverdig. Hva må vurderes?
+A: Mishandling, særlig når forklaringen ikke passer med skaden
+D: Rakitt, fordi alle små barn mangler vitamin D
+D: Arvelig beinskjørhet som alltid er arvet fra mor
+D: Beinkreft, som er vanligste årsak til brudd hos små barn
+D: At barnet har vokst for fort
+E: Et barn som ikke kan gå eller krabbe, skader seg sjelden så mye at noe brekker. Når forklaringen ikke passer med skaden, må du tenke på mishandling og melde fra.
+H: Brudd hos barn som ikke går: tenk mishandling.
+M: Brudd hos barn som ikke er mobile, flere brudd i ulike stadier og manglende samsvar mellom forklaring og skade skal gi mistanke om mishandling og meldes. Små barn kan ikke forklare smerten, og brudd kan være vanskelige å se.
+
+## - | SP tema 2 | -
+Q: Hva er grunnbehandlingen ved atopisk eksem hos barn?
+V: Hvordan behandles atopisk eksem hos barn i hovedsak?
+A: Fuktighetskrem hver dag, og kortisonkrem i perioder med oppbluss
+D: Antibiotikatabletter ved hvert oppbluss av eksemet
+D: Hyppig vask med mild såpe for å fjerne bakterier og allergener fra huden
+D: Glutenfri og melkefri kost for alle barn med eksem
+D: Varme bad flere ganger daglig
+E: Huden hos barn med atopisk eksem slipper ut vann og slipper inn irriterende stoffer. Fet krem hver dag tetter barrieren, og kortisonkrem brukes i perioder når eksemet blusser opp.
+H: Fet krem hver dag, kortisonkrem ved oppbluss.
+M: Huden har svekket barrierefunksjon. Fet fuktighetskrem er grunnbehandling, og kortisonkrem brukes i korte perioder ved oppbluss. Unngå irriterende såper og ull.
+
+## anemi | SP tema 2 | -
+ID: barn-4d7dafc
+Q: Hva fører ofte til jernmangel hos barn i småbarnsalderen?
+V: Hvorfor får småbarn som drikker mye melk, ofte jernmangel?
+A: Mye kumelk og lite jernrik mat i kosten
+D: For mye D-vitamin fra tran og dråper
+D: Morsmelk som hemmer opptaket av jern
+D: Arvelig mangel på vitamin B12
+D: Fordi melk inneholder for mye jern
+E: Kumelk inneholder lite jern og metter barnet, så det spiser mindre jernrik mat. Samtidig vokser småbarn raskt og trenger mye jern.
+H: Mye kumelk hos småbarn gir jernmangel.
+M: Kumelk inneholder lite jern og kan hemme jernopptaket, og store mengder melk fortrenger jernrik mat. Rask vekst øker behovet. Behandles med jerntilskudd og kostråd.
+
+## - | SP tema 2 | -
+Q: Hvilke funn kan gi mistanke om leukemi hos et barn?
+V: Hvilke symptomer hos et barn bør utredes for leukemi?
+A: Blekhet, blåmerker, feber og skjelettsmerter som ikke går over
+D: Rennende nese, hoste og lett feber i noen dager
+D: Kløende utslett etter at barnet har fått nye klær
+D: Magesmerter som går over etter at barnet har hatt avføring
+D: Kløe i hodebunnen og lus
+E: Kreftcellene fyller beinmargen, så det blir for få normale blodceller. Barnet blir blekt (anemi), får blåmerker (lave blodplater) og feber (infeksjoner), og beinmargen gjør vondt.
+H: Blek, blåmerker, feber og beinsmerter hos barn: tenk leukemi.
+M: Leukemiceller fortrenger normal bloddannelse og gir anemi, lave blodplater og infeksjoner, og beinmargen gir smerter. Leukemi er den vanligste kreftformen hos barn, og rundt 90 % med akutt lymfatisk leukemi overlever i dag.
+
+## - | SP tema 2 | -
+Q: Hvorfor er nyfødte ekstra følsomme for mange legemidler?
+V: Hvorfor må legemiddeldoser til nyfødte vurderes ekstra nøye?
+A: Umoden lever og nyrer gjør at legemidler brytes ned og skilles ut langsommere
+D: De har mindre kroppsvann og derfor høyere konsentrasjon av alle legemidler
+D: Mageslimhinnen tar ikke opp legemidler i det første leveåret
+D: Blod-hjerne-barrieren er tettere enn hos voksne, så dosene må økes
+D: Fordi nyfødte tåler mer enn voksne per kilo
+E: Leveren og nyrene til nyfødte er ikke ferdig utviklet, så legemidler brytes ned og skilles ut saktere. Medisinen blir værende lenger i kroppen, og doser må tilpasses nøye.
+H: Nyfødte: umoden lever og nyrer gir mindre dose.
+M: Nyfødte har umodne leverenzymer, lav nyrefunksjon og relativt mer kroppsvann. Doser må derfor beregnes etter vekt og alder, og noen legemidler (f.eks. kodein) skal ikke gis til små barn.
+
+## - | SP tema 2 | -
+Q: Hva er en vanlig årsak til alvorlig feilmedisinering hos barn?
+V: Hva er en vanlig årsak til at barn får alvorlige doseringsfeil?
+A: Feil i doseberegning, for eksempel forveksling av mg og ml eller kommafeil
+D: At barn ofte kaster opp legemidlene før de rekker å virke
+D: At legemidler til barn alltid har lavere styrke enn de samme legemidlene til voksne
+D: At foreldre gir legemidlet til feil tid på døgnet
+D: At barn ikke liker smaken
+E: Barnedoser er små og regnes ut etter vekt, så et komma på feil sted eller forveksling av mg og ml kan gi ti ganger for mye. Dobbeltkontroll og riktige sprøyter forebygger feil.
+H: Barn: dobbeltsjekk mg, ml og komma.
+M: Doser til barn beregnes etter vekt, og en feil i komma, enhet eller sprøytestørrelse kan gi tidobbel dose. Bruk orale sprøyter merket for munnbruk, og dobbeltkontroll ved utregning.
+
+## - | SP tema 2 | -
+Q: Hvordan bør en mikstur gis til et lite barn?
+V: Hvordan gir du best mikstur til et lite barn?
+A: Med doseringssprøyte, litt om gangen inn i kinnet mens barnet sitter halvt oppreist
+D: Raskt bak i svelget, slik at barnet må svelge med en gang
+D: Blandet ut i en full tåteflaske med melk eller vann, slik at barnet ikke merker smaken
+D: Med en vanlig teskje fra kjøkkenskuffen for best nøyaktighet
+D: Mens barnet ligger flatt og gråter
+E: En doseringssprøyte gir nøyaktig dose. Når du gir litt om gangen inn mot kinnet mens barnet sitter halvt oppreist, svelger barnet trygt uten å sette det i halsen.
+H: Mikstur: sprøyte, litt om gangen, inn mot kinnet.
+M: Doseringssprøyte gir nøyaktig dose, og små porsjoner langs innsiden av kinnet reduserer faren for aspirasjon. I en full flaske får barnet ikke hele dosen hvis flasken ikke drikkes opp.
+
+## - | SP tema 2 | -
+Q: Hva er en ulempe med stikkpiller (suppositorier) til barn?
+V: Hvorfor kan stikkpiller gi usikker effekt hos barn?
+A: Opptaket fra endetarmen varierer, så effekten kan bli usikker
+D: Stikkpiller virker bare lokalt i endetarmen og ikke i resten av kroppen
+D: Stikkpiller kan ikke brukes når barnet har feber
+D: Stikkpiller gir alltid diaré hos barn under to år
+D: Fordi de alltid smelter før de settes inn
+E: Opptaket fra endetarmen er ujevnt, og barnet kan presse stikkpillen ut igjen. Derfor blir effekten mer usikker enn med mikstur.
+H: Stikkpille: ujevnt opptak og usikker effekt.
+M: Stikkpiller er nyttige ved oppkast eller når barnet ikke vil svelge, men absorpsjonen varierer, og barnet kan presse stikkpillen ut igjen.
+
+## - | SP tema 2 | -
+Q: Hvilken legemiddelgruppe brukes særlig mye av norske 15–16-åringer?
+V: Hvilke legemidler bruker norske ungdommer i 15–16-årsalderen mest?
+A: Reseptfrie smertestillende som paracetamol og ibuprofen
+D: Sovemidler på resept
+D: Antibiotika mot akne
+D: Sentralstimulerende midler mot ADHD og konsentrasjonsvansker
+D: Hjertemedisiner
+E: Mange ungdommer, særlig jenter, bruker paracetamol og ibuprofen ofte mot hodepine og menstruasjonssmerter. Midlene er lette å få tak i og oppleves som ufarlige.
+H: Ungdom bruker mye reseptfrie smertestillende.
+M: Mange ungdommer, særlig jenter, bruker reseptfrie smertestillende ofte mot hodepine og menstruasjonssmerter. Mulige årsaker er stress, lite søvn, lett tilgjengelighet og at det oppleves som ufarlig.
+
+## - | FV del 2 | -
+Q: Når bør det alltid tas urinprøve av et barn?
+V: I hvilken situasjon skal man alltid ta urinprøve av et barn?
+A: Ved feber uten kjent utgangspunkt
+D: Ved hoste og rennende nese uten feber
+D: Etter alle vaksiner i barnevaksinasjonsprogrammet
+D: Ved hver kontroll på helsestasjonen det første året
+D: Ved utslett etter solbading
+E: Urinveisinfeksjon hos små barn gir ofte bare feber og ingen tegn fra urinveiene. Når du ikke finner hvor feberen kommer fra, skal urinen derfor alltid undersøkes.
+H: Feber uten kjent årsak hos barn: ta urinprøve.
+M: Urinveisinfeksjon hos små barn gir ofte uspesifikke symptomer. Urinen undersøkes også ved gjentatte feberepisoder uten luftveissymptomer og ved mistanke om nyresykdom, metabolsk sykdom eller diabetes.
+
+## - | FV del 2 | -
+Q: Hva er riktig om urinprøve tatt med pose hos spedbarn?
+V: Hvordan tolkes en urinprøve fra pose hos et spedbarn?
+A: En negativ prøve gjør UVI lite sannsynlig, men en positiv prøve kan skyldes forurensning
+D: Prøven er den sikreste metoden for å påvise urinveisinfeksjon og bør brukes til dyrkning
+D: Prøven kan bare brukes hvis barnet har vært fastende i minst fire timer
+D: Prøven må alltid tas om kvelden, fordi kveldsurin er mest konsentrert
+D: En positiv prøve beviser alltid urinveisinfeksjon
+E: En urinpose sitter på huden, så bakterier fra huden kan komme i prøven. Er prøven negativ, er UVI lite sannsynlig. Er den positiv, kan det være forurensning, så en ren prøve trengs.
+H: Poseprøve: negativ er negativ, positiv må bekreftes.
+M: «Negativ er negativ»: posen egner seg til å utelukke UVI, men ikke til dyrkning ved mistanke om infeksjon. Da brukes ren midtstrømsprøve (f.eks. med Quick-Wee), kateterprøve eller blærepunksjon.
+
+## - | FV del 2 | -
+Q: Hva er Quick-Wee-metoden for urinprøve hos spedbarn?
+V: Hvordan får man et spedbarn til å tisse med Quick-Wee-metoden?
+A: Forsiktig stryking over blæren med en kompress dyppet i kaldt vann for å utløse vannlating
+D: Kateterisering med et tynt engangskateter etter at det er gitt lokalbedøvende gel i urinrøret
+D: En pose som tapes over kjønnsorganet og fjernes når barnet har tisset
+D: Punksjon av blæren med en tynn nål gjennom bukveggen
+D: Ved å gi barnet mye å drikke og vente i to timer
+E: Når du stryker forsiktig over blæren med en kald, våt kompress, får spedbarnet lyst til å tisse. Da kan du fange en ren midtstrømsprøve uten kateter eller nål.
+H: Kald kompress over blæren får spedbarnet til å tisse.
+M: Kald stimulering over blæren utløser vannlating, slik at man kan fange en ren midtstrømsprøve uten invasivt inngrep.
+
+## - | FV del 2 | -
+Q: Hvilket funn på urinstiks gir sterkest mistanke om urinveisinfeksjon hos barn?
+V: Hvilket urinstiks-svar taler mest for urinveisinfeksjon hos barn?
+A: Positiv nitritt
+D: Spor av protein
+D: Positiv glukose
+D: Lav egenvekt
+D: Positiv ketoner
+E: Nitritt dannes når bakterier i urinen omdanner nitrat, og det skjer nesten bare ved infeksjon. Positiv nitritt er derfor et sterkt tegn på UVI, men negativ nitritt utelukker det ikke.
+H: Positiv nitritt = sterk mistanke om UVI.
+M: Bare rundt halvparten av barn med UVI er nitrittpositive, men det er få falske positive. Leukocytter ≥ 3+ gjør UVI sannsynlig. Sikker diagnose krever dyrking av en god prøve.
+
+## - | FV del 2 | -
+Q: Hvordan kan en øvre urinveisinfeksjon (pyelonefritt) arte seg hos spedbarn?
+V: Hvordan kan nyrebekkenbetennelse vise seg hos et spedbarn?
+A: Med uspesifikke tegn som oppkast, mistrivsel og irritabilitet, og feber kan mangle
+D: Alltid med tydelige flankesmerter, svie ved vannlating og høy feber, slik som hos voksne
+D: Med blod i urinen som første og eneste tegn på sykdommen
+D: Med hoste og pipelyder ved utånding på grunn av påvirket mellomgulv
+D: Med kraftige smerter i begge flanker som barnet peker på
+E: Spedbarn viser sjelden tydelige tegn på urinveisinfeksjon. De kan bare kaste opp, spise dårlig og være irritable, og noen ganger mangler feberen.
+H: Spedbarn med UVI kan bare være slappe og kaste opp.
+M: Hos større barn gir pyelonefritt oftest feber over 38,5 °C. Spedbarn kan få symptomer på sepsis uten tydelige tegn fra urinveiene.
+
+## - | FV del 2 | -
+Q: Når bør et barn med urinveisinfeksjon få ultralyd av urinveiene?
+V: Når er ultralyd av urinveiene aktuelt hos barn med urinveisinfeksjon?
+A: Ved gjentatte eller alvorlige infeksjoner, for eksempel med sepsis
+D: Ved hver urinveisinfeksjon, før første dose antibiotika gis
+D: Når barnet er over ti år og kan samarbeide om undersøkelsen
+D: Når urinstiksen viser positiv nitritt
+D: Aldri hos barn under ett år
+E: Gjentatte eller alvorlige urinveisinfeksjoner kan skyldes en medfødt feil som hindrer urinen i å renne fritt. Ultralyd kan finne slike feil.
+H: Gjentatte eller alvorlige UVI hos barn: ultralyd.
+M: Ultralyd kan påvise utvidet nyrebekken eller urinleder og misdannelser som disponerer for nye infeksjoner og nyreskade.
+
+## - | FV del 2 | -
+Q: En 6-åring har rosa urin og hevelse rundt øynene to uker etter en halsbetennelse. Hva er mest sannsynlig?
+V: Et barn får mørk urin, hovne øyelokk og høyt blodtrykk etter en halsbetennelse. Hva tenker du?
+A: Glomerulonefritt etter streptokokkinfeksjon
+D: Nefrotisk syndrom av typen «minimal change»
+D: Nyrestein som sitter fast i urinlederen
+D: Urinveisinfeksjon med E. coli
+D: Leversvikt etter paracetamol
+E: Et par uker etter en streptokokk-halsbetennelse kan immunforsvaret gi betennelse i nyrenes filter. Det lekker blod (rosa urin), og kroppen holder på vann, som ses som hevelse rundt øynene.
+H: Rosa urin + hovne øyne etter halsbetennelse = glomerulonefritt.
+M: Postinfeksiøs glomerulonefritt gir blod og noe protein i urinen, ødem (først rundt øyne og ankler) og ofte høyt blodtrykk. Behandlingen er oftest å vente, med saltfattig kost, væskerestriksjon og blodtrykksbehandling.
+
+## - | FV del 2 | -
+Q: Hvilke funn kjennetegner nefrotisk syndrom hos barn?
+V: Hvilke funn passer med nefrotisk syndrom hos et barn?
+A: Stor proteinuri, lavt albumin i blodet og ødemer
+D: Synlig blod i urinen, høyt blodtrykk og feber
+D: Sukker i urinen, stor tørste og vekttap
+D: Leukocytter og nitritt i urinen og svie
+D: Lavt blodsukker og kramper
+E: Ved nefrotisk syndrom lekker nyrene store mengder protein ut i urinen. Albumin i blodet faller, og væske siver ut i vevet og gir hevelse, ofte først rundt øynene.
+H: Mye protein i urinen + lavt albumin + ødem = nefrotisk syndrom.
+M: Protein ≥ 3+ på stiks og albumin < 25 g/l. Oftest «minimal change» (ca. 90 %). Behandles med prednisolon i fire uker og saltfattig kost.
+
+## - | FV del 2 | -
+Q: Hva er viktig når du måler blodtrykk hos barn?
+V: Hva må du huske når du måler blodtrykket til et barn?
+A: Mansjetten må dekke minst 2/3 av overarmen, og verdien tolkes etter alder, kjønn og høyde
+D: Voksenmansjett brukes alltid, fordi små mansjetter gir for lave verdier hos barn over to år
+D: Blodtrykket måles helst mens barnet gråter, så verdien blir mer stabil
+D: Grenseverdiene er de samme som hos voksne fra barnet er seks år
+D: At blodtrykket alltid måles på leggen
+E: For liten mansjett gir falskt høyt blodtrykk, og for stor gir falskt lavt. Mansjetten må dekke minst to tredeler av overarmen, og verdien sammenlignes med normalen for barnets alder og høyde.
+H: Riktig mansjett, rolig barn, tolk etter alder.
+M: For liten mansjett gir falskt høye verdier, for stor gir falskt lave. Urolige og redde barn gir også feilkilder, så målingen gjentas i ro.
+
+## - | FV del 2 | -
+Q: Hva kjennetegner infantile spasmer?
+V: Hva er typisk for infantile spasmer?
+A: En alvorlig krampesykdom som oftest debuterer ved 3–7 måneders alder
+D: Godartede kramper som utløses av feber over 38 °C hos barn i barnehagealder
+D: Pustestopp utløst av gråt eller sinne hos småbarn
+D: Kramper som bare kommer i søvn hos tenåringer
+D: Ufarlige rykninger i søvn hos nyfødte
+E: Infantile spasmer er en alvorlig form for epilepsi som starter hos spedbarn, oftest ved 3–7 måneders alder. Den kan skade utviklingen, så tidlig behandling er viktig.
+H: Infantile spasmer: alvorlig epilepsi hos spedbarn. Det haster.
+M: Infantile spasmer gir stor risiko for utviklingshemming og autismespekterforstyrrelser. Årsak finnes hos ca. 60 % (f.eks. oksygenmangel ved fødsel, hypoglykemi, hjerneinfarkt). Tidlig behandling gir trolig bedre prognose.
+
+## - | FV del 2 | -
+Q: Hva er et affektanfall hos et småbarn?
+V: Hva skjer ved et affektanfall?
+A: Et ikke-epileptisk anfall der barnet holder pusten etter gråt eller sinne
+D: Et epileptisk anfall som utløses av feber over 38 °C hos barn under fem år
+D: Et psykotisk anfall som rammer barn under tre år
+D: Et anfall med lavt blodsukker hos småbarn etter lang tids faste
+D: Barnet får høy feber og kramper
+E: Ved affektanfall gråter barnet eller blir sint, holder så pusten og kan bli blått eller slapt et øyeblikk. Det kommer alltid etter en utløsende situasjon og er ufarlig.
+H: Affektanfall: gråt eller sinne først, så pustestans. Ufarlig.
+M: Affektanfall er ufarlige og går over av seg selv. De utløses alltid av en situasjon som smerte, sinne eller skrekk, noe som skiller dem fra epilepsi.
+
+## - | FV del 2; PS oppg. 5 | -
+Q: Hvorfor rammer Duchennes muskeldystrofi nesten bare gutter?
+V: Hvorfor blir nesten bare gutter syke av Duchennes muskeldystrofi?
+A: Sykdommen er X-bundet recessiv, så gutter med ett sykt X-kromosom blir syke
+D: Testosteron bryter ned muskelfibrene hos gutter i puberteten
+D: Sykdommen er autosomalt dominant, men jenter med genfeilen dør før fødselen
+D: Sykdommen smitter mellom gutter gjennom kontaktidrett
+D: Fordi jenter har sterkere muskler
+E: Genet sitter på X-kromosomet. Jenter har to X, så et friskt X dekker over feilen. Gutter har bare ett X, så ett sykt gen er nok til å gi sykdom.
+H: X-bundet recessiv: gutter blir syke, mødre er bærere.
+M: Genet for proteinet dystrofin sitter på X-kromosomet. Mødre er oftest friske bærere, men har økt risiko for hjertesykdom. Med kortison og pustestøtte lever de fleste til voksen alder.
+
+## - | FV del 2 | -
+Q: Hva bør vektlegges ved vurdering av grovmotorisk utvikling hos småbarn?
+V: Hvilket funn i grovmotorikken bør særlig følges opp hos små barn?
+A: Tydelige asymmetrier, for eksempel at barnet bare bruker én side av kroppen
+D: At barnet aker på rumpa i stedet for å krabbe
+D: At barnet begynner å gå først ved 16 måneders alder, noe som alltid skal utredes
+D: At barnet er litt slapt i muskulaturen, slik en av foreldrene var
+D: At barnet går på tå i noen uker når det lærer å gå
+E: Barn utvikler seg i ulikt tempo, og sen gange kan være normalt. Men hvis barnet bare bruker én side av kroppen, kan det være tegn på hjerneskade og må undersøkes.
+H: Asymmetri hos småbarn er et varseltegn.
+M: Det er stor normalvariasjon, og rumpeaking, sen gange og noe hypotoni kan være familiært. Asymmetri og tidlig sidepreferanse kan tyde på hjerneskade. For språk legges mest vekt på ordforståelse.

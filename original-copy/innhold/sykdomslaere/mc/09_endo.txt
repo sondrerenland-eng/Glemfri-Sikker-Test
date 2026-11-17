@@ -1,0 +1,265 @@
+@topic endo
+
+## diabetes | 401-V26s oppg. 1; 401-V26 oppg. 3 | s. 387–389
+Q: Hva er årsaken til diabetes type 1?
+V: Hva skjer i bukspyttkjertelen ved diabetes type 1?
+A: Autoimmun ødeleggelse av betacellene i bukspyttkjertelen
+D: Insulinresistens i muskel- og fettvev på grunn av overvekt
+D: Mangel på ADH fra hypofysens baklapp etter hodeskade
+D: For høy produksjon av kortisol i binyrebarken
+D: Gallestein blokkerer utførselsgangen fra bukspyttkjertelen
+E: Ved diabetes type 1 angriper immunforsvaret betacellene i bukspyttkjertelen, som lager insulin. Når de fleste er ødelagt, lager kroppen nesten ikke insulin, og pasienten må ha insulin resten av livet.
+H: Type 1 = autoimmun, insulinet mangler.
+M: Diabetes debuterer når omtrent 80–90 % av betacellene er ødelagt. Pasienten får absolutt insulinmangel og trenger insulin resten av livet.
+
+## diabetes | 401-V26s oppg. 1 | s. 387–389
+Q: Hvilke symptomer er typiske ved debut av diabetes type 1?
+V: Hvilke plager får typisk et barn som er i ferd med å utvikle diabetes type 1?
+A: Stor urinmengde, mye tørste, vekttap og tretthet
+D: Vektøkning, kuldefølelse og forstoppelse
+D: Hviletremor og stivhet
+D: Høyt blodtrykk og hodepine
+D: Kløende utslett og hevelse i ansiktet
+E: Når blodsukkeret blir høyt, lekker sukker ut i urinen og drar vann med seg, så pasienten tisser mye og blir tørst. Uten insulin kan ikke cellene bruke sukkeret, så kroppen bryter ned fett og muskler, og vekten faller.
+H: Tisser mye, tørst, vekttap og trøtt: mål blodsukkeret.
+M: Når blodsukkeret overstiger nyrenes terskel, skilles glukose ut i urinen og drar vann med seg. Uten insulin brytes fett og muskler ned, og pasienten går ned i vekt.
+
+## diabetes | 401-V26s oppg. 2 | -
+Q: Hva skjer ved diabetisk ketoacidose?
+V: Hva er sykdomsmekanismen bak diabetisk ketoacidose?
+A: Insulinmangel gir ketonsyrer, acidose, høyt blodsukker og væsketap
+D: For mye insulin gir lavt blodsukker, svette og kramper
+D: Høyt blodsukker uten ketoner hos eldre med type 2-diabetes
+D: Melkesyre hoper seg opp i musklene etter hard trening
+D: Nyrene skiller ut for mye bikarbonat etter et infarkt
+E: Uten insulin kommer ikke sukkeret inn i cellene, så kroppen forbrenner fett og lager ketonsyrer. Blodet blir surt, og det høye sukkeret drar med seg mye vann i urinen, så pasienten blir dehydrert.
+H: Ketoacidose: høyt sukker + syre + dehydrering.
+M: Tegn er Kussmauls respirasjon, acetonlukt, oppkast, magesmerter og nedsatt bevissthet. Behandlingen er væske, insulin og kaliumtilskudd.
+
+## diabetes | 401-V26s oppg. 2 | -
+Q: Ved hvilken diabetesform opptrer ketoacidose typisk?
+V: Hvilken pasient er mest utsatt for diabetisk ketoacidose?
+A: Diabetes type 1
+D: Diabetes type 2 behandlet med tabletter
+D: Svangerskapsdiabetes
+D: Diabetes insipidus
+D: Prediabetes
+E: Selv litt insulin bremser fettforbrenningen og ketondannelsen. De fleste med type 2 har fortsatt noe insulin, så ketoacidose er typisk for type 1, der insulinet mangler helt.
+H: Ketoacidose = type 1. Hyperosmolær tilstand = type 2.
+M: Ved type 2 er det oftest nok insulin til å hemme ketondannelsen. Der ses heller en hyperosmolær tilstand med svært høyt blodsukker og uttalt dehydrering.
+
+## diabetes; acidose | 401-V26s oppg. 2 | -
+Q: Hvorfor puster en pasient med ketoacidose dypt og raskt?
+V: Hva er hensikten med Kussmaul-respirasjon ved ketoacidose?
+A: For å blåse ut CO2 og kompensere for den metabolske acidosen
+D: Fordi lungene er fylt med væske på grunn av hjertesvikt
+D: Fordi pasienten har et samtidig astmaanfall
+D: Fordi blodsukkeret er for lavt og hjernen mangler energi og oksygen
+D: For å få inn mer oksygen fordi hemoglobinet er lavt
+E: Ketonsyrene gjør blodet surt. Kroppen prøver å kvitte seg med syre ved å puste ut mer CO2, så pasienten puster dypt og raskt. Pusten kan lukte aceton, som neglelakkfjerner.
+H: Dyp, rask pust + acetonlukt: tenk ketoacidose.
+M: Dette kalles Kussmauls respirasjon. Acetonlukten fra pusten skyldes ketonlegemer.
+
+## diabetes | 401-V26 oppg. 3 | -
+Q: Hva kjennetegner diabetes type 2?
+V: Hva er sykdomsmekanismen ved diabetes type 2?
+A: Insulinresistens og gradvis sviktende insulinproduksjon
+D: Autoimmun ødeleggelse av alle betacellene allerede i barneårene
+D: Total insulinmangel helt fra diagnosetidspunktet
+D: Mangel på ADH, som gir store mengder fortynnet urin
+D: For mye glukagon fra alfacellene som eneste årsak
+E: Ved type 2 lager kroppen insulin, men cellene reagerer dårlig på det (insulinresistens). Bukspyttkjertelen prøver å lage mer, men blir etter hvert sliten, og blodsukkeret stiger.
+H: Type 2 = insulinresistens + sliten bukspyttkjertel.
+M: I tillegg slipper bukspyttkjertelen ut for mye glukagon, og leveren lager mer glukose enn kroppen trenger. Det høye blodsukkeret har altså to kilder: for lite insulinvirkning og for mye glukagon.
+
+## diabetes | 401-V26 oppg. 4 | -
+Q: Hvorfor har mange med diabetes type 2 allerede komplikasjoner når diagnosen stilles?
+V: Hvorfor har mange allerede øyeskader eller nyreskader når diabetes type 2 oppdages?
+A: Snikende debut gjør at høyt blodsukker har skadet karene i mange år
+D: Type 2-diabetes starter alltid med en alvorlig ketoacidose
+D: Komplikasjonene skyldes bivirkninger av tablettbehandlingen
+D: Type 2-diabetes debuterer nesten alltid i barneårene
+D: Pasientene har ofte arvet skadene fra foreldrene sine
+E: Moderat høyt blodsukker gir lite plager, så type 2 kan gå uoppdaget i mange år. I mellomtiden skader sukkeret blodårene, så mange har komplikasjoner allerede når diagnosen stilles.
+H: Type 2 er stille, men skader karene i mellomtiden.
+M: Moderat høyt blodsukker gir få plager, men skader små og store kar over tid. Derfor måles HbA1c hos personer med risikofaktorer.
+
+## diabetes | 401-V26 oppg. 4 | -
+Q: Hva er førstevalg i behandlingen av diabetes type 2?
+V: Hva er vanligvis første behandling når diabetes type 2 oppdages?
+A: Livsstilsendringer, ofte sammen med metformin
+D: Insulin fra første dag hos alle pasienter
+D: Kortison for å dempe betennelsen i bukspyttkjertelen
+D: Levotyroksin for å øke forbrenningen
+D: Insulinpumpe og glukagon
+E: Grunnmuren er sunnere kost, mer aktivitet og vektnedgang, som gjør cellene mer følsomme for insulin. Metformin er som regel første tablett.
+H: Type 2: livsstil først, så metformin.
+M: Kost, fysisk aktivitet og vektnedgang er grunnmuren. Metformin er første legemiddel, og senere legges andre midler og eventuelt insulin til. Blodtrykk og kolesterol behandles også.
+
+## diabetes | 401-V26 oppg. 4 | -
+Q: Hvordan virker metformin?
+V: Hvilken virkning har metformin ved diabetes type 2?
+A: Det reduserer leverens glukoseproduksjon og bedrer insulinfølsomheten
+D: Det får betacellene til å skille ut mer insulin etter måltider
+D: Det inneholder insulin som tas opp gjennom tarmen
+D: Det øker utskillelsen av glukose i urinen via nyrene
+D: Det forsinker opptaket av karbohydrater i tarmen
+E: Metformin får leveren til å lage mindre sukker og gjør cellene mer følsomme for insulin. Det gir sjelden lavt blodsukker alene, men bør pauses ved dehydrering og alvorlig nyresvikt.
+H: Metformin: mindre sukker fra leveren.
+M: Metformin gir sjelden lavt blodsukker alene. Det bør pauses ved dehydrering og alvorlig nyresvikt på grunn av risiko for laktacidose. SGLT2-hemmere øker utskillelsen av glukose i urinen.
+
+## diabetes | K-V26 oppg. 8 | s. 394–396
+Q: Hvilke av disse er mikrovaskulære senkomplikasjoner ved diabetes?
+V: Hvilke senkomplikasjoner ved diabetes skyldes skade på de små blodårene?
+A: Retinopati, nefropati og nevropati (øyne, nyrer og nerver)
+D: Hjerteinfarkt, hjerneslag og perifer arteriell karsykdom i bena
+D: Ketoacidose og lavt blodsukker (hypoglykemi)
+D: Urinveisinfeksjoner og soppinfeksjoner i huden
+D: Leddgikt, astma og migrene
+E: Høyt blodsukker skader de minste blodårene i øyne, nyrer og nerver. Det kan gi synstap, nyresvikt og nummenhet i føttene. Store blodårer skades også og gir infarkt og hjerneslag.
+H: Mikro = øyne, nyrer, nerver. Makro = hjerte, hjerne, bein.
+M: Mikrovaskulære skader rammer små kar. Makrovaskulære komplikasjoner skyldes aterosklerose i store kar og gir hjerteinfarkt, hjerneslag og perifer karsykdom.
+
+## diabetes | K-V26 oppg. 8 | s. 394–396
+Q: Hvorfor kan en person med diabetes få hjerteinfarkt uten typiske brystsmerter?
+V: Hvorfor kan et hjerteinfarkt hos en diabetiker vise seg bare som tungpust og uvelhet?
+A: Autonom nevropati kan svekke smerteopplevelsen fra hjertet
+D: Personer med diabetes får sjelden eller aldri aterosklerose
+D: Insulin virker smertestillende og demper brystsmerter
+D: Hjertet hos diabetikere har færre smertereseptorer fra fødselen
+D: Høyt blodsukker gjør hjertemuskelen motstandsdyktig mot iskemi
+E: Høyt blodsukker kan skade nervene som sender smertesignaler fra hjertet. Da kan et infarkt komme uten brystsmerter, bare som tungpust, slapphet eller kvalme.
+H: Diabetiker med uforklart slapphet eller tungpust: ta EKG.
+M: Stumme infarkter med tungpust, slapphet eller kvalme er vanligere ved diabetes. Lav terskel for EKG og troponin er derfor viktig.
+
+## diabetes | - | -
+Q: Hva er typiske symptomer på lavt blodsukker (hypoglykemi)?
+V: Hvilke tegn tyder på føling?
+A: Svette, skjelving, hjertebank og sult, senere forvirring
+D: Stor urinmengde, mye tørste og vekttap over uker
+D: Acetonlukt fra pusten og dyp, rask respirasjon
+D: Kuldefølelse, vektøkning, forstoppelse og tørr hud over uker
+D: Rød, varm hud og langsom puls
+E: Når blodsukkeret faller, slipper kroppen ut adrenalin: svette, skjelving, hjertebank og sult. Faller det mer, får hjernen for lite sukker, og pasienten blir forvirret og kan bli bevisstløs.
+H: Først svette og skjelving, så forvirring. Gi sukker.
+M: Symptomene fra stresshormonene kommer først, deretter symptomer fra hjernen. Våkne pasienter får sukker gjennom munnen, mens bevisstløse får glukose intravenøst eller glukagon.
+
+## diabetes | 401-V26s oppg. 1 | -
+Q: Hvorfor har mange med langvarig diabetes type 1 vanskeligere for å rette opp et lavt blodsukker?
+V: Hvorfor blir føling ofte vanskeligere å komme seg ut av etter mange år med diabetes type 1?
+A: Glukagonresponsen svikter når den lokale insulinen forsvinner
+D: Leveren slutter helt å lagre glykogen etter mange års diabetes
+D: De produserer for mye glukagon, som motvirker sukkeret
+D: De har for mye kortisol, som hemmer leverens glukose
+D: Insulinet hoper seg opp i musklene og frigjøres om natten
+E: Glukagon er hormonet som hever blodsukkeret. Ved langvarig type 1 slutter glukagoncellene å reagere riktig på lavt blodsukker, så kroppens egen nødbrems mot lavt sukker blir svakere.
+H: Langvarig type 1: svakere forsvar mot lavt blodsukker.
+M: Glukagoncellene trenger intakte betaceller for å reagere riktig på lavt blodsukker. Uten glukagonrespons blir det vanskeligere å få blodsukkeret opp igjen.
+
+## diabetes | 401-V26s oppg. 1 | -
+Q: Hva er riktig om insulinbehandling?
+V: Hvordan brukes ulike insulintyper ved diabetes type 1?
+A: Hurtigvirkende insulin til måltider, langtidsvirkende for døgnbehovet
+D: Alle insulintyper virker like lenge og kan byttes fritt
+D: Langtidsvirkende insulin gis bare når blodsukkeret er lavt
+D: Insulin tas som tablett, men bare til måltidene
+D: Hurtigvirkende insulin gis bare om natten
+E: Kroppen trenger litt insulin hele døgnet og en ekstra dose når vi spiser. Langtidsvirkende insulin dekker grunnbehovet, og hurtigvirkende tas til måltidene. Insulin må gis som sprøyte fordi det fordøyes i magen.
+H: Langtidsvirkende = grunnbehov. Hurtigvirkende = måltid.
+M: Type 1-diabetes behandles ofte med et basal-bolus-opplegg eller insulinpumpe. Insulin må gis som sprøyte fordi det brytes ned i mage-tarmkanalen. Hovedbivirkningen er lavt blodsukker.
+
+## - | 401-V26s oppg. 3 | s. 382
+Q: Hva skiller primær binyrebarksvikt (Addisons sykdom) fra sekundær binyrebarksvikt?
+V: Hvorfor har pasienter med Addisons sykdom ofte høyt kalium, mens kalium er normalt ved sekundær binyrebarksvikt?
+A: Primær gir mangel på kortisol og aldosteron; sekundær gir bare kortisolmangel
+D: Primær skyldes langvarig kortisonbehandling, mens sekundær skyldes autoimmunitet
+D: Sekundær gir aldosteronmangel med høyt kalium, mens primær gir normalt kalium
+D: Primær gir lavt ACTH i blodet, mens sekundær gir høyt ACTH
+D: Primær gir bare aldosteronmangel; sekundær gir bare kortisolmangel
+E: Ved primær svikt (Addison) er selve binyrebarken ødelagt, så både kortisol og aldosteron mangler. Ved sekundær svikt er det hypofysen som ikke sender signal (ACTH), og da er det bare kortisol som mangler.
+H: Primær = kortisol og aldosteron mangler. Sekundær = bare kortisol.
+M: Vanligste årsak til primær svikt er autoimmun ødeleggelse av binyrebarken. Vanligste årsak til sekundær svikt er langvarig kortisonbehandling som hemmer ACTH.
+
+## - | 401-V26s oppg. 3 | s. 382
+Q: Hvorfor skal ikke langvarig kortisonbehandling stoppes brått?
+V: En pasient har brukt prednisolon i månedsvis. Hvorfor må dosen trappes ned gradvis?
+A: Egen kortisolproduksjon er hemmet, så stans kan gi binyrebarksvikt
+D: Det gir alltid svært høyt blodsukker og ketoacidose i løpet av få dager
+D: Det gir raskt farlig høyt blodtrykk og fare for hjerneslag
+D: Kortison er vanedannende på samme måte som opioider
+D: Leveren trenger tid til å bryte ned resten av legemidlet
+E: Når kroppen får kortison utenfra i lang tid, slutter binyrene å lage sitt eget og skrumper. Stoppes behandlingen brått, mangler kroppen kortisol. Derfor må dosen trappes ned gradvis.
+H: Langvarig kortison: trapp ned, ikke stopp brått.
+M: Kortison hemmer ACTH, og binyrebarken skrumper. Dosen må trappes ned gradvis, og ved stress som infeksjon eller operasjon kan pasienten trenge ekstra dose.
+
+## - | 401-V26 oppg. 12 | -
+Q: Hvilke symptomer er typiske ved lavt stoffskifte (hypotyreose)?
+V: Hvilket symptombilde passer med for lite tyroksin?
+A: Tretthet, kuldefølelse, vektøkning, forstoppelse og langsom puls
+D: Varmeintoleranse, vekttap, diaré, hjertebank og skjelving
+D: Stor urinmengde, mye tørste og vekttap over noen uker
+D: Hviletremor, stivhet og langsomme bevegelser i én arm
+D: Utstående øyne, uro og søvnløshet
+E: Stoffskiftehormonet er kroppens gasspedal. Når det mangler, går alt saktere: pasienten blir trøtt, fryser, legger på seg, får treg mage og langsom puls.
+H: Lavt stoffskifte = alt går saktere.
+M: Lavt stoffskifte bremser de fleste kroppsfunksjoner. Hos eldre kan det ligne depresjon eller demens.
+
+## - | 401-V26 oppg. 12 | -
+Q: Hva er vanligste årsak til hypotyreose i Norge, og hvordan behandles den?
+V: Hva er den vanligste årsaken til lavt stoffskifte her i landet, og hvilken behandling gis?
+A: Autoimmun tyreoiditt (Hashimoto), behandlet med levotyroksin
+D: For mye jod i kosten, behandlet med radioaktivt jod
+D: Hypofysesvulst, behandlet med kortison og kirurgi
+D: Virusinfeksjon i skjoldbruskkjertelen, behandlet med antivirale midler
+D: Jodmangel, behandlet med jodtabletter
+E: Ved Hashimoto angriper immunforsvaret skjoldbruskkjertelen, så den lager for lite hormon. Behandlingen er å erstatte hormonet med tabletter (levotyroksin), justert etter TSH.
+H: Hashimoto gir for lite hormon og behandles med levotyroksin.
+M: Ved primær hypotyreose er TSH høy og fritt T4 lav, fordi hypofysen prøver å stimulere en sviktende kjertel. Levotyroksin doseres etter TSH.
+
+## - | - | -
+Q: Hvilke funn passer med høyt stoffskifte (hypertyreose), for eksempel Graves sykdom?
+V: Hvilke symptomer passer med Graves sykdom?
+A: Høy puls, vekttap, varmeintoleranse og skjelving
+D: Lav puls, kuldefølelse, vektøkning og uttalt tretthet
+D: Lavt blodsukker, svette og kramper om natten
+D: Langsom puls, forstoppelse og tørr hud
+D: Tørr hud og hårtap med vektøkning
+E: Høyt stoffskifte er som å trykke gasspedalen i bånn: høy puls, vekttap, svetting, varmeintoleranse og skjelving. Ved Graves sykdom kan øynene også bli utstående.
+H: Høyt stoffskifte = alt går fortere.
+M: Ved Graves stimulerer antistoffer TSH-reseptoren. TSH er lav og fritt T4/T3 høyt. Utstående øyne er typisk for Graves.
+
+## diabetes | - | -
+Q: Hva viser HbA1c?
+V: Hva forteller HbA1c om blodsukkeret?
+A: Gjennomsnittlig blodsukker de siste 2–3 månedene
+D: Blodsukkeret akkurat nå
+D: Hvor mye insulin bukspyttkjertelen lager
+D: Om pasienten har ketoner i blodet
+D: Laveste blodsukker det siste døgnet
+E: Sukker fester seg til hemoglobinet i de røde blodcellene, og cellene lever i omtrent tre måneder. HbA1c viser derfor gjennomsnittet av blodsukkeret de siste 2–3 månedene, ikke bare i dag.
+H: HbA1c = blodsukkerets karakterkort for 2–3 måneder.
+M: Glukose binder seg til hemoglobin i de røde blodcellene, som lever i omtrent 120 dager. HbA1c brukes både til diagnose og til å følge behandlingen av diabetes.
+
+## diabetes | - | -
+Q: Hva kjennetegner hyperosmolær hyperglykemisk tilstand?
+V: Hva er typisk for hyperosmolær hyperglykemisk tilstand (HHS)?
+A: Svært høyt blodsukker og uttalt dehydrering ved type 2-diabetes
+D: Lavt blodsukker med svette, skjelving og forvirring
+D: Ketoacidose med acetonlukt hos unge med type 1-diabetes
+D: Normalt blodsukker og store mengder fortynnet urin
+D: Høyt blodsukker uten dehydrering hos barn
+E: Ved type 2 er det litt insulin, så det blir ikke ketoacidose, men blodsukkeret kan stige svært høyt over flere dager. Sukkeret drar ut store mengder vann, og pasienten blir sterkt dehydrert og forvirret.
+H: Type 2 + svært høyt sukker + dehydrering: hyperosmolær tilstand.
+M: Tilstanden utvikler seg over dager med økende tørste, stor urinmengde og etter hvert forvirring. Behandlingen er væske, insulin og korrigering av elektrolytter. Dødeligheten er høyere enn ved ketoacidose.
+
+## - | 401-V26s oppg. 3 | s. 382
+Q: Hvilke funn kan ses ved Addisons sykdom (primær binyrebarksvikt)?
+V: Hvilket bilde passer med primær binyrebarksvikt?
+A: Tretthet, vekttap, lavt blodtrykk, saltsug og mørkere hud
+D: Vektøkning, høyt blodtrykk, månefjes og blårøde strekkmerker
+D: Høyt blodsukker, stor urinmengde og mye tørste
+D: Høy puls, skjelving, vekttap og varmeintoleranse
+D: Hodepine, synsforstyrrelser og melkeutskillelse fra brystene
+E: Uten aldosteron mister kroppen salt og vann: lavt blodtrykk, lavt natrium og saltsug. Uten kortisol blir pasienten trøtt og går ned i vekt. Høy ACTH gjør huden mørkere.
+H: Addison: lavt blodtrykk, saltsug, mørk hud og høyt kalium.
+M: Mangel på kortisol og aldosteron gir lavt blodtrykk, lavt natrium og høyt kalium. Høy ACTH stimulerer pigmentering av huden. Vektøkning, høyt blodtrykk og månefjes passer med for mye kortisol (Cushing).

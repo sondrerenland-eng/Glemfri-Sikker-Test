@@ -1,0 +1,231 @@
+## lunge-afa95d3
+V: Hvilke tegn betyr at et astmaanfall er livstruende?
+D+: Høy puls som blir normal etter én inhalasjon
+
+## lunge-6f92fd9
+V: Hvor i luftveiene oppstår henholdsvis piping og stridor?
+D+: Piping kommer fra nesen, stridor fra bronkiolene
+
+## lunge-931ac3f
+V: Hvorfor sikter man mot lavere oksygenmetning hos noen KOLS-pasienter?
+D+: Fordi høy metning gir lungebetennelse
+
+## lunge-52bb9e3
+V: Hvilket spirometrifunn passer med KOLS?
+D+: FEV1/FVC over 0,8 og normale lungevolumer
+
+## lunge-c9fd902
+V: Hvilke symptomer passer best med lungebetennelse forårsaket av bakterier?
+D+: Kløe i øynene og rennende nese om våren
+
+## lunge-5e36469
+V: Hvilke pasienter får lettest lungebetennelse av mat eller oppkast som havner i lungene?
+D+: Personer som spiser mye krydret mat
+
+## lunge-747fa83
+V: Hvilke symptomer bør få deg til å mistenke lungeemboli?
+D+: Feber over 40 °C og frysninger i flere uker
+
+## lunge-1aa7f7f
+V: Hva skjer ved en trykkpneumothorax?
+D+: Luft i bukhulen presser opp mellomgulvet
+
+## lunge-5f0b856
+V: Hvilken pasient passer best med spontan pneumothorax?
+D+: Eldre kvinner med beinskjørhet
+
+## lunge-60de436
+V: Hva er forskjellen på respirasjonssvikt type 1 og type 2?
+D+: Type 1 gir alltid lavere metning enn type 2
+
+## lunge-b77a815
+V: Hvilken risikofaktor forklarer flest tilfeller av lungekreft?
+D+: Mangel på vitamin D
+
+## lunge-a655440
+V: Hva skjer ved obstruktiv søvnapné?
+D+: Pasienten puster for fort om natten og får lav CO2
+
+## lunge-69ddf77
+V: Hvilke funn ved undersøkelse passer med pleuraeffusjon?
+D+: Knatrelyder over hele lungefeltet og skummende oppspytt
+
+## lunge-5037abe
+V: Hva kjennetegner slagbryst (flail chest)?
+D+: En brystvegg som er helt stiv og ikke beveger seg
+
+## lunge-c291b7e
+V: En pasient fra en brann er forvirret, men har SpO2 99 %. Hvorfor kan metningen lure deg?
+D+: Fordi røyk gjør at måleren viser for lav verdi
+
+## lunge-a091b1f
+V: Hvordan bør en våken pasient med akutt tungpust helst sitte?
+D+: Halvliggende med bena høyt hevet
+
+## lunge-04a9159
+V: Hvordan hjelper CPAP pasienten med akutt lungeødem?
+D+: Det senker blodtrykket ved å gi vanndrivende i luften
+
+## lunge-f5cf986
+V: Hva er nytten av leppepust for en pasient med KOLS?
+D+: Det gjør at pasienten trenger mindre medisin
+
+## lunge-66d0e5a
+V: Hvilke forandringer i lungene kjennetegner emfysem?
+D+: Små kalkknuter i lungetoppene etter tuberkulose
+
+## lunge-e1fe44d
+V: Hvilke bivirkninger kan en pasient merke etter salbutamol?
+D+: Tørrhoste og hevelse i ansiktet
+
+## lunge-1ce5e7d
+V: Hvilket råd bør pasienter som inhalerer steroider få?
+D+: Å ta inhalasjonen sammen med mat
+
+## lunge-75ea90c
+V: Hvilke legemidler kan gi kraftig sammentrekning av luftveiene hos en astmatiker?
+D+: ACE-hemmere
+
+## lunge-3817603
+V: Hvilken behandling får en pasient med lett astma som sjelden har plager?
+D+: Daglig antibiotika i vintermånedene
+
+## lunge-7a8234a
+V: Hva er kromoglikat beregnet på?
+D+: Å løse opp seigt slim ved cystisk fibrose
+
+## lunge-9716a51
+V: Hvilken mikrobe er en vanlig årsak til lungebetennelse med tørrhoste hos ungdom og unge voksne?
+D+: Staphylococcus aureus
+
+## lunge-8b2c104
+V: Hva står bokstavene i CRB-65 for?
+D+: CRP, røntgen, blodkultur og alder over 65 år
+
+## lunge-8844ba0
+V: Hva forteller blå lepper og tunge, sammenlignet med blå fingre og tær?
+D+: Blå lepper er alltid ufarlig, mens blå fingre alltid betyr lungesvikt
+
+## lunge-9312711
+V: Hva er behandlingen ved puss i pleurahulen?
+D+: Hvile og hostedempende
+
+## lunge-d372454
+V: Hvorfor trenger en frisk voksen med akutt bronkitt sjelden antibiotika?
+D+: Fordi bronkitt alltid går over av seg selv i løpet av én dag
+
+## lunge-ceab452
+V: Hvordan overføres lungetuberkulose fra person til person?
+D+: Ved håndhilsning og berøring av dørhåndtak
+
+## lunge-dc4fd55
+V: Hvilke symptomer hos en eldre røyker bør utredes for lungekreft?
+D+: Kortvarig forkjølelse med rennende nese
+
+## lunge-e08bd09
+V: Hvordan kan høyt CO2 i blodet vise seg hos pasienten?
+D+: Kraftig svetting og lavt blodsukker
+
+## lunge-a4dd2fd
+V: Hvordan virker en PEP-fløyte?
+D+: Den suger slimet ut av lungene
+
+## lunge-98e5749
+V: Når er BiPAP-maske (NIV) særlig aktuelt?
+D+: Ved forkjølelse hos eldre
+
+## lunge-b8b49d7
+V: Hvordan skal suging i en trakealkanyle gjøres?
+D+: Med usterile hansker og høyest mulig sugetrykk
+
+## endo-3622962
+V: Hvilke tegn tyder på føling?
+D+: Rød, varm hud og langsom puls
+
+## endo-515ffc6
+V: Hvilke symptomer passer med Graves sykdom?
+D+: Tørr hud og hårtap med vektøkning
+
+## endo-2e1502f
+V: Hva forteller HbA1c om blodsukkeret?
+D+: Laveste blodsukker det siste døgnet
+
+## endo-f3b0954
+V: Hva er typisk for hyperosmolær hyperglykemisk tilstand (HHS)?
+D+: Høyt blodsukker uten dehydrering hos barn
+
+## endo-ec2b40d
+V: Hvilken blodsukkerverdi regnes som føling hos de fleste med diabetes?
+D+: Under ca. 6 mmol/l
+
+## endo-43ba738
+V: Hvilket blodsukker sikter man ofte mot før måltider ved diabetes?
+D+: 15–20 mmol/l
+
+## endo-9655ad2
+V: Hva skjer med insulinbehovet når en person med type 1-diabetes trener?
+D+: Blodsukkeret stiger alltid, så insulindosen må dobles
+
+## endo-e00fed9
+V: Hvorfor trenger mange med diabetes mer insulin når de har feber?
+D+: Fordi de spiser mye mer når de er syke
+
+## endo-8b6c176
+V: Hvordan oppbevares insulinpenner som er i bruk, og ubrukte pakninger?
+D+: Alt insulin skal ligge i solen for å holde seg varmt
+
+## endo-2089311
+V: Hvorfor bør insulin ikke settes på samme sted hver gang?
+D+: Fordi huden blir varig blå
+
+## endo-1303938
+V: Når tas et hurtigvirkende insulin, og hvor raskt virker det?
+D+: Det tas bare ved føling for å heve blodsukkeret
+
+## endo-a88b9d6
+V: Hvilken pasient er metformin et godt førstevalg for?
+D+: Gravide med type 1-diabetes
+
+## endo-16efaf4
+V: Hvorfor oppdages type 2-diabetes ofte sent?
+D+: Fordi blodsukkeret ikke kan måles før man har symptomer
+
+## endo-52ae1ef
+V: Hvordan behandles svangerskapsdiabetes i første omgang?
+D+: Faste og væskerestriksjon
+
+## endo-5eddc1e
+V: Hvilke prøvesvar passer med Graves sykdom?
+D+: Normal TSH og lav fritt T4
+
+## endo-3ab3403
+V: Hvorfor må en pasient som bruker tyreostatika, ta kontakt ved feber og sår hals?
+D+: Fordi det kan være tegn på at stoffskiftet er blitt for høyt
+
+## endo-d775173
+V: Hvilke prøvesvar passer med lavt stoffskifte fra skjoldbruskkjertelen?
+D+: Normal TSH og høy fritt T4
+
+## endo-cd634ea
+V: Hvorfor testes alle nyfødte for medfødt lavt stoffskifte?
+D+: For å finne barn som trenger ekstra jern
+
+## endo-8a05f56
+V: Hvilken oppgave har parathyreoideahormon?
+D+: Det styrer pubertetsutviklingen
+
+## endo-c4718d8
+V: Hvilke plager gir for høyt kalsium i blodet?
+D+: Økt matlyst og vektøkning
+
+## endo-c1194f5
+V: Hvilke symptomer gir for lavt kalsium i blodet?
+D+: Søvnighet og nedsatte reflekser
+
+## endo-c17c9a5
+V: Hva gir oftest Cushings syndrom?
+D+: For lite kortisol fra binyrene
+
+## endo-d92d2c9
+V: Hvilke forandringer gir for mye veksthormon hos en voksen?
+D+: Økt kroppshøyde fordi vekstskivene åpner seg igjen

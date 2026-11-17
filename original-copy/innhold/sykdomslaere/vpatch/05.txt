@@ -1,0 +1,199 @@
+## infeksjon-8b88e91
+V: Hvilke immunceller ødelegges gradvis ved ubehandlet HIV-infeksjon?
+D+: Nøytrofile granulocytter
+
+## infeksjon-f82c896
+V: Hvilken mikrobe gir oftest lungebetennelse hos personer som ikke er innlagt på sykehus?
+D+: Pseudomonas aeruginosa (sykehusbakterie)
+
+## infeksjon-e9132a5
+V: Hva står MRSA for?
+D+: En tarmbakterie som lager enzymer som bryter ned cefalosporiner
+
+## infeksjon-2676180
+V: En urinprøve viser ESBL-produserende E. coli. Hva betyr det?
+D+: Den er resistent mot meticillin
+
+## infeksjon-b6cd20b
+V: Hva gjør at gramnegative bakterier som E. coli lett gir septisk sjokk?
+D+: De har en tykk cellevegg som immunforsvaret ikke kan angripe
+
+## infeksjon-ef254af
+V: Hvilken kombinasjon av mikrobe og smittevei er riktig?
+D+: Norovirus smitter via blod; hepatitt B via mat
+
+## infeksjon-39e103d
+V: Hvilket tiltak forebygger mest smitte mellom pasienter på sykehus?
+D+: Å skifte sengetøy hver dag
+
+## infeksjon-5851670
+V: Hvilken beskrivelse passer med Clostridioides difficile?
+D+: Blodig diaré etter å ha spist lite stekt kjøttdeig
+
+## infeksjon-8a02cd9
+V: Hvordan beskytter normalfloraen oss?
+D+: Den dreper alle virus som kommer inn i kroppen
+
+## infeksjon-58d06e4
+V: Hvilken beskrivelse passer med tuberkulose?
+D+: Dråpesmitte og behandling med penicillin i ti dager
+
+## infeksjon-1707afc
+V: Hvilke hepatittvirus kan gi kronisk leversykdom?
+D+: Hepatitt A og E blir nesten alltid kroniske
+
+## infeksjon-b6f1657
+V: Hva menes med inkubasjonstiden for en infeksjon?
+D+: Tiden pasienten er smittsom etter at symptomene er borte
+
+## infeksjon-f83b835
+V: Hvordan virker en vaksine?
+D+: De gjør at kroppen slutter å lage hvite blodceller
+
+## infeksjon-7aace1b
+V: Hvilke pasienter er mest utsatt for trøske i munnen?
+D+: Pasienter som drikker mye melk
+
+## infeksjon-a0fb0d7
+V: Hva kalles bakterier som er runde?
+D+: Vibrioner
+
+## infeksjon-b6b6ac6
+V: Hvordan skiller infeksjon seg fra inflammasjon?
+D+: Infeksjon gir aldri feber, inflammasjon gir alltid feber
+
+## infeksjon-7afd37f
+V: Hva beskriver begrepet virulens?
+D+: Hvor lenge mikroben overlever på overflater
+
+## infeksjon-ca2a715
+V: Hva kjennetegner petekkier?
+D+: Store blå flekker etter slag mot huden
+
+## infeksjon-ff900fb
+V: Hva forteller MIC-verdien på et resistensskjema?
+D+: Hvor mange dager behandlingen bør vare
+
+## infeksjon-292af4c
+V: Hvorfor får pasienter med et transplantert organ lettere virusinfeksjoner og noen kreftformer?
+D+: Fordi det nye organet har sitt eget immunforsvar som angriper pasienten
+
+## infeksjon-40d6515
+V: Når brukes basale smitteverntiltak, og når brukes isolering?
+D+: Isolering brukes bare ved luftsmitte, og basale tiltak bare ved kontaktsmitte
+
+## infeksjon-6c303b6
+V: Hva legger man vekt på når man velger hvilken type isolering en smittet pasient skal ha?
+D+: Hvilken avdeling pasienten ligger på
+
+## infeksjon-3bac354
+V: Hvor lages CRP, og når stiger det?
+D+: Et protein fra nyrene som stiger ved dehydrering
+
+## infeksjon-8ec710b
+V: En bonde tråkker på en rusten spiker og får stive kjevemuskler og kramper en uke senere. Hva er dette?
+D+: Hjernehinnebetennelse som skyldes pneumokokker
+
+## infeksjon-ad28d42
+V: Hva er målet med antibiotikastyring i helsetjenesten?
+D+: Å bruke bredspektret antibiotika oftere for å være på den sikre siden
+
+## infeksjon-7f33a01
+V: Hvilke mikrober mangler cellekjerne (er prokaryote)?
+D+: Både bakterier og sopp er prokaryote
+
+## infeksjon-62e3777
+V: Hva brukes NEWS til, og hva brukes qSOFA til?
+D+: Begge brukes bare til barn med feber
+
+## infeksjon-a875a36
+V: Hvordan bryter du smittekjeden der mikrober overføres fra én pasient til en annen?
+D+: Å gi alle pasienter vitamintilskudd
+
+## infeksjon-515f8c8
+V: En eldre mann med diabetes hoster, har temperatur 39,2 °C, RF 26, SpO2 92 % og puls 120, og han er sløv. Hvordan vurderer du ham?
+D+: Han kan få febernedsettende og bli hjemme til i morgen
+
+## infeksjon-4db8095
+V: Hvorfor måles kreatinin og serumkonsentrasjon hos pasienter som får gentamicin?
+D+: For å se om pasienten får allergisk utslett
+
+## infeksjon-cc62936
+V: Hvilke infeksjoner får en sengeliggende pasient med urinkateter oftest på sykehus?
+D+: Influensa, borreliose og soppinfeksjon i neglene
+
+## infeksjon-cc7de1c
+V: Hvordan skal en innlagt pasient med MRSA i et sår håndteres?
+D+: Pasienten skrives ut med en gang for å beskytte de andre
+
+## immunrevma-3d3efc6
+V: Hvilket antistoff stiger først når kroppen møter en ny mikrobe?
+D+: IgD
+
+## immunrevma-870253e
+V: Hva er mekanismen bak en allergisk reaksjon av type I?
+D+: Komplement angriper nervecellene
+
+## immunrevma-8e287c7
+V: Hva skiller en vaksine (aktiv immunisering) fra ferdige antistoffer (passiv immunisering)?
+D+: Passiv immunisering gir alltid sterkere beskyttelse fordi den gis i blodet
+
+## immunrevma-d36400e
+V: Hva er podagra (urinsyregikt)?
+D+: Betennelse i slimposen foran kneet etter mye knestående arbeid
+
+## immunrevma-b928691
+V: Hvilken pasient har mest sannsynlig aksial spondyloartritt (Bekhterevs sykdom)?
+D+: Ung kvinne med plutselige ryggsmerter etter tunge løft
+
+## immunrevma-b700c76
+V: Hvordan kjenner du igjen leddsmerter som skyldes betennelse, sammenlignet med slitasje?
+D+: Inflammatoriske smerter kommer bare etter lange turer
+
+## immunrevma-93081e0
+V: En eldre kvinne er stiv og øm i skuldre og hofter, og CRP er høy. Hva bør du mistenke, og hva er farlig?
+D+: Fibromyalgi, med fare for at musklene brytes ned
+
+## immunrevma-f04454e
+V: En pasient får blod med feil ABO-type og blir akutt dårlig. Hvilken type overfølsomhet er dette?
+D+: Ingen overfølsomhet, bare for mye væske i blodbanen
+
+## immunrevma-ccdd3a0
+V: Hva menes med primær immunsvikt, og hvordan viser den seg?
+D+: Midlertidig nedsatt immunforsvar etter en forkjølelse
+
+## immunrevma-1035012
+V: Hva er virkningsmekanismen til allopurinol?
+D+: Det blokkerer smertesignalene fra leddet
+
+## immunrevma-bf7b17c
+V: Hvilken beskrivelse passer med fibromyalgi?
+D+: Bakteriell infeksjon i musklene som behandles med antibiotika
+
+## immunrevma-cdfbe93
+V: En ung mann får vondt i kneet og ankelen tre uker etter en kraftig tarminfeksjon. Hva er mest sannsynlig?
+D+: Urinsyregikt utløst av dehydrering
+
+## immunrevma-b470b95
+V: Hvilken senskade gjør giktfeber farlig?
+D+: Varig lammelse i bena
+
+## immunrevma-8b84248
+V: Hva kjennetegner Sjøgrens syndrom?
+D+: Kronisk betennelse i tykktarmen med blodig diaré
+
+## immunrevma-e7d2ee4
+V: Hva kjennetegner sarkoidose?
+D+: En arvelig sykdom der slimet i lungene blir seigt
+
+## immunrevma-0d383a5
+V: Hvordan doseres metotreksat ved revmatoid artritt, og hva gis i tillegg?
+D+: Det tas to ganger daglig sammen med jerntilskudd
+
+## immunrevma-2ac889f
+V: Hvilket tidspunkt er best for en daglig dose prednisolon?
+D+: Rett før leggetid, sammen med sovemedisin
+
+## immunrevma-a0294c1
+V: Hvilke forholdsregler gjelder for pasienter som bruker immunsupprimerende legemidler?
+D+: De må unngå all fysisk aktivitet

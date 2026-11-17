@@ -1,0 +1,362 @@
+@topic lunge
+
+## astma | SL-H25 Del 4 oppg. 1; 301-H25 oppg. 6 | s. 208–215
+Q: Hvilke tre mekanismer kjennetegner astma?
+V: Hva skjer i luftveiene ved astma?
+A: Kronisk betennelse, bronkokonstriksjon og hyperreaktive luftveier
+D: Ødeleggelse av alveoler, lungefibrose og air trapping
+D: Bakteriell infeksjon i bronkiene med puss og høy feber
+D: Blodpropp, infarkt og blødning i små lungekar
+D: Lammelse av mellomgulvet, slimopphopning og kollaps av alveolene
+E: Ved astma er luftveiene betente og overfølsomme. Når de reagerer, trekker musklene rundt bronkiene seg sammen og slimhinnen hovner opp, så luftveiene blir trange.
+H: Astma: betent, overfølsom og trang.
+M: I tillegg ses slimhinneødem og økt slimproduksjon. Obstruksjonen ved astma er i stor grad reversibel, i motsetning til ved KOLS.
+
+## astma | 301-H25 oppg. 6 | s. 208–215
+Q: Hvilke celler er sentrale i den allergiske betennelsen ved astma?
+V: Hvilke immunceller driver betennelsen ved allergisk astma?
+A: Eosinofile granulocytter, mastceller og T-hjelpeceller
+D: Røde blodceller, blodplater og fibrin
+D: Osteoklaster og osteoblaster i ribbeina
+D: Betaceller og alfaceller fra bukspyttkjertelen
+D: Nøytrofile granulocytter, NK-celler og plasmaceller
+E: Ved allergisk astma styrer T-hjelpeceller en betennelse der eosinofile og mastceller er hovedaktørene. Mastcellene tømmer ut histamin og andre stoffer som trekker sammen luftveiene og gir slim.
+H: Allergisk betennelse: eosinofile og mastceller.
+M: Allergisk astma er ofte en type I-reaksjon med IgE. Mastcellene frigjør histamin og leukotriener som gir bronkokonstriksjon og slim.
+
+## astma | 301-H25 oppg. 6 | s. 208–215
+Q: Hvilke faktorer bidrar til at astma utvikles og utløses?
+V: Hva gjør at noen får astma, og hva utløser anfall?
+A: Arv og allergi sammen med allergener, røyk, forurensning og virus
+D: Høy alder og slitasje i lungevevet etter mange års fysisk arbeid
+D: Høyt kolesterol og fet mat gjennom mange år
+D: Mangel på vitamin C og jern i kosten
+D: Stillesittende arbeid og for lite søvn over tid
+E: Astma oppstår når arv møter miljø: barn av foreldre med astma eller allergi er mer utsatt. Anfallene utløses av det som irriterer luftveiene, som allergener, røyk, kald luft, trening og virusinfeksjoner.
+H: Arv og allergi + utløsere i miljøet.
+
+## astma | SL-H25 Del 4 oppg. 1; 301-H25 oppg. 6 | s. 208–215
+Q: Hva er grunnbehandlingen som demper betennelsen ved astma?
+V: Hvilket legemiddel er vedlikeholdsbehandlingen ved astma?
+A: Inhalasjonssteroider, for eksempel budesonid
+D: Antibiotika
+D: Korttidsvirkende beta2-agonist alene hver dag
+D: Betablokkere
+D: Antihistamintabletter
+E: Astma er en betennelse, og kortison demper betennelse. Inhalert kortison som budesonid tas hver dag og forebygger anfall, mens anfallsmedisin bare åpner luftveiene der og da.
+H: Inhalasjonssteroid forebygger. Salbutamol åpner ved anfall.
+M: Inhalasjonssteroider forebygger anfall. Behandlingen trappes opp etter behov med langtidsvirkende beta2-agonist, leukotrienantagonist og ved alvorlig astma biologiske legemidler. Betablokkere kan utløse bronkospasme.
+
+## astma | SL-H25 Del 4 oppg. 1 | -
+Q: Hvilket legemiddel er klassisk anfallsmedisin ved astma?
+V: Hva bruker en astmatiker når et anfall kommer?
+A: Salbutamol, en korttidsvirkende beta2-agonist
+D: Budesonid, et inhalasjonssteroid
+D: Montelukast, en leukotrienantagonist
+D: Tiotropium, et langtidsvirkende antikolinergt legemiddel
+D: Prednisolon, et kortisonpreparat i tablettform
+E: Salbutamol stimulerer beta2-reseptorer i musklene rundt bronkiene, så de slapper av og luftveiene åpner seg i løpet av minutter. Derfor er det anfallsmedisinen.
+H: Salbutamol = rask åpner av luftveiene.
+M: Salbutamol stimulerer beta2-reseptorene i den glatte muskulaturen i bronkiene og gir rask utvidelse. Ved akutt astma gis ofte også ipratropium, steroider og oksygen.
+
+## astma | - | -
+Q: Hvilket funn tyder på et livstruende astmaanfall?
+V: Hvilke tegn betyr at et astmaanfall er livstruende?
+A: Klarer ikke å snakke i hele setninger, «stille bryst» og utmattelse
+D: Lett piping ved anstrengelse som går over etter salbutamol
+D: Hoste om natten og litt tetthet i brystet om morgenen
+D: God effekt av første dose salbutamol og normal metning
+D: Høy puls som blir normal etter én inhalasjon
+E: Når pasienten ikke klarer å snakke hele setninger, får hun for lite luft. Et stille bryst betyr at nesten ingen luft beveger seg, så ingenting piper. Utmattelse betyr at pustemusklene snart gir opp.
+H: Stille bryst er farligere enn mye piping.
+M: Lite pipelyd kan bety at nesten ingen luft beveger seg. Utmattelse, cyanose, forvirring og stigende CO2 er tegn på respirasjonssvikt.
+
+## - | - | -
+Q: Hva skiller ekspiratorisk piping fra inspiratorisk stridor?
+V: Hvor i luftveiene oppstår henholdsvis piping og stridor?
+A: Piping kommer fra nedre luftveier, stridor fra øvre luftveier
+D: Piping kommer fra strupen og stemmebåndene, stridor fra alveolene
+D: Begge skyldes alltid lungebetennelse med slim
+D: Det er ingen forskjell, begge høres ved innpust
+D: Piping kommer fra nesen, stridor fra bronkiolene
+E: Piping ved utpust kommer fra trange små luftveier nede i lungene, som ved astma og KOLS. Stridor ved innpust er en hard lyd fra trangt strupehode eller luftrør, øverst i luftveiene.
+H: Stridor = øvre luftvei, innpust. Piping = nedre, utpust.
+M: Piping ved utpust ses ved astma og KOLS. Inspiratorisk stridor ses ved laryngitt, epiglottitt, fremmedlegeme og hevelse i halsen.
+
+## kols | SL-H25 Del 4 oppg. 2; SL-H25 kortsvar 7; 301-H25 oppg. 7 | s. 228–233
+Q: Hva er den viktigste årsaken til KOLS?
+V: Hva er den klart viktigste risikofaktoren for KOLS?
+A: Røyking
+D: Pollenallergi
+D: Virusinfeksjoner i barndommen
+D: Høyt blodtrykk
+D: Overvekt
+E: Røyken gir langvarig betennelse som ødelegger luftveier og lungeblærer. De aller fleste med KOLS har røykt i mange år.
+H: KOLS skyldes røyking i de aller fleste tilfeller.
+M: Røyking står for de aller fleste tilfellene. Andre årsaker er yrkeseksponering for støv og gass, luftforurensning og sjelden arvelig alfa-1-antitrypsinmangel.
+
+## kols | 301-H25 oppg. 7 | s. 228–233
+Q: Hva er air trapping ved KOLS?
+V: Hvorfor får pasienter med KOLS luft fanget i lungene?
+A: Luft fanges i lungene fordi små luftveier klapper sammen ved utpust
+D: Luft lekker ut i pleurahulen og presser lungen sammen
+D: Luft samles i magesekken og presser mot mellomgulvet
+D: For lite luft kommer inn fordi pustemuskulaturen er lammet
+D: For mye luft pustes inn fordi pasienten hyperventilerer
+E: Ved KOLS har lungene mistet støttevevet som holder de små luftveiene åpne. Når pasienten puster ut, klapper de sammen, og luft blir stengt inne. Lungene blir overfylte, og det blir tungt å puste.
+H: Air trapping: luft stenges inne ved utpust.
+M: Ødelagt støttevev og redusert elastisk drag gjør at perifere luftveier kollapser ved utpust. Lungene blir hyperinflaterte, og pustemuskulaturen arbeider dårligere.
+
+## kols | 301-H25 oppg. 7 | s. 228–233
+Q: Hva skiller KOLS fra astma?
+V: Hva er en viktig forskjell mellom KOLS og astma?
+A: KOLS-obstruksjonen er ikke fullt reversibel og forverres over tid
+D: KOLS debuterer i barndommen, mens astma oftest debuterer etter 40 år
+D: KOLS er en allergisk sykdom som blusser opp i pollensesongen
+D: KOLS gir tungpust ved anstrengelse, men ikke slim eller hoste
+D: KOLS gir bare plager om natten, astma bare om dagen
+E: Ved astma blir luftveiene omtrent normale igjen med medisin. Ved KOLS er skaden varig, så trangheten går ikke helt bort og blir gradvis verre.
+H: Astma = reversibel. KOLS = varig og forverres.
+M: Spirometri etter bronkodilatator viser vedvarende obstruksjon ved KOLS. Astma debuterer ofte tidlig, varierer mer og svarer godt på behandling.
+
+## kols | SL-H25 Del 4 oppg. 2; 301-H25 oppg. 7 | -
+Q: Hvilke symptomer er typiske ved KOLS?
+V: Hvilke plager er typiske for en pasient med KOLS?
+A: Tungpust ved anstrengelse, slimhoste og hyppige infeksjoner
+D: Anfall med tungpust som går helt over mellom anfallene hos unge
+D: Hodepine, nakkestivhet og lysskyhet, verst om morgenen
+D: Smerter i flanken som stråler ned mot lysken
+D: Brennende halsbrann og sure oppstøt etter måltider
+E: KOLS kommer snikende: først tungpust ved anstrengelse, morgenhoste med slim og infeksjoner som varer lenge. Etter hvert blir pasienten tungpust også i hvile.
+H: Røyker med slimhoste og tungpust: tenk KOLS.
+M: Sykdommen utvikler seg snikende. Etter hvert kommer tungpust også i hvile, tretthet, vekttap og forverringer som ofte utløses av infeksjoner.
+
+## kols | SL-H25 Del 4 oppg. 2; 301-H25 oppg. 7 | -
+ID: lunge-d5aa401
+Q: En pasient med KOLS spør hva som hjelper mest for at sykdommen ikke skal bli verre. Hva svarer du?
+V: Hvilket tiltak har størst effekt på forløpet av KOLS?
+A: Røykeslutt
+D: Daglig antibiotika
+D: Langtids oksygenbehandling til alle
+D: Sengeleie
+D: Inhalasjonssteroider
+E: Lungefunksjonen synker for hvert år en røyker fortsetter. Røykeslutt er det eneste som bremser fallet. Medisiner lindrer symptomene, men stopper ikke sykdommen.
+H: Røykeslutt er det eneste som bremser KOLS.
+M: Røykeslutt er det eneste tiltaket som bremser tapet av lungefunksjon. I tillegg brukes langtidsvirkende bronkodilatatorer, inhalasjonssteroider ved hyppige forverringer, vaksiner og lungerehabilitering.
+
+## kols | 301-H25 oppg. 7 | -
+Q: Hvilken behandling er aktuell ved en akutt forverring av KOLS?
+V: En KOLS-pasient har fått mer tungpust og slim de siste dagene. Hvilken behandling er aktuell?
+A: Inhalert bronkodilatator, steroidtabletter og eventuelt antibiotika
+D: Bare hvile, mer væske og avvente bedring i noen dager
+D: Betablokker i høy dose for å senke pulsen og avlaste hjertet
+D: Vanndrivende for å fjerne slim og væske fra lungene
+D: Morfin og sengeleie til tungpusten gir seg
+E: Ved en forverring trengs tre ting: medisin som åpner luftveiene, kortison som demper betennelsen, og antibiotika hvis en bakterie står bak. Oksygen gis forsiktig.
+H: KOLS-forverring: åpne, dempe og eventuelt antibiotika.
+M: Forverringer utløses ofte av luftveisinfeksjoner. Oksygen gis forsiktig, og pasienten følges med tanke på CO2-retensjon.
+
+## kols | - | -
+Q: Hvorfor må man være forsiktig med høye oksygendoser til enkelte KOLS-pasienter?
+V: Hvorfor sikter man mot lavere oksygenmetning hos noen KOLS-pasienter?
+A: Noen får opphopning av CO2 og respiratorisk acidose
+D: Oksygen gir bronkospasme hos alle med KOLS
+D: Oksygen gir alltid lungeødem ved høye doser
+D: Oksygen virker ikke fordi alle alveolene er ødelagt av sykdommen
+D: Fordi høy metning gir lungebetennelse
+E: Noen KOLS-pasienter har vent seg til høy CO2. Får de mye oksygen, kan pustedriven og blodstrømmen i lungene endres slik at CO2 hoper seg opp og blodet blir surt. Derfor sikter man ofte mot metning på 88–92 %.
+H: KOLS med høy CO2: sikt mot 88–92 % metning.
+M: Hos pasienter med kronisk høy CO2 kan mye oksygen forverre misforholdet mellom ventilasjon og blodstrøm og svekke pustedriven. Ofte sikter man mot en metning på 88–92 %.
+
+## kols | - | -
+Q: Hvilket spirometrifunn viser obstruktiv lungesykdom?
+V: Hvilket spirometrifunn passer med KOLS?
+A: Redusert forhold mellom FEV1 og FVC (under 0,7)
+D: Økt FEV1
+D: Normal FEV1 og redusert FVC, slik at forholdet øker
+D: Økt totalt lungevolum uten endret FEV1
+D: FEV1/FVC over 0,8 og normale lungevolumer
+E: FEV1 er hvor mye du blåser ut det første sekundet, og FVC er hvor mye du klarer totalt. Ved obstruksjon er luftveiene trange, så det tar lengre tid å tømme lungene, og FEV1 blir lav i forhold til FVC.
+H: FEV1/FVC under 0,7 = obstruksjon.
+M: Ved obstruksjon tar det lengre tid å blåse ut, så FEV1 synker mer enn FVC. Ved restriktiv sykdom er begge redusert, mens forholdet er normalt.
+
+## - | 301-H25 oppg. 7 | -
+Q: Hvilken type ventilasjonsinnskrenkning har en pasient med lungefibrose?
+V: Hvilken type pustebesvær gir lungefibrose?
+A: Restriktiv, fordi lungene ikke kan utvide seg normalt
+D: Obstruktiv, fordi luftveiene er trange og fulle av slim
+D: Ingen, fordi fibrose bare påvirker blodårene
+D: Bare nevromuskulær, fordi musklene svekkes
+D: Blandet, fordi både luftveiene og pustemusklene er skadet
+E: Ved lungefibrose blir lungevevet stivt av arrvev, som en ballong av lær. Lungene klarer ikke å utvide seg og rommer mindre luft. Det kalles restriktiv lungesykdom.
+H: Restriktiv = lungene får ikke utvidet seg.
+M: Restriktiv sykdom skyldes stiv lunge, deformert brystkasse, overvekt eller svak pustemuskulatur. Obstruktiv sykdom, som astma og KOLS, hindrer luftstrømmen.
+
+## - | - | -
+Q: Hvilke funn er typiske ved bakteriell lungebetennelse?
+V: Hvilke symptomer passer best med lungebetennelse forårsaket av bakterier?
+A: Feber, hoste med oppspytt, tungpust og smerter ved innpust
+D: Inspiratorisk stridor, heshet og gjøende hoste om natten
+D: Takvise smerter i flanken med kvalme og blod i urinen
+D: Hviletremor, stivhet og langsomme bevegelser
+D: Kløe i øynene og rennende nese om våren
+E: Bakteriene fyller lungeblærene med betennelsesvæske og puss. Det gir feber, hoste med oppspytt, tungpust og stikkende smerte ved innpust. Eldre kan bare bli forvirret eller falle.
+H: Feber + hoste med oppspytt + tungpust: lungebetennelse.
+M: Hos eldre kan lungebetennelse vise seg som forvirring, fall og funksjonssvikt uten høy feber. Respirasjonsfrekvens, metning og CRP er viktig i vurderingen.
+
+## - | - | -
+ID: lunge-5e36469
+Q: Hos hvilke pasienter er risikoen for aspirasjonspneumoni størst?
+V: Hvilke pasienter får lettest lungebetennelse av mat eller oppkast som havner i lungene?
+A: Pasienter med svelgvansker eller nedsatt bevissthet
+D: Unge, friske idrettsutøvere som trener utendørs
+D: Personer med høyt blodtrykk som bruker betablokker hver dag
+D: Personer med eksem som bruker steroidkrem
+D: Personer som spiser mye krydret mat
+E: Når svelget ikke fungerer eller pasienten er lite våken, kan mat, spytt eller oppkast havne i lungene og gi betennelse. Slagpasienter og ruspåvirkede er særlig utsatt.
+H: Svelgvansker eller nedsatt bevissthet gir aspirasjon.
+M: Mageinnhold eller spytt kommer ned i lungene, oftest i høyre lunge fordi høyre hovedbronkie er brattere. Svelgtest før måltid forebygger.
+
+## - | - | -
+Q: Hvilke symptomer er typiske ved lungeemboli?
+V: Hvilke symptomer bør få deg til å mistenke lungeemboli?
+A: Plutselig tungpust, brystsmerter ved innpust og høy puls
+D: Langsomt økende hoste med slim over flere år hos en røyker
+D: Kløe, elveblest og hevelse i lepper og tunge
+D: Hodepine, nakkestivhet og lysskyhet
+D: Feber over 40 °C og frysninger i flere uker
+E: En propp i lungearterien hindrer blodet i å hente oksygen. Pasienten blir plutselig tungpust, får høy puls og ofte stikkende smerte ved innpust. Store propper kan gi sjokk.
+H: Plutselig tungpust + høy puls: husk lungeemboli.
+M: Store embolier kan gi obstruktivt sjokk og hjertestans. Risikofaktorer er immobilisering, nylig kirurgi, kreft, graviditet, østrogen og tidligere blodpropp. CT av lungearteriene bekrefter diagnosen.
+
+## - | - | -
+Q: Hva er en trykkpneumothorax?
+V: Hva skjer ved en trykkpneumothorax?
+A: Luft under økende trykk i pleurahulen som hindrer veneretur
+D: Væske i pleurahulen etter infeksjon som presser lungen sammen
+D: Blødning i lungevevet etter et slag mot brystkassen
+D: En lunge som har falt sammen på grunn av en slimplugg
+D: Luft i bukhulen presser opp mellomgulvet
+E: Luft lekker inn i pleurahulen ved hvert åndedrag, men slipper ikke ut. Trykket stiger, klemmer lungen sammen og presser på hjertet og de store venene, så blodet ikke kommer tilbake til hjertet.
+H: Trykkpneumothorax = obstruktivt sjokk. Nåldekompresjon.
+M: Tegnene er økende tungpust, ensidig svekket respirasjonslyd, lavt blodtrykk og eventuelt halsvenestuvning. Det er obstruktivt sjokk og behandles akutt med nåldekompresjon og dren.
+
+## - | - | -
+Q: Hvem får typisk spontan pneumothorax?
+V: Hvilken pasient passer best med spontan pneumothorax?
+A: Høye, slanke unge menn, ofte røykere
+D: Overvektige eldre kvinner med høyt blodtrykk
+D: Små barn med forkjølelse og feber
+D: Personer med lavt stoffskifte og overvekt
+D: Eldre kvinner med beinskjørhet
+E: Høye, slanke unge menn kan ha små luftblærer i lungetoppene som sprekker uten noen ytre skade. Røyking øker risikoen. De får plutselig smerte på én side og tungpust.
+H: Høy, slank ung mann med plutselig brystsmerte: pneumothorax.
+M: Små luftblærer i lungetoppene kan sprekke og gi plutselig ensidig brystsmerte og tungpust. Hos eldre skyldes pneumothorax oftere underliggende lungesykdom som KOLS.
+
+## - | - | -
+Q: Hva skiller respirasjonssvikt type 1 fra type 2?
+V: Hva er forskjellen på respirasjonssvikt type 1 og type 2?
+A: Type 2 har i tillegg høy CO2 fordi ventilasjonen er for liten
+D: Type 1 skyldes KOLS, mens type 2 skyldes astma
+D: Type 2 gir lav CO2 fordi pasienten hyperventilerer kraftig
+D: Type 1 gir høy CO2, mens type 2 gir lav oksygenmetning
+D: Type 1 gir alltid lavere metning enn type 2
+E: Type 1 betyr lavt oksygen, men normal CO2: lungene tar opp oksygen dårlig. Type 2 betyr at pasienten puster for lite, så CO2 også hoper seg opp.
+H: Type 1 = lav O2. Type 2 = lav O2 og høy CO2.
+M: Type 1 ses ved lungebetennelse, lungeødem og lungeemboli. Type 2 ses ved KOLS-forverring, opioidoverdose, utmattelse og nevromuskulær svikt.
+
+## - | - | -
+Q: Hva er den viktigste årsaken til lungekreft?
+V: Hvilken risikofaktor forklarer flest tilfeller av lungekreft?
+A: Røyking
+D: Astma
+D: Luftveisinfeksjoner i barndommen
+D: Høyt kolesterol
+D: Mangel på vitamin D
+E: De fleste tilfeller av lungekreft skyldes røyking. Kreftfremkallende stoffer i røyken skader cellene i luftveiene år etter år.
+H: Lungekreft skyldes oftest røyking.
+M: Typiske symptomer er langvarig hoste, blodig oppspytt, tungpust, vekttap og gjentatte lungebetennelser. Radon, asbest og passiv røyking øker også risikoen.
+
+## - | - | -
+Q: Hva er obstruktiv søvnapné?
+V: Hva skjer ved obstruktiv søvnapné?
+A: Gjentatte pustestopp i søvne fordi øvre luftveier faller sammen
+D: Pustestopp fordi respirasjonssenteret i hjernestammen er skadet
+D: En form for astma som bare gir anfall om natten
+D: En hjerterytmeforstyrrelse som bare oppstår under søvn
+D: Pasienten puster for fort om natten og får lav CO2
+E: Når vi sover, slapper musklene i svelget av. Hos noen, særlig overvektige, faller svelget sammen så pusten stopper. Personen våkner kort mange ganger hver natt og blir trøtt på dagtid.
+H: Snorking + pustestopp + dagtretthet = søvnapné.
+M: Typisk er snorking, pustestopp, dagtretthet og morgenhodepine. Overvekt er viktigste risikofaktor, og søvnapné kan gi høyt blodtrykk.
+
+## - | - | -
+Q: Hvilke funn passer med væske i pleurahulen (pleuraeffusjon)?
+V: Hvilke funn ved undersøkelse passer med pleuraeffusjon?
+A: Tungpust, dempning ved perkusjon og svekket respirasjonslyd basalt
+D: Hypersonor perkusjonslyd og manglende respirasjonslyd over lungetoppen
+D: Gjøende hoste og inspiratorisk stridor
+D: Ekspiratorisk piping over begge lunger
+D: Knatrelyder over hele lungefeltet og skummende oppspytt
+E: Væske legger seg nederst i pleurahulen. Når du banker på brystet der, høres det dempet, som å banke på en full tønne, og du hører lite pustelyd fordi væsken stenger for lyden.
+H: Væske = dempning nederst. Luft = hypersonor lyd.
+M: Pleuraeffusjon kan skyldes hjertesvikt, lungebetennelse, kreft og lungeemboli. Hypersonor lyd og manglende respirasjonslyd passer bedre med pneumothorax.
+
+## - | - | -
+Q: Hva er en «flail chest» (slagbryst)?
+V: Hva kjennetegner slagbryst (flail chest)?
+A: Et løst parti av brystveggen som går inn ved innpust
+D: Et enkelt ribbeinsbrudd uten pustevansker eller smerter
+D: Luft i pleurahulen etter et stikk mellom ribbeina
+D: Hevelse og blåmerker i brystveggen etter et slag
+D: En brystvegg som er helt stiv og ikke beveger seg
+E: Når flere ribbein er brukket på to steder, løsner et stykke av brystveggen. Det stykket suges inn når pasienten puster inn og presses ut når han puster ut, motsatt av resten av brystkassen.
+H: Slagbryst: et parti som beveger seg feil vei.
+M: Den paradoksale bevegelsen gir dårlig ventilasjon og ofte underliggende lungekontusjon. Smertelindring, oksygen og overvåking er sentralt, og noen trenger respiratorstøtte.
+
+## - | - | -
+Q: Hvorfor kan pulsoksymeteret vise normal metning ved kullosforgiftning (CO)?
+V: En pasient fra en brann er forvirret, men har SpO2 99 %. Hvorfor kan metningen lure deg?
+A: Måleren skiller ikke hemoglobin med CO fra hemoglobin med oksygen
+D: CO øker oksygenbindingen, så pasienten har egentlig nok oksygen i vevet
+D: Pulsoksymeteret måler bare pulsen når det er CO i blodet
+D: CO forsvinner fra blodet før målingen rekker å gjøres
+D: Fordi røyk gjør at måleren viser for lav verdi
+E: Kullos fester seg på hemoglobinet og gir samme farge som oksygen. Pulsoksymeteret ser bare fargen og viser høy metning, selv om blodet bærer lite oksygen.
+H: CO-forgiftning: metningen lyver. Gi mye oksygen.
+M: Ved CO-forgiftning er oksygeninnholdet i blodet lavt selv om metningen ser normal ut. Pasienten skal ha høy konsentrasjon oksygen. Lav perfusjon og kalde fingre kan også gi feilmålinger.
+
+## - | - | -
+Q: Hvilken stilling hjelper oftest en våken pasient med akutt tungpust?
+V: Hvordan bør en våken pasient med akutt tungpust helst sitte?
+A: Sittende og litt foroverlent, med støtte for armene
+D: Flatt ryggleie med bena hevet for å bedre sirkulasjonen
+D: Stabilt sideleie med hodet lavt og munnen nedover
+D: Mageleie med armene langs siden og hodet til siden
+D: Halvliggende med bena høyt hevet
+E: Når pasienten sitter og lener seg litt fram med støtte for armene, får mellomgulvet bedre plass, og hjelpemusklene i nakke og skuldre kan jobbe. Å ligge flatt gjør pusten tyngre.
+H: Tungpust: la pasienten sitte foroverlent.
+M: Sittende stilling gir mellomgulvet bedre plass og lar hjelpemuskulaturen arbeide. Flatt leie forverrer tungpust, særlig ved hjertesvikt og KOLS.
+
+## - | - | -
+Q: Hva er hensikten med CPAP (kontinuerlig positivt luftveistrykk) ved akutt lungeødem?
+V: Hvordan hjelper CPAP pasienten med akutt lungeødem?
+A: Det holder alveolene åpne og reduserer veneretur til hjertet
+D: Det tørker opp væsken i lungene ved hjelp av varm og tørr luft
+D: Det gir pasienten mer CO2 slik at pustedriven øker
+D: Det erstatter behovet for oksygen og vanndrivende helt
+D: Det senker blodtrykket ved å gi vanndrivende i luften
+E: CPAP gir et jevnt overtrykk i luftveiene som holder lungeblærene åpne og presser væsken tilbake. Overtrykket i brystet gir også mindre blod tilbake til hjertet, så hjertet avlastes.
+H: CPAP holder alveolene åpne og avlaster hjertet.
+M: Overtrykket presser væske tilbake fra alveolene, bedrer oksygeneringen og avlaster hjertet. CPAP brukes også ved obstruktiv søvnapné.
+
+## - | - | -
+Q: Hvorfor bruker mange KOLS-pasienter leppepust?
+V: Hva er nytten av leppepust for en pasient med KOLS?
+A: Motstand ved utpust holder små luftveier åpne lenger
+D: Det øker CO2-nivået i blodet og gir bedre pustedrive
+D: Det hindrer at slim kommer opp fra bronkiene om natten
+D: Det får hjertet til å slå langsommere og mer effektivt
+D: Det gjør at pasienten trenger mindre medisin
+E: Når pasienten puster ut gjennom sammenpressede lepper, bygges det opp et lite trykk i luftveiene. Det holder de små luftveiene åpne lenger, så mer luft kommer ut.
+H: Leppepust holder luftveiene åpne ved utpust.
+M: Leppepust gir et lite overtrykk i luftveiene under utpust og motvirker air trapping. Det er et enkelt tiltak som lindrer tungpust.

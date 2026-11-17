@@ -1,0 +1,303 @@
+## hjerte-d92742f
+V: Hvordan skiller du ustabil angina fra stabil angina?
+D+: Stabil angina sitter i venstre arm, ustabil i brystet
+
+## hjerte-5faeeff
+V: EKG viser ST-hevning. Hva er det viktigste prinsippet i behandlingen?
+D+: Høydose kortison for å dempe betennelsen i hjertemuskelen
+
+## hjerte-18e1c61
+V: Hva er den største trusselen mot livet de første timene etter et hjerteinfarkt?
+D+: Hjerteposebetennelse (Dresslers syndrom)
+
+## hjerte-c225eda
+V: Hvordan leges hjertet etter et infarkt?
+D+: Det døde området forkalker og blir like sterkt som før
+
+## hjerte-f6656cc
+V: Hvilket symptom tyder mest på at venstre ventrikkel svikter?
+D+: Brennende smerter i bena når pasienten går
+
+## hjerte-0159c22
+V: Hvilke funn passer best når høyre side av hjertet svikter?
+D+: Hoste med blodig oppspytt og stikkende brystsmerter
+
+## hjerte-c4b50fc
+V: Hva skjer med pumpefunksjonen ved systolisk hjertesvikt?
+D+: Høy ejeksjonsfraksjon og rask puls
+
+## hjerte-9327b9a
+V: Hvilke tilstander ligger oftest bak kronisk hjertesvikt?
+D+: Lavt blodtrykk og regelmessig utholdenhetstrening
+
+## hjerte-6f827ce
+V: Pasienten har akutt lungeødem med rosa skum. Hva gjør du?
+D+: Flatt leie, sug av luftveiene og avvente til legen kommer
+
+## hjerte-b3e278e
+V: Hos hvor mange med høyt blodtrykk finner man ingen bestemt årsak?
+D+: Rundt 30 %
+
+## hjerte-0ecb67f
+V: Hva kan gi høyt blodtrykk med en konkret, påvisbar årsak?
+D+: Overvekt og lite mosjon
+
+## hjerte-9adc8b4
+V: Hvilke råd hjelper mot høyt blodtrykk?
+D+: Mindre trening og mer søvn på dagtid
+
+## hjerte-799ea9d
+V: Hvilke følger kan høyt blodtrykk få over mange år hvis det ikke behandles?
+D+: Grå stær, tinnitus og hørselstap
+
+## hjerte-8a432f6
+V: Hva er virkningsmekanismen til enalapril og ramipril?
+D+: Den blokkerer angiotensin II-reseptoren direkte
+
+## lunge-5c1a70a
+V: Hva skjer i luftveiene ved astma?
+D+: Lammelse av mellomgulvet, slimopphopning og kollaps av alveolene
+
+## lunge-98599ad
+V: Hvilke immunceller driver betennelsen ved allergisk astma?
+D+: Nøytrofile granulocytter, NK-celler og plasmaceller
+
+## lunge-cbcb619
+V: Hva gjør at noen får astma, og hva utløser anfall?
+D+: Stillesittende arbeid og for lite søvn over tid
+
+## lunge-99cef58
+V: Hvilket legemiddel er vedlikeholdsbehandlingen ved astma?
+D+: Antihistamintabletter
+
+## lunge-62bce49
+V: Hva bruker en astmatiker når et anfall kommer?
+D+: Prednisolon, et kortisonpreparat i tablettform
+
+## lunge-3e2ab55
+V: Hva er den klart viktigste risikofaktoren for KOLS?
+D+: Overvekt
+
+## lunge-4cbd8d4
+V: Hvorfor får pasienter med KOLS luft fanget i lungene?
+D+: For mye luft pustes inn fordi pasienten hyperventilerer
+
+## lunge-38da20c
+V: Hva er en viktig forskjell mellom KOLS og astma?
+D+: KOLS gir bare plager om natten, astma bare om dagen
+
+## lunge-f4f8c60
+V: Hvilke plager er typiske for en pasient med KOLS?
+D+: Brennende halsbrann og sure oppstøt etter måltider
+
+## lunge-d5aa401
+V: Hvilket tiltak har størst effekt på forløpet av KOLS?
+D+: Inhalasjonssteroider
+
+## lunge-646089b
+V: En KOLS-pasient har fått mer tungpust og slim de siste dagene. Hvilken behandling er aktuell?
+D+: Morfin og sengeleie til tungpusten gir seg
+
+## lunge-4c554e7
+V: Hvilken type pustebesvær gir lungefibrose?
+D+: Blandet, fordi både luftveiene og pustemusklene er skadet
+
+## endo-eddef85
+V: Hva skjer i bukspyttkjertelen ved diabetes type 1?
+D+: Gallestein blokkerer utførselsgangen fra bukspyttkjertelen
+
+## endo-f8bcb00
+V: Hvilke plager får typisk et barn som er i ferd med å utvikle diabetes type 1?
+D+: Kløende utslett og hevelse i ansiktet
+
+## endo-f067ee6
+V: Hva er sykdomsmekanismen bak diabetisk ketoacidose?
+D+: Nyrene skiller ut for mye bikarbonat etter et infarkt
+
+## endo-d74c64b
+V: Hvilken pasient er mest utsatt for diabetisk ketoacidose?
+D+: Prediabetes
+
+## endo-04dbb3c
+V: Hva er hensikten med Kussmaul-respirasjon ved ketoacidose?
+D+: For å få inn mer oksygen fordi hemoglobinet er lavt
+
+## endo-9da7335
+V: Hva er sykdomsmekanismen ved diabetes type 2?
+D+: For mye glukagon fra alfacellene som eneste årsak
+
+## endo-d4522bf
+V: Hvorfor har mange allerede øyeskader eller nyreskader når diabetes type 2 oppdages?
+D+: Pasientene har ofte arvet skadene fra foreldrene sine
+
+## endo-c7730d8
+V: Hva er vanligvis første behandling når diabetes type 2 oppdages?
+D+: Insulinpumpe og glukagon
+
+## endo-7834a1b
+V: Hvilken virkning har metformin ved diabetes type 2?
+D+: Det forsinker opptaket av karbohydrater i tarmen
+
+## endo-91094bc
+V: Hvilke senkomplikasjoner ved diabetes skyldes skade på de små blodårene?
+D+: Leddgikt, astma og migrene
+
+## endo-2bfd672
+V: Hvorfor kan et hjerteinfarkt hos en diabetiker vise seg bare som tungpust og uvelhet?
+D+: Høyt blodsukker gjør hjertemuskelen motstandsdyktig mot iskemi
+
+## endo-64058d0
+V: Hvorfor blir føling ofte vanskeligere å komme seg ut av etter mange år med diabetes type 1?
+D+: Insulinet hoper seg opp i musklene og frigjøres om natten
+
+## endo-949464f
+V: Hvordan brukes ulike insulintyper ved diabetes type 1?
+D+: Hurtigvirkende insulin gis bare om natten
+
+## endo-2a4f284
+V: Hvorfor har pasienter med Addisons sykdom ofte høyt kalium, mens kalium er normalt ved sekundær binyrebarksvikt?
+D+: Primær gir bare aldosteronmangel; sekundær gir bare kortisolmangel
+
+## endo-7a1ec0c
+V: En pasient har brukt prednisolon i månedsvis. Hvorfor må dosen trappes ned gradvis?
+D+: Leveren trenger tid til å bryte ned resten av legemidlet
+
+## endo-df24f8b
+V: Hvilket symptombilde passer med for lite tyroksin?
+D+: Utstående øyne, uro og søvnløshet
+
+## endo-2970c17
+V: Hva er den vanligste årsaken til lavt stoffskifte her i landet, og hvilken behandling gis?
+D+: Jodmangel, behandlet med jodtabletter
+
+## endo-03144ce
+V: Hvilket bilde passer med primær binyrebarksvikt?
+D+: Hodepine, synsforstyrrelser og melkeutskillelse fra brystene
+
+## ford-b9dcba4
+V: Hvorfor kommer magesyre opp i spiserøret ved refluksykdom?
+D+: Spiserøret produserer selv for mye syre
+
+## ford-45fd3b6
+V: Hvilke plager er mest typiske ved refluksykdom?
+D+: Kramper i leggene om natten
+
+## ford-73325ea
+V: Hva kan skje med spiserøret etter mange år med sur refluks?
+D+: Spiserøret blir utvidet og lammet (akalasi)
+
+## ford-599638e
+V: Hvilke legemidler demper syreproduksjonen mest effektivt ved refluks?
+D+: Antibiotika, som amoksicillin
+
+## ford-29e9f54
+V: Hva er riktig om utbredelsen av Crohns sykdom sammenlignet med ulcerøs kolitt?
+D+: Ulcerøs kolitt kan ramme munnen og spiserøret, Crohn kan ikke det
+
+## ford-555e638
+V: Hva antar man ligger bak Crohns sykdom og ulcerøs kolitt?
+D+: Et virus som smitter mellom familiemedlemmer
+
+## ford-4a6d97d
+V: Hvilke plager passer med Crohns sykdom eller ulcerøs kolitt?
+D+: Brekninger og diaré i ett døgn etter et restaurantbesøk
+
+## ford-950b0bd
+V: Hva skiller mekanisk ileus fra paralytisk ileus?
+D+: Det skyldes nesten bare lavt kalium eller opioider
+
+## ford-7fb7740
+V: I hvilke situasjoner slutter tarmen å bevege seg uten at noe blokkerer den?
+D+: Ved forstoppelse etter for lite fiber i kosten
+
+## ford-78e026b
+V: Hvilke symptomer tyder på at tarmpassasjen har stoppet opp?
+D+: Hyppige, løse avføringer og økt matlyst
+
+## ford-59cb39f
+V: Hva er de vanligste smittestoffene bak omgangssyke og matbåren diaré i Norge?
+D+: Parasitter som bendelorm og spolorm
+
+## ford-edd6ce0
+V: Hvilke funn tyder på at en pasient med omgangssyke er dehydrert?
+D+: Lav puls, fuktig tunge og normal urinmengde
+
+## ford-69ca145
+V: Hva skjer i leveren ved levercirrhose?
+D+: Fett lagres i levercellene, men leveren er ellers frisk
+
+## ford-20461b1
+V: Hvilken farlig komplikasjon kommer av økt trykk i portvenen?
+D+: Hjerteinfarkt på grunn av høyt blodtrykk i aorta
+
+## ford-5be6efb
+V: Hvilke problemer kommer av at levercellene ikke lenger gjør jobben sin ved cirrhose?
+D+: Høyt blodtrykk, hodepine og neseblødning
+
+## ford-59f7cf3
+V: Hva er årsaken til trombocytopeni hos en pasient med levercirrhose?
+D+: Alkohol løser opp blodplatene i blodbanen
+
+## ford-7cf5ceb
+V: Hvorfor kan en pasient med levercirrhose bli forvirret og døsig?
+D+: Høyt blodsukker fordi leveren lager for mye glukose
+
+## nyre-c0a7d9f
+V: Hvilken av disse gir prerenal nyresvikt?
+D+: Nyrestein i begge urinlederne
+
+## nyre-834d1ee
+V: Hvilken tilstand gir nyreskade fordi urinen ikke kommer ut?
+D+: Rabdomyolyse etter langvarig liggetid
+
+## nyre-2b96cd9
+V: Hvilken årsak til akutt nyreskade sitter i selve nyrevevet?
+D+: Blæreutløpshinder etter en stor blærestein
+
+## nyre-72a8458
+V: Hva er riktig om forløpet ved akutt nyreskade sammenlignet med kronisk nyresykdom?
+D+: Akutt nyreskade utvikler seg over flere år, kronisk over noen timer
+
+## nyre-d63a56c
+V: Hvilket hormon mangler når pasienter med kronisk nyresykdom blir anemiske?
+D+: Nyrene lager for mye ADH
+
+## nyre-aea9f1b
+V: Hvilke blodprøvesvar passer med nedsatt nyrefunksjon?
+D+: Høy hemoglobin, lavt kalium og normal eGFR
+
+## nyre-6b57bcc
+V: Hvilke plager kan avfallsstoffer i blodet gi ved alvorlig nyresvikt?
+D+: Svie og hyppig vannlating
+
+## nyre-932d9cc
+V: Hvordan beskriver pasienter med nyrestein oftest smertene?
+D+: Brennende smerte bak brystbeinet etter måltider
+
+## nyre-1b97ef2
+V: En pasient har en nyrestein på 3 mm og ingen feber. Hva er behandlingen?
+D+: Kateter i blæren og streng væskerestriksjon
+
+## nyre-0b38d39
+V: Hva gjør at man lettere får nyrestein?
+D+: Mye fysisk aktivitet
+
+## nyre-32a7916
+V: Hvilke plager passer med blærebetennelse?
+D+: Smerter i nedre del av ryggen etter tunge løft
+
+## nyre-7ddb854
+V: Hvorfor er blærebetennelse vanligere hos kvinner?
+D+: De har svakere immunforsvar i blæreveggen
+
+## nyre-9a599af
+V: Hvilke vannlatingsplager er typiske for en godartet forstørret prostata?
+D+: Ufrivillig urinlekkasje ved hoste og nysing
+
+## nyre-a6929e4
+V: Hva er virkningen av tamsulosin ved forstørret prostata?
+D+: De senker PSA ved å hemme prostatakreft
+
+## nyre-d1fc7ee
+V: Hvordan arter akutt urinretensjon seg?
+D+: Lekker små mengder urin, men har ingen smerter eller ubehag

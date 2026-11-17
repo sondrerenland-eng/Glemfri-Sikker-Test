@@ -1,0 +1,331 @@
+@topic normal
+
+## kalium | - | -
+Q: Hva er omtrent normalt kalium i blodet hos voksne?
+V: Hvilket kaliumnivå er normalt i blodet?
+A: 3,5–5,0 mmol/l
+D: 1,0–2,0 mmol/l
+D: 7,0–9,0 mmol/l
+D: 135–145 mmol/l
+D: 2,5–3,0 mmol/l
+E: Kalium holdes i et smalt område, omtrent 3,5–5,0 mmol/l. Både for lavt og for høyt kalium kan gi farlige hjerterytmeforstyrrelser.
+H: Kalium 3,5–5. Utenfor = tenk hjerterytme.
+
+## vaeskebalanse | - | -
+Q: Hva er omtrent normalt natrium i blodet hos voksne?
+V: Hvilket natriumnivå er normalt i blodet?
+A: 137–145 mmol/l
+D: 3,5–5,0 mmol/l
+D: 95–105 mmol/l
+D: 160–175 mmol/l
+D: 120–128 mmol/l
+E: Natrium er saltet det er mest av i blodet, og normalverdien ligger rundt 137–145 mmol/l. Lavt natrium gir hevelse i hjernen og forvirring.
+H: Natrium rundt 140.
+
+## - | - | -
+Q: Hvilket pH-område er normalt i arterieblodet?
+V: Arteriell blodgass: hvilken pH er normal?
+A: 7,35–7,45
+D: 6,80–7,00
+D: 7,55–7,70
+D: 7,00–7,20
+D: 7,25–7,30
+E: Blodet holdes svakt basisk, mellom 7,35 og 7,45. Under 7,35 er acidose, over 7,45 er alkalose.
+H: pH 7,35–7,45.
+
+## acidose | - | -
+Q: Hva er omtrent normal pCO2 i arterieblod?
+V: Hvilken pCO2 er normal i en arteriell blodgass?
+A: 4,7–6,0 kPa
+D: 1,5–2,5 kPa
+D: 8,0–10,0 kPa
+D: 10–14 kPa
+D: 6,5–8,0 kPa
+E: Normal pCO2 er rundt 4,7–6,0 kPa. Høyere tyder på at pasienten puster for lite (respiratorisk acidose), lavere på at han puster for mye.
+H: pCO2 4,7–6. Høy = puster for lite.
+
+## - | - | -
+Q: Hva er omtrent normal pO2 i arterieblod hos en frisk voksen?
+V: Hvilken pO2 er normal i arterieblod hos en frisk voksen?
+A: 10–14 kPa
+D: 4,7–6,0 kPa
+D: 2–4 kPa
+D: 20–25 kPa
+D: 6–8 kPa
+E: En frisk voksen har pO2 på rundt 10–14 kPa i arterieblodet. Under ca. 8 kPa kalles respirasjonssvikt.
+H: pO2 10–14 kPa. Under 8 = respirasjonssvikt.
+
+## acidose | - | -
+Q: Hva er omtrent normal bikarbonat (HCO3-) i blodet?
+V: Hvilken bikarbonatverdi er normal i blodgassen?
+A: 22–26 mmol/l
+D: 2–6 mmol/l
+D: 40–50 mmol/l
+D: 100–120 mmol/l
+D: 12–16 mmol/l
+E: Bikarbonat er blodets viktigste base, og normalverdien er rundt 22–26 mmol/l. Lavt bikarbonat tyder på metabolsk acidose.
+H: Bikarbonat 22–26. Lavt = metabolsk acidose.
+
+## - | - | -
+Q: Hva er normal laktat i blodet i hvile?
+V: Hvilken laktatverdi er normal hos en frisk person i hvile?
+A: Under ca. 2 mmol/l
+D: 5–8 mmol/l
+D: 10–15 mmol/l
+D: Over 20 mmol/l
+D: 3–4 mmol/l
+E: I hvile er laktat under ca. 2 mmol/l. Høyere verdier hos en syk pasient tyder på at vevet får for lite oksygen, for eksempel ved sepsis eller sjokk.
+H: Laktat over 2 hos en syk pasient = dårlig perfusjon.
+
+## diabetes | - | -
+Q: Hva er omtrent normalt fastende blodsukker?
+V: Hvilket blodsukker er normalt når man er fastende?
+A: 4–6 mmol/l
+D: 1–2 mmol/l
+D: 8–10 mmol/l
+D: 12–15 mmol/l
+D: 7–8 mmol/l
+E: Fastende blodsukker ligger normalt rundt 4–6 mmol/l. Under 4 regnes som føling, og fastende 7,0 eller mer kan tyde på diabetes.
+H: Fastende blodsukker 4–6. Under 4 = føling.
+
+## diabetes | - | -
+Q: Hvilken HbA1c-verdi gir diagnosen diabetes?
+V: Fra hvilken HbA1c-verdi stilles diagnosen diabetes?
+A: 48 mmol/mol (6,5 %) eller høyere
+D: 20 mmol/mol (4,0 %) eller høyere
+D: 30 mmol/mol (5,0 %) eller høyere
+D: 100 mmol/mol (11,3 %) eller høyere
+D: 42 mmol/mol (6,0 %) eller høyere
+E: HbA1c viser gjennomsnittlig blodsukker de siste 2–3 månedene. En verdi på 48 mmol/mol (6,5 %) eller høyere gir diagnosen diabetes.
+H: HbA1c 48 eller mer = diabetes.
+
+## - | - | -
+Q: Hva er omtrent normal respirasjonsfrekvens hos en voksen i hvile?
+V: Hvor mange ganger i minuttet puster en voksen normalt i hvile?
+A: 12–20 per minutt
+D: 4–8 per minutt
+D: 25–35 per minutt
+D: 40–60 per minutt
+D: 22–28 per minutt
+E: En voksen puster normalt 12–20 ganger i minuttet i hvile. Rask pust er ofte det første tegnet på at pasienten er alvorlig syk.
+H: Voksen RF 12–20. Over 22 ved infeksjon: tenk sepsis.
+
+## - | - | -
+Q: Hva er normal hvilepuls hos en voksen?
+V: Hvilken hvilepuls er normal hos voksne?
+A: 60–100 slag per minutt
+D: 30–50 slag per minutt
+D: 110–140 slag per minutt
+D: 150–180 slag per minutt
+D: 40–55 slag per minutt
+E: Normal hvilepuls hos voksne er 60–100 slag i minuttet. Godt trente kan ha lavere puls uten at det er sykdom.
+H: Voksen puls 60–100.
+
+## - | - | -
+Q: Hva er normal oksygenmetning (SpO2) hos en frisk voksen?
+V: Hvilken SpO2 regnes som normal hos en frisk voksen?
+A: 95–100 %
+D: 80–85 %
+D: 70–75 %
+D: 88–92 %
+D: 90–94 %
+E: En frisk voksen har metning på 95–100 %. Hos KOLS-pasienter med høy CO2 sikter man derimot ofte mot 88–92 %.
+H: Frisk: 95–100 %. KOLS med høy CO2: 88–92 %.
+
+## - | - | -
+Q: Hva er normal kapillær fyllingstid?
+V: Hvor lang er normal kapillær fyllingstid?
+A: Under 2 sekunder
+D: 5–7 sekunder
+D: 10–15 sekunder
+D: Over 20 sekunder
+D: 3–4 sekunder
+E: Når du trykker på neglen eller brystbeinet, skal fargen komme tilbake på under 2 sekunder. Lengre tid tyder på dårlig sirkulasjon, for eksempel ved sjokk eller dehydrering.
+H: Kapillærfylling under 2 sekunder.
+
+## - | - | -
+Q: Hvilket blodtrykk regnes som høyt blodtrykk (hypertensjon) hos voksne?
+V: Fra hvilket blodtrykk snakker man om hypertensjon hos voksne?
+A: 140/90 mmHg eller høyere
+D: 100/60 mmHg eller høyere
+D: 120/70 mmHg eller høyere
+D: 200/120 mmHg eller høyere
+D: 160/100 mmHg eller høyere
+E: Når blodtrykket gjentatte ganger måles til 140/90 mmHg eller høyere, kalles det hypertensjon.
+H: Hypertensjon = 140/90 eller mer.
+
+## - | - | -
+Q: Fra hvilken temperatur regnes det vanligvis som feber?
+V: Ved hvilken kroppstemperatur sier man vanligvis at pasienten har feber?
+A: Over ca. 38,0 °C
+D: Over ca. 36,0 °C
+D: Over ca. 37,0 °C
+D: Over ca. 40,0 °C
+D: Over ca. 39,0 °C
+E: Normal kroppstemperatur er rundt 36,5–37,5 °C. Over ca. 38,0 °C kalles feber.
+H: Feber = over 38.
+
+## - | - | -
+Q: Hva er omtrent normal hemoglobin hos voksne menn?
+V: Hvilken hemoglobinverdi er normal hos en voksen mann?
+A: 13–17 g/dl
+D: 5–8 g/dl
+D: 9–11 g/dl
+D: 20–25 g/dl
+D: 11–12 g/dl
+E: Hemoglobin hos menn ligger normalt rundt 13–17 g/dl, og hos kvinner litt lavere, rundt 12–16 g/dl. Lavere verdier kalles anemi.
+H: Hb menn 13–17, kvinner 12–16.
+
+## - | - | -
+Q: Hva er omtrent normalt antall blodplater (trombocytter)?
+V: Hvor mange blodplater er normalt i blodet?
+A: 150–400 × 10⁹/l
+D: 4–10 × 10⁹/l
+D: 20–50 × 10⁹/l
+D: 800–1200 × 10⁹/l
+D: 60–100 × 10⁹/l
+E: Normalt antall blodplater er rundt 150–400 × 10⁹/l. Ved svært lave verdier øker faren for blødning.
+H: Blodplater 150–400.
+
+## infeksjon | - | -
+Q: Hva er omtrent normalt antall hvite blodceller (leukocytter)?
+V: Hvor mange leukocytter er normalt i blodet?
+A: 3,5–10 × 10⁹/l
+D: 0,5–1,5 × 10⁹/l
+D: 30–50 × 10⁹/l
+D: 150–400 × 10⁹/l
+D: 15–25 × 10⁹/l
+E: Normalt antall hvite blodceller er rundt 3,5–10 × 10⁹/l. Høye verdier ses ofte ved bakterieinfeksjon, lave verdier for eksempel etter cellegift.
+H: Leukocytter 3,5–10.
+
+## infeksjon | - | -
+Q: Hva er normal CRP hos en frisk person?
+V: Hvilken CRP-verdi har en frisk person normalt?
+A: Under ca. 5 mg/l
+D: 20–40 mg/l
+D: 50–100 mg/l
+D: Over 150 mg/l
+D: 10–15 mg/l
+E: Hos friske er CRP under ca. 5 mg/l. CRP stiger ved betennelse og infeksjon, og svært høye verdier taler for bakteriell infeksjon.
+H: CRP under 5 er normalt.
+
+## nyresvikt | - | -
+Q: Hva er omtrent normalt kreatinin hos en voksen mann?
+V: Hvilket kreatininnivå er normalt hos en voksen mann?
+A: 60–105 μmol/l
+D: 5–15 μmol/l
+D: 300–500 μmol/l
+D: 800–1000 μmol/l
+D: 150–200 μmol/l
+E: Kreatinin hos menn ligger normalt rundt 60–105 μmol/l, og litt lavere hos kvinner. Høyt kreatinin tyder på at nyrene filtrerer dårlig.
+H: Kreatinin rundt 60–105. Høyt = dårlige nyrer.
+
+## nyresvikt | - | -
+Q: Hvor mye urin bør en voksen minst lage per time?
+V: Hva er minste normale urinproduksjon per time hos en voksen?
+A: Ca. 0,5 ml per kg kroppsvekt
+D: Ca. 0,05 ml per kg kroppsvekt
+D: Ca. 5 ml per kg kroppsvekt
+D: Ca. 10 ml per kg kroppsvekt
+D: Ca. 2 ml per kg kroppsvekt
+E: En voksen bør lage minst ca. 0,5 ml urin per kilo per time, altså rundt 35 ml i timen for en på 70 kg. Mindre tyder på at nyrene får for lite blod eller svikter.
+H: Diurese minst 0,5 ml/kg/time.
+
+## - | - | -
+Q: Hva er omtrent normalt albumin i blodet hos voksne?
+V: Hvilket albuminnivå er normalt i blodet?
+A: 35–50 g/l
+D: 5–10 g/l
+D: 15–20 g/l
+D: 80–100 g/l
+D: 25–30 g/l
+E: Albumin ligger normalt rundt 35–50 g/l. Lavt albumin gir mindre onkotisk trykk, så væske siver ut i vevet og gir ødemer.
+H: Albumin 35–50. Lavt = ødemer.
+
+## - | - | -
+Q: Hva er omtrent normalt totalt kalsium i blodet?
+V: Hvilket totalkalsium er normalt i blodet?
+A: 2,15–2,55 mmol/l
+D: 0,5–1,0 mmol/l
+D: 4,0–5,0 mmol/l
+D: 8,0–10,0 mmol/l
+D: 1,5–1,9 mmol/l
+E: Totalt kalsium i blodet ligger rundt 2,15–2,55 mmol/l. Lavt kalsium gir prikking og kramper, høyt gir tørste, forstoppelse og forvirring.
+H: Kalsium rundt 2,2–2,5.
+
+## - | - | -
+Q: Hva er normal INR hos en person som ikke bruker blodfortynnende?
+V: Hvilken INR har en person som ikke bruker blodfortynnende?
+A: Ca. 0,8–1,2
+D: Ca. 2,0–3,0
+D: Ca. 4,0–5,0
+D: Ca. 6,0–8,0
+D: Ca. 1,5–2,0
+E: INR måler hvor fort blodet levrer seg. Uten blodfortynnende er INR rundt 1, mens målet ved warfarin vanligvis er 2,0–3,0.
+H: INR normalt ca. 1. Warfarin: 2–3.
+
+## - | - | -
+Q: Hva er det vanlige målområdet for INR ved warfarinbehandling?
+V: Hvilket INR-område sikter man vanligvis mot ved warfarinbehandling?
+A: 2,0–3,0
+D: 0,8–1,2
+D: 5,0–6,0
+D: 8,0–10,0
+D: 1,2–1,8
+E: Ved warfarinbehandling sikter man vanligvis mot INR 2,0–3,0. Høyere verdier gir økt blødningsfare.
+H: Warfarin: INR 2–3.
+
+## - | - | -
+Q: Hvor stort er blodvolumet hos en voksen?
+V: Omtrent hvor mye blod har en voksen?
+A: Ca. 70 ml per kg, rundt 5 liter
+D: Ca. 20 ml per kg, rundt 1,5 liter
+D: Ca. 150 ml per kg, rundt 10 liter
+D: Ca. 300 ml per kg, rundt 20 liter
+D: Ca. 40 ml per kg, rundt 3 liter
+E: En voksen har rundt 70 ml blod per kilo, altså omtrent 5 liter. Det gjør det lettere å anslå hvor stor andel som er tapt ved en blødning.
+H: Voksen: 70 ml/kg, cirka 5 liter blod.
+
+## - | - | -
+Q: Hva er normal puls hos et nyfødt barn?
+V: Hvilken puls er normal hos en nyfødt?
+A: Ca. 110–160 slag per minutt
+D: Ca. 40–60 slag per minutt
+D: Ca. 60–100 slag per minutt
+D: Ca. 200–240 slag per minutt
+D: Ca. 170–190 slag per minutt
+E: Nyfødte har mye høyere puls enn voksne, rundt 110–160 slag i minuttet. Pulsen synker gradvis med alderen.
+H: Nyfødt puls 110–160.
+
+## - | - | -
+Q: Hva er normal respirasjonsfrekvens hos et nyfødt barn?
+V: Hvor mange ganger i minuttet puster en nyfødt normalt?
+A: Ca. 30–60 per minutt
+D: Ca. 8–12 per minutt
+D: Ca. 12–20 per minutt
+D: Ca. 80–100 per minutt
+D: Ca. 20–25 per minutt
+E: Nyfødte puster raskt, rundt 30–60 ganger i minuttet. Pustefrekvensen synker gradvis gjennom barndommen.
+H: Nyfødt RF 30–60.
+
+## - | - | -
+Q: Hva er normal GCS hos en våken, orientert person?
+V: Hvilken GCS-skår er normal?
+A: 15
+D: 3
+D: 8
+D: 12
+D: 10
+E: GCS går fra 3 til 15. En våken, orientert person som følger beskjeder, får full skår, altså 15.
+H: GCS 15 = helt våken og orientert.
+
+## vaeskebalanse | - | -
+Q: Hva er omtrent normal osmolalitet i plasma?
+V: Hvilken plasmaosmolalitet er normal?
+A: 280–300 mosmol/kg
+D: 50–100 mosmol/kg
+D: 150–200 mosmol/kg
+D: 500–600 mosmol/kg
+D: 320–340 mosmol/kg
+E: Plasmaets osmolalitet ligger normalt rundt 280–300 mosmol/kg. Isotone væsker som NaCl 9 mg/ml har omtrent samme verdi.
+H: Osmolalitet rundt 290.

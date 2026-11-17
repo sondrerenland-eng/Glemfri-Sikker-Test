@@ -1,0 +1,216 @@
+@topic immunrevma
+
+## - | 301-H25 oppg. 2 | s. 55–56
+Q: Hva kjennetegner det medfødte immunforsvaret?
+V: Hva er typisk for det medfødte immunforsvaret?
+A: Det reagerer raskt, er uspesifikt og har ingen hukommelse
+D: Det trenger dager på å komme i gang, men rettes mot én bestemt mikrobe og husker den
+D: Det består hovedsakelig av B- og T-lymfocytter
+D: Det aktiveres først etter vaksinasjon
+D: Det overføres fra mor til barn via morsmelken
+E: Det medfødte forsvaret er vaktene som alltid står klare: hud, slimhinner, magesyre og spisende celler. De reagerer i løpet av minutter til timer mot alt fremmed, men husker ingenting til neste gang.
+H: Medfødt = raskt, uspesifikt og uten hukommelse.
+M: Medfødt immunitet er hud og slimhinner, magesyre, fagocytter (makrofager, nøytrofile), NK-celler, komplement og cytokiner. Det virker i løpet av minutter til timer.
+
+## - | 301-H25 oppg. 2 | s. 55–56
+Q: Hva kjennetegner det ervervede immunforsvaret?
+V: Hva er typisk for det ervervede (adaptive) immunforsvaret?
+A: Det er spesifikt, har hukommelse og bygger på B- og T-lymfocytter
+D: Det reagerer i løpet av sekunder, men er helt uspesifikt
+D: Det består av hud, slimhinner, magesyre og komplement
+D: Det mangler hukommelse og må lære alt på nytt ved hver ny infeksjon
+D: Det består mest av makrofager og nøytrofile granulocytter
+E: Det ervervede forsvaret, B- og T-cellene, lærer seg å kjenne igjen én bestemt mikrobe. Første gang tar det dager, men forsvaret husker fienden, så neste gang går det raskt. Det er dette vaksiner bruker.
+H: Ervervet = spesifikt med hukommelse (B- og T-celler).
+M: Ervervet immunitet bruker dager på første respons, men husker antigenet. Ved ny smitte kommer en raskere og kraftigere respons, og det er dette vaksiner utnytter.
+
+## - | 301-H25 oppg. 2 | -
+Q: Hvilke celler står for den humorale (antistoffmedierte) immuniteten?
+V: Hvilke celler lager antistoffer?
+A: B-lymfocytter, som modnes til plasmaceller
+D: Cytotoksiske T-celler (CD8+), som dreper
+D: Nøytrofile granulocytter, som fagocyterer
+D: NK-celler, som angriper virusinfiserte celler
+D: Erytrocytter, som frakter antistoffene rundt
+E: Humoral betyr i kroppsvæskene. B-cellene blir til plasmaceller som lager antistoffer, og antistoffene flyter i blodet og merker mikrober. T-cellene står for det cellulære forsvaret.
+H: B-celler = antistoffer (humoral). T-celler = cellulær immunitet.
+M: Plasmaceller produserer antistoffer. T-cellene står for den cellulære immuniteten: CD4+ T-hjelpeceller styrer responsen og CD8+ dreper virusinfiserte celler.
+
+## - | - | -
+Q: Hvilket antistoff dannes først ved en ny infeksjon?
+V: Hvilket antistoff stiger først når kroppen møter en ny mikrobe?
+A: IgM
+D: IgG
+D: IgE
+D: IgA
+D: IgD
+E: IgM er det første antistoffet som lages ved en ny infeksjon, så det viser at smitten er fersk. IgG kommer senere og gir langvarig beskyttelse.
+H: IgM = med en gang. IgG = varig beskyttelse.
+M: IgM kommer først og tyder på fersk infeksjon. IgG kommer senere og gir langvarig beskyttelse og hukommelse. IgA beskytter slimhinner, og IgE er knyttet til allergi og parasitter.
+
+## - | - | -
+Q: Hva skjer ved en type I-hypersensitivitetsreaksjon, for eksempel anafylaksi?
+V: Hva er mekanismen bak en allergisk reaksjon av type I?
+A: Allergenet binder seg til IgE på mastceller, som frigjør histamin
+D: IgG-antistoffer binder seg til kroppens egne røde blodceller
+D: Immunkomplekser avleires i små kar i nyrer og ledd
+D: Sensibiliserte T-celler gir en forsinket hudreaksjon etter 2–3 døgn
+D: Komplement angriper nervecellene
+E: Ved allergi har kroppen laget IgE mot noe ufarlig, som nøtter eller vepsestikk. IgE sitter på mastcellene, og når allergenet fester seg, tømmer de ut histamin i løpet av sekunder til minutter.
+H: Type I = IgE, mastceller og histamin. Rask reaksjon.
+M: Type I er umiddelbar og IgE-mediert. Type II er antistoff mot celler, type III immunkomplekser (for eksempel SLE) og type IV forsinket og T-cellemediert (for eksempel kontakteksem).
+
+## - | - | -
+Q: Hva er forskjellen på aktiv og passiv immunisering?
+V: Hva skiller en vaksine (aktiv immunisering) fra ferdige antistoffer (passiv immunisering)?
+A: Aktiv: kroppen lager selv antistoffer. Passiv: man får ferdige antistoffer
+D: Passiv immunisering gir livslang beskyttelse, aktiv bare noen uker
+D: Aktiv immunisering virker umiddelbart, passiv først etter uker
+D: Det er ingen forskjell, begge gir immunologisk hukommelse
+D: Passiv immunisering gir alltid sterkere beskyttelse fordi den gis i blodet
+E: Ved aktiv immunisering, som en vaksine, lager kroppen selv antistoffer og får hukommelse. Ved passiv immunisering får man ferdige antistoffer, fra mor eller som sprøyte. Det virker straks, men varer bare i uker til måneder.
+H: Aktiv = lager selv og varer. Passiv = får ferdig, kortvarig.
+
+## ra | 401-V26s oppg. 4; 401-V26 oppg. 11 | s. 469–471
+Q: Hva er revmatoid artritt?
+V: Hva slags sykdom er revmatoid artritt?
+A: Kronisk autoimmun sykdom med betennelse i leddhinnene
+D: Slitasje av leddbrusk på grunn av alder og belastning
+D: En bakteriell infeksjon i ett eller flere ledd
+D: Utfelling av urinsyrekrystaller i leddene
+D: En arvelig mangel på leddvæske
+E: Ved revmatoid artritt angriper immunforsvaret leddhinnen. Den blir betent og tykk og kan over tid ødelegge brusk og bein. Sykdommen kan også gi tretthet og feber fordi den virker i hele kroppen.
+H: RA = autoimmun betennelse i leddhinnen.
+M: Betennelsen gir hevelse og smerte og kan over tid ødelegge brusk og bein. Som systemisk sykdom kan revmatoid artritt også gi tretthet, feber og forandringer i andre organer.
+
+## ra | 401-V26s oppg. 4 | s. 469–471
+Q: Hvilket leddmønster og symptom er typisk ved revmatoid artritt?
+V: Hva er det typiske bildet ved revmatoid artritt?
+A: Små ledd i fingre, håndledd og tær på begge sider, med lang morgenstivhet
+D: Ensidig smerte i ett kne hos en eldre person, som er verst etter belastning
+D: Akutt rødt og hovent stortåledd natten etter en fest
+D: Smerter og stivhet bare i korsryggen hos unge menn
+D: Smerter i store muskelgrupper som forsvinner når man beveger seg
+E: Revmatoid artritt rammer typisk de små leddene i fingre, håndledd og tær, likt på begge sider. Betennelsen gir stive ledd om morgenen som varer lenge, ofte over en time.
+H: RA: små ledd, begge sider, lang morgenstivhet.
+M: Revmatoid artritt starter ofte i grunn- og midtleddene i fingrene. Langvarig morgenstivhet tyder på aktiv betennelse. Akutt stortåledd er typisk for urinsyregikt.
+
+## ra | 401-V26s oppg. 4 | s. 469–471
+Q: Hva er sentralt i behandlingen av revmatoid artritt?
+V: Hvilken behandling er viktigst tidlig i forløpet av revmatoid artritt?
+A: Tidlig sykdomsdempende behandling, for eksempel metotreksat
+D: Bare smertestillende og hvile til betennelsen går over
+D: Langvarig antibiotika mot bakteriene i leddene
+D: Leddprotese i alle angrepne ledd så snart diagnosen er stilt
+D: Allopurinol for å senke urinsyren
+E: Betennelsen ødelegger leddene, og skaden kan ikke repareres etterpå. Derfor starter man tidlig med medisiner som demper sykdommen, som metotreksat, for å stoppe ødeleggelsen.
+H: RA: tidlig metotreksat bevarer leddene.
+M: Målet er å dempe betennelsen og hindre at leddene ødelegges. Kortison kan også settes direkte i leddet, og tilpasset trening bevarer funksjonen.
+
+## ra | 401-V26 oppg. 11 | -
+Q: Hva kjennetegner artrose (slitasjegikt) sammenlignet med revmatoid artritt?
+V: Hva passer best med artrose?
+A: Nedbrytning av brusk i vektbærende ledd, med kort morgenstivhet
+D: En autoimmun sykdom som rammer små ledd på begge sider av kroppen likt
+D: Alltid høy feber, forhøyet CRP og hovne ledd
+D: En sykdom som nesten bare rammer barn og unge
+D: Betennelse i leddhinnen som skyldes autoantistoffer
+E: Ved artrose slites brusken ned, særlig i knær og hofter som bærer vekt. Leddet er vondt ved bruk og stivt etter hvile, men stivheten går over på få minutter.
+H: Artrose: vondt ved bruk, kort morgenstivhet.
+M: Artrose gir belastningssmerter og stivhet etter hvile som går raskt over. Røntgen viser trangere leddspalte og beinpåleiringer (osteofytter).
+
+## - | 401-V26 oppg. 6 | -
+ID: immunrevma-8d0dabc
+Q: Hva er det som går galt ved en autoimmun sykdom?
+V: Hva skjer ved en autoimmun sykdom?
+A: Immunforsvaret angriper kroppens egne celler og vev
+D: Immunforsvaret er svekket og klarer ikke å bekjempe infeksjoner
+D: Sykdommen smitter bare via blod
+D: Det er en allergisk reaksjon mot pollen
+D: Kroppen lager for få hvite blodceller
+E: Ved autoimmun sykdom tar immunforsvaret feil og angriper kroppens eget vev som om det var fremmed. Eksempler er diabetes type 1, revmatoid artritt, SLE og MS.
+H: Autoimmun = forsvaret angriper egen kropp.
+
+## - | 401-V26 oppg. 6 | -
+Q: Hvilke symptomer er typiske ved systemisk lupus erythematosus (SLE)?
+V: Hvilket symptombilde passer med lupus (SLE)?
+A: Leddsmerter, sommerfuglutslett, lysømfintlighet og tretthet
+D: Hviletremor, stivhet og langsomme, små bevegelser
+D: Halsbrann, sure oppstøt og svelgvansker etter store måltider
+D: Smertefullt blæreutslett langs én nerve på brystet
+D: Stive, smertefulle skuldre og hofter hos eldre, med høy SR
+E: SLE er en autoimmun sykdom som kan ramme mange organer. Typisk er leddsmerter, tretthet og rødt utslett over kinnene og neseryggen som en sommerfugl, som blir verre i sollys.
+H: SLE: sommerfuglutslett og leddsmerter hos ung kvinne.
+M: SLE er en systemisk autoimmun sykdom med antistoffer mot cellekjerner og avleiring av immunkomplekser. Den rammer oftest kvinner i fertil alder.
+
+## - | - | -
+Q: Hva er urinsyregikt?
+V: Hva er podagra (urinsyregikt)?
+A: Leddbetennelse fra urinsyrekrystaller, typisk i stortåens grunnledd
+D: Autoimmun betennelse i mange små ledd på begge sider
+D: Slitasje i hofteleddet hos eldre etter mye belastning
+D: Bakteriell infeksjon i kneet etter et lite sår på huden
+D: Betennelse i slimposen foran kneet etter mye knestående arbeid
+E: For mye urinsyre i blodet kan felles ut som skarpe krystaller i et ledd, oftest stortåens grunnledd. Leddet blir plutselig rødt, hovent og ekstremt vondt, ofte etter alkohol eller et stort måltid.
+H: Plutselig vond og rød stortå: urinsyregikt.
+M: Anfallet kommer brått med sterke smerter, rødme og hevelse, ofte etter alkohol eller store måltider. Vanndrivende kan øke urinsyrenivået.
+
+## - | - | -
+Q: Hvilken pasient passer best med Bekhterevs sykdom (aksial spondyloartritt)?
+V: Hvilken pasient har mest sannsynlig aksial spondyloartritt (Bekhterevs sykdom)?
+A: Ung mann med ryggsmerter og stivhet om morgenen som bedres ved aktivitet
+D: Eldre kvinne med smerter i knærne som forverres ved belastning
+D: Middelaldrende kvinne med hovne fingerledd på begge hender
+D: Eldre mann med akutt rødt og hovent stortåledd om natten
+D: Ung kvinne med plutselige ryggsmerter etter tunge løft
+E: Bekhterev gir betennelse i ryggen og bekkenleddene, oftest hos unge menn. Smertene er verst om morgenen og etter hvile og blir bedre når pasienten beveger seg, slik betennelsessmerter typisk gjør.
+H: Ung mann med stiv rygg om morgenen som bedres av bevegelse.
+M: Bekhterev gir betennelse i ryggsøylen og bekkenleddene, oftest hos unge menn. Inflammatoriske smerter bedres med bevegelse og forverres i hvile. Mange er positive for vevstypen HLA-B27.
+
+## - | - | -
+Q: Hva skiller inflammatoriske leddsmerter fra mekaniske (slitasje)?
+V: Hvordan kjenner du igjen leddsmerter som skyldes betennelse, sammenlignet med slitasje?
+A: Inflammatoriske smerter gir lang morgenstivhet og bedres ved aktivitet
+D: Inflammatoriske smerter forverres ved belastning og bedres alltid i hvile
+D: Mekaniske smerter gir høy CRP og hovne, varme ledd
+D: Det er ingen forskjell i hvordan smertene oppfører seg
+D: Inflammatoriske smerter kommer bare etter lange turer
+E: Betennelse gjør leddet stivt etter hvile, så det er verst om morgenen og løsner med bevegelse. Slitasje er omvendt: det gjør vondt når leddet brukes, og stivheten går raskt over.
+H: Betennelse: bedre av bevegelse. Slitasje: verre av bruk.
+M: Morgenstivhet over 30–60 minutter, hevelse og forhøyet CRP tyder på betennelse. Slitasjesmerter forverres ved bruk og har kort morgenstivhet.
+
+## - | - | -
+Q: En 72-åring får stivhet og smerter i skuldre og hofter, og CRP er høy. Hvilken tilstand må man tenke på, og hvilken komplikasjon er fryktet?
+V: En eldre kvinne er stiv og øm i skuldre og hofter, og CRP er høy. Hva bør du mistenke, og hva er farlig?
+A: Polymyalgia revmatika, med fare for temporalisarteritt
+D: Artrose i skuldrene, med fare for at leddene må byttes
+D: Urinsyregikt, med fare for nyrestein og nyresvikt
+D: Bekhterevs sykdom, med fare for stiv og krum rygg
+D: Fibromyalgi, med fare for at musklene brytes ned
+E: Polymyalgia revmatika gir stive og vonde skuldre og hofter hos eldre, med høy CRP. Den kan henge sammen med betennelse i arterien ved tinningen (temporalisarteritt), som kan gi blindhet hvis den ikke behandles raskt med kortison.
+H: Eldre med stive skuldre + hodepine eller synsforstyrrelse: det haster.
+M: Polymyalgia revmatika rammer eldre og gir god effekt av kortison. Hodepine, ømhet over tinningen, tyggesmerter eller synsforstyrrelser kan tyde på kjempecellearteritt, som må behandles raskt for å unngå blindhet.
+
+## - | - | -
+Q: Hvilken overfølsomhetsreaksjon ligger bak en akutt transfusjonsreaksjon ved feil blodtype (ABO)?
+V: En pasient får blod med feil ABO-type og blir akutt dårlig. Hvilken type overfølsomhet er dette?
+A: Type II, der antistoffer angriper de tilførte røde blodcellene
+D: Type I, der IgE på mastceller frigjør store mengder histamin
+D: Type III, der immunkomplekser avleires i nyrene og leddene
+D: Type IV, der sensibiliserte T-celler gir en forsinket reaksjon
+D: Ingen overfølsomhet, bare for mye væske i blodbanen
+E: Ved feil blodtype har mottakeren antistoffer mot de nye røde blodcellene. Antistoffene fester seg på cellene og ødelegger dem (hemolyse). Fordi antistoffer angriper celler, er det en type II-reaksjon.
+H: Antistoff mot celler = type II, for eksempel feil blodtype.
+M: Antistoffene aktiverer komplement, og de røde blodcellene brytes ned (hemolyse). Det kan gi feber, ryggsmerter, sjokk og nyresvikt. Derfor er identitetskontroll før transfusjon så viktig.
+
+## - | - | -
+Q: Hva er primær immunsvikt?
+V: Hva menes med primær immunsvikt, og hvordan viser den seg?
+A: Medfødt svikt i immunforsvaret som gir hyppige, alvorlige infeksjoner
+D: Ervervet immunsvikt som skyldes HIV, cellegift eller kortison
+D: En allergisk reaksjon mot pollen, husstøvmidd og dyrehår
+D: At immunforsvaret angriper kroppens egne ledd og organer
+D: Midlertidig nedsatt immunforsvar etter en forkjølelse
+E: Primær immunsvikt er medfødt: en genfeil gjør at en del av forsvaret mangler. Barnet får hyppige, alvorlige eller uvanlige infeksjoner. Sekundær immunsvikt, for eksempel fra HIV eller cellegift, er mye vanligere.
+H: Primær = medfødt. Sekundær = ervervet.
+M: Sekundær (ervervet) immunsvikt er langt vanligere og skyldes for eksempel HIV, cellegift, kortison, underernæring eller høy alder.

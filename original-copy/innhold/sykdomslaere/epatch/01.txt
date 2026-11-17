@@ -1,0 +1,87 @@
+## 1 Hvilket kjennetegn
+E: Ondartet (malign) betyr at svulsten vokser inn i vevet rundt, som røtter i jord, og kan sende celler videre til andre organer (metastaser). En godartet svulst ligger avgrenset, ofte med kapsel, og sprer seg ikke.
+H: Malign = vokser inn og sprer seg. Benign = holder seg på plass.
+## 2 Hva er
+E: Lip- betyr fett, og endelsen -om betyr som regel en godartet svulst. Et lipom er altså en myk, ufarlig fettkul, ofte rett under huden.
+H: Vevsnavn + -om = godartet (lipom, fibrom, adenom).
+## 3 Hva kalles
+E: Epitel er vevet som kler overflater, som hud, slimhinner og kjertler. Kreft herfra kalles karsinom, og det er den vanligste kreftformen, for eksempel lunge-, bryst- og tarmkreft.
+H: Epitel → karsinom. Bein, muskel, fett → sarkom.
+## 4 Osteosarkom er
+E: Osteo betyr bein, og sarkom er en ondartet svulst fra støttevev. Osteosarkom er altså kreft som starter i selve beinet.
+H: Osteo = bein. Sarkom = kreft i støttevev.
+## 5 Hvilke veier
+E: Kreftceller kan løsne og reise med blodet (for eksempel til lever og lunger), med lymfen (til lymfeknuter) eller drysse utover i et kroppshulrom som bukhulen.
+H: Spredning skjer via blod, lymfe og kroppshulrom.
+## 6 Hva beskriver
+E: TNM er en sjekkliste for hvor langt kreften har kommet: T = hvor stor svulsten er, N = om den har nådd lymfeknuter, M = om den har spredd seg til andre organer.
+H: T = tumor, N = lymfeknute (nodus), M = metastase.
+## 7 Hvilke allmennsymptomer
+E: Kreften bruker energi og setter i gang betennelsesstoffer i hele kroppen. Derfor går pasienten ned i vekt, blir slapp og kan svette om natten, i tillegg til symptomene fra selve svulsten.
+H: Ufrivillig vekttap og nattesvette er røde flagg for kreft.
+## 8 Hvilken kombinasjon
+E: HPV er et virus som smitter seksuelt og over mange år kan forandre cellene i livmorhalsen. Derfor finnes både HPV-vaksine og screening med celleprøve.
+H: HPV → livmorhalskreft. Vaksine og celleprøve forebygger.
+## 9 Hvordan oppstår
+E: Kreft krever flere feil i arvestoffet: gasspedalen for celledeling står fast (onkogen), og bremsen slutter å virke (tumorsuppressorgen). Feilene samler seg over tid, derfor er kreft vanligst hos eldre.
+H: Onkogen = gass som står fast. Tumorsuppressor = brems som svikter.
+## 10 Hvilke kjerneforandringer
+E: Når cellen dør, går kjernen i oppløsning i tre trinn: den krymper (pyknose), brytes i biter (karyorrhexis) og løses til slutt helt opp (karyolyse).
+H: Kjernen krymper, knuses og løses opp.
+## 11 Hva skjer
+E: Uten energi stopper pumpene i cellemembranen. Vann strømmer inn, og cellen blåses opp som en ballong til den sprekker. Innholdet som lekker ut, irriterer vevet og gir betennelse.
+H: Nekrose: cellen sveller, sprekker og gir betennelse.
+## 12 Hva skiller
+E: Apoptose er planlagt celledød: cellen krymper og pakkes ryddig inn, så makrofager spiser den uten søl. Ved nekrose sprekker cellen ukontrollert, og innholdet gir betennelse.
+H: Apoptose = ryddig, uten betennelse. Nekrose = søl og betennelse.
+## 13 Hvilken type
+E: Når hjertemuskelen mister blodtilførselen, dør cellene, men vevet holder formen en stund og blir fast, litt som et kokt egg. Det kalles koagulasjonsnekrose. I hjernen blir dødt vev derimot flytende.
+H: Hjerte og nyre: koagulasjonsnekrose. Hjerne: flytende (kolliksjons-) nekrose.
+## 14 Hva er
+E: Ved metaplasi bytter vevet til en mer robust celletype for å tåle en belastning. Eksempel: hos røykere byttes de sarte flimmerhårcellene i bronkiene ut med tøffere plateepitel, men da renses luftveiene dårligere.
+H: Metaplasi = bytte av celletype. Klassisk eksempel: røykerens bronkier.
+## 15 Hjertet hos
+E: Hjertemuskelceller kan nesten ikke dele seg. Når hjertet må pumpe mot høyt trykk, blir derfor hver celle større, slik en muskel vokser av styrketrening.
+H: Hypertrofi = større celler. Hyperplasi = flere celler.
+## 16 Hva er
+E: Hyperplasi betyr flere celler. Hos eldre menn får prostata flere celler under påvirkning av hormoner og vokser, så den kan klemme på urinrøret og gi vannlatingsproblemer.
+H: Hyperplasi = flere celler, for eksempel prostata hos eldre menn.
+## 17 Hva er
+E: Atrofi er det motsatte av vekst: vevet skrumper når det brukes lite eller får for lite blod eller næring. Eksempel: musklene i et gipset bein blir tynnere på få uker.
+H: Atrofi = skrumping, som muskelen under gipsen.
+## 18 Hva er
+E: Ved dysplasi ser cellene unormale ut og ligger i uorden, men de har ennå ikke vokst inn i vevet rundt. Det er et forstadium som kan bli kreft, og det er dette celleprøven fra livmorhalsen leter etter.
+H: Dysplasi = forstadium til kreft, ennå ikke innvekst.
+## 19 Hvilke er
+E: Ved betennelse utvider blodårene seg (rødme og varme) og blir lekke, så væske siver ut (hevelse). Betennelsesstoffer irriterer nervene (smerte), og til sammen fungerer området dårligere.
+H: Rubor, calor, tumor, dolor og functio laesa.
+## 20 Hvilke celler
+E: Nøytrofile granulocytter er førstelinjesoldatene: de kommer først fra blodet og spiser bakterier. Puss består stort sett av døde nøytrofile.
+H: Akutt bakteriell infeksjon = nøytrofile. Puss = døde nøytrofile.
+## 21 Hvilke celler
+E: Når en betennelse varer i uker eller år, overtar langtidsmannskapet: makrofager, lymfocytter og plasmaceller. Samtidig dannes ofte arrvev (fibrose).
+H: Akutt = nøytrofile. Kronisk = makrofager og lymfocytter.
+## 22 Hva er
+E: CRP lages i leveren når kroppen har en betennelse eller infeksjon, og stiger i løpet av 6–12 timer. Den sier at noe er betent, men ikke hvor. Den egner seg godt til å følge om en infeksjon blir bedre.
+H: CRP = alarm for betennelse, men sier ikke hvor.
+## 23 Hvordan oppstår
+E: Betennelsesstoffer skrur opp termostaten i hypothalamus. Kroppen fryser og skjelver til temperaturen når det nye nivået. Febernedsettende midler skrur termostaten ned igjen.
+H: Feber = termostaten i hypothalamus er skrudd opp.
+## 24 Hva skiller
+E: Et sydd kutt med kantene inntil hverandre gror raskt med tynt arr (primær tilheling). Et åpent eller infisert sår må fylles nedenfra med granulasjonsvev, som tar lengre tid og gir større arr (sekundær).
+H: Primær = sydd og lukket. Sekundær = gror nedenfra.
+## 25 Hva er
+E: Insidens teller nye tilfeller i en periode, for eksempel per år. Prevalens teller alle som har sykdommen akkurat nå, både nye og gamle.
+H: Insidens = nye tilfeller. Prevalens = alle som har det nå.
+## 26 En sykdom
+E: Mange blir forkjølet hvert år (høy insidens), men hver forkjølelse varer bare noen dager. På en tilfeldig dag er derfor relativt få syke (lav prevalens).
+H: Prevalens ≈ insidens × varighet.
+## 27 Hva betyr
+E: Etiologi svarer på hvorfor (årsaken), patogenese på hvordan (hva som skjer i kroppen fra årsak til sykdom). Ved lungebetennelse er bakterien etiologien, mens betennelsen og væsken i lungeblærene er patogenesen.
+H: Etiologi = hvorfor. Patogenese = hvordan.
+## 28 Hva betyr
+E: Det finnes ikke én årsak, men flere som virker sammen. Arv kan gjøre deg utsatt, og livsstil og miljø avgjør om sykdommen bryter ut. Eksempler er diabetes type 2 og høyt blodtrykk.
+H: Multifaktoriell = arv og miljø sammen.
+## 29 Hva er
+E: Et symptom er noe pasienten selv kjenner og forteller om, som smerte eller kvalme. Et tegn er noe du kan se eller måle, som feber, høy puls eller lav metning.
+H: Symptom = pasienten forteller. Tegn = du finner.

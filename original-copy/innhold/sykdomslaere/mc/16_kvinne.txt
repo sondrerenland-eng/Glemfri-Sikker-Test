@@ -1,0 +1,204 @@
+@topic kvinne
+
+## fodsel | 401-V26 oppg. 1; 401-V26s oppg. 15; K-V26 oppg. 13 | s. 432
+ID: kvinne-81551fc
+Q: I hvilken rekkefølge kommer fasene i et fødselsforløp?
+V: Hvilke faser deles en fødsel inn i?
+A: Åpningsfasen, utdrivningsfasen og etterbyrdsfasen
+D: Latensfasen, aktivfasen og hvilefasen
+D: Riefasen, pressefasen og ammefasen
+D: Betennelsesfasen, reparasjonsfasen og remodelleringsfasen
+D: Modningsfasen, fødselsfasen og barselfasen
+E: Først åpner livmorhalsen seg (åpningsfasen). Så presses barnet ut (utdrivningsfasen). Til slutt kommer morkaken ut (etterbyrdsfasen).
+H: Åpne, føde barnet, føde morkaken.
+M: Åpningsfasen (latensfase og aktiv fase) varer til livmorhalsen er helt åpen. Utdrivningsfasen slutter når barnet er født. Etterbyrdsfasen varer til morkaken og hinnene er ute.
+
+## fodsel | 401-V26s oppg. 15; K-V26 oppg. 13 | s. 432
+Q: Når starter utdrivningsfasen?
+V: Hva markerer overgangen fra åpningsfasen til utdrivningsfasen?
+A: Når livmorhalsen er helt åpen
+D: Når vannet går
+D: Når de første regelmessige riene kommer
+D: Når morkaken har løsnet
+D: Når hodet er synlig i skjedeåpningen
+E: Barnet kan ikke komme ut før døra er helt åpen. Utdrivningsfasen starter derfor når livmorhalsen er helt åpen, og slutter når barnet er født.
+H: Utdrivningsfasen starter ved full åpning.
+M: I utdrivningsfasen presses barnet ned gjennom fødselskanalen med rier og trykking. Hodet roterer og tilpasser seg bekkenet underveis.
+
+## fodsel | 401-V26s oppg. 15 | s. 432
+Q: Hva skjer i etterbyrdsfasen?
+V: Hva skjer i fødselens siste fase, etter at barnet er født?
+A: Livmoren trekker seg sammen, og morkaken og hinnene kommer ut
+D: Livmorhalsen modnes, forkortes og åpner seg ved rier
+D: Barnets hode roterer og presses ned gjennom bekkenet
+D: Fosteret snur seg fra seteleie til hodeleie like før fødselen starter
+D: Melkeproduksjonen starter og brystene fylles
+E: Etter at barnet er født, trekker livmoren seg sammen, løsner morkaken og presser den og hinnene ut. Sammentrekningen klemmer også igjen blodårene der morkaken satt, og stopper blødningen.
+H: Etterbyrd: morkaken ut, livmoren trekker seg sammen.
+M: Livmorsammentrekningene klemmer igjen blodårene der morkaken satt. Dårlig sammentrekning (atoni) er den vanligste årsaken til stor blødning etter fødsel.
+
+## - | 401-V26 oppg. 2 | -
+Q: Hva kjennetegner preeklampsi?
+V: Hvilke funn definerer preeklampsi?
+A: Nytt høyt blodtrykk etter uke 20 med protein i urinen
+D: Lavt blodtrykk og svimmelhet i første trimester
+D: Kraftig kvalme og oppkast tidlig i svangerskapet
+D: Et svangerskap der egget har festet seg utenfor livmoren
+D: Høyt blodsukker oppdaget ved glukosebelastning i uke 28
+E: Preeklampsi er en svangerskapssykdom som starter i morkaken. Etter uke 20 får kvinnen nytt høyt blodtrykk og protein i urinen. Hun kan få hodepine, synsforstyrrelser og smerter under høyre ribbeinsbue.
+H: Gravid etter uke 20 + høyt blodtrykk + protein i urinen = preeklampsi.
+M: Morkaken antas å være utgangspunktet. Symptomer kan være hodepine, synsforstyrrelser, smerter under høyre kostbue og ødemer. Komplikasjoner er eklampsi og HELLP-syndrom.
+
+## - | 401-V26 oppg. 2 | -
+Q: Hva står HELLP for?
+V: Hvilke tre funn ligger i navnet HELLP-syndrom?
+A: Hemolyse, forhøyede leverenzymer og lave blodplater
+D: Høyt blodtrykk, ekstrauterin graviditet og lav puls
+D: Høyt blodsukker, ødem og lavt kalium
+D: Hjertesvikt, epilepsi og lungeødem
+D: Hemoragi, lungeødem og lavt blodtrykk
+E: HELLP er en alvorlig form for preeklampsi. Bokstavene står for at røde blodceller sprekker (hemolyse), at leverenzymene stiger og at blodplatene faller.
+H: HELLP: hemolyse, høye leverprøver og lave blodplater.
+M: HELLP-syndrom er en alvorlig komplikasjon til preeklampsi. Behandlingen er å forløse barnet, fordi morkaken antas å være årsaken.
+
+## - | 401-V26 oppg. 2 | -
+Q: Hva er eklampsi?
+V: Hva betyr eklampsi?
+A: Generaliserte kramper hos en kvinne med preeklampsi
+D: Kraftig blødning etter fødselen på grunn av uterusatoni
+D: Blodpropp i lungene sent i svangerskapet
+D: Svangerskapsdiabetes med høyt blodsukker
+D: Høyt blodtrykk som vedvarer etter fødselen
+E: Når en kvinne med preeklampsi får kramper, kalles det eklampsi. Det er livstruende for både mor og barn. Magnesiumsulfat brukes mot kramper, og barnet må forløses.
+H: Preeklampsi + kramper = eklampsi. Magnesiumsulfat.
+
+## - | K-V26 oppg. 4 | s. 427
+Q: Hva er hyperemesis gravidarum?
+V: Hva skiller hyperemesis gravidarum fra vanlig svangerskapskvalme?
+A: Alvorlig svangerskapskvalme og oppkast med dehydrering og vekttap
+D: Lett morgenkvalme som går over av seg selv rundt uke 12
+D: Halsbrann og sure oppstøt i siste trimester av svangerskapet
+D: Svangerskapsforgiftning med høyt blodtrykk og protein i urinen etter uke 20
+D: Kvalme som bare kommer når den gravide er sulten
+E: Hyperemesis er svangerskapskvalme som er så kraftig at kvinnen ikke får beholdt mat og drikke. Hun blir dehydrert og går ned i vekt, og trenger ofte intravenøs væske.
+H: Hyperemesis = så kraftig kvalme at hun blir dehydrert.
+M: Årsaken er trolig hormonell, med høyt hCG. Behandlingen er væske og elektrolytter intravenøst, kvalmestillende og tiamin ved langvarig oppkast.
+
+## - | K-V26 oppg. 16 | s. 428
+Q: Hva er en ekstrauterin graviditet?
+V: Hva betyr det at en graviditet er ekstrauterin?
+A: Et svangerskap utenfor livmoren, oftest i egglederen
+D: Et tvillingsvangerskap med to morkaker
+D: Et svangerskap etter prøverørsbehandling
+D: Et svangerskap som varer lenger enn 42 uker
+D: Et svangerskap der morkaken ligger foran livmorhalsen
+E: Ved ekstrauterin graviditet fester det befruktede egget seg utenfor livmoren, oftest i egglederen. Egglederen er for trang, så den kan revne og gi kraftig blødning inn i magen.
+H: Positiv test + magesmerter + blødning tidlig: tenk ekstrauterin.
+M: Typisk er positiv graviditetstest, magesmerter og blødning rundt uke 6–8. Brudd i egglederen kan gi livstruende indre blødning og sjokk.
+
+## - | K-V26 oppg. 16 | -
+Q: Hvilke funn bør gi mistanke om sprukket ekstrauterin graviditet?
+V: Hvilken pasient bør du mistenke har en sprukket ekstrauterin graviditet?
+A: Ung kvinne med plutselige magesmerter, skuldersmerte og sjokk
+D: Gravid kvinne med sterk kløe i hender og føtter i siste trimester
+D: Lett kvalme og brystspreng de første ukene av svangerskapet
+D: Hodepine og høyt blodtrykk i svangerskapsuke 36
+D: Eldre kvinne med svie ved vannlating og feber
+E: Når egglederen revner, blør det inn i bukhulen. Blodet irriterer mellomgulvet, så smerten kan kjennes i skulderen. Stort blodtap gir sjokk.
+H: Ung kvinne + akutte magesmerter + sjokk: sprukket ekstrauterin til det motsatte er bevist.
+M: Blod i bukhulen kan irritere mellomgulvet og gi smerte i skulderen. Kvinner i fertil alder med akutte magesmerter og påvirket sirkulasjon skal alltid vurderes for ekstrauterin graviditet.
+
+## - | - | -
+Q: Hva er den vanligste årsaken til stor blødning etter fødsel?
+V: Hva er hovedårsaken til at kvinner blør mye like etter fødselen?
+A: At livmoren ikke trekker seg godt nok sammen (atoni)
+D: For mange blodplater som tetter de små karene i livmoren
+D: Høyt blodtrykk som presser blodet ut av karene
+D: Sprukket blindtarm under pressingen i fødselen
+D: At mor har lavt blodsukker
+E: Etter fødselen skal livmoren trekke seg hardt sammen og klemme igjen blodårene. Hvis den forblir slapp (atoni), fortsetter det å blø. Massasje av livmoren og medisiner som får den til å trekke seg sammen, hjelper.
+H: Stor blødning etter fødsel: oftest slapp livmor. Masser den.
+M: Tiltak er å massere livmoren, tømme urinblæren, gi legemidler som får livmoren til å trekke seg sammen og behandle blodtapet. Andre årsaker er rifter, rester av morkaken og koagulasjonsforstyrrelser.
+
+## - | - | -
+Q: Hvorfor bør en gravid kvinne sent i svangerskapet helst ligge på venstre side?
+V: Hvorfor kan en høygravid kvinne bli svimmel og blek når hun ligger flatt på ryggen?
+A: Livmoren kan klemme på vena cava i ryggleie og redusere veneretur
+D: For å hindre at fostervannet går før fødselen har startet
+D: For å lette pusten fordi lungene ligger til høyre
+D: For å hindre halsbrann og refluks når kvinnen skal sove
+D: Fordi barnet sparker på mellomgulvet
+E: Sent i svangerskapet er livmoren tung. I ryggleie kan den klemme på den store venen (vena cava), så mindre blod kommer tilbake til hjertet. Blodtrykket faller, og barnet får mindre blod. Venstre sideleie avlaster.
+H: Gravid i ryggleie kan få blodtrykksfall: legg henne på venstre side.
+M: Kompresjon av vena cava gir blodtrykksfall, svimmelhet og dårligere blodforsyning til morkaken. Venstre sideleie, eller en kile under høyre hofte, avlaster.
+
+## - | - | -
+Q: Hva skiller placenta previa fra morkakeløsning (abruptio placentae)?
+V: Hvordan skiller du morkakeløsning fra placenta previa?
+A: Morkakeløsning gir smerter og hard livmor; previa er smertefri
+D: Placenta previa gir sterke smerter, hard livmor og sjokk
+D: Morkakeløsning gir smertefri blødning uten påvirkning av barnet
+D: Begge gir blødning i første trimester og går over av seg selv
+D: Previa gir alltid feber, mens morkakeløsning aldri gir blødning
+E: Ved placenta previa ligger morkaken foran livmorhalsen og blør uten smerte. Ved morkakeløsning løsner morkaken for tidlig, det blør bak den, og livmoren blir hard og vond. Blødningen kan være skjult.
+H: Previa = smertefri blødning. Løsning = smerte og hard livmor.
+M: Ved morkakeløsning kan blødningen være skjult bak morkaken, så sjokket kan være større enn den synlige blødningen tilsier. Begge tilstander er akutte og truer mor og barn.
+
+## - | - | -
+Q: En ung kvinne får plutselige, kraftige smerter på den ene siden nederst i magen med kvalme. Hvilken gynekologisk tilstand må mistenkes i tillegg til ekstrauterin graviditet?
+V: Hvilken tilstand i eggstokken kan gi brå, ensidige magesmerter med kvalme hos en ung kvinne?
+A: Eggstokktorsjon
+D: Livmorhalskreft
+D: Overgangsalder
+D: Brystbetennelse
+D: Blærekatarr
+E: Ved torsjon vrir eggstokken seg rundt sitt eget feste, ofte fordi en cyste gjør den tung. Blodet stenges av, og det gir plutselige, kraftige smerter på én side. Rask operasjon kan redde eggstokken.
+H: Plutselig ensidig smerte nederst i magen: husk eggstokktorsjon.
+M: Eggstokken vrir seg og mister blodtilførselen, ofte på grunn av en cyste. Det krever rask operasjon for å redde eggstokken.
+
+## - | - | -
+Q: Hva er en viktig senkomplikasjon av underlivsbetennelse (salpingitt) med klamydia?
+V: Hvilken langsiktig følge kan klamydia i egglederne gi?
+A: Nedsatt fruktbarhet og økt risiko for ekstrauterin graviditet
+D: Livmorhalskreft i løpet av et par år etter infeksjonen
+D: Høyt blodtrykk og preeklampsi i senere svangerskap
+D: Økt risiko for brystkreft og eggstokkreft mange år senere i livet
+D: Varig urininkontinens
+E: Klamydia kan gi betennelse i egglederne som etterlater arr. Arrene kan tette egglederne, så egget ikke kommer fram (nedsatt fruktbarhet), eller det befruktede egget setter seg fast der (ekstrauterin graviditet).
+H: Klamydia → arr i egglederne → infertilitet og ekstrauterin graviditet.
+M: Betennelsen kan gi arr i eggledere. Typiske symptomer er smerter nederst i magen, feber, utflod og blødningsforstyrrelser, men mange klamydiainfeksjoner gir lite symptomer.
+
+## - | - | -
+Q: Hvilket funn i brystet bør gi mistanke om brystkreft?
+V: Hvilke funn i brystet skal alltid utredes for kreft?
+A: En fast kul, inndratt hud eller brystvorte, eller blodig sekresjon
+D: Ømme, klumpete bryster før menstruasjon på begge sider
+D: Rødme, varme og feber hos en kvinne som ammer
+D: Strekkmerker på huden etter graviditet og amming
+D: Melk fra begge bryster under amming
+E: En fast, ofte smertefri kul, hud eller brystvorte som trekkes inn, eller blodig væske fra brystvorten kan være tegn på brystkreft og skal undersøkes.
+H: Fast kul eller inndratt hud i brystet: utred for kreft.
+M: Brystkreft er den vanligste kreftformen hos kvinner. Mammografiscreening oppdager svulster før de kjennes. Rødme og feber ved amming tyder heller på mastitt.
+
+## fodsel | 401-V26 oppg. 1; K-V26 oppg. 13 | s. 432
+Q: Hva kjennetegner latensfasen i fødselen?
+V: Hva er latensfasen i en fødsel?
+A: Tidlig del av åpningsfasen, der livmorhalsen åpner seg langsomt
+D: Fasen der barnet presses ut gjennom fødselskanalen med kraftige rier
+D: Fasen der morkaken og hinnene løsner og kommer ut
+D: Tiden etter fødselen da livmoren trekker seg sammen
+D: Pausen mellom riene i utdrivningsfasen
+E: Latensfasen er starten av fødselen. Riene er ofte uregelmessige, og livmorhalsen åpner seg sakte. Når riene blir sterke og regelmessige og åpningen går raskere, er kvinnen i aktiv fase.
+H: Latensfase = sakte start. Aktiv fase = raskere åpning.
+
+## - | K-V26 oppg. 4 | s. 427
+Q: Hvorfor bør kvinner med langvarig hyperemesis gravidarum få tiamin?
+V: Hvilken alvorlig komplikasjon forebygger man ved å gi tiamin ved langvarig hyperemesis?
+A: Lite mat og mye oppkast kan gi tiaminmangel og Wernickes encefalopati
+D: Tiamin stopper kvalmen og oppkastet umiddelbart og fullstendig
+D: Tiamin forebygger preeklampsi og eklampsi senere i det samme svangerskapet
+D: Tiamin erstatter behovet for intravenøs væske og salter
+D: Tiamin gir barnet bedre vekst i mors liv
+E: Kroppen har et lite lager av vitamin B1 (tiamin). Når kvinnen kaster opp og spiser lite i lang tid, kan lageret tømmes, og det kan gi hjerneskaden Wernickes encefalopati.
+H: Langvarig oppkast: gi tiamin, særlig før glukose.
+M: Kroppens tiaminlager er lite. Glukose uten tiamin kan forverre tilstanden hos en underernært pasient.

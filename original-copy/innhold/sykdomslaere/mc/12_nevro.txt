@@ -1,0 +1,324 @@
+@topic nevro
+
+## hjerneslag | K-V26 oppg. 7 | s. 324–327
+Q: Hva skiller et TIA (drypp) fra et hjerneslag?
+V: En pasient hadde talevansker i 20 minutter, men er nå helt normal. Hva skiller dette (TIA) fra et hjerneslag?
+A: Ved TIA går symptomene helt tilbake uten varig skade i hjernen
+D: TIA skyldes en liten hjerneblødning som stopper av seg selv
+D: TIA varer mer enn et døgn før symptomene går over
+D: TIA er ufarlig og krever ikke videre utredning
+D: TIA rammer bare synet, mens hjerneslag rammer kraften
+E: Ved TIA tetter en propp en blodåre i hjernen bare en kort stund, så symptomene går helt over. Det er et varsel: risikoen for et hjerneslag de neste dagene er høy, så pasienten skal utredes raskt.
+H: TIA går over, men varsler hjerneslag.
+M: TIA skyldes forbigående iskemi og er et varsel: risikoen for hjerneslag de neste dagene er høy, så pasienten skal utredes raskt. Hjerneslag gir varig skade ved infarkt eller blødning.
+
+## hjerneslag | K-V26 oppg. 7 | s. 324–327
+Q: Hva er den vanligste typen hjerneslag?
+V: Hvor stor andel av hjerneslagene skyldes en blodpropp?
+A: Hjerneinfarkt, omtrent 85–90 %
+D: Hjerneblødning, omtrent 85–90 %
+D: Subaraknoidalblødning, omtrent halvparten
+D: TIA
+D: Hjerneinfarkt, omtrent 25 %
+E: De fleste hjerneslag, rundt 85–90 %, skyldes en propp som stopper blodet til en del av hjernen (infarkt). Resten skyldes blødning.
+H: Ni av ti slag er propp, ikke blødning.
+M: Hjerneinfarkt skyldes trombose eller emboli, for eksempel ved atrieflimmer. CT må utelukke blødning før trombolyse gis.
+
+## hjerneslag | K-V26 oppg. 7 | -
+Q: Hvorfor er tid så avgjørende ved akutt hjerneinfarkt?
+V: Hvorfor sier man «tid er hjerne» ved akutt hjerneslag?
+A: Trombolyse og trombektomi redder hjerneceller bare innenfor et tidsvindu
+D: Blodtrykket normaliseres alltid av seg selv etter en time
+D: Hjerneinfarkt går over av seg selv etter et døgn hos de fleste
+D: Antibiotika må gis innen en time for å hindre infeksjon
+D: Hjernen tåler bare høyt blodtrykk i noen få minutter
+E: Hjerneceller dør raskt uten blod, og proppløsende behandling virker bare innenfor et tidsvindu, rundt 4,5 timer for trombolyse. Jo raskere åren åpnes, jo mer hjerne reddes.
+H: Tid er hjerne.
+M: Trombolyse kan gis innen omtrent 4,5 timer etter symptomstart, og trombektomi i utvalgte tilfeller senere. Rask gjenkjenning, for eksempel med prehospital slagvarsling, er avgjørende.
+
+## hjerneslag | 401-V26s oppg. 5; K-V26 oppg. 12 | -
+Q: Hva er afasi?
+V: Hva beskriver afasi etter hjerneslag?
+A: En språkforstyrrelse som rammer evnen til å uttrykke og/eller forstå språk
+D: Svelgvansker
+D: Manglende evne til å utføre innlærte bevegelser til tross for bevart kraft
+D: Manglende oppmerksomhet mot den ene siden av kroppen og rommet
+D: Utydelig tale fordi munnmusklene er lammet, mens språket er normalt
+E: Afasi betyr at språket er rammet: pasienten kan ha problemer med å finne ord, forstå hva du sier, lese eller skrive. Det skyldes oftest skade i venstre hjernehalvdel.
+H: Afasi = språkvansker, oftest skade i venstre hjernehalvdel.
+
+## hjerneslag | 401-V26s oppg. 5; 401-V26 oppg. 15; K-V26 oppg. 12 | -
+Q: Hva er apraksi?
+V: En pasient har full kraft, men klarer ikke å kle på seg eller bruke tannbørsten. Hva er apraksi?
+A: Kan ikke utføre innlærte bevegelser selv om kraft og forståelse er bevart
+D: Lammelse i den ene kroppshalvdelen etter skade i motorisk bark
+D: Manglende evne til å gjenkjenne gjenstander man ser eller føler
+D: Utfall av halve synsfeltet på begge øynene
+D: Kan ikke bevege armen fordi kraften er borte
+E: Ved apraksi har pasienten kraft og forstår hva han skal gjøre, men hjernen klarer ikke å planlegge bevegelsene. Han kan for eksempel ikke kle på seg selv om musklene fungerer.
+H: Apraksi = får ikke til innlærte handlinger.
+
+## hjerneslag | 401-V26s oppg. 5 | -
+Q: Hva er agnosi?
+V: Hva betyr det at en pasient har agnosi?
+A: Hjernen tolker ikke det pasienten ser, hører eller kjenner, selv om sanseorganene virker
+D: Kan ikke snakke eller forstå det andre sier til en
+D: Svelgvansker med hoste og harking ved måltider
+D: Ufrivillige bevegelser og skjelving i hvile
+D: Kan ikke huske nye ting, men husker godt det som skjedde for lenge siden
+E: Ved agnosi fungerer øyne, ører og følesans, men hjernen klarer ikke å tolke inntrykkene. Pasienten kan se en nøkkel uten å skjønne hva det er.
+H: Agnosi = ser, men gjenkjenner ikke.
+M: Ved visuell agnosi ser pasienten en gjenstand, men forstår ikke hva den er. Agnosi kan også være auditiv eller taktil.
+
+## hjerneslag | 401-V26s oppg. 6; 401-V26 oppg. 15; K-V26 oppg. 12 | -
+ID: nevro-6466245
+Q: Etter et slag i høyre hjernehalvdel tegner pasienten bare høyre halvdel av en klokke og leser bare høyre side av avisen. Hva kalles dette?
+V: En slagpasient legger ikke merke til folk som står på venstre side av sengen. Hva kalles dette?
+A: Neglekt
+D: Afasi
+D: Apraksi
+D: Dysartri
+D: Agnosi
+E: Ved neglekt overser pasienten den ene halvdelen av verden, oftest venstre side etter skade i høyre hjernehalvdel. Det er ikke synet som er borte, men oppmerksomheten, og pasienten merker det ofte ikke selv.
+H: Neglekt = overser den ene siden, oftest venstre.
+
+## hjerneslag | 401-V26 oppg. 15 | -
+Q: Hva er hemianopsi?
+V: Hva betyr hemianopsi etter et hjerneslag?
+A: Utfall av halve synsfeltet på begge øyne
+D: Fullstendig blindhet på ett øye
+D: Dobbeltsyn
+D: Lysskyhet
+D: Hengende øyelokk på den ene siden
+E: Ved hemianopsi er halve synsfeltet borte på begge øynene, for eksempel alt til venstre. Pasienten ser ikke ting på den siden og må lære å snu hodet for å kompensere.
+H: Hemianopsi = halve synsfeltet borte på begge øyne.
+M: Hemianopsi skyldes skade i synsbanen bak synsnervekrysset. Pasienten ser ikke ting på den ene siden, støter borti ting og må lære å snu hodet for å kompensere.
+
+## hjerneslag | K-V26 oppg. 12; 401-V26 oppg. 15 | -
+Q: Hvorfor er det viktig å oppdage svelgvansker (dysfagi) etter hjerneslag?
+V: Hvorfor skal en slagpasient testes for svelgfunksjon før hen får mat og drikke?
+A: Fare for aspirasjon og lungebetennelse, underernæring og dehydrering
+D: Svelgvansker gir afasi og vansker med å finne ord
+D: Svelgvansker øker blodtrykket og dermed risikoen for et nytt hjerneslag
+D: Svelgvansker er et sikkert tegn på hjerneblødning
+D: Svelgvansker gjør at legemidler ikke virker
+E: Når svelget ikke fungerer, kan mat og drikke havne i lungene og gi lungebetennelse. Pasienten kan også få for lite mat og drikke. Derfor skal svelget testes før pasienten får noe å spise.
+H: Svelgtest før mat og drikke etter hjerneslag.
+M: Tegn på dysfagi er hoste og harking ved måltider, gurglete stemme, matrester i munnen og lang spisetid. Svelgtest skal gjøres før pasienten får mat og drikke.
+
+## parkinson | 401-V26s oppg. 7; 401-V26 oppg. 7 | s. 332–333
+Q: Hva er årsaken til Parkinsons sykdom?
+V: Hva skjer i hjernen ved Parkinsons sykdom?
+A: Nerveceller som lager dopamin i substantia nigra går gradvis til grunne
+D: Autoimmun skade på myelinet i sentralnervesystemet
+D: Mangel på acetylkolin i overgangen mellom nerve og muskel
+D: Gjentatte små hjerneinfarkter
+D: Opphopning av blod i hjernens ventrikler
+E: Ved Parkinson dør nervecellene som lager dopamin i et lite område i hjernestammen (substantia nigra). Dopamin trengs for å starte og styre bevegelser jevnt.
+H: Parkinson = mangel på dopamin.
+M: Dopaminmangel i basalgangliene forstyrrer det ekstrapyramidale systemet, og det kommer færre bevegelsesimpulser fra hjernebarken. Skade på myelinet er typisk for MS.
+
+## parkinson | 401-V26s oppg. 7; 401-V26 oppg. 7 | s. 332–333
+Q: Hvilke er hovedsymptomene ved Parkinsons sykdom?
+V: Hvilke funn gjør deg mistenksom på Parkinsons sykdom?
+A: Hviletremor, stivhet (rigiditet), langsomme bevegelser og ustø balanse
+D: Skjelving ved målrettede bevegelser, ustø gange og nystagmus
+D: Nakkestivhet, feber og lysskyhet
+D: Afasi, neglekt og hemianopsi
+D: Plutselig lammelse i den ene kroppshalvdelen
+E: Mangel på dopamin gjør bevegelsene trege og stive. Typisk er skjelving i hvile, stive muskler, langsomme bevegelser og dårlig balanse. Det starter ofte på én side.
+H: Skjelving i hvile, stivhet, treghet og ustøhet.
+M: Symptomene starter ofte på én side. Ikke-motoriske symptomer er også vanlige: depresjon, søvnforstyrrelser, forstoppelse og blodtrykksfall når man reiser seg.
+
+## parkinson | K-V26 oppg. 10 | s. 332
+ID: nevro-9dc3198
+Q: Når kaller vi et parkinsonbilde for parkinsonisme i stedet for Parkinsons sykdom?
+V: Hva betyr parkinsonisme?
+A: Parkinsonisme er samme bilde med andre årsaker, som legemidler
+D: Parkinsonisme er en mildere form for multippel sklerose
+D: Parkinsons sykdom gir aldri skjelving, bare stivhet
+D: Parkinsonisme skyldes alltid en svulst i hjernestammen
+D: Parkinsonisme er Parkinsons sykdom hos personer under 40 år
+E: Parkinsonisme ligner Parkinsons sykdom, men har en annen årsak, for eksempel antipsykotiske medisiner som blokkerer dopamin. Ekte Parkinsons sykdom svarer godt på levodopa.
+H: Parkinsonisme = samme bilde, annen årsak.
+M: Klinisk vurderes debutmønster, om symptomene er ensidige, type skjelving, utvikling og effekt av levodopa. Parkinsons sykdom svarer typisk godt på levodopa.
+
+## parkinson | 401-V26 oppg. 8 | -
+Q: Hvilke bivirkninger og komplikasjoner kan langvarig bruk av levodopa gi?
+V: Hvilke problemer kan oppstå etter mange år med levodopa?
+A: Ufrivillige bevegelser, svingende effekt, kvalme og hallusinasjoner
+D: Høyt kalium og akutt nyresvikt etter noen ukers bruk
+D: Bronkospasme og astmaanfall hos de aller fleste brukerne
+D: Kraftig vektøkning, lavt stoffskifte og uttalt tretthet
+D: Hårtap, tørr hud og sprø negler
+E: Etter noen år med levodopa varer hver dose kortere, og effekten svinger. Når nivået er høyt, kan det komme ufrivillige bevegelser. Medisinen kan også gi kvalme og hallusinasjoner.
+H: Levodopa over tid: svingninger og ufrivillige bevegelser.
+
+## parkinson | 401-V26s oppg. 7 | -
+Q: Hvorfor gis levodopa i stedet for dopamin ved Parkinsons sykdom?
+V: Hvorfor kan man ikke bare gi dopamin som tablett ved Parkinsons sykdom?
+A: Dopamin passerer ikke blod-hjerne-barrieren, men levodopa gjør det
+D: Dopamin er giftig for leveren uansett hvor lav dosen er
+D: Levodopa tas raskere opp fra tarmen og virker derfor lenger
+D: Dopamin gir farlig lavt blodsukker hos eldre pasienter
+D: Dopamin gir avhengighet etter få dager
+E: Hjernen er beskyttet av en barriere som stopper dopamin. Levodopa slipper gjennom og gjøres om til dopamin inne i hjernen.
+H: Levodopa kommer inn i hjernen, dopamin gjør det ikke.
+M: Levodopa kombineres med et stoff som hindrer at det omdannes til dopamin utenfor hjernen. Det gir bedre effekt og mindre kvalme.
+
+## - | K-V26 oppg. 9 | s. 320–322
+Q: Hva er multippel sklerose (MS)?
+V: Hva er sykdomsmekanismen ved MS?
+A: Kronisk autoimmun betennelse med tap av myelin i sentralnervesystemet
+D: En degenerativ sykdom med tap av dopaminceller i hjernen
+D: En kronisk bakteriell infeksjon i hjernehinnene
+D: En sykdom i perifere nerver som skyldes langvarig diabetes
+D: Arvelig mangel på acetylkolin i muskelendeplaten
+E: Ved MS angriper immunforsvaret isolasjonen (myelinet) rundt nervetrådene i hjernen og ryggmargen. Signalene går da tregt eller faller ut, og symptomene avhenger av hvor skadene sitter.
+H: MS = immunforsvaret ødelegger myelinet i hjerne og ryggmarg.
+M: Vanlige symptomer er synsforstyrrelser, nummenhet, kraftsvikt, spastisitet, balanseproblemer, utmattelse og blære- og tarmforstyrrelser. Forløpet er ofte attakkvist.
+
+## - | K-V26 oppg. 6 | s. 322–323
+Q: Hva skiller encefalitt fra meningitt?
+V: Hva er typisk for encefalitt sammenlignet med meningitt?
+A: Encefalitt rammer selve hjernevevet og gir oftere bevissthetsendring og kramper
+D: Encefalitt rammer hjernehinnene og gir først og fremst nakkestivhet
+D: Meningitt skyldes alltid virus og er derfor ufarlig
+D: Encefalitt gir aldri feber, bare hodepine og kramper
+D: Encefalitt gir bare utslett og leddsmerter
+E: Meningitt er betennelse i hinnene rundt hjernen, mens encefalitt er betennelse i selve hjernevevet. Fordi hjernen selv er rammet, gir encefalitt oftere forvirring, endret bevissthet og kramper.
+H: Meningitt = hinnene. Encefalitt = selve hjernen.
+M: Meningitt er betennelse i hjernehinnene med feber, hodepine, nakkestivhet, lysskyhet og kvalme. Den kan være bakteriell (livstruende) eller viral. Encefalitt skyldes oftest virus.
+
+## - | K-V26 oppg. 6 | -
+Q: Hvilke symptomer er klassiske ved bakteriell meningitt?
+V: Hvilke symptomer gjør deg redd for bakteriell hjernehinnebetennelse?
+A: Feber, kraftig hodepine, nakkestivhet og lysskyhet
+D: Hviletremor, stivhet og langsomme bevegelser
+D: Langsomt økende hukommelsessvikt og forvirring over flere år
+D: Kløende utslett uten feber eller hodepine
+D: Ensidig, pulserende hodepine og kvalme hos en kjent migrenepasient
+E: Betente hjernehinner gir kraftig hodepine, stiv nakke fordi det gjør vondt å strekke hinnene, og lysskyhet. Sammen med feber er det et akutt varsel, og antibiotika skal gis raskt.
+H: Feber + hodepine + nakkestivhet: tenk meningitt.
+M: Ved meningokokksykdom kan det også komme petekkier og sepsis. Antibiotika skal gis raskt.
+
+## - | 401-V26s oppg. 10 | s. 334
+Q: Hva er status epilepticus?
+V: Når regnes et epileptisk anfall som status epilepticus?
+A: Anfall over fem minutter, eller flere anfall uten oppvåkning mellom
+D: Ett enkelt og kortvarig anfall hos en pasient som har kjent epilepsi
+D: Et anfall som bare rammer én arm og der pasienten er våken
+D: Besvimelse med noen rykninger ved blodprøvetaking
+D: Når pasienten har hatt tre anfall i løpet av et år
+E: Status epilepticus er et krampeanfall som varer over fem minutter, eller flere anfall uten at pasienten våkner mellom. Lange kramper gir oksygenmangel og kan skade hjernen, så det er livstruende.
+H: Kramper over fem minutter = status epilepticus.
+M: Tilstanden er livstruende fordi langvarig krampeaktivitet kan gi oksygenmangel, respirasjonssvikt, metabolske forstyrrelser, arytmier og hjerneskade. Den behandles raskt med benzodiazepiner.
+
+## - | 401-V26s oppg. 12 | s. 331–332
+ID: nevro-2aaba6b
+Q: Langvarig høyt alkoholforbruk gir ofte mangel på et bestemt vitamin. Hvilket, og hvilken alvorlig tilstand kan mangelen føre til?
+V: Hvilket vitamin bør gis tidlig til en underernært alkoholiker, og hvorfor?
+A: Tiamin (B1), som kan gi Wernickes encefalopati og Korsakoffs syndrom
+D: Vitamin D, som kan gi rakitt og beinsmerter hos voksne
+D: Vitamin K, som kan gi hjerneblødning og store blåmerker
+D: Vitamin C, som kan gi skjørbuk, tannkjøttblødning og demens
+D: Vitamin A, som kan gi nattblindhet og tørre øyne
+E: Mange med alkoholoverforbruk spiser dårlig og mangler vitamin B1 (tiamin). Hjernen trenger tiamin for å bruke sukker, og mangel kan gi forvirring, ustø gange og varige hukommelsesskader.
+H: Alkohol → B1-mangel → Wernicke. Gi tiamin før glukose.
+M: Wernickes encefalopati gir forvirring, øyebevegelsesforstyrrelser og ustø gange. Tiamin bør gis før glukose til pasienter med mistenkt alkoholoverforbruk.
+
+## - | - | -
+Q: Hva er ALS (amyotrofisk lateralsklerose)?
+V: Hva skjer i nervesystemet ved ALS?
+A: En nevrodegenerativ sykdom der de motoriske nervecellene gradvis går til grunne
+D: En autoimmun sykdom som angriper myelinet i sentralnervesystemet
+D: En infeksjon i ryggmargen som kureres med antibiotika
+D: En sykdom der dopaminproduserende celler går tapt
+D: Følenervene i hender og føtter skades av høyt blodsukker
+E: Ved ALS dør nervecellene som styrer musklene gradvis. Pasienten blir svakere, musklene svinner, og etter hvert rammes tale, svelg og pust. Sansene og forstanden er som regel intakt.
+H: ALS = de motoriske nervecellene dør, sansene er bevart.
+M: ALS gir økende muskelsvakhet, muskelsvinn, muskelrykninger og etter hvert tale-, svelge- og pustevansker. Sansene er som regel bevart. De fleste dør av respirasjonssvikt innen få år.
+
+## - | - | -
+Q: Hvilke problemer er sentrale i oppfølgingen av en pasient med langtkommen ALS?
+V: Hvilke plager blir viktigst å følge opp når ALS har kommet langt?
+A: Svelgvansker, ernæring og svikt i pustemuskulaturen
+D: Høyt blodsukker og ketoacidose
+D: Gjentatte urinveisinfeksjoner og nyrestein
+D: Hukommelsessvikt og demens som første og viktigste problem
+D: Hudutslett og kløe
+E: Når ALS rammer svelget og pustemusklene, blir det vanskelig å spise og puste. Oppfølgingen handler derfor mye om ernæring, ofte gjennom sonde, og pustestøtte.
+H: Langtkommen ALS: svelg, ernæring og pust.
+M: Mange får ernæring via sonde (PEG) og pustestøtte med maske. Planlegging av behandlingsnivå og hjelpemidler er en viktig del av oppfølgingen.
+
+## - | - | -
+Q: Hva er riktig førstehjelp ved et generalisert krampeanfall?
+V: Hva gjør du når en person får et generalisert krampeanfall?
+A: Beskytte hodet, ikke legge noe i munnen og gi sideleie etterpå
+D: Holde armer og ben fast for å stoppe krampene raskere
+D: Legge noe hardt mellom tennene for å beskytte tungen
+D: Helle vann i munnen og riste pasienten for å vekke ham
+D: Gir pasienten noe å drikke midt i anfallet
+E: Under anfallet skal du beskytte hodet mot slag og ikke legge noe i munnen. Når krampene stopper, legger du pasienten i sideleie, så luftveiene holdes frie.
+H: Beskytt hodet, ingenting i munnen, sideleie etterpå.
+M: De fleste anfall går over på et par minutter. Varer anfallet over fem minutter, eller kommer det nye anfall uten oppvåkning, er det status epilepticus som krever legemidler.
+
+## - | 401-V26s oppg. 10 | s. 334
+Q: Hva er førstevalg i behandlingen av status epilepticus?
+V: Hvilket legemiddel gir du først når krampene ikke gir seg etter fem minutter?
+A: Benzodiazepiner, for eksempel midazolam
+D: Paracetamol, kalde omslag og ro mot feberen
+D: Antibiotika intravenøst mot infeksjon
+D: Insulin og glukose intravenøst
+D: Haloperidol for å roe pasienten
+E: Benzodiazepiner forsterker hjernens egne bremsesignaler, så krampene stopper. Midazolam kan gis i nesen, munnen eller muskelen og virker raskt. Pusten må overvåkes, fordi midlet kan dempe den.
+H: Status epilepticus: benzodiazepin først, for eksempel midazolam.
+M: Benzodiazepiner forsterker hemmende signaler i hjernen og stopper anfallet. Samtidig sikres luftvei, oksygen og blodsukker. Respirasjonen må overvåkes nøye.
+
+## - | - | -
+Q: En pasient får plutselig den verste hodepinen han noen gang har hatt. Hva må mistenkes?
+V: Hva bør du mistenke ved en plutselig, eksplosiv hodepine som pasienten kaller den verste noensinne?
+A: Subaraknoidalblødning
+D: Vanlig migrene uten aura
+D: Spenningshodepine
+D: Bihulebetennelse
+D: Hodepine av for lite søvn
+E: En plutselig, eksplosiv hodepine, den verste pasienten har hatt, kan skyldes at en utposning på en blodåre i hjernen har sprukket. Blod på hjernens overflate gir også nakkestivhet og oppkast.
+H: Tordenskrallhodepine = subaraknoidalblødning til det motsatte er bevist.
+M: Plutselig, ekstremt kraftig («tordenskrall»-)hodepine, ofte med nakkestivhet og oppkast, skal gi mistanke om blødning fra et aneurisme. Pasienten skal raskt til CT.
+
+## - | - | -
+Q: Hvorfor må CT tas før trombolyse ved hjerneslag?
+V: Hva er hensikten med CT før proppløsende behandling ved hjerneslag?
+A: For å utelukke hjerneblødning, der trombolyse er farlig
+D: For å se om pasienten også har lungebetennelse
+D: For å måle blodsukkeret og oksygenet i hjernen
+D: For å bekrefte at pasienten har atrieflimmer
+D: Å se om pasienten har hatt hjerneslag tidligere
+E: Trombolyse løser opp propper, men gjør blødninger verre. Infarkt og blødning gir samme symptomer, så CT må vise at det ikke blør før trombolyse gis.
+H: Ingen trombolyse før CT har utelukket blødning.
+M: Hjerneinfarkt og hjerneblødning kan ikke skilles sikkert på symptomene alene. Trombolyse ved blødning ville forverre blødningen.
+
+## - | K-V26 oppg. 9 | s. 320–322
+Q: Hvilket symptom er ofte et av de første tegnene på MS?
+V: Hvilke plager er vanlige som første tegn på MS?
+A: Synsforstyrrelser på ett øye eller nummenhet i en kroppsdel
+D: Hviletremor i den ene hånden og langsomme bevegelser
+D: Gradvis hukommelsessvikt over mange år hos eldre
+D: Plutselig kraftig hodepine med nakkestivhet, oppkast og feber
+D: Kraftige ryggsmerter etter tunge løft
+E: MS starter ofte med et attakk som går over igjen, for eksempel tåkesyn og smerte i ett øye (betent synsnerve) eller nummenhet i en del av kroppen.
+H: Ung voksen med synsforstyrrelse på ett øye: husk MS.
+M: Optikusnevritt gir tåkesyn og smerter ved øyebevegelser. Mange debuterer med attakker som går helt eller delvis tilbake. MR viser typiske forandringer i hjerne og ryggmarg.
+
+## - | 401-V26s oppg. 12 | s. 331–332
+Q: Hvilke symptomer kjennetegner Wernickes encefalopati?
+V: Hvilken triade passer med Wernickes encefalopati?
+A: Forvirring, ustø gange og forstyrrede øyebevegelser
+D: Feber, nakkestivhet og lysskyhet
+D: Hviletremor, stivhet og langsomme bevegelser
+D: Ensidig lammelse og afasi
+D: Hodepine, synsforstyrrelser og kvalme
+E: Mangel på tiamin rammer områder i hjernen som styrer bevissthet, balanse og øyebevegelser. Derfor ses forvirring, ustø gange og unormale øyebevegelser.
+H: Wernicke: forvirring, ustøhet og rare øyebevegelser.
+M: Tilstanden skyldes tiaminmangel, oftest ved alkoholoverforbruk og underernæring. Den behandles med tiamin, og ubehandlet kan den gi varig hukommelsessvikt (Korsakoff).

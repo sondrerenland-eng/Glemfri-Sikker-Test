@@ -1,0 +1,54 @@
+## 1 Hva kjennetegner
+E: Det medfødte forsvaret er vaktene som alltid står klare: hud, slimhinner, magesyre og spisende celler. De reagerer i løpet av minutter til timer mot alt fremmed, men husker ingenting til neste gang.
+H: Medfødt = raskt, uspesifikt og uten hukommelse.
+## 2 Hva kjennetegner
+E: Det ervervede forsvaret, B- og T-cellene, lærer seg å kjenne igjen én bestemt mikrobe. Første gang tar det dager, men forsvaret husker fienden, så neste gang går det raskt. Det er dette vaksiner bruker.
+H: Ervervet = spesifikt med hukommelse (B- og T-celler).
+## 3 Hvilke celler
+E: Humoral betyr i kroppsvæskene. B-cellene blir til plasmaceller som lager antistoffer, og antistoffene flyter i blodet og merker mikrober. T-cellene står for det cellulære forsvaret.
+H: B-celler = antistoffer (humoral). T-celler = cellulær immunitet.
+## 4 Hvilket antistoff
+E: IgM er det første antistoffet som lages ved en ny infeksjon, så det viser at smitten er fersk. IgG kommer senere og gir langvarig beskyttelse.
+H: IgM = med en gang. IgG = varig beskyttelse.
+## 5 Hva skjer
+E: Ved allergi har kroppen laget IgE mot noe ufarlig, som nøtter eller vepsestikk. IgE sitter på mastcellene, og når allergenet fester seg, tømmer de ut histamin i løpet av sekunder til minutter.
+H: Type I = IgE, mastceller og histamin. Rask reaksjon.
+## 6 Hva er
+E: Ved aktiv immunisering, som en vaksine, lager kroppen selv antistoffer og får hukommelse. Ved passiv immunisering får man ferdige antistoffer, fra mor eller som sprøyte. Det virker straks, men varer bare i uker til måneder.
+H: Aktiv = lager selv og varer. Passiv = får ferdig, kortvarig.
+## 7 Hva er
+E: Ved revmatoid artritt angriper immunforsvaret leddhinnen. Den blir betent og tykk og kan over tid ødelegge brusk og bein. Sykdommen kan også gi tretthet og feber fordi den virker i hele kroppen.
+H: RA = autoimmun betennelse i leddhinnen.
+## 8 Hvilket leddmønster
+E: Revmatoid artritt rammer typisk de små leddene i fingre, håndledd og tær, likt på begge sider. Betennelsen gir stive ledd om morgenen som varer lenge, ofte over en time.
+H: RA: små ledd, begge sider, lang morgenstivhet.
+## 9 Hva er
+E: Betennelsen ødelegger leddene, og skaden kan ikke repareres etterpå. Derfor starter man tidlig med medisiner som demper sykdommen, som metotreksat, for å stoppe ødeleggelsen.
+H: RA: tidlig metotreksat bevarer leddene.
+## 10 Hva kjennetegner
+E: Ved artrose slites brusken ned, særlig i knær og hofter som bærer vekt. Leddet er vondt ved bruk og stivt etter hvile, men stivheten går over på få minutter.
+H: Artrose: vondt ved bruk, kort morgenstivhet.
+## 11 Hva menes
+E: Ved autoimmun sykdom tar immunforsvaret feil og angriper kroppens eget vev som om det var fremmed. Eksempler er diabetes type 1, revmatoid artritt, SLE og MS.
+H: Autoimmun = forsvaret angriper egen kropp.
+## 12 Hvilke symptomer
+E: SLE er en autoimmun sykdom som kan ramme mange organer. Typisk er leddsmerter, tretthet og rødt utslett over kinnene og neseryggen som en sommerfugl, som blir verre i sollys.
+H: SLE: sommerfuglutslett og leddsmerter hos ung kvinne.
+## 13 Hva er
+E: For mye urinsyre i blodet kan felles ut som skarpe krystaller i et ledd, oftest stortåens grunnledd. Leddet blir plutselig rødt, hovent og ekstremt vondt, ofte etter alkohol eller et stort måltid.
+H: Plutselig vond og rød stortå: urinsyregikt.
+## 14 Hvilken pasient
+E: Bekhterev gir betennelse i ryggen og bekkenleddene, oftest hos unge menn. Smertene er verst om morgenen og etter hvile og blir bedre når pasienten beveger seg, slik betennelsessmerter typisk gjør.
+H: Ung mann med stiv rygg om morgenen som bedres av bevegelse.
+## 15 Hva skiller
+E: Betennelse gjør leddet stivt etter hvile, så det er verst om morgenen og løsner med bevegelse. Slitasje er omvendt: det gjør vondt når leddet brukes, og stivheten går raskt over.
+H: Betennelse: bedre av bevegelse. Slitasje: verre av bruk.
+## 16 En 72-åring
+E: Polymyalgia revmatika gir stive og vonde skuldre og hofter hos eldre, med høy CRP. Den kan henge sammen med betennelse i arterien ved tinningen (temporalisarteritt), som kan gi blindhet hvis den ikke behandles raskt med kortison.
+H: Eldre med stive skuldre + hodepine eller synsforstyrrelse: det haster.
+## 17 Hvilken overfølsomhetsreaksjon
+E: Ved feil blodtype har mottakeren antistoffer mot de nye røde blodcellene. Antistoffene fester seg på cellene og ødelegger dem (hemolyse). Fordi antistoffer angriper celler, er det en type II-reaksjon.
+H: Antistoff mot celler = type II, for eksempel feil blodtype.
+## 18 Hva er
+E: Primær immunsvikt er medfødt: en genfeil gjør at en del av forsvaret mangler. Barnet får hyppige, alvorlige eller uvanlige infeksjoner. Sekundær immunsvikt, for eksempel fra HIV eller cellegift, er mye vanligere.
+H: Primær = medfødt. Sekundær = ervervet.

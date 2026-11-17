@@ -1,0 +1,244 @@
+@topic hud
+
+## - | SL-H25 Del 7 oppg. 1; SL-H25 kortsvar 10 | -
+Q: Hva kjennetegner atopisk eksem?
+V: Hvilket bilde passer med atopisk eksem?
+A: Kløende eksem med tørr hud, ofte hos barn med arvelig allergitendens
+D: Skarpt avgrensede, sølvskjellete flekker på albuer og knær
+D: Kløende vabler som kommer og går i løpet av et døgn
+D: Smertefrie sår på føttene hos personer med diabetes
+D: Skarpt avgrenset, varmt og ømt rødt område, med feber
+E: Barn med atopisk eksem har arvelig tørr hud med en svak barriere. Huden slipper inn irriterende stoffer og blir rød og kløende, typisk i albuebøyer og knehaser. Mange har også astma eller høysnue.
+H: Atopisk eksem: tørr og kløende hud i bøyene hos barn.
+M: Hudbarrieren er svekket. Atopisk eksem henger ofte sammen med astma og høysnue, og sitter typisk i albuebøyer og knehaser.
+
+## - | SL-H25 Del 7 oppg. 1 | -
+ID: hud-b1a2b7e
+Q: En pasient lurer på hvorfor han har fått eksem. Hvilke forklaringer er mest sannsynlige?
+V: Hva bidrar oftest til at eksem oppstår?
+A: Arvelig disposisjon, allergener og irritanter som såpe og vann
+D: Bakterier fra blodet som setter seg fast i huden og formerer seg
+D: Mangel på vitamin C og jern i kosten
+D: Høyt blodtrykk som gir dårlig sirkulasjon i huden
+D: Smitte fra andre som har eksem
+E: Eksem oppstår når huden blir irritert eller reagerer allergisk. Noen er født med en svak hudbarriere, andre får eksem av mye såpe og vann eller av allergi mot for eksempel nikkel.
+H: Eksem: arv, irritanter og allergener.
+M: Eksem kan være atopisk (arvelig), irritativt (gjentatt kontakt med såpe, vann og kjemikalier) eller allergisk kontakteksem (for eksempel nikkel).
+
+## - | SL-H25 Del 7 oppg. 1 | -
+Q: Hva er grunnbehandlingen ved eksem?
+V: Hvordan behandles eksem i hverdagen?
+A: Fuktighetskrem, unngå triggere og steroidkrem ved oppbluss
+D: Antibiotika i flere uker for å fjerne bakteriene
+D: Mye sollys uten solkrem flere timer hver dag
+D: Bare antihistamintabletter mot kløen, ingen kremer
+D: Hyppige, varme dusjer med mye såpe
+E: Fuktighetskrem hver dag reparerer hudbarrieren. Unngå det som utløser eksemet, og bruk steroidkrem i perioder når eksemet blusser opp.
+H: Fukt hver dag, unngå triggere, steroidkrem ved oppbluss.
+M: Daglig fuktighetskrem styrker hudbarrieren. Steroidkrem demper betennelsen ved forverring. Ved kontakteksem må stoffet som utløser reaksjonen unngås.
+
+## - | SL-H25 Del 7 oppg. 1 | -
+Q: Hvilken type overfølsomhetsreaksjon ligger bak allergisk kontakteksem, for eksempel nikkelallergi?
+V: Hvilken mekanisme gjør at en nikkelallergi først gir utslett etter 1–2 døgn?
+A: Type IV, forsinket og T-cellemediert
+D: Type I, umiddelbar og IgE-mediert
+D: Type II, antistoffer mot egne celler
+D: Type III, avleiring av immunkomplekser
+D: Type I, men med langsom frigjøring av histamin
+E: Ved nikkelallergi er det T-celler, ikke antistoffer, som reagerer. T-cellene trenger tid på å samles, så eksemet kommer først 1–3 døgn etter kontakt. Det kalles en forsinket type IV-reaksjon.
+H: Forsinket reaksjon med T-celler = type IV.
+M: Kontakteksem kommer 1–3 døgn etter eksponering fordi sensibiliserte T-celler må rekrutteres. Elveblest og anafylaksi er derimot type I.
+
+## - | SL-H25 Del 7 oppg. 2 | -
+Q: Hva er sentralt i sykdomsmekanismen ved psoriasis?
+V: Hvorfor blir huden tykk og skjellende ved psoriasis?
+A: T-cellemediert betennelse som får hudcellene til å dele seg for raskt
+D: IgE-mediert frigjøring av histamin fra mastceller i huden
+D: Bakteriell infeksjon i hårsekker og talgkjertler i huden
+D: Mangel på melanin, slik at huden tåler sol dårligere
+D: En soppinfeksjon bryter ned det ytterste hudlaget
+E: Ved psoriasis driver T-celler en betennelse i huden som får hudcellene til å dele seg altfor raskt. Normalt tar fornyelsen uker, ved psoriasis bare dager, så cellene hoper seg opp som tykke skjell.
+H: Psoriasis = huden fornyer seg for fort.
+M: Sykdommen drives av cytokiner, særlig TNF-α, IL-23 og IL-17. Hudcellene modnes på dager i stedet for uker og gir tykke, skjellende plakk. Nye utslett kan komme der huden skades (Köbners fenomen).
+
+## - | SL-H25 Del 7 oppg. 2 | -
+Q: Hvordan ser typiske psoriasisutslett ut?
+V: Hvordan ser psoriasis typisk ut på albuer og knær?
+A: Skarpt avgrensede, røde plakk med sølvhvite skjell
+D: Små væskefylte blærer i grupper langs en nerve
+D: Diffust rødt og varmt hudområde med feber
+D: Kløende vabler som kommer og flytter seg i løpet av noen timer
+D: Tørre, rødlige og uskarpt avgrensede flekker i albuebøyene
+E: Fordi hudcellene hoper seg opp, blir det tykke, røde flekker med skarp kant og sølvhvite skjell, ofte på albuer, knær og i hodebunnen.
+H: Røde plakk med sølvhvite skjell = psoriasis.
+M: Psoriasis kan også gi neglforandringer og leddbetennelse (psoriasisartritt). Behandlingen er kremer, lysbehandling og systemiske eller biologiske legemidler.
+
+## - | SL-H25 Del 7 oppg. 2 | -
+ID: hud-9cfb04f
+Q: En pasient med psoriasis merker at utslettet blusser opp. Hva kan ligge bak?
+V: Hvilke faktorer gir ofte oppbluss av psoriasis?
+A: Infeksjoner, stress, hudskader og legemidler
+D: Bare kald og tørr luft i vintermånedene
+D: Fet mat og mye sukker i kosten som eneste årsak
+D: Å drikke mye vann og bade i klorvann
+D: Nikkel i smykker og klokker
+E: Psoriasis har sterk arvelig komponent, men oppbluss utløses ofte av noe i livet: infeksjoner (særlig halsbetennelse), stress, skader i huden og noen medisiner.
+H: Psoriasis blusser opp av infeksjon, stress og hudskader.
+M: Psoriasis har sterk arvelig komponent, men miljøfaktorer utløser ofte oppbluss. Lysbehandling og sol kan bedre plagene.
+
+## - | 301-H25 oppg. 13 | s. 516–518
+Q: Hva er urticaria (elveblest)?
+V: Hva skjer i huden ved elveblest?
+A: Kløende vabler fordi mastceller frigjør histamin
+D: En langvarig bakteriell infeksjon i hårsekkene i huden
+D: Tykke, skjellende plakk på albuer og knær
+D: Pigmentflekker som kan bli ondartede over tid
+D: Små blødninger i huden som ikke blekner ved trykk
+E: Ved elveblest slipper mastceller i huden ut histamin. Små blodårer lekker væske, og det blir hevede, kløende vabler som kommer og går, hver i under et døgn.
+H: Elveblest = histamin i huden, vabler som kommer og går.
+M: Hver vabel forsvinner i løpet av 24 timer. Akutt urticaria varer under seks uker, kronisk over seks uker.
+
+## - | 301-H25 oppg. 13 | s. 516–518
+Q: Hva kan utløse urticaria?
+V: Hvilke faktorer kan gi elveblest?
+A: Mat, legemidler og insektstikk, men også kulde, trykk og infeksjoner
+D: Kontakt med nikkel i smykker, med reaksjon etter 2–3 døgn
+D: Virusinfeksjoner, men ikke allergi eller fysiske faktorer
+D: Sollys, fordi UV-stråling skader mastcellene i huden
+D: Langvarig stillesitting og dårlig sirkulasjon
+E: Elveblest kan utløses av allergi mot mat, medisiner eller insektstikk, men også av kulde, trykk og infeksjoner. Ved langvarig elveblest finner man ofte ingen ytre årsak.
+H: Elveblest har mange utløsere, ikke bare allergi.
+M: Mange tilfeller er IgE-medierte type I-reaksjoner, men fysiske utløsere og infeksjoner gir også elveblest. Ved kronisk urticaria finnes ofte ingen ytre årsak.
+
+## - | 301-H25 oppg. 13 | -
+Q: Hvilket funn sammen med elveblest tyder på anafylaksi?
+V: En pasient har fått elveblest etter et vepsestikk. Hvilket funn betyr at dette er anafylaksi?
+A: Tungpust, hevelse i lepper og svelg eller blodtrykksfall
+D: Kløe over hele kroppen, men uten andre symptomer
+D: At vablene forsvinner av seg selv i løpet av et døgn
+D: Lett hodepine og tretthet noen timer etter at reaksjonen startet
+D: Rødme og hevelse rundt selve stikkstedet
+E: Elveblest alene sitter i huden. Når reaksjonen også rammer luftveiene (tungpust, hevelse i munn og svelg) eller sirkulasjonen (blodtrykksfall), er det anafylaksi, og pasienten trenger adrenalin.
+H: Elveblest + problem med pust eller sirkulasjon = anafylaksi.
+M: Anafylaksi er en alvorlig, systemisk type I-reaksjon med påvirkning av luftveier eller sirkulasjon. Adrenalin intramuskulært er førstevalg.
+
+## - | - | -
+Q: Hvilke trekk ved en føflekk gir mistanke om malignt melanom?
+V: Hvilke tegn bør få deg til å mistenke føflekkreft?
+A: Asymmetri, ujevn kant, flere farger, over 6 mm og endring over tid
+D: Symmetrisk, ensfarget og helt uforandret i mange år
+D: Liten, rund og rosa flekk som kom etter et insektstikk
+D: Forsvinner av seg selv i løpet av et døgn eller to
+D: Flekken har vært lik siden fødselen og er mindre enn 3 mm
+E: En føflekk som er asymmetrisk, har ujevn kant, flere farger, er stor eller endrer seg, kan være melanom. Huskeregelen ABCDE gjør det lett å sjekke.
+H: ABCDE: asymmetri, kant, farge, diameter og endring.
+M: Huskeregelen ABCDE: asymmetri, border (kant), colour (farge), diameter og evolusjon (endring). Melanom kan spre seg tidlig, så tidlig fjerning er avgjørende.
+
+## - | - | -
+Q: Hva er den vanligste formen for hudkreft, og hvordan oppfører den seg?
+V: Hvilken hudkreft er hyppigst, og hvordan oppfører den seg?
+A: Basalcellekarsinom, som vokser lokalt og sjelden sprer seg
+D: Malignt melanom, som vokser lokalt og ikke sprer seg videre
+D: Plateepitelkarsinom, som oftest rammer barn og unge
+D: Lymfom i huden, som er godartet og ufarlig
+D: Kaposis sarkom, som sprer seg raskt
+E: Basalcellekarsinom er den vanligste hudkreften og kommer på hud som har fått mye sol. Den vokser sakte og spiser seg innover lokalt, men sprer seg nesten aldri.
+H: Basalcelle = vanligst og sprer seg sjelden. Melanom = farligst.
+M: Basalcellekarsinom kommer på solutsatt hud og behandles med fjerning. Plateepitelkarsinom kan spre seg, og melanom er den farligste formen.
+
+## - | - | -
+Q: Hva er erysipelas (rosen)?
+V: Hva kjennetegner rosen (erysipelas)?
+A: Overfladisk streptokokkinfeksjon i huden med skarp kant og feber
+D: En virusinfeksjon med smertefulle blærer langs en nerve
+D: En soppinfeksjon mellom tærne med kløe og sprekker
+D: En allergisk reaksjon mot nikkel i smykker
+D: Kløende, skjellende utslett i hodebunnen
+E: Rosen er en streptokokkinfeksjon i de øverste hudlagene. Huden blir knallrød og hoven med skarp kant, og pasienten får ofte høy feber. Penicillin virker godt.
+H: Rød hud med skarp kant + feber = rosen. Penicillin.
+M: Erysipelas sitter ofte på leggen eller i ansiktet, og inngangsporten kan være små sår eller fotsopp. Behandlingen er penicillin.
+
+## - | - | -
+Q: Hva er impetigo (brennkopper)?
+V: Hva kjennetegner brennkopper (impetigo)?
+A: En smittsom, overfladisk bakteriell hudinfeksjon med gule skorper
+D: En autoimmun blæresykdom hos eldre med store blærer
+D: En type allergisk kontakteksem som skyldes nikkel i smykker og belter
+D: En virusinfeksjon som gir vorter på hendene
+D: Små vabler i munnen hos voksne etter en forkjølelse
+E: Brennkopper er en overfladisk bakteriell hudinfeksjon som smitter lett, særlig blant barn. Typisk er sår med gule, honningaktige skorper, ofte rundt munn og nese.
+H: Gule skorper rundt munnen hos barn: brennkopper.
+M: Impetigo skyldes Staphylococcus aureus eller streptokokker. God håndhygiene hindrer smitte, og behandlingen er vask, eventuelt antibakteriell krem eller tabletter.
+
+## - | - | -
+Q: Hva er helvetesild (herpes zoster)?
+V: Hva skjer ved helvetesild?
+A: Reaktivert vannkoppevirus med blæreutslett langs en nerve
+D: En bakteriell infeksjon i hårsekkene med pussblærer
+D: En allergisk reaksjon mot nikkel med kløende utslett
+D: En soppinfeksjon i hudfoldene med rødt, fuktig og kløende utslett
+D: Herpesviruset smitter fra munnen til hendene
+E: Etter vannkopper gjemmer viruset seg i en nerveknute resten av livet. Det kan våkne igjen når immunforsvaret svekkes, og gir da smertefulle blærer i et belte langs én nerve, på én side av kroppen.
+H: Helvetesild = vannkoppeviruset våkner, langs én nerve.
+M: Etter vannkopper ligger viruset latent i nerveknuter. Ved høy alder eller svekket immunforsvar kan det blusse opp. Langvarige nervesmerter i etterkant er en plagsom komplikasjon.
+
+## - | - | -
+ID: hud-7a57039
+Q: Hvilke pasienter må du særlig passe på for å unngå liggesår?
+V: Hvilke pasienter får lettest trykksår?
+A: Immobile, underernærte og eldre, særlig over beinutspring
+D: Unge idrettsutøvere som trener hardt hver dag
+D: Pasienter med høyt blodtrykk som bruker betablokker og diuretika
+D: Pasienter med eksem som bruker mye fuktighetskrem
+D: Pasienter som drikker mye vann
+E: Når noen ligger eller sitter lenge uten å bevege seg, klemmes huden mellom beinet og underlaget, og blodet kommer ikke fram. Eldre, underernærte og immobile får lettest trykksår, særlig over hofter, korsrygg og hæler.
+H: Trykksår: immobile pasienter, over beinutspring. Snu ofte.
+M: Langvarig trykk stenger blodforsyningen i huden og vevet under. Forebygging er hyppig stillingsendring, trykkavlastende underlag og god ernæring.
+
+## - | - | -
+Q: Hva er typisk for skabb?
+V: Hvilke funn passer med skabb?
+A: Kløe som er verst om natten og små ganger mellom fingrene
+D: Sølvskjellete, skarpt avgrensede plakk på albuene
+D: Vabler som kommer og går i løpet av noen timer
+D: Smertefullt blæreutslett langs ett hudområde
+D: Runde, røde ringer med blek midte
+E: Skabbmidden graver små ganger i huden, ofte mellom fingrene og ved håndleddene. Kroppen reagerer med intens kløe som er verst om natten. Den smitter ved hudkontakt, så hele husstanden behandles.
+H: Kløe verst om natten + ganger mellom fingrene = skabb.
+M: Skabb skyldes en midd som graver ganger i huden og smitter ved hudkontakt. Hele husstanden behandles samtidig med middeldrepende krem.
+
+## - | - | -
+Q: Hva kjennetegner et venøst leggsår sammenlignet med et arterielt sår?
+V: Hvordan skiller et venøst leggsår seg fra et arterielt?
+A: Venøse sår sitter ved ankelen med ødem; arterielle sitter på fot og tær
+D: Venøse sår er alltid smertefrie og sitter ytterst på tærne
+D: Arterielle sår har mye ødem, varm hud og god puls i foten
+D: Det er ingen forskjell, begge behandles med stram kompresjon
+D: Arterielle sår sitter alltid på innsiden av leggen ved ankelen
+E: Venøse sår skyldes at blodet stuver i beina, så de sitter ved ankelen med hevelse rundt. Arterielle sår skyldes for lite blod inn, så de sitter lengst ut på føtter og tær, og huden er kald og blek.
+H: Venøst: ankel og ødem, kompresjon. Arterielt: tær, ikke kompresjon.
+M: Venøse sår behandles med kompresjon og høyleie. Ved arterielle sår kan kompresjon være skadelig fordi blodforsyningen allerede er dårlig, og pasienten må utredes for karsykdom.
+
+## - | - | -
+Q: Hvorfor får personer med diabetes lett fotsår?
+V: Hvorfor er fotsår et stort problem ved diabetes?
+A: Nerveskade gjør at de ikke kjenner skader, og sårene gror dårlig
+D: Insulin gjør huden tynn og skjør så den sprekker lett
+D: Høyt blodsukker gir alltid soppinfeksjon mellom tærne
+D: De bruker mer fuktighetskrem, som bløter opp huden
+D: Fordi blodsukkeret blir lavt i føttene
+E: Diabetes skader nervene i føttene, så pasienten ikke kjenner gnagsår eller småskader. Dårligere blodsirkulasjon gjør at sårene gror sakte og lett blir infisert.
+H: Diabetiker: sjekk føttene hver dag.
+M: Nevropati, karsykdom og økt infeksjonstendens gjør at små sår kan utvikle seg til alvorlige infeksjoner og amputasjon. Daglig inspeksjon av føttene og godt fottøy forebygger.
+
+## - | - | -
+Q: Hvordan ser en dyp (fullhuds) brannskade typisk ut?
+V: Hvordan kjenner du igjen en fullhudsbrannskade?
+A: Hvit eller læraktig og nesten uten følelse
+D: Rød og svært smertefull uten blærer
+D: Rød med store, væskefylte blærer
+D: Lyserød og kløende etter et døgn
+D: Den gjør alltid mest vondt av alle brannskader
+E: Ved en dyp brannskade er hele huden ødelagt, også nerveendene. Derfor ser huden hvit eller læraktig ut og gjør lite vondt. Overfladiske skader er røde og svært smertefulle.
+H: Hvit, læraktig og nesten smertefri = dyp brannskade.
+M: Ved dype brannskader er nerveendene ødelagt. Overfladiske skader er røde og smertefulle, og delvis dype skader gir ofte blærer. Store brannskader gir stort væsketap og fare for hypovolemisk sjokk.

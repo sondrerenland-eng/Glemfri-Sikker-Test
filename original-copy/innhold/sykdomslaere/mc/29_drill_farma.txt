@@ -1,0 +1,276 @@
+@topic farma
+
+## - | - | -
+Q: Hva er motgiften ved opioidoverdose?
+V: Hvilket legemiddel opphever virkningen av heroin og morfin?
+A: Nalokson
+D: Flumazenil
+D: Acetylcystein
+D: Atropin
+D: Glukagon
+E: Nalokson fortrenger opioidet fra reseptorene, så pusten kommer tilbake. Det virker ofte kortere enn opioidet, så pasienten må observeres.
+H: Opioid → nalokson.
+
+## - | - | -
+Q: Hva er motgiften ved paracetamolforgiftning?
+V: Hvilket legemiddel beskytter leveren etter en paracetamoloverdose?
+A: Acetylcystein
+D: Nalokson
+D: Vitamin K
+D: Flumazenil
+D: Atropin
+E: Acetylcystein hjelper leveren med å uskadeliggjøre det giftige nedbrytningsproduktet av paracetamol. Det må gis tidlig.
+H: Paracetamol → acetylcystein.
+
+## - | - | -
+Q: Hva er motgiften mot benzodiazepiner?
+V: Hvilket legemiddel kan reversere en benzodiazepinoverdose?
+A: Flumazenil
+D: Nalokson
+D: Atropin
+D: Glukagon
+D: Acetylcystein
+E: Flumazenil blokkerer virkningen av benzodiazepiner, men brukes sjelden, fordi det kan utløse kramper hos noen.
+H: Benzodiazepin → flumazenil.
+
+## - | - | -
+Q: Hva brukes for å oppheve effekten av warfarin?
+V: Hva gis for å reversere warfarin ved en alvorlig blødning?
+A: Vitamin K
+D: Protamin
+D: Nalokson
+D: Tranexamsyre
+D: Adrenalin
+E: Warfarin virker ved å motvirke vitamin K. Når man gir vitamin K, kan leveren igjen lage koagulasjonsfaktorer. Ved alvorlig blødning gis i tillegg protrombinkompleks.
+H: Warfarin → vitamin K.
+
+## - | - | -
+Q: Hva brukes for å oppheve effekten av heparin?
+V: Hvilken motgift reverserer heparin?
+A: Protamin
+D: Vitamin K
+D: Flumazenil
+D: Acetylcystein
+D: Nalokson
+E: Protamin binder seg til heparin og nøytraliserer det. Det brukes ved blødning eller overdose av heparin.
+H: Heparin → protamin.
+
+## - | - | -
+Q: Hvilken dose adrenalin gis intramuskulært ved anafylaksi hos voksne?
+V: Hvor mye adrenalin gis i muskelen til en voksen med anafylaksi?
+A: 0,5 mg
+D: 0,05 mg
+D: 5 mg
+D: 10 mg
+D: 1 mg
+E: Voksne får 0,5 mg adrenalin i lårmuskelen (0,5 ml av 1 mg/ml). Dosen kan gjentas etter 5–10 minutter ved manglende effekt.
+H: Anafylaksi voksen: 0,5 mg adrenalin i.m.
+
+## - | - | -
+Q: Hvilken dose adrenalin gis vanligvis ved hjertestans hos voksne?
+V: Hvilken adrenalindose gis til en voksen i hjertestans?
+A: 1 mg intravenøst
+D: 0,5 mg intramuskulært
+D: 0,1 mg under huden
+D: 10 mg intravenøst
+D: 0,01 mg intravenøst
+E: Ved hjertestans gis 1 mg adrenalin intravenøst, og dosen gjentas med noen minutters mellomrom under HLR.
+H: Hjertestans: 1 mg adrenalin i.v.
+
+## diabetes | - | -
+Q: Når brukes glukagon i muskelen?
+V: I hvilken situasjon gis glukagon i muskelen?
+A: Ved alvorlig føling uten venetilgang
+D: Ved høyt blodsukker og ketoacidose
+D: Ved opioidoverdose
+D: Ved anafylaksi
+D: Ved hjertestans
+E: Glukagon får leveren til å slippe ut sukker fra lagrene sine. Det kan gis i muskelen når pasienten ikke kan svelge og du ikke får lagt venekanyle.
+H: Glukagon = føling uten venetilgang.
+
+## infarkt | - | -
+Q: Hvilket legemiddel tygges ved mistenkt hjerteinfarkt?
+V: Hvilken tablett skal pasienten tygge ved mistanke om hjerteinfarkt?
+A: Acetylsalisylsyre
+D: Nitroglyserin
+D: Paracetamol
+D: Ibuprofen
+D: Metoprolol
+E: Acetylsalisylsyre hemmer blodplatene, så proppen i kransåren ikke vokser. Tabletten tygges for at den skal virke raskere.
+H: Mistenkt infarkt: tygg acetylsalisylsyre.
+
+## infarkt | - | -
+Q: Hvilket legemiddel gis under tungen mot brystsmerter ved angina?
+V: Hva legges under tungen ved et angina-anfall?
+A: Nitroglyserin
+D: Metoprolol
+D: Acetylsalisylsyre
+D: Furosemid
+D: Paracetamol
+E: Nitroglyserin utvider blodårene, så hjertet får mindre arbeid og trenger mindre oksygen. Under tungen virker det på få minutter.
+H: Angina: nitro under tungen.
+
+## hjertesvikt | - | -
+Q: Hvilket av disse legemidlene er et slyngediuretikum?
+V: Hvilket diuretikum virker i Henles sløyfe?
+A: Furosemid
+D: Spironolakton
+D: Hydroklortiazid
+D: Metoprolol
+D: Amilorid
+E: Furosemid virker i Henles sløyfe og er det kraftigste vanndrivende midlet. Spironolakton er kaliumsparende, og hydroklortiazid er et tiazid.
+H: Furosemid = slyngediuretikum.
+
+## - | - | -
+Q: Hvilket av disse legemidlene er en betablokker?
+V: Hvilket legemiddel blokkerer beta-reseptorer?
+A: Metoprolol
+D: Amlodipin
+D: Enalapril
+D: Losartan
+D: Furosemid
+E: Betablokkere slutter ofte på -olol, som metoprolol. Amlodipin er en kalsiumblokker, enalapril en ACE-hemmer og losartan en angiotensin II-blokker.
+H: -olol = betablokker.
+
+## - | - | -
+Q: Hvilket av disse legemidlene er en ACE-hemmer?
+V: Hvilket legemiddel hemmer angiotensinkonverterende enzym (ACE)?
+A: Enalapril
+D: Losartan
+D: Amlodipin
+D: Metoprolol
+D: Spironolakton
+E: ACE-hemmere slutter på -pril, som enalapril. Losartan er en angiotensin II-blokker (-sartan).
+H: -pril = ACE-hemmer. -sartan = AII-blokker.
+
+## - | - | -
+Q: Hvilket av disse legemidlene er en kalsiumblokker?
+V: Hvilket blodtrykksmiddel blokkerer kalsiumkanaler?
+A: Amlodipin
+D: Metoprolol
+D: Enalapril
+D: Furosemid
+D: Losartan
+E: Amlodipin er en kalsiumblokker som utvider arteriene og senker blodtrykket. Vanlige bivirkninger er ankelødem og hodepine.
+H: Amlodipin = kalsiumblokker.
+
+## - | - | -
+Q: Hva brukes midazolam oftest til prehospitalt?
+V: Hva gis midazolam oftest for i ambulansen?
+A: Å stoppe krampeanfall
+D: Å behandle sterke smerter
+D: Å behandle kvalme
+D: Å åpne luftveiene
+D: Å senke blodsukkeret
+E: Midazolam er et benzodiazepin som forsterker hjernens bremsesignaler og stopper kramper. Det kan gis i nesen, munnen eller muskelen.
+H: Midazolam = krampestopper.
+
+## astma | - | -
+Q: Hva brukes ipratropium til?
+V: Når brukes ipratropium?
+A: Akutt astma og KOLS, sammen med salbutamol
+D: Hjertestans
+D: Lavt blodsukker
+D: Krampeanfall
+D: Ved anafylaksi
+E: Ipratropium blokkerer nervesignaler som trekker sammen bronkiene, så luftveiene utvides. Det gis ofte sammen med salbutamol på forstøver.
+H: Ipratropium + salbutamol ved akutt obstruksjon.
+
+## - | - | -
+Q: Hva brukes ondansetron mot?
+V: Hvilket symptom behandles med ondansetron?
+A: Kvalme og oppkast
+D: Smerter
+D: Kramper
+D: Allergi
+D: Hoste
+E: Ondansetron blokkerer signaler som utløser kvalme og brukes mot kvalme og oppkast, for eksempel etter operasjon eller cellegift.
+H: Ondansetron = kvalmestillende.
+
+## - | - | -
+Q: Hva brukes tranexamsyre til?
+V: Hvorfor gis tranexamsyre ved store skader?
+A: Å redusere store blødninger
+D: Å løse opp blodpropper
+D: Å behandle kvalme
+D: Å senke blodtrykket
+D: Å øke blodtrykket
+E: Tranexamsyre hindrer at blodpropper løses opp for tidlig, så blødningen stopper lettere. Det brukes ved store blødninger, for eksempel ved traumer og etter fødsel.
+H: Tranexamsyre = stabiliserer proppen ved blødning.
+
+## - | - | -
+Q: Hva brukes atropin til?
+V: Ved hvilken tilstand gis atropin?
+A: Lav puls som gir symptomer
+D: Høy puls som gir symptomer
+D: Anafylaksi
+D: Lavt blodsukker
+D: Hjertestans med ventrikkelflimmer
+E: Atropin blokkerer vagusnerven, som bremser hjertet. Pulsen går da opp, så det brukes ved langsom puls som gir symptomer.
+H: Atropin = pulsen opp.
+
+## - | - | -
+Q: Når brukes amiodaron under hjerte-lunge-redning?
+V: Ved hvilken rytme gis amiodaron under HLR?
+A: Ved ventrikkelflimmer som ikke svarer på støt
+D: Ved asystole
+D: Ved lav puls med puls til stede
+D: Ved høyt blodtrykk
+D: Ved sinusrytme med god puls
+E: Amiodaron stabiliserer hjerterytmen. Under HLR gis det når ventrikkelflimmer fortsetter etter flere støt.
+H: Amiodaron: VF som ikke svarer på støt.
+
+## - | - | -
+Q: Hvilket av disse legemidlene er et direktevirkende antikoagulantium (DOAK)?
+V: Hvilket legemiddel hemmer faktor Xa direkte?
+A: Apixaban
+D: Acetylsalisylsyre
+D: Klopidogrel
+D: Metoprolol
+D: Warfarin
+E: Apixaban hemmer koagulasjonsfaktor Xa og brukes for eksempel ved atrieflimmer. Acetylsalisylsyre og klopidogrel er platehemmere, ikke antikoagulantia.
+H: Apixaban = DOAK. ASA og klopidogrel = platehemmere.
+
+## - | - | -
+Q: Hva slags legemiddel er klopidogrel?
+V: Hvilken legemiddelgruppe tilhører klopidogrel?
+A: Platehemmer
+D: Antikoagulantium (DOAK)
+D: Betablokker
+D: Statin
+D: Kalsiumblokker
+E: Klopidogrel gjør blodplatene mindre klebrige, og brukes ofte sammen med acetylsalisylsyre etter hjerteinfarkt og utblokking.
+H: Klopidogrel = platehemmer.
+
+## - | - | -
+Q: Hvilket av disse legemidlene skal ikke gis til barn under 12 år?
+V: Hvilket smertestillende skal ikke gis til barn under 12 år?
+A: Kodein
+D: Paracetamol
+D: Ibuprofen
+D: Salbutamol
+D: Lidokainkrem
+E: Kodein omdannes til morfin i kroppen, og hos noen barn går det svært raskt. Det kan gi farlig pustehemning, så kodein skal ikke gis til barn under 12 år.
+H: Kodein: ikke til barn under 12 år.
+
+## - | - | -
+Q: Hvilket av disse legemidlene er et NSAID?
+V: Hvilket legemiddel hører til gruppen NSAID?
+A: Ibuprofen
+D: Paracetamol
+D: Morfin
+D: Kodein
+D: Oksykodon
+E: Ibuprofen er et NSAID som demper smerte, feber og betennelse. Paracetamol er ikke et NSAID og demper ikke betennelse.
+H: Ibuprofen = NSAID. Paracetamol = ikke NSAID.
+
+## - | - | -
+Q: Hvilket legemiddel følges med INR?
+V: Hvilket legemiddel krever jevnlig måling av INR?
+A: Warfarin
+D: Apixaban
+D: Acetylsalisylsyre
+D: Metoprolol
+D: Klopidogrel
+E: Warfarin har smalt terapeutisk vindu og påvirkes av mat og andre medisiner, så effekten må følges med INR. DOAK som apixaban trenger ikke INR-kontroll.
+H: Warfarin = INR-kontroll.

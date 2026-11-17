@@ -1,0 +1,352 @@
+@topic ford
+
+## gerd | SL-H25 Del 5 oppg. 1; 301-H25 oppg. 9 | s. 253
+Q: Hva er hovedårsaken til gastroøsofageal reflukssykdom (GERD/GØRS)?
+V: Hvorfor kommer magesyre opp i spiserøret ved refluksykdom?
+A: Svekket lukkefunksjon i nedre øsofagussfinkter
+D: Infeksjon med E. coli i nedre del av spiserøret
+D: For lite saltsyre i magesekken hos eldre
+D: Gallestein som blokkerer gallegangen
+D: Spiserøret produserer selv for mye syre
+E: Nederst i spiserøret sitter en lukkemuskel som fungerer som en ventil. Når den lukker dårlig, renner surt mageinnhold opp i spiserøret. Overvekt, graviditet og mellomgulvsbrokk forverrer det.
+H: Reflukssykdom = lekk ventil mellom spiserør og magesekk.
+M: Når lukkemekanismen svikter, strømmer surt mageinnhold opp i spiserøret. Mellomgulvsbrokk (hiatushernie), overvekt, graviditet, røyking, alkohol, fet mat og enkelte legemidler bidrar.
+
+## gerd | SL-H25 kortsvar 8; 301-H25 oppg. 9 | s. 253
+ID: ford-45fd3b6
+Q: Hva kjenner pasienten oftest ved gastroøsofageal reflukssykdom (GERD)?
+V: Hvilke plager er mest typiske ved refluksykdom?
+A: Halsbrann og sure oppstøt
+D: Blodig diaré
+D: Gulsott
+D: Takvise smerter i flanken
+D: Kramper i leggene om natten
+E: Når magesyre kommer opp i spiserøret, svir det bak brystbeinet (halsbrann), og surt innhold kan komme opp i munnen. Det er verst etter måltider og når pasienten ligger eller bøyer seg.
+H: Halsbrann og sure oppstøt, verst liggende.
+M: Plagene forverres typisk etter måltider, i liggende stilling og ved foroverbøying. Noen får svelgvansker, hoste eller heshet.
+
+## gerd | 301-H25 oppg. 9 | s. 253
+Q: Hvilke komplikasjoner kan langvarig refluks gi?
+V: Hva kan skje med spiserøret etter mange år med sur refluks?
+A: Øsofagitt, forsnevring og Barretts øsofagus med økt kreftrisiko
+D: Gallestein, akutt pankreatitt og gulsott med kløe
+D: Levercirrhose med øsofagusvaricer og fare for blødning
+D: Ulcerøs kolitt med blodig diaré og vekttap
+D: Spiserøret blir utvidet og lammet (akalasi)
+E: Syre som kommer opp år etter år, skader slimhinnen i spiserøret. Den blir betent, kan få arr som gjør den trang, eller bytte celletype (Barretts øsofagus), som kan utvikle seg til kreft.
+H: Langvarig refluks → Barrett → økt kreftrisiko.
+M: Syren skader slimhinnen i spiserøret (øsofagitt). Ved Barretts øsofagus erstattes plateepitelet av sylinderepitel (metaplasi), som kan utvikle seg til adenokarsinom.
+
+## gerd | SL-H25 Del 5 oppg. 1 | -
+Q: Hvilken legemiddelgruppe er mest effektiv mot GERD?
+V: Hvilke legemidler demper syreproduksjonen mest effektivt ved refluks?
+A: Protonpumpehemmere, som omeprazol
+D: NSAIDs, som ibuprofen
+D: Opioider, som morfin
+D: Kalsiumblokkere, som amlodipin og nifedipin
+D: Antibiotika, som amoksicillin
+E: Protonpumpehemmere slår av syrepumpene i magesekken, så det blir mye mindre syre som kan renne opp. Derfor er de mest effektive mot refluks.
+H: Protonpumpehemmere (-prazol) skrur ned syreproduksjonen.
+M: Protonpumpehemmere reduserer syreproduksjonen kraftig. H2-blokkere og syrenøytraliserende midler brukes ved lettere plager. Livsstilstiltak er vektreduksjon, å heve hodeenden i sengen og å unngå sene måltider.
+
+## - | - | -
+Q: Hva er de to viktigste årsakene til magesår (ulcus)?
+V: Hva forårsaker de fleste magesår?
+A: Helicobacter pylori og bruk av NSAIDs
+D: Stress og sterkt krydret mat som eneste årsak
+D: Laktoseintoleranse og cøliaki hos unge voksne
+D: Hepatitt A og B som smitter via mat og blod
+D: For mye magesyre fordi man spiser for sjelden
+E: Magesekken beskytter seg mot sin egen syre med et slimlag. Helicobacter-bakterien og betennelsesdempende medisiner (NSAIDs) svekker beskyttelsen, så syren lager sår i veggen.
+H: Magesår: Helicobacter eller NSAIDs.
+M: H. pylori behandles med en kombinasjon av antibiotika og protonpumpehemmer. NSAIDs hemmer prostaglandinene som beskytter slimhinnen. Komplikasjoner er blødning og perforasjon.
+
+## - | - | -
+Q: En pasient har svart, tjæreaktig avføring. Hva tyder det på?
+V: En pasient som bruker ibuprofen, har fått svart og klissete avføring. Hva tyder det på?
+A: Blødning fra øvre del av mage-tarmkanalen (melena)
+D: Blødning fra endetarmen, for eksempel fra hemoroider
+D: Tett galleveg med opphopning av bilirubin
+D: Laktoseintoleranse etter et melkerikt måltid
+D: For lite fiber i kosten
+E: Blod fra magesekken eller tolvfingertarmen fordøyes på veien gjennom tarmen og blir svart og tjæreaktig. Svart avføring tyder derfor på blødning høyt oppe i mage-tarmkanalen.
+H: Svart tjæreavføring = blødning fra øvre mage-tarm.
+M: Blod som fordøyes i tarmen blir svart. Oppkast med blod eller kaffegrutlignende innhold (hematemese) tyder også på øvre blødning. Jerntabletter kan også gi svart avføring.
+
+## - | - | -
+Q: Hvilket funn tyder på perforert magesår med peritonitt?
+V: Hvordan oppfører en pasient med perforert magesår seg typisk?
+A: Plutselig sterk magesmerte og brettstiv buk, pasienten ligger stille
+D: Smerter som lindres når pasienten går rundt og beveger seg
+D: Kløe i huden og gulsott som kommer gradvis
+D: Halsbrann og sure oppstøt etter måltider
+D: Pasienten vrir seg rundt og finner ingen ro
+E: Når et sår går hull på magesekken, lekker syre og luft ut i bukhulen. Bukhinnen blir betent og ekstremt sår, så pasienten ligger helt stille, og magen blir hard som et brett.
+H: Plutselig sterk smerte + brettstiv buk = perforasjon.
+M: Luft og mageinnhold i bukhulen irriterer bukhinnen. Pasienten unngår bevegelse, og buken er hard og øm. Dette krever akutt kirurgi.
+
+## - | SL-H25 Del 5 oppg. 2 | -
+Q: Hva skiller ulcerøs kolitt fra Crohns sykdom?
+V: Hva er riktig om utbredelsen av Crohns sykdom sammenlignet med ulcerøs kolitt?
+A: Crohn kan ramme hele tarmkanalen flekkvis og gjennom hele veggen
+D: Crohn rammer bare endetarmen og nederste del av tykktarmen
+D: Ulcerøs kolitt gir ofte fistler fordi betennelsen går gjennom veggen
+D: Begge er bakterielle infeksjoner som kureres med antibiotika
+D: Ulcerøs kolitt kan ramme munnen og spiserøret, Crohn kan ikke det
+E: Ulcerøs kolitt sitter bare i tykktarmen, i slimhinnen, og brer seg sammenhengende fra endetarmen. Crohn kan ramme hele tarmkanalen fra munn til endetarm, flekkvis og gjennom hele veggen.
+H: Crohn = hvor som helst, flekkvis, hele veggen. UC = tykktarm, sammenhengende.
+M: Crohn rammer oftest siste del av tynntarmen og kan gi fistler, forsnevringer og abscesser. Røyking øker risikoen for Crohn, men virker beskyttende mot ulcerøs kolitt.
+
+## - | SL-H25 Del 5 oppg. 2 | -
+Q: Hva er sentralt i sykdomsmekanismen ved inflammatorisk tarmsykdom (IBD)?
+V: Hva antar man ligger bak Crohns sykdom og ulcerøs kolitt?
+A: Feilregulert immunrespons mot tarmfloraen hos genetisk disponerte
+D: Matforgiftning med salmonella som aldri ble helt borte
+D: For lite fiber i kosten gjennom mange år som eneste årsak
+D: Mangel på enzymet laktase i tynntarmens slimhinne
+D: Et virus som smitter mellom familiemedlemmer
+E: Ved IBD reagerer immunforsvaret for kraftig mot de vanlige bakteriene i tarmen, hos personer med arvelig sårbarhet. Resultatet er en betennelse som ikke gir seg.
+H: IBD = immunforsvaret overreagerer mot tarmfloraen.
+M: Gener, miljø og forstyrret tarmflora bidrar. Betennelsesstoffer som TNF-α er sentrale, og derfor brukes TNF-hemmere ved alvorlig sykdom.
+
+## - | SL-H25 Del 5 oppg. 2 | -
+Q: Hvilke symptomer er typiske ved inflammatorisk tarmsykdom?
+V: Hvilke plager passer med Crohns sykdom eller ulcerøs kolitt?
+A: Magesmerter, langvarig diaré (ofte blodig ved UC) og vekttap
+D: Halsbrann, sure oppstøt og svelgvansker etter store, fete måltider
+D: Gulsott med kløe, mørk urin og lys, fettrik avføring
+D: Anfallsvise smerter i siden av ryggen med utstråling mot lysken
+D: Brekninger og diaré i ett døgn etter et restaurantbesøk
+E: Betennelsen i tarmen gir magesmerter og diaré over lang tid, ofte med blod ved ulcerøs kolitt. Pasienten går ned i vekt fordi tarmen tar opp næring dårlig og det gjør vondt å spise.
+H: Langvarig diaré + magesmerter + vekttap: tenk IBD.
+M: Sykdommene går i perioder med oppbluss og ro. De kan også gi symptomer utenfor tarmen, som leddsmerter, øyebetennelse og hudforandringer.
+
+## - | 301-H25 oppg. 8 | s. 271–272
+Q: Hva kjennetegner mekanisk ileus?
+V: Hva skiller mekanisk ileus fra paralytisk ileus?
+A: Et fysisk hinder stopper passasjen, men tarmen beveger seg i starten
+D: Tarmens bevegelser stopper helt uten noen fysisk hindring
+D: Økte tarmbevegelser med diaré, magekramper og oppkast
+D: Betennelse i blindtarmen med smerter nede til høyre
+D: Det skyldes nesten bare lavt kalium eller opioider
+E: Ved mekanisk ileus er tarmen tett, for eksempel av sammenvoksninger eller et brokk. Tarmen prøver å presse innholdet forbi hinderet, så den jobber hardt i starten og gir kolikksmerter.
+H: Mekanisk ileus = noe blokkerer tarmen.
+M: Vanlige årsaker er sammenvoksninger etter operasjoner, inneklemt brokk, svulster, tarmslyng (volvulus) og invaginasjon. Avklemt blodforsyning gir strangulasjonsileus, som er livstruende.
+
+## - | 301-H25 oppg. 8 | s. 271–272
+Q: Hvilken tilstand gir typisk paralytisk ileus?
+V: I hvilke situasjoner slutter tarmen å bevege seg uten at noe blokkerer den?
+A: Etter bukoperasjon, ved peritonitt, lavt kalium eller opioidbruk
+D: Inneklemt lyskebrokk med en hard og smertefull kul i lysken
+D: Tykktarmskreft som vokser gradvis og til slutt tetter hele tarmen
+D: Tarmslyng (volvulus) i sigmoideum hos en eldre pasient
+D: Ved forstoppelse etter for lite fiber i kosten
+E: Ved paralytisk ileus er det ingen blokkering, men tarmen har sluttet å bevege seg. Det skjer typisk etter bukoperasjoner, ved bukhinnebetennelse, lavt kalium og bruk av opioider.
+H: Paralytisk ileus = lammet tarm uten tarmlyder.
+M: Ved paralytisk ileus er tarmmuskulaturen lammet uten mekanisk hinder. Tarmlydene er typisk borte, mens de ved mekanisk ileus ofte er livlige og klingende.
+
+## - | 301-H25 oppg. 8 | -
+Q: Hvilke symptomer er typiske ved ileus?
+V: Hvilke symptomer tyder på at tarmpassasjen har stoppet opp?
+A: Kolikksmerter, oppkast, oppblåst buk og stopp av avføring og luft
+D: Halsbrann, sure oppstøt og svie bak brystbeinet om natten
+D: Gulsott, kløe, mørk urin og lys avføring
+D: Blodig diaré, feber og vekttap over flere uker
+D: Hyppige, løse avføringer og økt matlyst
+E: Når innholdet ikke kommer videre, hoper det seg opp. Tarmen kniper (kolikk), magen blåses opp, det kommer verken luft eller avføring ut, og innholdet kommer opp igjen som oppkast.
+H: Ileus: kolikk, oppkast, oppblåst og stopp av luft og avføring.
+M: Jo lenger ned i tarmen hinderet sitter, desto mer oppblåst blir buken og desto senere kommer oppkastet.
+
+## - | SL-H25 kortsvar 2 | -
+ID: ford-59cb39f
+Q: Hvilke smittestoffer gir oftest akutt mage-tarm-infeksjon her i landet?
+V: Hva er de vanligste smittestoffene bak omgangssyke og matbåren diaré i Norge?
+A: Virus som norovirus, og bakterier som Campylobacter og Salmonella
+D: Helicobacter pylori som smitter via forurenset drikkevann
+D: Autoimmun betennelse i tarmen som utløses av gluten
+D: Gallestein som irriterer tynntarmen og gir diaré
+D: Parasitter som bendelorm og spolorm
+E: De fleste omgangssyker skyldes virus, særlig norovirus. Bakterier som Campylobacter og Salmonella fra mat er også vanlige. De fleste går over av seg selv.
+H: Omgangssyke: oftest norovirus. Behandling: væske.
+M: Typiske symptomer er diaré, oppkast, magekramper og eventuelt feber. Behandlingen er først og fremst væske og salter. Antibiotika er sjelden nødvendig.
+
+## - | SL-H25 kortsvar 2 | -
+Q: Hvilke tegn tyder på dehydrering ved gastroenteritt?
+V: Hvilke funn tyder på at en pasient med omgangssyke er dehydrert?
+A: Tørre slimhinner, høy puls, lite urin og nedsatt hudturgor
+D: Ødemer i bena, rask vektøkning og knatrelyder
+D: Høyt blodtrykk, rødme i ansiktet og bankende hodepine om kvelden
+D: Stor urinproduksjon og hyppig vannlating om natten
+D: Lav puls, fuktig tunge og normal urinmengde
+E: Når kroppen mangler væske, blir munnen tørr, pulsen øker for å holde blodtrykket oppe, og nyrene sparer på vannet så det blir lite urin. Huden blir også mindre elastisk.
+H: Tørr munn, høy puls og lite urin = dehydrert.
+M: Små barn og skrøpelige eldre blir raskest dehydrert. Hos eldre kan dehydrering gi forvirring, fall og nyresvikt.
+
+## - | 301-H26 oppg. 9 | -
+Q: Hva er levercirrhose?
+V: Hva skjer i leveren ved levercirrhose?
+A: Kronisk leverskade der levervevet erstattes av arrvev og knuter
+D: En akutt virusinfeksjon som alltid går over av seg selv
+D: En godartet svulst i leveren som vokser langsomt
+D: Stein i galleblæren som gir smerter etter fet mat
+D: Fett lagres i levercellene, men leveren er ellers frisk
+E: Ved skrumplever er leveren skadet over lang tid, for eksempel av alkohol eller hepatitt. Friskt vev erstattes av arr og knuter, så leveren blir hard og fungerer dårligere.
+H: Cirrhose = arrvev og knuter i leveren.
+M: Vanlige årsaker er høyt alkoholforbruk over lang tid, kronisk hepatitt B eller C og fettleversykdom. Cirrhose gir portal hypertensjon og sviktende leverfunksjon.
+
+## - | 301-H26 oppg. 9 | -
+Q: Hvilken komplikasjon skyldes portal hypertensjon?
+V: Hvilken farlig komplikasjon kommer av økt trykk i portvenen?
+A: Øsofagusvaricer med fare for massiv blødning
+D: Lavt blodsukker fordi leveren lager lite glukose
+D: Gulsott fordi bilirubin ikke skilles ut
+D: Mangel på koagulasjonsfaktorer fra leveren
+D: Hjerteinfarkt på grunn av høyt blodtrykk i aorta
+E: Arrvev i leveren gjør at blodet fra tarmen ikke kommer gjennom. Blodet presses da inn i omkjøringsveier, blant annet årer i spiserøret, som blir store og skjøre og kan blø voldsomt.
+H: Høyt trykk i portvenen → åreknuter i spiserøret.
+M: Portal hypertensjon gir åreknuter i spiserør og magesekk, ascites og forstørret milt. Gulsott, koagulopati, lavt blodsukker og hepatisk encefalopati skyldes derimot sviktende leverfunksjon.
+
+## - | 301-H26 oppg. 9 | -
+Q: Hvilke komplikasjoner skyldes sviktende leverfunksjon ved cirrhose?
+V: Hvilke problemer kommer av at levercellene ikke lenger gjør jobben sin ved cirrhose?
+A: Gulsott, blødningstendens og hepatisk encefalopati
+D: Øsofagusvaricer, forstørret milt og blødende hemoroider
+D: Bare ascites, uten andre komplikasjoner
+D: Caput medusae og andre venøse kollateraler
+D: Høyt blodtrykk, hodepine og neseblødning
+E: Leveren skiller ut bilirubin, lager koagulasjonsfaktorer og renser bort ammoniakk. Når den svikter, blir pasienten gul, blør lett og kan bli forvirret.
+H: Leversvikt: gul, blør lett og forvirret.
+M: Leveren lager albumin og koagulasjonsfaktorer, skiller ut bilirubin og avgifter ammoniakk. Når den svikter, ses gulsott, blødninger, ødemer og forvirring.
+
+## - | 301-H26 oppg. 9 | -
+Q: Hvorfor får pasienter med levercirrhose ofte lave blodplater?
+V: Hva er årsaken til trombocytopeni hos en pasient med levercirrhose?
+A: Portal hypertensjon gir stor milt som holder tilbake blodplatene
+D: Leveren lager så mange blodplater at de klumper seg sammen i milten
+D: Alkohol øker produksjonen av blodplater i beinmargen
+D: Blodplatene skilles ut i urinen ved nyresvikt
+D: Alkohol løser opp blodplatene i blodbanen
+E: Høyt trykk i portvenen gjør at milten fylles med blod og blir stor. En stor milt fanger og bryter ned mange blodplater, så det blir færre igjen i blodet.
+H: Stor milt fanger blodplatene.
+M: Lave blodplater og lite koagulasjonsfaktorer fra leveren gjør at pasienter med cirrhose blør lett, for eksempel fra øsofagusvaricer.
+
+## - | - | -
+Q: Hva er typiske symptomer ved gallestein med gallesteinsanfall?
+V: Hvor sitter smertene ved et gallesteinsanfall, og hva utløser dem ofte?
+A: Smerter under høyre kostbue mot ryggen, ofte etter fet mat
+D: Smerter nede i venstre side av buken med diaré
+D: Halsbrann og sure oppstøt om natten, verst i liggende stilling
+D: Anfallsvise smerter i siden av ryggen med utstråling mot lysken
+D: Smerter nede til høyre i buken etter trening
+E: Når galleblæren trekker seg sammen etter et fett måltid, kan en stein kile seg fast i utløpet. Det gir sterke smerter under høyre ribbeinsbue som kan stråle mot ryggen.
+H: Smerte under høyre ribbein etter fet mat: gallestein.
+M: Feber tyder på betent galleblære (kolecystitt). Feber, gulsott og smerte sammen tyder på infeksjon i gallegangene (kolangitt), som er alvorlig.
+
+## - | - | -
+ID: ford-721eff9
+Q: Hvilke to årsaker står bak de fleste tilfeller av akutt pankreatitt?
+V: Hva utløser oftest akutt betennelse i bukspyttkjertelen?
+A: Gallestein og alkohol
+D: Helicobacter pylori og NSAIDs
+D: Norovirus og rotavirus
+D: Lavt stoffskifte
+D: Høyt blodsukker og insulinbehandling
+E: En gallestein kan blokkere utløpet fra bukspyttkjertelen, og alkohol skader kjertelen direkte. Da aktiveres fordøyelsesenzymene inne i kjertelen, og den begynner å fordøye seg selv.
+H: Pankreatitt: gallestein eller alkohol.
+M: Typisk er kraftige smerter øverst i buken som stråler mot ryggen, kvalme og oppkast, og høy amylase eller lipase i blodet. Alvorlig pankreatitt kan gi sjokk og organsvikt.
+
+## - | - | -
+Q: Hvilket smertemønster er typisk ved akutt blindtarmbetennelse (appendisitt)?
+V: Hvordan utvikler smertene seg typisk ved appendisitt?
+A: Smerter rundt navlen som flytter seg ned til høyre i buken
+D: Smerter i venstre skulder og øverst i magen rett etter et måltid
+D: Brennende smerter bak brystbeinet om natten
+D: Smerter fra flanken som stråler ned mot lysken
+D: Smerter i hele buken som kommer og går hvert femte minutt hos et spedbarn
+E: Tidlig gir den betente blindtarmen en uklar smerte rundt navlen. Når betennelsen når bukhinnen, flytter smerten seg ned til høyre i magen, der blindtarmen ligger.
+H: Smerte som flytter seg fra navlen til nede til høyre: appendisitt.
+M: Ofte ses kvalme, lett feber og slippømhet. Perforasjon kan gi bukhinnebetennelse. Smerter fra flanke mot lyske er typisk for nyrestein.
+
+## - | - | -
+Q: Hva er typisk for divertikulitt?
+V: Hvilken pasient passer best med divertikulitt?
+A: Smerter nede til venstre i buken og feber hos en eldre pasient
+D: Smerter rundt navlen som flytter seg, hos et lite barn
+D: Halsbrann etter måltider hos en overvektig person
+D: Gulsott og kløe hos en pasient med gallestein
+D: Ung kvinne med smerter i hele buken etter eggløsning
+E: Divertikler er små utposninger i tykktarmsveggen, oftest nederst på venstre side. Når de blir betente, får pasienten smerter nede til venstre og feber. Det er vanligst hos eldre.
+H: Smerter nede til venstre + feber hos eldre: divertikulitt.
+M: Divertikler er små utposninger i tykktarmsveggen, særlig i sigmoideum. De blir vanligere med alderen og ved fiberfattig kost, og kan bli betente eller blø.
+
+## - | - | -
+Q: Hva er cøliaki?
+V: Hva skjer i tarmen ved cøliaki?
+A: En autoimmun reaksjon mot gluten som skader tynntarmen
+D: Medfødt mangel på enzymet laktase i tynntarmens slimhinne
+D: En bakteriell tarminfeksjon som smitter via mat
+D: Betennelse i blindtarmen hos barn og unge
+D: Tarmen tåler ikke melkesukker etter en infeksjon
+E: Ved cøliaki reagerer immunforsvaret på gluten fra hvete, bygg og rug, og skader tarmtottene i tynntarmen. Da tas næringen dårlig opp, og pasienten kan få diaré, vekttap og jernmangel.
+H: Cøliaki = glutenreaksjon i tynntarmen. Livslang glutenfri kost.
+M: Cøliaki kan gi diaré, oppblåsthet, vekttap og jernmangel fordi opptaket svikter. Behandlingen er livslang glutenfri kost. Laktoseintoleranse er noe annet.
+
+## - | - | -
+Q: Hvilket funn bør gi mistanke om tykktarmskreft hos en eldre person?
+V: Hvilke symptomer hos en 70-åring bør utredes med tanke på tykktarmskreft?
+A: Endret avføring, blod i avføringen og jernmangelanemi
+D: Halsbrann og sure oppstøt etter store måltider om kvelden
+D: Akutt diaré dagen etter et fiskemåltid
+D: Smerter rundt navlen hos et barn med feber
+D: Kortvarig oppblåsthet etter å ha spist bønner
+E: En svulst i tykktarmen kan blø litt hele tiden, endre avføringsmønsteret og etter hvert gi blodmangel. Slike tegn hos en eldre person skal alltid utredes.
+H: Eldre med endret avføring, blod eller jernmangel: utred tarmen.
+M: Svulster i høyre del av tykktarmen gir ofte skjult blødning og anemi. Svulster i venstre del gir oftere endret avføring og kan gi ileus.
+
+## - | - | -
+Q: Hva gir gulsott (ikterus)?
+V: Hva gjør at huden og øyehvitene blir gule ved gulsott?
+A: Opphopning av bilirubin i blodet og vevet
+D: For mye karoten i blodet fra gulrøtter alene
+D: Mangel på jern og vitamin B12 i kosten
+D: Lavt blodsukker hos personer med diabetes
+D: For mye kolesterol i huden
+E: Bilirubin er et gult avfallsstoff fra gamle røde blodceller. Når det hoper seg opp i blodet, blir hud og øyehvite gule.
+H: Gulsott = for mye bilirubin.
+M: Ved tett galleveg (for eksempel stein eller kreft i bukspyttkjertelen) ses også lys avføring, mørk urin og kløe.
+
+## - | - | -
+Q: Hvilke funn gir mistanke om underernæring?
+V: Hvilke tegn tyder på at en eldre pasient er underernært?
+A: Ufrivillig vekttap, lav KMI og redusert matinntak
+D: Høyt blodtrykk, høyt kolesterol og hyppig hodepine
+D: Vektøkning med ødemer i bena og ankler
+D: Normal vekt, normal appetitt og god energi
+D: Sterk tørste og hyppig vannlating
+E: Underernæring oppdages ved at pasienten går ned i vekt uten å ville det, spiser lite og har lav KMI. Det svekker muskler, immunforsvar og sårtilheling.
+H: Ufrivillig vekttap + lite matinntak: tenk underernæring.
+M: Underernæring svekker immunforsvaret, sårtilhelingen og muskelkraften og øker risikoen for fall og komplikasjoner. Eldre og kronisk syke bør screenes jevnlig.
+
+## - | - | -
+Q: Hva tyder oppkast med kaffegrutlignende innhold på?
+V: Hva betyr det at pasienten kaster opp noe som ligner kaffegrut?
+A: Blødning fra øvre mage-tarmkanal, blod påvirket av magesyre
+D: Infeksjon med norovirus som har skadet magesekken
+D: Tett galleveg som gir mørkt, gallefarget oppkast
+D: Blødning fra tykktarmen som kommer opp ved oppkast
+D: At pasienten har drukket mye kaffe
+E: Når blod blir liggende i magesekken, gjør magesyren det mørkt og grynete, som kaffegrut. Det betyr blødning fra spiserør, magesekk eller tolvfingertarm.
+H: Kaffegrut i oppkastet = blødning fra øvre mage-tarm.
+M: Magesyre gjør blodet mørkt og grynete. Vanlige årsaker er magesår og øsofagusvaricer. Pasienten kan raskt bli hypovolem og må vurderes akutt.
+
+## - | 301-H26 oppg. 9 | -
+Q: Hva er hepatisk encefalopati?
+V: Hvorfor kan en pasient med levercirrhose bli forvirret og døsig?
+A: Forvirring fordi en sviktende lever ikke fjerner ammoniakk
+D: Betennelse i hjernehinnene hos personer med langvarig alkoholskade
+D: Hjerneslag som skyldes høyt blodtrykk ved levercirrhose
+D: En vitaminmangel som bare skyldes lavt inntak av B12
+D: Høyt blodsukker fordi leveren lager for mye glukose
+E: Tarmbakterier lager ammoniakk, som leveren vanligvis renser bort. Når leveren svikter, når ammoniakken hjernen og gir forvirring og døsighet. Laktulose reduserer opptaket fra tarmen.
+H: Leversvikt + forvirring = ammoniakk i hjernen.
+M: Tilstanden kan utløses av blødning, infeksjon, forstoppelse og legemidler. Behandlingen er blant annet laktulose, som reduserer opptaket av ammoniakk fra tarmen.

@@ -1,0 +1,109 @@
+@topic onh
+
+## barneluftveier | 401-V26s oppg. 16 | s. 362
+Q: Hva er de vanligste symptomene ved akutt laryngitt (falsk krupp) hos barn?
+V: Hvilket symptombilde passer med falsk krupp hos et småbarn?
+A: Gjøende hoste, inspiratorisk stridor og heshet, ofte om natten
+D: Høy feber, sikling og sterke svelgsmerter med lite hoste
+D: Piping ved utpust etter fysisk aktivitet i kald luft
+D: Kraftige magesmerter, oppkast og diaré
+D: Høy feber, utslett og nakkestivhet
+E: Et virus gir hevelse rett under stemmebåndene, der luftveien hos små barn er trang. Det gir gjøende hoste, hes stemme og pipende lyd ved innpust (stridor), ofte om natten.
+H: Gjøende hoste + stridor om natten = falsk krupp.
+M: Laryngitt skyldes oftest virus og rammer særlig barn mellom et halvt og tre år. Kortison demper hevelsen, og adrenalin på forstøver gir rask, men kortvarig lindring ved alvorlig krupp. Kald luft er et vanlig råd, men effekten er ikke dokumentert. Sikling og høy feber passer bedre med epiglottitt.
+
+## barneluftveier | K-V26 oppg. 1 | s. 362
+Q: Hva er epiglottitt, og hva er klassisk årsak?
+V: Hva er epiglottitt, og hvilken mikrobe er den klassiske årsaken?
+A: Bakteriell betennelse i strupelokket, oftest Haemophilus influenzae
+D: Virusinfeksjon i stemmebåndene som gir gjøende hoste og heshet om natten
+D: Allergisk hevelse i tunge og lepper etter å ha spist peanøtter
+D: Fremmedlegeme som har satt seg fast i høyre hovedbronkie
+D: Soppinfeksjon i munnhulen, oftest Candida albicans
+E: Ved epiglottitt blir strupelokket betent av bakterier og hovner opp som en plomme over luftveien. Pasienten er svært syk med høy feber, sikler fordi det gjør vondt å svelge, og sitter foroverlent.
+H: Høy feber + sikling + sitter foroverlent = epiglottitt.
+M: Betennelsen gir hevelse som trenger inn luftveien. Typisk er høy feber, sterke svelgsmerter, sikling, inspiratorisk stridor og at pasienten sitter foroverlent. Hib-vaksinen har gjort tilstanden sjelden hos barn.
+
+## barneluftveier | K-V26 oppg. 1 | -
+Q: Hvorfor skal man ikke undersøke svelget med spatel hos et barn med mistenkt epiglottitt?
+V: Et barn med høy feber sikler og sitter foroverlent. Hvorfor skal du la være å se i halsen med spatel?
+A: Det kan utløse laryngospasme og total luftveisobstruksjon
+D: Det kan spre bakteriene videre til hjernehinnene
+D: Spatelen er ikke steril og kan gi en ny infeksjon
+D: Det gir alltid oppkast, og barnet kan aspirere
+D: Det gjør at barnet mister tilliten til ambulansepersonellet
+E: Det hovne strupelokket kan tette luftveien helt hvis barnet blir urolig eller svelget irriteres. Hold barnet rolig og sittende, gi oksygen og kjør raskt til sykehus.
+H: Epiglottitt: ikke se i halsen, hold barnet rolig.
+M: Barnet skal holdes rolig og sittende, få oksygen og transporteres raskt til sykehus der luftveien kan sikres av anestesi og øre-nese-hals-lege.
+
+## - | K-V26 oppg. 14 | s. 347
+Q: Hva er typiske symptomer ved netthinneløsning (retinal ablasjon)?
+V: Hvilke synsplager skal få deg til å tenke på netthinneløsning?
+A: Lysglimt, flytende prikker, skygge eller gardin i synsfeltet
+D: Kløe, rødt øye og gult puss i øyekroken om morgenen
+D: Smerter ved tygging og ømhet over tinningen
+D: Dobbeltsyn som bare kommer når man er trett
+D: Gradvis tåkesyn over flere år, særlig om kvelden
+E: Når netthinnen løsner fra bakveggen i øyet, ser pasienten lysglimt, flytende prikker og en skygge eller gardin som brer seg over synsfeltet. Uten rask behandling kan synet gå tapt.
+H: Lysglimt + prikker + gardin = netthinneløsning. Akutt.
+M: Netthinneløsning er en akutt øyetilstand fordi synet kan gå tapt. Pasienten skal raskt til øyelege.
+
+## - | - | -
+Q: Hvilke symptomer passer med akutt trangvinkelglaukom?
+V: Hvilke symptomer bør få deg til å mistenke akutt grønn stær?
+A: Rødt, smertefullt øye med tåkesyn, ringer rundt lys, hodepine og kvalme
+D: Kløe og puss i begge øyne uten smerter
+D: Gradvis synstap uten smerter over mange år
+D: Smertefritt utfall av halve synsfeltet etter hjerneslag
+D: Kløende, røde øyelokk om morgenen
+E: Væsken i øyet kommer ikke ut, så trykket stiger brått. Øyet blir rødt, vondt og hardt, synet blir tåkete med ringer rundt lys, og mange får hodepine og kvalme.
+H: Rødt, vondt og hardt øye + tåkesyn = akutt glaukom.
+M: Trykket i øyet stiger brått fordi væsken ikke dreneres. Øyeeplet kan kjennes hardt. Det er en øyeakutt tilstand som kan gi varig synstap.
+
+## - | - | -
+Q: Hva er typisk for akutt mellomørebetennelse (otitis media) hos barn?
+V: Hva er vanlig ved mellomørebetennelse hos små barn?
+A: Øresmerter og feber etter forkjølelse, ofte over av seg selv
+D: Smertefri hørselsnedsettelse som utvikler seg over år
+D: Kløe og rennende øregang etter bading i basseng
+D: Svimmelhet og øresus uten smerter hos voksne
+D: Ørevoks som tetter øregangen
+E: En forkjølelse kan gi hevelse i øretrompeten, så væske og bakterier samles i mellomøret. Det gir øresmerter og feber, men de fleste blir bra av seg selv i løpet av få dager.
+H: Øresmerter etter forkjølelse går oftest over av seg selv.
+M: De fleste blir bra uten antibiotika, men små barn, barn med høy feber eller rennende ører vurderes for behandling. Hevelse bak øret kan tyde på mastoiditt.
+
+## - | - | -
+Q: Hva er riktig førstehjelp ved neseblødning?
+V: Hvordan stopper du en vanlig neseblødning?
+A: Sitte foroverbøyd og klemme over nesevingene i 10–15 minutter
+D: Legge seg ned på ryggen med hodet langt bakover og vente rolig
+D: Putte is i munnen og svelge blodet som renner ned
+D: Blåse kraftig i nesen hvert minutt til det stopper
+D: Holde hodet bakover og legge is på pannen
+E: De fleste neseblødninger kommer fra fremre del av nesen. Når pasienten sitter foroverbøyd og klemmer over den myke delen av nesen, trykker man på blødningen, og blodet renner ut i stedet for ned i halsen.
+H: Sitt foroverbøyd og klem nesen i 10–15 minutter.
+M: De fleste neseblødninger kommer fra fremre del av neseskilleveggen. Hodet bakover gjør at blodet renner ned i svelget og gir kvalme. Langvarig blødning kan gi betydelig blodtap, særlig hos eldre på blodfortynnende.
+
+## - | SL-H25 kortsvar 11 | -
+Q: Hva er typisk for en abscess ved mandlene (peritonsillær abscess)?
+V: Hvilke funn passer med halsbyll (peritonsillær abscess)?
+A: Sterke, ensidige halssmerter, vansker med å gape og grøtete stemme
+D: Gjøende hoste og inspiratorisk stridor om natten
+D: Smertefri, myk hevelse på begge sider av halsen som har vokst over uker
+D: Kløe i halsen, nysing og rennende nese om våren
+D: Hoste med gulgrønt slim og feber i to uker
+E: En pusslomme bak den ene mandelen gir sterke halssmerter på én side. Hevelsen gjør det vondt og vanskelig å gape, og stemmen blir grøtete, som med en varm potet i munnen.
+H: Ensidig halssmerte + gapevansker + grøtete stemme = abscess.
+M: Abscessen kommer ofte etter en streptokokkhalsbetennelse. Den må tømmes og behandles med antibiotika, og den kan true luftveien.
+
+## barneluftveier | 401-V26s oppg. 16 | s. 362
+Q: Hvilke tiltak lindrer akutt laryngitt hos barn?
+V: Hvordan kan du lindre pustebesværet hos et barn med falsk krupp?
+A: Ro, kortison, og inhalert adrenalin ved alvorlige tilfeller
+D: Antibiotika i to uker og hostedempende saft om kvelden
+D: Legge barnet flatt og undersøke svelget grundig med spatel
+D: Varm og fuktig badstue i en time og hostedempende legemidler
+D: Hostedempende saft og varm drikke før sengetid
+E: Et rolig barn trenger mindre luft, så stridoren blir mindre. Kortison demper hevelsen. Ved alvorlige tilfeller gir inhalert adrenalin rask, men kortvarig, lindring. Kald luft er et vanlig råd, men effekten er ikke dokumentert.
+H: Falsk krupp: ro og kortison, adrenalin på forstøver ved alvorlig krupp.
+M: Uro øker luftbehovet og forverrer stridor. Kortison demper hevelsen i timene etter, og inhalert adrenalin gir rask, men kortvarig effekt.

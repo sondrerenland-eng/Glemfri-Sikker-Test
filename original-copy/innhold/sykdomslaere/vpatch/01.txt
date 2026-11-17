@@ -1,0 +1,307 @@
+## patologi-495948a
+V: Hva er typisk for en ondartet svulst, men ikke for en godartet?
+D+: Den kan bli stor, men skyver bare vevet rundt til side
+
+## patologi-3c0d452
+V: En pasient har en myk, flyttbar kul under huden som viser seg å være et lipom. Hva er det?
+D+: En godartet svulst utgått fra bindevev
+
+## patologi-756288f
+V: Lungekreft, brystkreft og tarmkreft utgår fra epitelvev. Hva kalles denne typen ondartet svulst?
+D+: Gliom
+
+## patologi-721402f
+V: Et osteosarkom kan best beskrives som …
+D+: en godartet svulst utgått fra beinvev
+
+## patologi-2f0a0e6
+V: Hvordan kan kreftceller fra en ondartet svulst nå fram til andre deler av kroppen?
+D+: Nervetrådene og muskelfibrene
+
+## patologi-642c0d6
+V: Hva skjer med cellekjernen når en celle går i nekrose?
+D+: Atypi, hyperkromasi og mange mitoser
+
+## patologi-fe8dff3
+V: Hvordan dør en celle ved nekrose, i motsetning til ved apoptose?
+D+: Den legger seg i dvale og våkner igjen når oksygenet kommer tilbake
+
+## patologi-eff86f7
+V: Hva beskriver insidens og prevalens?
+D+: Insidens: hvor alvorlig sykdommen er. Prevalens: hvor smittsom den er
+
+## patologi-0f14599
+V: Mange får forkjølelse hvert år, men den varer bare noen dager. Hva betyr det for insidens og prevalens?
+D+: lav insidens og lav prevalens
+
+## sirk-242a209
+V: Hva er den grunnleggende definisjonen på sjokk, uansett årsak?
+D+: Bevisstløshet og pustestans
+
+## sirk-e7038df
+V: En pasient med åpent lårbeinsbrudd har blødd mye og er kald og blek. Hvilken sjokktype passer?
+D+: Nevrogent sjokk
+
+## sirk-767c85b
+V: Hjertet svikter som pumpe etter et stort fremreveggsinfarkt. Hva slags sjokk er dette?
+D+: Septisk sjokk
+
+## sirk-4bda31f
+V: Ved hvilke tilstander skyldes sjokket at karene utvider seg og blodet fordeles feil?
+D+: Dehydrering, diaré og oppkast
+
+## sirk-56fe0e3
+V: Hvilke tilstander gir sjokk fordi noe mekanisk stenger for blodstrømmen?
+D+: Diabetisk ketoacidose, binyresvikt og hypotermi
+
+## sirk-e1dce55
+V: En pasient med nakkeskade har lavt blodtrykk, lav puls og varm hud. Hva er forklaringen?
+D+: Parasympatikus er lammet, så hjertet mister bremsen sin
+
+## sirk-7c17d05
+V: Hvilken mekanisme gir blodtrykksfallet og pustebesværet ved anafylaksi?
+D+: Bakterietoksiner skader karveggen og gir høy feber
+
+## sirk-bace1bc
+V: Hvilken mekanisme sørger først for å holde blodtrykket oppe når pasienten blør?
+D+: Økt frigjøring av insulin fra bukspyttkjertelen
+
+## sirk-db72e26
+V: En ung, frisk pasient blør. Hvilket tegn tyder på at kompensasjonen er i ferd med å svikte?
+D+: Økt respirasjonsfrekvens
+
+## sirk-3445426
+V: Hvilke funn ved ABCDE tyder på at pasienten har for lite sirkulerende blodvolum?
+D+: Bradykardi, høyt blodtrykk og uregelmessig pust
+
+## vaeske-f370db1
+V: Vann følger én elektrolytt mer enn noen annen. Hvilken?
+D+: Klorid (Cl-)
+
+## vaeske-7c7d547
+V: Hvordan gjør ADH at kroppen holder på vann?
+D+: Det øker vannopptaket fra tykktarmen
+
+## vaeske-e6094cf
+V: Hvilket svar beskriver riktig hvor ADH produseres og skilles ut?
+D+: Det dannes i hypothalamus og frigjøres fra forlappen av hypofysen
+
+## vaeske-1ea9487
+V: Hvilken effekt har aldosteron på natrium og kalium i nyrene?
+D+: Økt reabsorpsjon av både natrium og kalium
+
+## vaeske-71250df
+V: Når skiller nyrene ut mer renin?
+D+: Når pasienten har drukket store mengder vann
+
+## vaeske-122255c
+V: Hva gjør ANP og BNP når hjertet blir strukket av for mye væske?
+D+: De øker kaliumreabsorpsjonen i samlerørene
+
+## vaeske-ba8b59b
+V: Hvor i kroppen registreres det at blodet er for konsentrert, slik at vi blir tørste?
+D+: I carotislegemet
+
+## vaeske-d289b96
+V: Hva ligger bak diabetes insipidus?
+D+: Nedsatt glukoseopptak i nyrene, som gir sukker i urinen
+
+## vaeske-4f0fb68
+V: Begge diabetesformene gir mye urin. Hva er typisk for diabetes insipidus?
+D+: Diabetes insipidus gir lite urin, mens diabetes mellitus gir mye
+
+## vaeske-2975ea9
+V: En pasient med diabetes insipidus får ikke drikke på flere timer. Hva er faren?
+D+: Hypokalsemi og tetani
+
+## vaeske-5b59491
+V: Hvilken av disse tilstandene gir metabolsk acidose?
+D+: KOLS med opphopning av CO2
+
+## vaeske-752b724
+V: Hva er mekanismen når store mengder diaré gir metabolsk acidose?
+D+: Tarmbakteriene lager så mye melkesyre at blodet blir surt
+
+## vaeske-2014776
+V: Hvorfor blir blodet surt hos en pasient med sirkulasjonssvikt?
+D+: Lungene puster ut for mye CO2 når pasienten er i sjokk
+
+## vaeske-99a2d33
+V: Hva gjør respirasjonen for å motvirke en metabolsk acidose?
+D+: Ved å senke kroppstemperaturen
+
+## vaeske-e6b4184
+V: Hvorfor må du være obs på kalium hos en pasient med metabolsk acidose?
+D+: Kalium bindes til hemoglobin og forsvinner fra blodet
+
+## vaeske-ded6d9a
+V: Hva er viktigst når du behandler en pasient med metabolsk acidose?
+D+: Gi oksygen og vent til nyrene korrigerer det av seg selv
+
+## vaeske-0da1194
+V: Hvilken tilstand ligger oftest bak høyt kalium i blodet?
+D+: Diaré, fordi tarmen tar opp for mye kalium
+
+## vaeske-92ec657
+V: Hva er den største faren ved et kalium på 7,5 mmol/l?
+D+: Den gir kraftig hypertensjon og fare for hjerneblødning
+
+## vaeske-eeef811
+V: Hvilken behandling er den vanligste årsaken til lavt kalium?
+D+: Kaliumsparende diuretika som spironolakton
+
+## vaeske-610e0b9
+V: Hvilke plager kan en pasient med kalium på 2,5 mmol/l få?
+D+: Hodepine, synsforstyrrelser og høyt blodtrykk
+
+## infeksjon-bad1e73
+V: Hva skiller virus fra bakterier?
+D+: Bakterier finnes bare i tarmen, mens virus finnes overalt
+
+## infeksjon-26924c1
+V: Hvilken infeksjon vil ikke ha effekt av antibiotika fordi den skyldes virus?
+D+: Borreliose
+
+## infeksjon-002731f
+V: En pasient med forkjølelse ber om antibiotika. Hvorfor hjelper det ikke?
+D+: Forkjølelsen går over før antibiotikaen rekker å virke
+
+## infeksjon-b7f71a8
+V: Hvilken mikrobe finner man oftest i urinen ved blærebetennelse?
+D+: Candida albicans
+
+## infeksjon-bf9ce47
+V: Hvilke senkomplikasjoner kan en streptokokkhalsbetennelse gi uten behandling?
+D+: Astma og kronisk bronkitt
+
+## infeksjon-2c531ba
+V: Hva gjør enzymet β-laktamase, som hjelper bakterier å overleve penicillin?
+D+: Det gjør bakterien om til en sporeform som tåler antibiotika
+
+## infeksjon-c80157b
+V: Hvordan virker en effluxpumpe som resistensmekanisme?
+D+: Et protein som endrer bindingsstedet for antibiotika på ribosomet
+
+## infeksjon-ff460e5
+V: Hva er det viktigste vi kan gjøre for å hindre at bakterier blir resistente?
+D+: Gi lavere doser over lengre tid så bakteriene venner seg gradvis til det
+
+## infeksjon-b70197e
+V: Hva er riktig om abscess og cellulitt?
+D+: Abscess er en blodansamling, cellulitt er en væskeansamling under huden
+
+## infeksjon-51ceb19
+V: En pasient har en stor, fluktuerende byll. Hva er viktigst i behandlingen?
+D+: Steroidtabletter i en uke
+
+## infeksjon-0b82b49
+V: Hva kjennetegner en opportunistisk infeksjon?
+D+: En infeksjon som bare rammer barn under fem år
+
+## infeksjon-6c046ec
+V: Hos hvilken pasient må du være mest på vakt for uvanlige infeksjoner?
+D+: En eldre mann med godt behandlet lavt stoffskifte
+
+## infeksjon-4d335b8
+V: Hvilken definisjon av sepsis er riktig?
+D+: En infeksjon som har spredt seg til lymfeknutene
+
+## immunrevma-bc4e9a5
+V: Hva er typisk for det medfødte immunforsvaret?
+D+: Det overføres fra mor til barn via morsmelken
+
+## immunrevma-a18da2d
+V: Hva er typisk for det ervervede (adaptive) immunforsvaret?
+D+: Det består mest av makrofager og nøytrofile granulocytter
+
+## immunrevma-2d85fae
+V: Hvilke celler lager antistoffer?
+D+: Erytrocytter, som frakter antistoffene rundt
+
+## immunrevma-a326ca1
+V: Hva slags sykdom er revmatoid artritt?
+D+: En arvelig mangel på leddvæske
+
+## immunrevma-1eda8f2
+V: Hva er det typiske bildet ved revmatoid artritt?
+D+: Smerter i store muskelgrupper som forsvinner når man beveger seg
+
+## immunrevma-7d7bad4
+V: Hvilken behandling er viktigst tidlig i forløpet av revmatoid artritt?
+D+: Allopurinol for å senke urinsyren
+
+## immunrevma-1a13685
+V: Hva passer best med artrose?
+D+: Betennelse i leddhinnen som skyldes autoantistoffer
+
+## immunrevma-8d0dabc
+V: Hva skjer ved en autoimmun sykdom?
+D+: Kroppen lager for få hvite blodceller
+
+## immunrevma-1855d25
+V: Hvilket symptombilde passer med lupus (SLE)?
+D+: Stive, smertefulle skuldre og hofter hos eldre, med høy SR
+
+## blod-0f533c6
+V: Hvordan kan en pasient med DIC både danne propper og blø?
+D+: Antistoffer angriper bare de røde blodcellene
+
+## blod-76a317d
+V: Hos hvilke pasienter må du tenke på DIC?
+D+: Jernmangel, B12-mangel og folatmangel
+
+## blod-cea69ef
+V: Hva betyr det at en pasient har trombocytopeni?
+D+: For lite fibrinogen i blodet
+
+## blod-0939047
+V: Hvilke blødningstegn ser du typisk når blodplatene er lave?
+D+: Store blødninger inn i bukhulen uten forutgående skade
+
+## blod-e4c391a
+V: Hvorfor blir en pasient med anemi fort andpusten?
+D+: Anemi gjør blodet tykkere, så det flyter langsommere
+
+## blod-264914c
+V: En eldre mann har jernmangelanemi. Hva må man først og fremst lete etter?
+D+: Kronisk nyresvikt
+
+## blod-8a5def4
+V: Hva viser blodutstryket typisk ved jernmangel?
+D+: Kuleformede celler uten blek midtsone (sfærocytter)
+
+## blod-c4b74ac
+V: Hvordan behandles jernmangelanemi?
+D+: Blodoverføring til alle med lav hemoglobin
+
+## blod-066c601
+V: Hvilken behandling gir ofte lave blodplater?
+D+: Jerntabletter ved jernmangel
+
+## hjerte-c7a43d0
+V: Hvilke faktorer øker risikoen for åreforkalkning?
+D+: Høyt HDL-kolesterol og regelmessig trening
+
+## hjerte-1998974
+V: Hvorfor øker røyking risikoen for hjerteinfarkt?
+D+: Røyking gjør at hjertemuskelen vokser og blir stiv
+
+## hjerte-a2bc4ca
+V: Hva er første trinn i dannelsen av et aterosklerotisk plakk?
+D+: Glatt muskulatur i karveggen dør og erstattes av fett
+
+## hjerte-576d0e7
+V: Hva skjer i koronararterien ved de fleste akutte hjerteinfarkter?
+D+: Kolesterol hoper seg opp over natten til karet tettes helt
+
+## hjerte-da926dc
+V: Hvilken markør i blodet bekrefter skade på hjertemuskelen ved infarkt?
+D+: NT-proBNP
+
+## hjerte-a6c0e41
+V: Hvilket symptombilde gjør deg mest bekymret for hjerteinfarkt?
+D+: Skarpe smerter som forverres ved dyp innånding og bedres når man lener seg fram
+
+## hjerte-448301f
+V: Hvilke tilstander regnes som akutt koronarsyndrom?
+D+: Hjertesvikt, kardiomyopati og klaffesykdom

@@ -1,0 +1,156 @@
+@topic barn
+
+## - | K-V26 oppg. 11 | -
+Q: Hvordan viser alvorlig sykdom seg ofte hos små barn?
+V: Hvilke tegn kan være det eneste du ser når et lite barn er alvorlig sykt?
+A: Med uspesifikke tegn som slapphet, irritabilitet og dårlig matlyst
+D: Alltid med tydelige lokale symptomer fra det syke organet
+D: Barn blir aldri alvorlig syke i løpet av få timer
+D: Med høyt blodtrykk som første tegn på sjokk
+D: Kraftige smerter som barnet peker tydelig på
+E: Små barn kan ikke fortelle hva som er galt, og de holder vitale tegn normale lenge. Tidlige tegn er ofte bare at barnet er slapt, grinete og ikke vil spise, før det plutselig blir mye dårligere.
+H: Slapt barn som ikke vil spise: ta det på alvor.
+M: Barn kompenserer lenge med høy puls og kalde ekstremiteter og kan så forverres brått.
+
+## - | K-V26 oppg. 11 | -
+Q: Hvilket tegn er et sent og alvorlig tegn på sirkulasjonssvikt hos barn?
+V: Hvilket funn betyr at et barn i sjokk ikke lenger klarer å kompensere?
+A: Blodtrykksfall
+D: Høy puls
+D: Kalde hender og føtter
+D: Forlenget kapillær fylningstid
+D: Rask respirasjonsfrekvens
+E: Barn holder blodtrykket oppe lenge med høy puls og sammentrukne blodårer. Når blodtrykket først faller, er kreftene nesten brukt opp, og hjertestans kan være nær.
+H: Lavt blodtrykk hos barn er et sent og farlig tegn.
+M: Barn holder blodtrykket oppe lenge. Når trykket faller, er kompensasjonen i ferd med å bryte sammen, og barnet kan raskt få hjertestans.
+
+## barneluftveier | 401-V26 oppg. 9 | -
+Q: Hvorfor gir slimhinnehevelse mer pustebesvær hos små barn enn hos voksne?
+V: Hvorfor blir et lite barn så raskt tungpustent ved luftveisinfeksjoner?
+A: Luftveiene er trange, så litt hevelse øker motstanden mye
+D: Barn har flere alveoler enn voksne og bruker derfor mer oksygen
+D: Barn puster langsommere enn voksne og får mindre luft
+D: Barn har stivere brystkasse som ikke kan utvide seg
+D: Barn har mindre lungevev og kan ikke puste dypt
+E: Et lite barn har et luftrør på størrelse med et sugerør. Litt hevelse gjør røret mye trangere, og luftmotstanden øker voldsomt, mens samme hevelse knapt merkes hos en voksen.
+H: Smale rør: litt hevelse gir mye motstand.
+M: Motstanden i et rør øker kraftig når diameteren minker. Én millimeter hevelse i et lite barns luftrør gir derfor store problemer. Barn har også bløtere brystkasse, høyere oksygenforbruk og mindre reserver.
+
+## barneluftveier | 401-V26 oppg. 9 | -
+Q: Hvilket virus er den vanligste årsaken til bronkiolitt hos spedbarn?
+V: Hvilket virus gir oftest bronkiolitt med piping og pustebesvær hos spedbarn om vinteren?
+A: RS-virus
+D: Vannkoppevirus
+D: Hepatitt B-virus
+D: Epstein–Barr-virus
+D: Rotavirus
+E: RS-virus gir betennelse og slim i de minste luftveiene (bronkiolene) hos spedbarn. Barnet får hoste, rask pust og inndragninger og kan slite med å spise.
+H: Bronkiolitt hos spedbarn = RS-virus.
+
+## barneluftveier | 401-V26 oppg. 9 | -
+Q: Hva er typisk for kikhoste hos spedbarn?
+V: Hvorfor er kikhoste farlig for de minste spedbarna?
+A: Lange hosteanfall med oppkast, og fare for pustestopp hos de minste
+D: Gjøende hoste og stridor som varer én natt og går over
+D: Kløende, flekkete utslett på mage og rygg uten hoste
+D: Smerter i ørene og feber som eneste symptomer hos spedbarnet
+D: Kikhoste gir kraftig feber som utløser feberkramper
+E: Kikhoste gir lange, harde hosteanfall som kan ende med oppkast. De minste spedbarna kan i stedet få pustestopp. Derfor vaksineres gravide, så barnet er beskyttet fra fødselen.
+H: Kikhoste er farligst for de minste: fare for pustestopp.
+M: Kikhoste skyldes bakterien Bordetella pertussis og er farligst for spedbarn som ikke er ferdig vaksinert. Vaksine i svangerskapet beskytter det nyfødte barnet.
+
+## - | 401-V26 oppg. 10 | -
+Q: Hvilket utslett hos et febersykt barn skal gi mistanke om sepsis?
+V: Hvilket hudfunn hos et barn med feber er et faresignal for meningokokksykdom?
+A: Petekkier eller purpura som ikke blekner når man trykker på dem
+D: Kløende elveblest som flytter seg i løpet av timer
+D: Små røde prikker som forsvinner når man trykker på dem
+D: Tørr, skjellende og kløende hud i albuebøyene
+D: Rød, varm hud over hele kroppen etter et varmt bad
+E: Små blødninger i huden som ikke blekner når du trykker på dem, kan bety at bakterier i blodet (meningokokker) skader blodårene. Det kan utvikle seg til sepsis på timer, så antibiotika haster.
+H: Feber + utslett som ikke blekner = meningokokksepsis til det motsatte er bevist.
+M: Utslett som ikke blekner ved trykk (glassprøven) kan være meningokokksepsis. Det er en livstruende tilstand som krever rask transport og antibiotika så tidlig som mulig.
+
+## - | - | -
+Q: Hva kjennetegner feberkramper hos barn?
+V: Hva er typisk for feberkramper?
+A: Korte kramper ved feber hos barn mellom 6 mnd og 5 år, god prognose
+D: Kramper som skyldes epilepsi og krever fast medisin i flere år
+D: Langvarige kramper som rammer tenåringer med høy feber
+D: Kramper som gir varig hjerneskade hos de fleste barn
+D: Kramper som bare kommer hos spedbarn under tre måneder
+E: Noen småbarn får kramper når feberen stiger raskt. Krampene er korte og ufarlige i seg selv, men du må alltid vurdere om feberen skyldes noe alvorlig, som hjernehinnebetennelse.
+H: Feberkramper er ufarlige, men vurder årsaken til feberen.
+M: De fleste feberkramper varer under fem minutter. Man må likevel vurdere om feberen skyldes alvorlig infeksjon som hjernehinnebetennelse eller sepsis.
+
+## - | - | -
+Q: Hvilke tegn tyder på dehydrering hos et spedbarn?
+V: Hvilke funn tyder på at et spedbarn er dehydrert?
+A: Innsunken fontanelle, tørre bleier og slapphet
+D: Rask vektøkning, ødemer og utspent, buktende fontanelle
+D: Kraftig gråt med mange tårer og våte bleier
+D: Hyppige våte bleier og fuktig munnslimhinne
+D: Rosa hud og mye spytt
+E: Spedbarn tørker raskt ut. Tegn er innsunken fontanelle (det myke punktet på hodet), tørre bleier fordi det lages lite urin, og at barnet blir slapt.
+H: Innsunken fontanelle + tørre bleier = dehydrert spedbarn.
+M: Spedbarn har stor væskeomsetning i forhold til kroppsvekten og blir raskt dehydrert ved oppkast, diaré og feber.
+
+## - | - | -
+Q: Hvorfor skal et spedbarn under tre måneder med feber alltid vurderes av lege?
+V: Hvorfor er feber hos et barn yngre enn tre måneder alltid alvorlig?
+A: Høy risiko for alvorlig bakteriell infeksjon, ofte med få symptomer
+D: Feber hos spedbarn under tre måneder skyldes oftest tannfrembrudd
+D: Spedbarn får feber av bakterier, men ikke av virus
+D: Spedbarn tåler ikke paracetamol, så feberen må behandles på sykehus
+D: Fordi feber hos små barn alltid skyldes malaria
+E: Immunforsvaret hos så små barn er umodent, så en bakterieinfeksjon kan spre seg raskt og gi få tegn. Feber kan være det eneste varselet om sepsis eller hjernehinnebetennelse.
+H: Feber under 3 måneder: alltid til lege.
+M: Det umodne immunforsvaret gjør at sepsis, urinveisinfeksjon og hjernehinnebetennelse kan utvikle seg raskt og med uspesifikke tegn som slapphet og dårlig matlyst.
+
+## - | - | -
+Q: Hva er typisk for invaginasjon hos småbarn?
+V: Hva er typisk når tarmen hos et småbarn har krenget seg inn i seg selv (invaginasjon)?
+A: Anfall med kraftige magesmerter, blekhet og oppdratte ben
+D: Gjøende hoste og stridor om natten etter forkjølelse
+D: Kløende, flekkete utslett over hele kroppen og lett feber
+D: Smertefri, vannig diaré over flere uker uten feber
+D: Konstant, svak magesmerte som bedres av mat
+E: En bit av tarmen skyves inn i seg selv, som en kikkert som trekkes sammen. Det gir anfall av kraftige magesmerter der barnet blir blekt og trekker beina opp, med rolige perioder imellom.
+H: Småbarn med smerteanfall, blekhet og oppdratte bein: tenk invaginasjon.
+M: En del av tarmen skyves inn i seg selv og kan gi ileus og avklemt blodforsyning. Blod og slim i avføringen er et sent tegn. Tilstanden krever rask behandling på sykehus.
+
+## - | - | -
+Q: Hva bestemmer riktig dose paracetamol til barn?
+V: Hva legger du til grunn når du regner ut paracetamoldosen til et barn?
+A: Barnets vekt
+D: Bare barnets alder
+D: Hvor høy feberen er
+D: Foreldrenes vekt
+D: Barnets høyde alene
+E: Barn er så forskjellige i størrelse at dosen må regnes ut fra vekten (mg per kg). For mye paracetamol kan skade leveren, så unngå å gi flere preparater med paracetamol samtidig.
+H: Barnedoser regnes etter vekt.
+M: Dosen beregnes i milligram per kilo kroppsvekt. Feil dose, for eksempel ved å kombinere flere preparater med paracetamol, kan gi leverskade.
+
+## - | - | -
+Q: Hva kjennetegner vannkopper?
+V: Hvordan ser utslettet ved vannkopper typisk ut?
+A: Kløende blæreutslett i ulike stadier, som smitter lett
+D: Gjøende hoste og inspiratorisk stridor om natten hos småbarn
+D: Petekkier som ikke blekner ved trykk og høy feber
+D: Skjellende plakk på albuer og knær som klør lite
+D: Store blå flekker på leggene
+E: Vannkopper gir kløende prikker som blir til blærer og så skorper. Nye prikker kommer i bølger, så du ser alle stadier samtidig. Det smitter svært lett.
+H: Prikker, blærer og skorper samtidig = vannkopper.
+M: Vannkopper skyldes varicella-zoster-virus. Utslettet kommer i bølger, så man ser røde prikker, blærer og skorper samtidig. Senere kan viruset gi helvetesild.
+
+## - | 401-V26 oppg. 10 | -
+Q: Hvordan sjekker du om et utslett hos et febersykt barn blekner ved trykk?
+V: Hvilken enkel test viser om flekkene hos et febersykt barn er petekkier?
+A: Presser et glass mot huden og ser om flekkene blekner
+D: Varmer huden med en hårføner og ser om flekkene blir røde
+D: Drar forsiktig i huden til flekkene blir borte
+D: Smører på fuktighetskrem og venter en time
+D: Lyser på flekkene med lommelykt og ser om de skinner
+E: Trykk et glass mot utslettet og se gjennom det. Vanlige flekker blekner av trykket, men blødninger i huden (petekkier) blir værende. Da kan barnet ha sepsis og trenger hjelp med en gang.
+H: Glassprøven: blekner ikke = blødning i huden.
+M: Petekkier og purpura forsvinner ikke ved trykk (glassprøven). Et febersykt barn med slikt utslett kan ha meningokokksepsis og trenger akutt hjelp.

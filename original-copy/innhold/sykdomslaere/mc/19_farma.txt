@@ -1,0 +1,335 @@
+@topic farma
+
+## - | - | -
+Q: Hvordan virker betablokkere, for eksempel metoprolol?
+V: Hva er virkningsmekanismen til metoprolol?
+A: De blokkerer beta1-reseptorer og senker puls og kontraksjonskraft
+D: De hemmer ACE, slik at det dannes mindre angiotensin II
+D: De øker utskillelsen av natrium i Henles sløyfe
+D: De stimulerer beta2-reseptorer og utvider bronkiene
+D: De blokkerer kalsiumkanaler i karveggen
+E: Betablokkere blokkerer adrenalinets virkning på hjertet. Pulsen går ned, og hjertet slår mindre kraftig, så det trenger mindre oksygen. Ikke-selektive midler kan også trekke sammen luftveiene hos astmatikere.
+H: Betablokker = lavere puls. Navnene slutter på -olol.
+M: Betablokkere brukes ved høyt blodtrykk, angina, etter hjerteinfarkt, ved hjertesvikt og ved arytmier. Ikke-selektive betablokkere kan utløse bronkospasme hos astmatikere.
+
+## - | - | -
+Q: Hvilken bivirkning er typisk for ACE-hemmere?
+V: Hvilken plagsom bivirkning gir enalapril ofte?
+A: Tørrhoste
+D: Lavt kalium
+D: Kraftig økt puls
+D: Ankelødem som hovedbivirkning
+D: Hårtap
+E: ACE-hemmere stopper også nedbrytningen av stoffet bradykinin. Bradykinin hoper seg opp og irriterer luftveiene, så noen får en plagsom tørrhoste.
+H: ACE-hemmer (-pril) + tørrhoste: bytt til -sartan.
+M: Hosten skyldes opphopning av bradykinin. Da kan man bytte til en angiotensin II-blokker (-sartan). ACE-hemmere kan også gi høyt kalium. Ankelødem er typisk for kalsiumblokkere.
+
+## - | - | -
+Q: Hva er en typisk bivirkning av kalsiumblokkere som amlodipin?
+V: Hvilke bivirkninger er vanlige ved amlodipin?
+A: Ankelødem, rødme og hodepine
+D: Tørrhoste som ikke går over
+D: Høyt kalium og muskelsvakhet
+D: Bronkospasme hos astmatikere
+D: Lav puls og tretthet
+E: Amlodipin får arteriene til å slappe av og utvide seg. Det gir rødme og hodepine, og trykket i de små blodårene i beina øker, så det blir hevelse rundt anklene.
+H: Kalsiumblokker: ankelødem, rødme og hodepine.
+M: Kalsiumblokkere slapper av glatt muskulatur i arteriene. Vasodilatasjonen gir rødme og hodepine, og høyere trykk i kapillærene gir ankelødem.
+
+## kalium | 401-V26s oppg. 11 | -
+Q: Hvordan virker slyngediuretika (furosemid)?
+V: Hva er virkningsmekanismen til furosemid?
+A: De hemmer Na-K-Cl-transporten i Henles sløyfe og gir kraftig diurese
+D: De blokkerer aldosteronreseptoren i nyrenes samlerør og sparer kalium
+D: De hemmer ADH i samlerørene og gir store mengder fortynnet urin
+D: De hemmer renin i nyrene og senker angiotensin II i blodet
+D: De hemmer natriumreabsorpsjonen i distale tubuli
+E: Furosemid virker i Henles sløyfe, der nyrene tar tilbake mye salt. Når saltet ikke tas tilbake, følger vann med ut i urinen, og pasienten tisser mye. Kalium forsvinner også.
+H: Furosemid: mye urin og lavt kalium.
+M: Viktige bivirkninger er lavt kalium, dehydrering og nedsatt nyrefunksjon. Kaliumsparende diuretika som spironolakton kan derimot gi høyt kalium.
+
+## kalium | - | -
+Q: Hvilket vanndrivende legemiddel kan gi høyt kalium?
+V: Hvilket diuretikum kan gi hyperkalemi?
+A: Spironolakton (kaliumsparende diuretikum)
+D: Furosemid (slyngediuretikum)
+D: Hydroklortiazid (tiaziddiuretikum)
+D: Bumetanid (slyngediuretikum)
+D: Acetazolamid
+E: Spironolakton blokkerer aldosteron, som vanligvis sender kalium ut i urinen. Da holdes kalium tilbake og kan stige for høyt, særlig sammen med ACE-hemmer eller ved nyresvikt.
+H: Spironolakton er kaliumsparende: fare for høyt kalium.
+M: Spironolakton blokkerer aldosteron, slik at mindre kalium skilles ut. Risikoen øker i kombinasjon med ACE-hemmer eller ved nyresvikt.
+
+## - | - | -
+Q: Hvordan virker lavdose acetylsalisylsyre (Albyl-E)?
+V: Hvorfor forebygger Albyl-E blodpropp?
+A: Den hemmer COX i blodplatene irreversibelt, så de klumper seg mindre
+D: Den hemmer leverens produksjon av vitamin K-avhengige faktorer
+D: Den løser opp en blodpropp som allerede har dannet seg
+D: Den blokkerer opioidreseptorer og demper smerte
+D: Den gjør blodet tynnere ved å fortynne det med vann
+E: Acetylsalisylsyre slår av et enzym (COX) i blodplatene for resten av platenes levetid, så de klumper seg dårligere. Det forebygger nye propper i hjertet og hjernen.
+H: ASA gjør blodplatene mindre klebrige i 7–10 dager.
+M: Effekten varer blodplatenes levetid, omtrent 7–10 dager. Den gis ved akutt koronarsyndrom og for å forebygge nye hendelser. Bivirkninger er blødning og magesår.
+
+## - | - | -
+Q: Hvordan virker warfarin?
+V: Hva er virkningsmekanismen til warfarin?
+A: Det hemmer dannelsen av vitamin K-avhengige koagulasjonsfaktorer
+D: Det hemmer blodplatenes COX-enzym irreversibelt
+D: Det løser opp blodpropper ved å aktivere omdanningen til plasmin
+D: Det øker produksjonen av blodplater i beinmargen
+D: Det hemmer faktor Xa direkte
+E: Leveren trenger vitamin K for å lage flere av koagulasjonsfaktorene. Warfarin motvirker vitamin K, så blodet levrer seg saktere. Effekten måles med INR.
+H: Warfarin = anti-vitamin K. Følges med INR. Motgift: vitamin K.
+M: Effekten følges med INR, og mange legemidler og matvarer påvirker den. Motgift er vitamin K, og ved alvorlig blødning protrombinkompleks. Mange bruker i dag direktevirkende antikoagulantia som apixaban i stedet.
+
+## - | - | -
+Q: Hvordan virker lavmolekylært heparin, for eksempel dalteparin (Fragmin)?
+V: Hvordan hemmer dalteparin blodets levring?
+A: Det forsterker antitrombin, som hemmer faktor Xa og trombin
+D: Det hemmer blodplatenes COX-enzym og tromboksan
+D: Det hemmer leverens produksjon av vitamin K-faktorer
+D: Det løser opp fibrin direkte i en eksisterende propp
+D: Det blokkerer ADP-reseptoren på blodplatene
+E: Lavmolekylært heparin forsterker kroppens egen brems på koagulasjonen (antitrombin). Det gis som sprøyte under huden for å hindre og behandle blodpropper.
+H: Dalteparin: sprøyte under huden mot blodpropp.
+M: Lavmolekylært heparin gis som sprøyte under huden for å forebygge og behandle blodpropp, for eksempel etter operasjoner.
+
+## - | - | -
+Q: Hvordan virker trombolytiske legemidler som alteplase?
+V: Hvordan løser alteplase opp en blodpropp?
+A: De aktiverer plasminogen til plasmin, som bryter ned fibrin
+D: De hemmer blodplatenes aggregasjon via COX-enzymet
+D: De hemmer produksjonen av vitamin K-avhengige faktorer i leveren
+D: De utvider koronararteriene så blodet kommer forbi
+D: De hemmer faktor Xa direkte
+E: Trombolytiske midler aktiverer kroppens egen proppløser (plasmin), som klipper opp fibrinnettet i proppen. Det kan åpne en tett åre, men øker faren for blødning.
+H: Trombolyse løser opp propper, men gir blødningsfare.
+M: Trombolyse brukes ved hjerneinfarkt, STEMI og store lungeembolier. Den viktigste bivirkningen er blødning, og hjerneblødning må utelukkes før trombolyse ved hjerneslag.
+
+## - | - | -
+Q: Hvordan virker NSAIDs, for eksempel ibuprofen?
+V: Hvordan demper ibuprofen smerte og betennelse?
+A: De hemmer COX-enzymene og dermed dannelsen av prostaglandiner
+D: De binder seg til opioidreseptorer i hjernen og demper smerteimpulser
+D: De blokkerer histaminreseptorer i huden og slimhinnene
+D: De hemmer protonpumpen i magesekkens parietalceller
+D: De blokkerer natriumkanaler i nervene
+E: NSAIDs hemmer COX-enzymene som lager prostaglandiner. Prostaglandiner gir smerte, feber og betennelse, men beskytter også magesekken og nyrene. Derfor kan NSAIDs gi magesår og nyreskade.
+H: NSAIDs: mindre smerte og betennelse, men fare for mage og nyrer.
+M: NSAIDs lindrer smerte, senker feber og demper betennelse. Bivirkninger er magesår og blødning, nedsatt nyrefunksjon, væskeretensjon og forverring av hjertesvikt og høyt blodtrykk.
+
+## - | - | -
+Q: Hvilke pasienter bør særlig unngå NSAIDs?
+V: Hvilke pasienter tåler NSAIDs dårlig?
+A: Pasienter med nyresvikt, hjertesvikt eller tidligere magesår
+D: Pasienter med migrene, men ellers friske og unge
+D: Unge, friske pasienter med en enkel ankelforstuing
+D: Unge, friske kvinner med vanlige, men plagsomme menstruasjonssmerter
+D: Pasienter med hodepine ved forkjølelse
+E: NSAIDs reduserer blodstrømmen til nyrene, får kroppen til å holde på væske og svekker beskyttelsen i magesekken. Pasienter med nyresvikt, hjertesvikt eller magesår kan derfor bli verre.
+H: Unngå NSAIDs ved nyresvikt, hjertesvikt og magesår.
+M: NSAIDs reduserer blodstrømmen i nyrene, gir væskeretensjon og svekker slimhinnebeskyttelsen i magesekken. Eldre er særlig utsatt.
+
+## - | - | -
+Q: Hvilken alvorlig skade kan en overdose paracetamol gi, og hva er motgiften?
+V: Hva er faren ved overdose av paracetamol, og hvilken motgift gis?
+A: Leverskade; motgiften er acetylcystein
+D: Nyrestein; motgiften er nalokson
+D: Hjerneblødning; motgiften er vitamin K
+D: Hjertestans; motgiften er adrenalin
+D: Lungeødem; motgiften er furosemid
+E: Ved overdose lager leveren et giftig stoff av paracetamol, og det skader levercellene. Pasienten kan virke frisk de første timene, men acetylcystein må gis tidlig for å beskytte leveren.
+H: Paracetamoloverdose: leverskade. Motgift: acetylcystein.
+M: Ved overdose dannes et giftig mellomprodukt som skader leveren. Pasienten kan være nesten symptomfri de første timene, så tidlig behandling basert på tid og dose er viktig.
+
+## - | - | -
+Q: Hvilken bivirkning ved opioider er det viktigst å følge med på?
+V: Hvilken bivirkning av morfin er farligst?
+A: Respirasjonsdepresjon
+D: Høyt blodtrykk
+D: Diaré og kraftige magekramper
+D: Høyt blodsukker
+D: Kløe
+E: Opioider demper pustesenteret i hjernen, så pasienten puster saktere og grunnere. I verste fall stopper pusten. Sammen med alkohol eller benzodiazepiner er risikoen større.
+H: Opioider: følg med på pusten.
+M: Opioider demper respirasjonssenteret. Andre bivirkninger er sedasjon, kvalme, forstoppelse og urinretensjon. Kombinasjon med benzodiazepiner eller alkohol øker risikoen.
+
+## - | - | -
+Q: Hva er nalokson?
+V: Hva slags legemiddel er nalokson?
+A: En opioidantagonist som opphever virkningen av opioider
+D: En motgift mot benzodiazepiner og alkohol
+D: Et sterkt opioid som brukes mot akutte smerter
+D: Et kvalmestillende legemiddel som gis sammen med opioider
+D: Et legemiddel mot lavt blodsukker
+E: Nalokson setter seg på de samme reseptorene som opioidene og dytter dem bort, så pusten kommer tilbake. Virkningen kan gå over før opioidet er borte, så pasienten må overvåkes.
+H: Nalokson = motgift mot opioider. Kort virketid.
+M: Nalokson gis ved opioidoverdose med respirasjonsdepresjon. Virkningen kan være kortere enn opioidets, så pasienten må observeres for ny respirasjonsdepresjon.
+
+## - | - | -
+Q: Hvordan virker benzodiazepiner, og hva er motgiften?
+V: Hva er virkningsmekanismen til benzodiazepiner, og hvilken motgift finnes?
+A: De forsterker GABA-effekten i hjernen; motgiften er flumazenil
+D: De blokkerer dopamin; motgiften er nalokson
+D: De hemmer COX; motgiften er acetylcystein
+D: De stimulerer opioidreseptorer; motgiften er atropin
+D: De blokkerer histamin; motgiften er adrenalin
+E: Benzodiazepiner forsterker hjernens bremsestoff GABA. Det gir ro og søvn og stopper kramper. Flumazenil er motgiften, men brukes sjelden.
+H: Benzodiazepin forsterker GABA. Motgift: flumazenil.
+M: Benzodiazepiner virker beroligende, krampestillende og muskelavslappende. Sammen med opioider eller alkohol kan de gi farlig respirasjonsdepresjon.
+
+## astma | - | -
+Q: Hvordan virker salbutamol?
+V: Hvordan åpner salbutamol luftveiene?
+A: Det stimulerer beta2-reseptorer og utvider bronkiene
+D: Det blokkerer muskarinreseptorer i bronkiene
+D: Det demper betennelsen i luftveiene på samme måte som et steroid
+D: Det blokkerer leukotrienreseptorer i slimhinnen
+D: Det løser opp slimet i bronkiene
+E: Salbutamol stimulerer beta2-reseptorer i musklene rundt bronkiene, så de slapper av og luftveiene åpner seg. Bivirkninger er høy puls og skjelving.
+H: Salbutamol: beta2 → åpne luftveier.
+M: Salbutamol er en korttidsvirkende beta2-agonist. Bivirkninger er høy puls, skjelving og lavt kalium. Ipratropium er derimot antikolinergt og blokkerer muskarinreseptorer.
+
+## - | - | -
+Q: Hva er førstevalg ved anafylaksi?
+V: Hvilket legemiddel gis først ved anafylaksi?
+A: Adrenalin intramuskulært
+D: Antihistamin i tablettform
+D: Paracetamol
+D: Furosemid
+D: Kortison intravenøst
+E: Adrenalin trekker sammen de vide blodårene, åpner luftveiene, demper hevelsen og styrker hjertet, alt på én gang. Derfor er adrenalin i muskelen førstevalg. Antihistamin og kortison er bare tillegg.
+H: Anafylaksi: adrenalin i muskel, gjentas ved behov.
+M: Adrenalin motvirker vasodilatasjon, bronkokonstriksjon og hevelse og styrker hjertet. Antihistamin og steroider er tilleggsbehandling, og adrenalin gjentas ved manglende effekt.
+
+## - | - | -
+Q: Hvordan virker nitroglyserin ved angina?
+V: Hvordan lindrer nitroglyserin brystsmerter ved angina?
+A: Det utvider venene, slik at hjertets arbeid og oksygenbehov synker
+D: Det løser opp blodproppen som tetter koronararterien
+D: Det øker pulsen og kontraksjonskraften så blodet pumpes ut
+D: Det hemmer blodplatene på samme måte som acetylsalisylsyre
+D: Det bedøver nervene i hjertet
+E: Nitroglyserin utvider først og fremst venene, så mindre blod strømmer tilbake til hjertet. Hjertet får mindre å gjøre og trenger mindre oksygen, og brystsmerten letter.
+H: Nitro gir hjertet mindre å gjøre. Ikke ved lavt blodtrykk.
+M: Nitroglyserin kan gi kraftig blodtrykksfall og hodepine. Det skal ikke gis ved lavt blodtrykk eller etter nylig bruk av potensmidler som sildenafil.
+
+## - | - | -
+Q: Hvordan virker statiner?
+V: Hva gjør statiner i kroppen?
+A: De hemmer kolesterolproduksjonen i leveren og senker LDL
+D: De øker utskillelsen av natrium og vann i nyrene
+D: De hemmer blodplatene og hindrer blodpropp
+D: De senker blodsukkeret ved å øke insulinfølsomheten i musklene
+D: De øker kolesterolproduksjonen i leveren
+E: Statiner bremser leverens produksjon av kolesterol, så LDL i blodet faller. Det gir mindre avleiringer i blodårene og færre infarkter og slag.
+H: Statin = lavere LDL. Vanlig bivirkning: muskelsmerter.
+M: Statiner reduserer risikoen for hjerteinfarkt og hjerneslag. Den vanligste bivirkningen er muskelsmerter.
+
+## - | - | -
+Q: Hvordan virker protonpumpehemmere (PPI)?
+V: Hvordan reduserer omeprazol magesyren?
+A: De hemmer protonpumpen i magesekken og reduserer syreproduksjonen
+D: De nøytraliserer syre som allerede er i magesekken
+D: De øker tarmbevegelsene så maten tømmes raskere
+D: De dreper Helicobacter pylori uten hjelp av antibiotika
+D: De blokkerer histaminreseptorer i magesekken
+E: Protonpumpehemmere slår av pumpene i magesekken som lager syre. Mindre syre gjør at sår kan gro og refluks blir mindre plagsom.
+H: Protonpumpehemmere skrur ned syren i magesekken.
+M: PPI brukes ved refluks og magesår, og som magebeskyttelse ved bruk av NSAIDs. Ved H. pylori kombineres PPI med antibiotika.
+
+## - | - | -
+Q: Hvilket antibiotikum er førstevalg ved mange luftveisinfeksjoner og ved erysipelas i Norge?
+V: Hva er vanligste førstevalg av antibiotikum ved lungebetennelse og rosen i Norge?
+A: Penicillin
+D: Ciprofloksacin
+D: Meropenem
+D: Vankomycin
+D: Doksysyklin
+E: Penicillin virker godt mot streptokokker og pneumokokker, som er vanlige årsaker til luftveisinfeksjoner og rosen. Det rammer få andre bakterier, så det gir lite resistens.
+H: I Norge: smalspektret penicillin først.
+M: Smalspektret penicillin dekker streptokokker og pneumokokker godt og gir lite resistens. Bredspektrede midler spares til alvorlige eller resistente infeksjoner.
+
+## - | - | -
+Q: Hvordan virker penicillin?
+V: Hvorfor dør bakterier av penicillin?
+A: Det hemmer oppbyggingen av bakterienes cellevegg, så de dør
+D: Det hemmer virusets formering inne i cellene
+D: Det hemmer proteinsyntesen i menneskets celler
+D: Det styrker immunforsvaret mot alle typer mikrober
+D: Det tørker ut bakteriene
+E: Bakterier har en cellevegg som holder dem sammen. Penicillin hindrer at veggen bygges riktig, så bakterien sprekker og dør.
+H: Penicillin ødelegger bakteriens cellevegg.
+M: Penicilliner er β-laktamantibiotika. Ved penicillinallergi brukes ofte makrolider eller klindamycin i stedet.
+
+## - | - | -
+Q: Hvilke bivirkninger kan langvarig bruk av glukokortikoider som prednisolon gi?
+V: Hvilke bivirkninger gir prednisolon ved langvarig bruk?
+A: Benskjørhet, høyt blodsukker og økt infeksjonsrisiko
+D: Lavt blodsukker, vekttap og økt muskelmasse over tid
+D: Lavt blodtrykk, høyt kalium og alvorlig dehydrering
+D: Bedre sårtilheling og tykkere, mer motstandsdyktig hud
+D: Lav puls og hårtap
+E: Kortison demper betennelse og immunforsvar kraftig. Over tid gir det skjørt skjelett, høyt blodsukker og økt infeksjonsfare, og behandlingen må trappes ned gradvis.
+H: Langvarig kortison: skjøre bein, høyt sukker og infeksjoner.
+M: Kortikosteroider demper betennelse og immunforsvar kraftig, men gir mange bivirkninger ved langvarig bruk. Behandlingen trappes ned gradvis når den skal avsluttes.
+
+## - | - | -
+Q: Hvordan virker antihistaminer som cetirizin?
+V: Hvordan demper cetirizin allergiplager?
+A: De blokkerer H1-reseptorer og demper kløe, elveblest og høysnue
+D: De hemmer protonpumpen i magesekken og demper syre
+D: De utvider bronkiene på samme måte som beta2-agonister
+D: De øker frigjøringen av histamin fra mastcellene
+D: De demper betennelsen på samme måte som kortison
+E: Antihistaminer blokkerer histaminets virkning i hud og slimhinner, så kløe, elveblest og høysnue blir bedre. De virker for sakte og svakt til å stoppe anafylaksi.
+H: Antihistamin hjelper mot kløe, men stopper ikke anafylaksi.
+
+## - | - | -
+Q: Hva betyr halveringstiden til et legemiddel?
+V: Hva menes med at et legemiddel har en halveringstid på seks timer?
+A: Tiden det tar før konsentrasjonen i blodet er halvert
+D: Tiden det tar før legemidlet begynner å virke
+D: Halvparten av dosen som trengs for effekt
+D: Tiden før legemidlet går ut på dato
+D: At det må tas hver sjette time i en uke
+E: Halveringstiden er tiden det tar før halvparten av legemidlet er borte fra blodet. Etter 4–5 halveringstider er det nesten borte.
+H: 4–5 halveringstider = nesten alt borte.
+M: Etter omtrent fire til fem halveringstider er legemidlet nesten borte, og ved faste doser er stabil konsentrasjon nådd etter omtrent like lang tid.
+
+## - | - | -
+Q: Hva er førstepassasjemetabolisme?
+V: Hvorfor blir en del av noen legemidler borte før de når blodet, når de svelges?
+A: At en del av legemidlet brytes ned i tarm og lever før det når blodet
+D: At legemidlet skilles ut i urinen første gang det tas
+D: At legemidlet virker sterkest den første dagen det brukes
+D: At legemidlet gir flest bivirkninger første gang det tas
+D: Fordi magesyren gjør legemidlet om til vann
+E: Det som svelges, går fra tarmen rett til leveren før det når resten av kroppen. Leveren kan bryte ned mye av legemidlet på veien. Nitroglyserin gis derfor under tunga for å gå utenom leveren.
+H: Under tunga går legemidlet utenom leveren.
+M: Høy førstepassasjemetabolisme er grunnen til at for eksempel nitroglyserin gis under tungen og ikke som vanlig tablett.
+
+## - | - | -
+Q: Hvorfor gis glukagon intramuskulært ved alvorlig hypoglykemi uten venetilgang?
+V: Hvordan hever glukagon blodsukkeret?
+A: Glukagon frigjør glukose fra leverens glykogenlager
+D: Glukagon inneholder sukker som tas raskt opp i muskelen
+D: Glukagon øker insulinproduksjonen
+D: Glukagon gjør at nyrene holder tilbake glukose
+D: Ved å hemme opptaket av glukose i hjernen
+E: Glukagon får leveren til å frigjøre sukker fra lagrene sine (glykogen). Det kan gis i muskelen når du ikke får lagt venekanyle. Det virker dårlig hvis lagrene er tomme, for eksempel ved alkoholpåvirkning eller underernæring.
+H: Glukagon tømmer leverens sukkerlager.
+
+## - | - | -
+Q: Hva er riktig om antibiotikavalg ved penicillinallergi?
+V: Hva gjør du når en pasient med penicillinallergi trenger antibiotika?
+A: Man velger et annet antibiotikum, som makrolid eller klindamycin
+D: Man gir penicillin likevel, bare i en lavere dose
+D: Man gir antihistamin og penicillin samtidig i samme dose
+D: Man unngår all antibiotikabehandling resten av livet
+D: Gir amoksicillin i stedet
+E: Ved kjent penicillinallergi velger man et antibiotikum fra en annen gruppe, som et makrolid (for eksempel erytromycin) eller klindamycin, ut fra hvilken bakterie som er sannsynlig.
+H: Penicillinallergi: makrolid eller klindamycin.
+M: Mange som oppgir penicillinallergi har ikke ekte allergi, men ved kjent alvorlig reaksjon skal penicilliner unngås. Valget styres av hvilken bakterie som er sannsynlig.

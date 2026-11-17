@@ -1,0 +1,977 @@
+@topic patologi
+
+## tumor | SL-H25 Del 1 oppg. 1 (10 p); 301-H25 oppg. 1 (5 %, s. 116–120)
+ID: x-patologi-245bf31
+X: Hva skiller en godartet (benign) svulst fra en ondartet (malign)? Ta med vekstmåte og spredning, og nevn to eksempler på hver.
+P: Benign: langsom, ekspansiv vekst, ofte kapsel og godt avgrenset, infiltrerer ikke, metastaserer ikke, lite atypi.
+P: Malign: rask, infiltrerende vekst uten kapsel, metastaserer via blod, lymfe eller kroppshulrom, stor atypi og mange mitoser.
+P: Benigne eksempler: lipom (fett), fibrom (bindevev), adenom (kjertelvev).
+P: Maligne eksempler: karsinom (adenokarsinom, plateepitelkarsinom), sarkom (osteosarkom), lymfom, malignt melanom.
+K: 1, 2
+F: Sier at benigne svulster alltid er ufarlige – de kan gi trykk og skade, for eksempel i hjernen.
+F: Tror alle navn på -om er godartede, men lymfom og melanom er maligne.
+F: Glemmer metastasering, som er det sikreste skillet.
+
+## - | SL-H25 Del 1 oppg. 2 (10 p)
+ID: x-patologi-6494fa7
+X: En celle går til grunne ved nekrose. Hva skjer inne i cellen og med cellekjernen, og hvordan reagerer vevet rundt?
+P: Ionepumpene svikter, cellen og mitokondriene sveller og ATP-produksjonen faller.
+P: Kjerneforandringer: pyknose (kondensering), karyorrhexis (fragmentering) og karyolyse (oppløsning).
+P: Endoplasmatisk retikulum utvides, og cellemembranen brister slik at innholdet lekker ut.
+P: Lekkasjen utløser betennelse i vevet rundt, med opprydding og reparasjon eller arr.
+K: 1, 2, 3
+F: Blander nekrose med apoptose: apoptose er programmert celledød som ikke gir betennelse.
+F: Skriver bare at cellen dør, uten å beskrive kjerneforandringene.
+
+## - | 301-H26 oppg. 1 (5 p, kap. 2)
+ID: x-patologi-365969c
+X: Insidens og prevalens blir ofte blandet sammen. Definer begge, og vis forskjellen med en sykdom du velger selv.
+P: Insidens: antall nye tilfeller i en befolkning i en gitt periode, for eksempel per 100 000 per år.
+P: Prevalens: antall eller andel som har sykdommen på et gitt tidspunkt eller i en periode.
+P: Prevalens ≈ insidens × sykdomsvarighet.
+P: Eksempel: diabetes type 2 har moderat insidens, men høy prevalens fordi sykdommen er kronisk. Forkjølelse har høy insidens og lav prevalens.
+K: 1, 2, 4
+F: Bytter om begrepene: insidens er nye tilfeller, prevalens er alle som har sykdommen.
+F: Glemmer tidsperioden og befolkningen i definisjonen.
+
+@topic sirk
+
+## - | 301-H26 oppg. 2 (6 p, kap. 5 og 27)
+ID: x-sirk-864ac35
+X: En pasient har mistet mye væske. Beskriv hvordan sirkulasjonen påvirkes, hvilke funn du gjør hos pasienten, og hvilken mekanisme som kompenserer aller først.
+P: Mindre sirkulerende volum gir mindre venøs retur, lavere slagvolum og minuttvolum og fare for dårlig vevsperfusjon.
+P: Først: baroreseptorrefleksen og sympatikus gir takykardi, vasokonstriksjon og økt kontraktilitet.
+P: Deretter RAAS, ADH og tørst, væskeforskyvning fra vevet til blodet og senere ny bloddannelse.
+P: Tegn: takykardi, kald, blek og klam hud, forlenget kapillær fylningstid, tørste, lite urin, uro eller forvirring og sent blodtrykksfall.
+K: 1, 2, 4
+F: Tror blodtrykksfall er et tidlig tegn – det kommer sent, når kompensasjonen svikter.
+F: Nevner RAAS som første kompensasjon, men baroreseptorrefleksen og sympatikus kommer først.
+
+## - | 301-H26 oppg. 11 (13 p, kap. 5 og 9, Mikrober kap. 9)
+ID: x-sirk-314bc86
+X: Sjokk deles inn i fire hovedtyper. Forklar hva som svikter i sirkulasjonen ved hver av dem, og gi minst ett klinisk eksempel på hver.
+P: Hypovolemisk: for lite volum og lav fylling av hjertet. Eksempler: blødning, brannskade, dehydrering.
+P: Kardiogent: hjertet svikter som pumpe. Eksempler: hjerteinfarkt, arytmi, klaffefeil.
+P: Distributivt: vasodilatasjon og kapillærlekkasje gir relativ hypovolemi. Eksempler: sepsis, anafylaksi, nevrogent sjokk.
+P: Obstruktivt: mekanisk hinder for blodstrømmen. Eksempler: lungeemboli, trykkpneumothorax, hjertetamponade.
+P: Felles: for lite oksygen til vevet, anaerob metabolisme, laktacidose og organsvikt.
+K: 1, 2, 3, 4
+F: Nevner bare tre typer, oftest uten obstruktivt sjokk.
+F: Mangler et klinisk eksempel per type.
+F: Plasserer sepsis eller anafylaksi feil – begge er distributive.
+
+@topic vaeske
+
+## acidose | SL-H25 Del 2 oppg. 1 (10 p); SL-H25 kortsvar 4
+ID: x-vaeske-4aedc24
+X: Nevn de vanligste tilstandene som gir metabolsk acidose, og forklar prinsippene for behandlingen.
+P: Økt syreproduksjon: diabetisk ketoacidose, laktacidose (sjokk, sepsis, hjertestans).
+P: Redusert syreutskillelse: nyresvikt.
+P: Tap av base: diaré, renal tubulær acidose. Forgiftninger: metanol, etylenglykol.
+P: Behandling: behandle årsaken (insulin og væske ved ketoacidose, bedre sirkulasjon og oksygenering, dialyse ved nyresvikt), bikarbonat ved svært lav pH, væske og overvåking av elektrolytter, særlig kalium.
+K: 1, 2, 4
+F: Nevner bare ketoacidose og glemmer laktacidose, nyresvikt og diaré.
+F: Gir bikarbonat som hovedbehandling i stedet for å behandle årsaken.
+F: Blander med respiratorisk acidose, som skyldes for høy CO2.
+
+## vaeskebalanse | SL-H25 Del 2 oppg. 2 (10 p)
+ID: x-vaeske-f28ed74
+X: Hvilke organer og hormoner holder natrium og kalium i blodet på riktig nivå, og hvordan virker de?
+P: Natrium: RAAS (renin → angiotensin II → aldosteron) øker natriumreabsorpsjonen. ANP/BNP øker utskillelsen.
+P: Kalium: aldosteron øker kaliumutskillelsen, og høyt kalium stimulerer aldosteron. Nyrene justerer utskillelsen etter behov.
+P: Na+/K+-pumpen holder natrium ute og kalium inne i cellene og gir membranpotensialet for nerve- og muskelfunksjon.
+P: Insulin og syre-base-status påvirker fordelingen av kalium mellom cellene og blodet.
+P: Betydning: væskevolum, blodtrykk, nerveimpulser, muskelkontraksjon og hjerterytme.
+K: 1, 2, 3
+F: Sier at aldosteron øker kalium i blodet – det øker utskillelsen av kalium.
+F: Glemmer Na+/K+-pumpen og fordelingen av kalium mellom cellene og blodet.
+
+## vaeskebalanse | 301-H25 oppg. 4 (10 %, s. 546–567)
+ID: x-vaeske-c1ee902
+X: Hvordan holder kroppen væskemengden og saltene i balanse? Si også hvilken elektrolytt som i størst grad bestemmer hvor mye vann kroppen holder på, og hvorfor.
+P: ADH: høy osmolalitet eller lavt volum gir vannreabsorpsjon i samlerørene.
+P: RAAS: lavt blodtrykk eller volum gir natrium- og vannreabsorpsjon og vasokonstriksjon.
+P: Tørst: osmoreseptorer i hypothalamus stimulerer drikking.
+P: ANP/BNP: høyt volum hemmer RAAS og ADH og øker natrium- og vanntapet.
+P: Natrium betyr mest: det bestemmer osmolaliteten utenfor cellene, og vannet går dit natrium går.
+K: 1, 2, 5
+F: Svarer kalium som viktigst for vannmengden – det er natrium.
+F: Blander ADH, som styrer vann, med aldosteron, som styrer natrium.
+
+## acidose; kalium | 301-H25 oppg. 3 (5 %, s. 309 og 567)
+ID: x-vaeske-0b7b24c
+X: Hvordan endres kalium i blodet når pasienten er i metabolsk acidose, hva kalles tilstanden, og hvorfor oppstår den?
+P: H+ går inn i cellene i bytte mot K+.
+P: Kalium flyttes ut av cellene, og plasma-kalium stiger.
+P: Tilstanden heter hyperkalemi.
+K: 1, 2, 3
+F: Svarer hypokalemi – ved acidose stiger kalium i blodet.
+F: Forklarer ikke mekanismen: H+ går inn i cellene og K+ går ut.
+
+## kalium | 401-V26s oppg. 11 (5 p, s. 566)
+ID: x-vaeske-e502e01
+X: Lavt kalium i blodet er vanlig. Hva er den hyppigste årsaken, og hvilke plager og funn kan pasienten få?
+P: Vanligste årsak: diuretika (tiazider og slyngediuretika).
+P: Symptomer: muskelsvakhet, i uttalte tilfeller lammelser og respirasjonssvikt.
+P: Hjertearytmier.
+P: Også forstoppelse og paralytisk ileus.
+K: 1, 2, 3
+F: Svarer nyresvikt – det gir hyperkalemi, ikke hypokalemi.
+F: Glemmer hjertearytmier, som er den farligste følgen.
+
+## kalium | K-V26 oppg. 5 (7 p, s. 567)
+ID: x-vaeske-6480704
+X: Høyt kalium i blodet: hvilken årsak ser vi oftest, og hvilken mekanisme gjør at kaliumet hoper seg opp?
+P: Vanligste årsak: akutt eller kronisk nyresvikt.
+P: Redusert filtrasjon og tubulær utskillelse gjør at kalium hoper seg opp i blodet.
+P: Forsterkes av ACE-hemmere, angiotensin II-blokkere, kaliumsparende diuretika, acidose og vevsskade.
+P: Symptomer: muskelsvakhet, parestesier og livstruende hjerterytmeforstyrrelser.
+K: 1, 2
+F: Svarer diuretika generelt – tiazider og slyngediuretika gir lavt kalium, bare kaliumsparende gir høyt.
+F: Forklarer ikke hvorfor nyresvikt gir opphopning av kalium.
+
+## vaeskebalanse | 301-H26 oppg. 12 (13 p, kap. 13, 22 og 27)
+ID: x-vaeske-0ec01e7
+X: Både diabetes insipidus og diabetes mellitus gir mye urin, men av helt ulike grunner. Forklar hvordan ADH styrer vannet i nyrene, hva som skjer når hormonet mangler eller ikke virker, og hva som skiller de to tilstandene.
+P: Diabetes insipidus: manglende ADH (sentral) eller manglende virkning i nyrene (nefrogen) gir store mengder fortynnet urin og tørste.
+P: Diabetes mellitus: insulinmangel eller insulinresistens gir høyt blodsukker, glukose i urinen og osmotisk diurese.
+P: ADH lages i hypothalamus, skilles ut fra bakre hypofyse ved høy osmolalitet eller lavt volum og setter inn akvaporiner i samlerørene.
+P: Uten ADH-effekt: polyuri, polydipsi og fare for dehydrering og hypernatremi hvis pasienten ikke får drukket.
+K: 1, 2, 3, 4
+F: Tror diabetes insipidus har med blodsukker å gjøre – blodsukkeret er normalt.
+F: Sier at ADH lages i hypofysen – det lages i hypothalamus og skilles ut fra bakre hypofyse.
+F: Glemmer skillet mellom sentral og nefrogen form.
+
+@topic infeksjon
+
+## infeksjon | SL-H25 Del 8 oppg. 1; 301-H25 oppg. 12 (7 %, s. 50–73)
+ID: x-infeksjon-8aee4e4
+X: Hva skiller en bakterie fra et virus, og hva betyr det for behandlingen? Gi eksempler på infeksjoner med hver av dem.
+P: Bakterier: encellede organismer med eget stoffskifte, formerer seg selvstendig og kan lage toksiner. Behandles med antibiotika, men resistens øker.
+P: Eksempler: pneumokokkpneumoni, streptokokk-halsbetennelse, urinveisinfeksjon med E. coli og tuberkulose.
+P: Virus: arvestoff i en proteinkappe, trenger vertscelle for å formere seg. Antibiotika virker ikke, men noen har antivirale midler (HIV, herpes, influensa), og vaksiner forebygger.
+P: Eksempler: influensa, forkjølelse (rhinovirus), covid-19, meslinger og HIV.
+K: 1, 3
+F: Sier at antibiotika virker mot virus.
+F: Mangler eksempler på hver type.
+F: Forklarer ikke at virus trenger en vertscelle fordi de ikke har eget stoffskifte.
+
+## - | SL-H25 Del 8 oppg. 2
+ID: x-infeksjon-8c87cda
+X: På hvilke måter kan bakterier bli motstandsdyktige mot antibiotika?
+P: Redusert permeabilitet, slik at mindre antibiotika kommer inn.
+P: Effluxpumper som pumper antibiotika ut.
+P: Enzymatisk inaktivering, for eksempel β-laktamase.
+P: Endret målmolekyl, for eksempel det endrede penicillinbindende proteinet hos MRSA.
+P: Alternative metabolske veier. Resistensgener spres ved mutasjoner og overføring mellom bakterier, og selekteres frem ved antibiotikabruk.
+K: 1, 2, 3, 4
+F: Sier at pasienten blir resistent – det er bakteriene som blir det.
+F: Beskriver bare årsaker som overforbruk, ikke mekanismene i bakterien.
+
+## - | 301-H26 oppg. 5 (6 p, Mikrober kap. 8)
+ID: x-infeksjon-d5dc3ed
+X: En pasient har en rød, varm hevelse i huden. Hva skiller en avgrenset abscess fra en cellulitt som sprer seg i vevet, hva forårsaker dem, og hvordan behandles hver av dem?
+P: Abscess: avgrenset pussansamling i et hulrom, ofte Staphylococcus aureus. Behandles med drenasje og eventuelt antibiotika.
+P: Cellulitt: diffus, spredt infeksjon i hud og underhud, oftest streptokokker (noen ganger S. aureus), med rødme, varme, hevelse og feber.
+P: Cellulitt behandles med antibiotika (penicillin) og høyleie.
+K: 1, 2, 3
+F: Behandler abscess bare med antibiotika – den må dreneres.
+F: Bytter om bakteriene: abscess er oftest S. aureus, cellulitt oftest streptokokker.
+
+## - | 301-H26 oppg. 6 (7 p, Mikrober kap. 10)
+ID: x-infeksjon-73e11f0
+X: Noen mikrober gir bare sykdom når forsvaret svikter. Hva kalles slike infeksjoner, hvem rammes, og hvilke to eksempler kan du nevne?
+P: Opportunistiske infeksjoner: mikrober som sjelden gir sykdom hos friske, men gjør det når immunforsvaret er svekket.
+P: Eksempler: Pneumocystis-pneumoni, candida i spiserøret, CMV, aspergillose og toksoplasmose.
+P: Utsatt: HIV/AIDS med lave CD4-tall, cellegiftbehandling med nøytropeni, transplanterte på immundempende, høydose kortison og biologiske legemidler, og svært syke intensivpasienter.
+K: 1, 2, 3
+F: Gir eksempler på vanlige infeksjoner, som influensa, i stedet for opportunistiske.
+F: Forklarer ikke at det er det svekkede immunforsvaret som gjør pasientene utsatt.
+
+## - | SL-H25 kortsvar 9
+ID: x-infeksjon-6ed89e7
+X: Hvilken bakterie står bak de fleste urinveisinfeksjoner, og hvor kommer den fra?
+P: Escherichia coli fra tarmfloraen.
+P: Andre: Klebsiella, Proteus, enterokokker og Staphylococcus saprophyticus.
+K: 1
+F: Svarer streptokokker eller stafylokokker i stedet for E. coli.
+
+## - | SL-H25 kortsvar 11
+ID: x-infeksjon-0451403
+X: En halsbetennelse med streptokokker blir ikke behandlet. Hvilke komplikasjoner kan følge?
+P: Lokalt: abscess ved mandlene (peritonsillær abscess).
+P: Senkomplikasjoner: akutt revmatisk feber og akutt glomerulonefritt.
+K: 2
+F: Nevner bare at infeksjonen sprer seg, uten revmatisk feber eller glomerulonefritt.
+
+@topic immunrevma
+
+## - | 301-H25 oppg. 2 (8 %, s. 55–56)
+ID: x-immunrevma-38d9a49
+X: Sammenlign det medfødte og det ervervede immunforsvaret: hvor raskt de reagerer, hvor spesifikke de er, hvilke celler som deltar, og om de har hukommelse.
+P: Medfødt: raskt (minutter til timer), uspesifikt og uten hukommelse.
+P: Består av hud og slimhinner, magesyre og enzymer, fagocytter (makrofager, nøytrofile), NK-celler, komplement og cytokiner. Gjenkjenner generelle mønstre på mikrober.
+P: Ervervet: langsommere (dager), spesifikt og med hukommelse.
+P: Den humorale delen er B-celler som danner antistoffer. Den cellulære delen er T-celler: hjelpeceller (CD4) og drepende celler (CD8).
+K: 1, 3
+F: Glemmer hukommelse – bare det ervervede immunforsvaret husker.
+F: Plasserer antistoffer i det medfødte immunforsvaret.
+
+## ra | 401-V26s oppg. 4 (10 p, s. 469–471); 401-V26 oppg. 11
+X: Beskriv revmatoid artritt og artrose: patofysiologi, symptomer, diagnostikk og behandling.
+P: Revmatoid artritt: kronisk, systemisk autoimmun betennelse i leddhinnen som ødelegger brusk og bein.
+P: Symptomer ved RA: tretthet, små ledd på begge sider (fingre, håndledd, tær), lang morgenstivhet og nedsatt funksjon. Diagnostikk: klinikk, CRP og SR, revmatoid faktor og anti-CCP, bildediagnostikk.
+P: Behandling ved RA: NSAIDs, kortison (også i leddet), sykdomsdempende legemidler som metotreksat, biologiske legemidler, fysioterapi og trening.
+P: Artrose: nedbrytning av brusk med beinpåleiringer i vektbærende ledd og hender, belastningssmerter og kort morgenstivhet. Røntgen viser trang leddspalte. Behandling: trening, vektnedgang, smertestillende og protese ved alvorlig artrose.
+K: 1, 2, 3, 4
+F: Beskriver artrose som en betennelsessykdom – det er nedbrytning av brusk.
+F: Bytter om morgenstivheten: lang ved revmatoid artritt, kort ved artrose.
+
+## - | 401-V26 oppg. 6
+ID: x-immunrevma-9576b60
+X: Forklar hva som skjer når immunforsvaret angriper kroppens eget vev, og bruk SLE som eksempel: mekanisme, plager og behandling.
+P: Autoimmun sykdom: immunforsvaret angriper kroppens egne celler og vev.
+P: SLE: antistoffer mot cellekjerner og avleiring av immunkomplekser gir betennelse i mange organer.
+P: Symptomer: tretthet, feber, leddsmerter, sommerfuglutslett, lysømfintlighet, munnsår, betennelse i hinner og nyrebetennelse.
+P: Behandling: hydroksyklorokin, NSAIDs, kortison, immundempende og biologiske legemidler, og solbeskyttelse.
+K: 1, 2, 3, 4
+F: Forklarer ikke hva autoimmun betyr før SLE beskrives.
+F: Nevner bare utslett og glemmer at SLE rammer mange organer, også nyrene.
+
+@topic blod
+
+## - | 301-H26 oppg. 4 (5 p, kap. 4 og 29)
+ID: x-blod-08d5acb
+X: En pasient har for få blodplater. Hva kalles det, hva kan to årsaker være, og hvilke blødninger må du være obs på?
+P: For lavt antall blodplater.
+P: Nedsatt produksjon: beinmargssvikt, cellegift, leukemi, alkohol.
+P: Økt forbruk eller nedbrytning: ITP, DIC, sepsis, heparinindusert, forstørret milt.
+P: Blødningsrisiko: petekkier, blåmerker og slimhinneblødninger. Ved svært lave verdier fare for spontane alvorlige blødninger, også i hjernen.
+K: 1, 4
+F: Blander med mangel på koagulasjonsfaktorer, som gir dype blødninger i ledd og muskler.
+F: Nevner bare én årsak.
+
+## - | 301-H26 oppg. 7 (10 p, kap. 4 og 29)
+ID: x-blod-259892a
+X: Ved DIC kan pasienten danne blodpropper og blø på samme tid. Forklar hva som utløser tilstanden, og hvordan dette paradokset oppstår.
+P: Systemisk aktivering av koagulasjonen som følge av en alvorlig sykdom.
+P: Årsaker: sepsis, store traumer, fødselskomplikasjoner (morkakeløsning, fostervannsemboli, HELLP), kreft og pankreatitt.
+P: Mikrotromber i små kar gir iskemi og organsvikt.
+P: Blodplater og koagulasjonsfaktorer brukes opp og fibrinolysen aktiveres, så pasienten blør (forbrukskoagulopati).
+P: Behandling: behandle årsaken, gi blodprodukter ved blødning.
+K: 1, 3, 4
+F: Forklarer ikke hvorfor pasienten både får blodpropper og blør: blodplater og koagulasjonsfaktorer brukes opp.
+F: Glemmer at DIC alltid utløses av en annen alvorlig sykdom.
+
+## anemi | 401-V26 oppg. 5; K-V26 oppg. 15 (5 p, s. 198–200)
+ID: x-blod-6772581
+X: Hva er anemi, og hvorfor gir det dårligere oksygentilførsel til vevet? Ta utgangspunkt i jernmangelanemi: hva er årsakene, hvordan merker pasienten det, og hvordan behandles den?
+P: Anemi: for lite hemoglobin og/eller for få røde blodceller. Mindre hemoglobin gir mindre oksygen til vevet.
+P: Årsaker til jernmangel: blødning (menstruasjon, mage-tarm), lavt inntak, dårlig opptak (cøliaki) og økt behov (graviditet, vekst).
+P: Symptomer: tretthet, blekhet, tungpust og hjertebank ved anstrengelse, svimmelhet, hodepine. Lav Hb, MCV og ferritin.
+P: Behandling: finne og behandle årsaken (utred mage-tarm hos menn og eldre), jerntilskudd og transfusjon ved alvorlig anemi.
+K: 1, 2, 3, 4
+F: Gir bare jerntilskudd uten å lete etter årsaken – det kan skjule en blødning, for eksempel fra tarmen.
+F: Blander med B12- og folatmangel, som gir store røde blodceller.
+
+@topic hjerte
+
+## infarkt | SL-H25 Del 3 oppg. 1 (10 p); 301-H26 oppg. 10 (10 p, kap. 8)
+ID: x-hjerte-fcdc3a8
+X: Følg et hjerteinfarkt fra plakket i kransåren til døde muskelceller. Hvilke symptomer gir det, og hvilke blodprøver bekrefter diagnosen?
+P: Aterosklerose gir et ustabilt plakk som sprekker.
+P: Blodplater og koagulasjon aktiveres, og en trombe tetter koronararterien.
+P: Iskemi gir celledød etter omtrent 20–40 minutter, deretter betennelse, arrdannelse og remodellering med fare for hjertesvikt.
+P: Symptomer: trykkende brystsmerter med utstråling, tungpust, kvalme og kaldsvette. Ofte atypisk hos eldre, kvinner og diabetikere.
+P: Markører: troponin T eller I (stigning og fall), EKG med ST-heving. Behandling: PCI eller trombolyse og acetylsalisylsyre.
+K: 1, 2, 3, 4, 5
+F: Hopper over tromben – det er tromben som tetter karet, ikke selve plakket.
+F: Glemmer atypiske symptomer hos eldre, kvinner og diabetikere.
+F: Nevner ikke troponin, som er hovedmarkøren.
+
+## infarkt | SL-H25 kortsvar 1
+ID: x-hjerte-3808fbe
+X: Hvilke tilstander samles under akutt koronarsyndrom, og hva er den felles årsaken?
+P: Akutt iskemi i hjertemuskelen: ustabil angina, NSTEMI og STEMI.
+P: Årsak: ruptur eller erosjon av et plakk med trombe, sjeldnere spasme, disseksjon eller emboli.
+P: Risikofaktorer: røyking, høyt kolesterol, høyt blodtrykk, diabetes, arv og alder.
+K: 1, 2
+F: Glemmer at AKS omfatter tre tilstander: ustabil angina, NSTEMI og STEMI.
+F: Blander årsaken (plakkruptur med trombe) med risikofaktorene.
+
+## infarkt | SL-H25 kortsvar 6
+ID: x-hjerte-c181ece
+X: To pasienter har brystsmerter: den ene bare ved anstrengelse, den andre også i hvile. Hva skiller stabil fra ustabil angina, og hvorfor er den ene mer alvorlig?
+P: Stabil: forutsigbar, kommer ved anstrengelse og går over i hvile eller med nitroglyserin. Skyldes en fast forsnevring.
+P: Ustabil: ny, økende eller i hvile. Del av akutt koronarsyndrom, ofte plakkruptur, og kan gå over i infarkt.
+P: Troponin er normalt ved ustabil angina og forhøyet ved NSTEMI.
+K: 1, 2
+F: Sier at ustabil angina gir troponinstigning – da er det NSTEMI.
+F: Glemmer at ustabil angina kan komme i hvile.
+
+## hjertesvikt | 301-H25 oppg. 5 (10 %, s. 167–171); SL-H25 kortsvar 5
+ID: x-hjerte-8839f89
+X: Hva betyr det at hjertet svikter, og hvilke plager og funn ser du typisk hos en pasient med hjertesvikt?
+P: Hjertets pumpeevne strekker ikke til for det kroppen trenger av blod og oksygen.
+P: Venstresidig svikt: stuvning i lungene med tungpust, ortopné, nattlig tungpust, hoste og lungeødem.
+P: Høyresidig svikt: stuvning i systemvenene med ødemer, ascites, halsvenestuvning, vektøkning og leverstuvning.
+P: Systolisk svikt (lav ejeksjonsfraksjon) og diastolisk svikt (stiv ventrikkel, normal ejeksjonsfraksjon).
+P: Akutt (infarkt, klafferuptur, lungeødem, kardiogent sjokk) og kronisk (hypertensjon, tidligere infarkt).
+K: 1, 2, 3
+F: Bytter om sidene: venstresidig svikt gir stuvning i lungene, høyresidig gir ødemer i kroppen.
+F: Lister symptomer uten å forklare hva hjertesvikt er.
+
+## - | SL-H25 Del 3 oppg. 2 (10 p)
+ID: x-hjerte-a4456f9
+X: Hvorfor får noen høyt blodtrykk, og hvilke tiltak og legemidler brukes for å senke det?
+P: Primær (90–95 %): arv, alder, overvekt, salt, alkohol, inaktivitet, diabetes.
+P: Sekundær (5–10 %): nyresykdom, nyrearteriestenose, binyresykdom med mye aldosteron, søvnapné, høyt stoffskifte.
+P: Livsstil: mindre salt og alkohol, fysisk aktivitet, vektreduksjon og røykeslutt.
+P: Legemidler: diuretika, ACE-hemmere, angiotensin II-blokkere, kalsiumblokkere og betablokkere.
+K: 1, 3, 4
+F: Glemmer at de fleste har primær hypertensjon uten én bestemt årsak.
+F: Nevner bare legemidler og glemmer livsstilstiltak.
+
+## - | 301-H26 oppg. 3 (5 p, kap. 5 og 8)
+ID: x-hjerte-faa6274
+X: Hva øker risikoen for åreforkalkning? Nevn fire faktorer, og forklar for én av dem hvordan den skader innsiden av blodåren.
+P: Røyking, høyt LDL-kolesterol, høyt blodtrykk og diabetes. Også alder, kjønn, arv, overvekt og inaktivitet.
+P: Røyking: frie radikaler og oksidativt stress gir endotelskade, betennelse og økt blodproppstendens.
+P: Høyt blodtrykk gir mekanisk skade på endotelet. LDL trenger inn i en skadet vegg, oksideres og gir skumceller.
+K: 1
+F: Lister faktorer uten å forklare hvordan én av dem skader innsiden av blodåren.
+F: Blander LDL- og HDL-kolesterol.
+
+@topic lunge
+
+## astma | SL-H25 Del 4 oppg. 1 (10 p); 301-H25 oppg. 6 (10 %, s. 208–215)
+ID: x-lunge-e421e12
+X: Hva skjer i luftveiene ved astma, hva kan utløse et anfall, og hvilke legemidler brukes?
+P: Årsak: arv og miljø, ofte allergi (type I), virusinfeksjoner, røyk, forurensning og yrkeseksponering.
+P: Mekanismer: kronisk betennelse (eosinofile, mastceller, T-celler), bronkokonstriksjon, hyperreaktivitet, slimhinnehevelse og mye slim.
+P: Behandling: korttidsvirkende beta2-agonist ved anfall, inhalasjonssteroid som grunnbehandling, deretter langtidsvirkende beta2-agonist, leukotrienantagonist og biologiske legemidler ved alvorlig astma.
+P: Trappetrinnsmodell, unngå triggere, røykeslutt, god inhalasjonsteknikk og oppfølging.
+K: 1, 2, 3
+F: Beskriver astma bare som krampe i luftveiene og glemmer den kroniske betennelsen.
+F: Nevner bare anfallsmedisin og glemmer inhalasjonssteroid som grunnbehandling.
+
+## kols | SL-H25 Del 4 oppg. 2 (10 p); SL-H25 kortsvar 7; 301-H25 oppg. 7 (10 %, s. 228–233)
+X: Hva er KOLS? Beskriv årsaker, de viktigste symptomene og behandlingsalternativene.
+P: Vedvarende luftveissymptomer på grunn av kronisk obstruksjon som ikke er fullt reversibel og som forverres over tid.
+P: Årsak: røyking, yrkesstøv og gass, forurensning og sjelden alfa-1-antitrypsinmangel.
+P: Mekanisme: kronisk betennelse, mye og seigt slim, glatt muskel-hypertrofi, fibrose og ødelagte alveoler som gir air trapping og store lunger.
+P: Symptomer: tungpust ved anstrengelse, langvarig hoste, slim, piping og hyppige forverringer.
+P: Behandling: røykeslutt, bronkodilatatorer (korttids- og langtidsvirkende), inhalasjonssteroid ved hyppige forverringer, steroider og antibiotika ved forverring, oksygen og lungerehabilitering.
+K: 1, 2, 4, 5
+F: Sier at obstruksjonen er fullt reversibel – det er typisk for astma, ikke KOLS.
+F: Glemmer røykeslutt, som er det viktigste tiltaket.
+
+@topic endo
+
+## diabetes | 401-V26s oppg. 1 (10 p, s. 387–389)
+ID: x-endo-08b8920
+X: Hvorfor mangler pasienter med diabetes type 1 insulin, hvordan merkes det, og hva er prinsippene for behandlingen?
+P: Autoimmun ødeleggelse av betacellene. Symptomer når 80–90 % er borte, og pasienten får insulinmangel.
+P: Glukagonresponsen svikter fordi glukagoncellene trenger lokal insulin, så det blir vanskeligere å rette opp lavt blodsukker.
+P: Høyt blodsukker gir glukose i urinen, stor urinmengde, tørste, vekttap og tretthet.
+P: Behandling: insulin (hurtigvirkende, middels, langtidsvirkende, blandinger eller pumpe), fysisk aktivitet, kost og opplæring.
+K: 1, 3, 4
+F: Sier at type 1 skyldes livsstil eller insulinresistens – det er autoimmun ødeleggelse av betacellene.
+F: Glemmer at insulin er livsnødvendig.
+
+## diabetes; acidose | 401-V26s oppg. 2 (10 p)
+X: Beskriv hva som skjer ved ketoacidose, og ved hvilken diabetesform den kan opptre.
+P: Opptrer ved diabetes type 1.
+P: Alvorlig insulinmangel: leveren lager glukose uhindret og musklene tar ikke opp glukose, så blodsukkeret blir svært høyt.
+P: Fettvevet frigjør fettsyrer, og leveren lager ketonlegemer og ketosyrer som gir metabolsk acidose.
+P: Osmotisk diurese gir dehydrering og tap av elektrolytter, særlig kalium.
+P: Tegn: Kussmauls respirasjon, acetonlukt, oppkast, magesmerter og nedsatt bevissthet.
+K: 1, 2, 3, 4
+F: Glemmer kaliumtapet – kalium kan falle farlig når insulin gis.
+F: Blander med hyperosmolar tilstand ved type 2, som gir lite ketoner.
+
+## diabetes | 401-V26 oppg. 3
+ID: x-endo-a103ca5
+X: Sammenlign diabetes type 1 og type 2: årsak, hvem som rammes, hvordan sykdommen debuterer, og behandling.
+P: Type 1: autoimmun ødeleggelse av betacellene (80–90 % borte ved debut), insulinmangel og svikt i glukagonresponsen.
+P: Type 2: ofte etter 40 år, arv og livsstil, insulinresistens og delvis ødeleggelse av øycellene (blant annet amyloid).
+P: Ved type 2 lager øycellene for mye glukagon, så leveren lager for mye glukose. Høyt blodsukker skyldes både lite insulin og mye glukagon.
+K: 1, 2
+F: Sier at type 2 bare skyldes livsstil – arv betyr mye.
+F: Sier at personer med type 2 aldri trenger insulin.
+
+## diabetes | 401-V26 oppg. 4
+ID: x-endo-fabd2d2
+X: Mange får påvist diabetes type 2 først når de allerede har følgesykdommer. Hvorfor er det slik, og hvordan behandles sykdommen?
+P: Snikende debut med få symptomer. Høyt blodsukker i mange år før diagnose skader kar og nerver.
+P: Behandling: kost, fysisk aktivitet, vektreduksjon og røykeslutt. Metformin er første legemiddel, deretter andre midler og eventuelt insulin.
+P: Behandle også blodtrykk og kolesterol, og kontroller øyne, nyrer og føtter jevnlig.
+K: 1, 2
+F: Forklarer ikke at sykdommen oppdages sent fordi den gir få symptomer i mange år.
+F: Glemmer blodtrykk, kolesterol og kontroll av øyne, nyrer og føtter.
+
+## diabetes | K-V26 oppg. 8 (9 p, s. 394–396)
+ID: x-endo-a376fb4
+X: Diabetes skader både små og store blodårer over tid. Hvilke senkomplikasjoner hører til hver gruppe?
+P: Mikrovaskulære (små kar): retinopati, nefropati og nevropati, også autonom nevropati.
+P: Makrovaskulære (store kar, aterosklerose): hjerteinfarkt, hjerneslag og perifer karsykdom med diabetisk fot.
+P: Langvarig høyt blodsukker er hovedmekanismen bak skaden på kar og nerver.
+K: 1, 2
+F: Bytter om gruppene, for eksempel at hjerteinfarkt er mikrovaskulært.
+F: Glemmer nevropati blant de mikrovaskulære komplikasjonene.
+
+## - | 401-V26s oppg. 3 (10 p, s. 382)
+ID: x-endo-b6db265
+X: Hvor sitter feilen ved primær og ved sekundær binyrebarksvikt, og hvordan påvirker det hormonene?
+P: Primær (Addison): sykdom i binyrebarken med mangel på kortisol, aldosteron og forstadier til kjønnshormoner. Oftest autoimmun, sjelden medfødt enzymfeil.
+P: Sekundær: for lite ACTH fra hypofysen gir isolert kortisolmangel (aldosteron styres av RAAS).
+P: Vanligste årsak til sekundær svikt: langvarig behandling med kortison som hemmer ACTH.
+K: 1, 2
+F: Sier at sekundær svikt gir aldosteronmangel – aldosteron styres av RAAS og er normalt.
+F: Glemmer langvarig kortisonbruk som vanligste årsak til sekundær svikt.
+
+## - | 401-V26 oppg. 12
+ID: x-endo-50655e8
+X: Hva skjer i kroppen når skjoldbruskkjertelen lager for lite hormon? Forklar hvordan sykdommen utvikler seg, hvilke symptomer den gir, og hvordan den behandles.
+P: For lite T4 og T3 senker stoffskiftet i alle vev.
+P: Vanligst primær (Hashimoto) med lavt fritt T4 og høy TSH.
+P: Symptomer: tretthet, kuldefølelse, vektøkning, forstoppelse, tørr hud og hår, langsom puls, nedstemthet og kognitiv svikt.
+P: Behandling: levotyroksin, dosert etter TSH og trappet forsiktig opp hos eldre og hjertesyke.
+K: 1, 3, 4
+F: Bytter om TSH: ved primær hypotyreose er TSH høy.
+F: Blander med symptomer på høyt stoffskifte, som vekttap og hjertebank.
+
+@topic ford
+
+## gerd | SL-H25 Del 5 oppg. 1 (10 p); SL-H25 kortsvar 8; 301-H25 oppg. 9 (5 %, s. 253)
+ID: x-ford-cc1ec6c
+X: Hvorfor kommer magesyre opp i spiserøret ved reflukssykdom (GERD), og hva disponerer for det?
+P: Surt mageinnhold strømmer tilbake til spiserøret.
+P: Årsaker: svekket nedre øsofagussfinkter, mellomgulvsbrokk, økt trykk i buken (overvekt, graviditet), røyk, alkohol, fet mat, kaffe og legemidler.
+P: Symptomer: halsbrann, sure oppstøt og svie bak brystbeinet, verst liggende og etter måltider.
+P: Komplikasjoner: øsofagitt, sår, blødning, forsnevring og Barretts øsofagus med økt kreftrisiko. Behandling: livsstilstiltak og PPI.
+K: 1, 2
+F: Nevner bare symptomer og glemmer årsakene.
+F: Glemmer Barretts øsofagus som komplikasjon.
+
+## - | SL-H25 Del 5 oppg. 2 (10 p)
+ID: x-ford-949140a
+X: Hva skjer i tarmen ved Crohns sykdom og ulcerøs kolitt? Forklar hva som driver betennelsen, og hva som skiller de to sykdommene.
+P: Genetisk disposisjon (blant annet NOD2), feilregulert immunrespons mot normalfloraen og forstyrret tarmflora.
+P: Cytokiner, særlig TNF-α, IL-6 og IL-1, holder betennelsen ved like.
+P: Ulcerøs kolitt: sammenhengende betennelse i slimhinnen fra endetarmen og oppover.
+P: Crohn: hele tarmkanalen, flekkvis og gjennom hele veggen, med fistler og forsnevringer.
+P: Røyking øker risikoen for Crohn og beskytter mot ulcerøs kolitt. Symptomer: magesmerter, diaré og vekttap.
+K: 1, 3, 4
+F: Bytter om Crohn og ulcerøs kolitt.
+F: Sier at røyking beskytter mot begge – det beskytter bare mot ulcerøs kolitt.
+
+## - | 301-H25 oppg. 8 (7 %, s. 271–272)
+ID: x-ford-21b1178
+X: Sammenlign mekanisk og paralytisk ileus: årsaker, hva som skjer i tarmen, og hvordan tarmlydene høres ut.
+P: Mekanisk: fysisk hinder, for eksempel sammenvoksninger, inneklemt brokk, svulst, gallestein, invaginasjon eller tarmslyng. Tarmbevegelsene er i starten bevart.
+P: Avklemt blodforsyning gir strangulasjonsileus, som er livstruende.
+P: Paralytisk: lammet tarm uten hinder, for eksempel etter bukoperasjon, ved bukhinnebetennelse, sepsis, lavt kalium eller opioider.
+P: Felles symptomer: smerter, oppkast, oppblåst buk og stopp av avføring og luft. Tarmlydene er livlige ved mekanisk og stille ved paralytisk ileus.
+K: 1, 3, 4
+F: Glemmer forskjellen i tarmlyder: livlige ved mekanisk, stille ved paralytisk.
+F: Glemmer strangulasjon, som gjør mekanisk ileus livstruende.
+
+## - | SL-H25 kortsvar 2
+ID: x-ford-ad252eb
+X: En pasient har fått omgangssyke. Hvilke mikrober står vanligvis bak, og hvilke plager og funn ser du?
+P: Årsaker: virus (norovirus, hos barn rotavirus), bakterier (Campylobacter, Salmonella, E. coli) og toksiner.
+P: Symptomer: diaré, oppkast, magekramper og eventuelt feber.
+P: Tegn på dehydrering: tørre slimhinner, takykardi, lavt blodtrykk, lite urin, nedsatt hudturgor og forvirring hos eldre.
+P: Behandling: væske og salter, god håndhygiene for å hindre smitte.
+K: 1, 2, 3
+F: Glemmer tegnene på dehydrering, som er farligst for barn og eldre.
+F: Nevner bare bakterier og glemmer at virus, særlig norovirus, er vanligst.
+
+## - | 301-H26 oppg. 9 (10 p, kap. 12)
+ID: x-ford-907a843
+X: Ved skrumplever blir leveren arret og stiv. Hvilke komplikasjoner skyldes høyt trykk i portåren, og hvilke to skyldes at leveren ikke lenger gjør jobben sin?
+P: Kronisk leverskade der normalt vev erstattes av fibrose og knuter. Årsaker: alkohol, hepatitt B og C, fettlever.
+P: Portal hypertensjon: øsofagusvaricer med blødning, ascites, forstørret milt med lave blodplater og andre kollateraler.
+P: Leversvikt: gulsott, blødningstendens, lavt albumin og ødemer, hepatisk encefalopati (ammoniakk), lavt blodsukker og infeksjonstendens.
+K: 1, 2, 3
+F: Blander komplikasjoner av portal hypertensjon med komplikasjoner av leversvikt.
+F: Nevner bare alkohol som årsak.
+
+@topic nyre
+
+## nyresvikt | SL-H25 Del 6 oppg. 1 (10 p); SL-H25 kortsvar 3; 301-H25 oppg. 10 (5 %, s. 309–311)
+ID: x-nyre-483719a
+X: Akutt nyreskade deles inn etter hvor problemet sitter. Hva er de tre gruppene, og hvilke årsaker hører til hver?
+P: Prerenal: redusert blodtilførsel, som ved blødning, dehydrering, hjertesvikt og sepsis eller sjokk.
+P: Renal: skade i nyrevevet, som akutt tubulær nekrose (iskemi, giftstoffer), glomerulonefritt og interstitiell nefritt (legemidler).
+P: Postrenal: hinder for urinavløpet, som prostataforstørrelse, stein, svulster og forsnevringer.
+P: Følger: stigende kreatinin, lite urin, høyt kalium, acidose og væskeoverskudd.
+K: 1, 2, 3
+F: Plasserer årsaker feil, for eksempel dehydrering som renal årsak.
+F: Glemmer postrenale årsaker som prostataforstørrelse og stein.
+
+## nyresvikt | 301-H26 oppg. 8 (10 p, kap. 13)
+ID: x-nyre-de7be9e
+X: Hva skiller nyresvikt som oppstår i løpet av dager fra den som utvikler seg over år? Sammenlign årsaker, hva som skjer i nyrene, og hvordan det viser seg i klinikk og blodprøver.
+P: Akutt: timer til dager, ofte reversibel, med prerenale, renale eller postrenale årsaker.
+P: Kronisk: måneder til år og varig. Vanligste årsaker er diabetes og høyt blodtrykk, også glomerulonefritt og cystenyrer.
+P: Felles: høyt kreatinin og urea, lav eGFR, høyt kalium, metabolsk acidose og væskeretensjon.
+P: Typisk for kronisk: anemi (lite EPO), forstyrret kalsium, fosfat og D-vitamin, små nyrer og høyt blodtrykk.
+P: Behandling: behandle årsaken. Ved sluttstadiet dialyse eller transplantasjon.
+K: 1, 2, 4
+F: Glemmer at kronisk nyresvikt gir anemi og forstyrret kalsium og fosfat.
+F: Sier at akutt nyresvikt er varig – den er ofte reversibel.
+
+## - | 301-H25 oppg. 11 (8 %, s. 304)
+ID: x-nyre-48226d1
+X: Hvordan dannes nyrestein, hvordan merker pasienten det, og hvilken behandling gis?
+P: Steiner som bygges opp av utfelte salter og mineraler i nyrer eller urinveier.
+P: Årsaker: lavt væskeinntak, mye salt og animalsk protein, arv, urinveisinfeksjon, høyt kalsium og urinsyregikt.
+P: Symptomer: nyrekolikk fra flanken mot lysken, kvalme, oppkast og blod i urinen. Feber ved tett, infisert urinvei er akutt.
+P: Behandling: NSAIDs, væske og alfablokker. Store steiner: sjokkbølger (ESWL) eller ureteroskopi. Forebygging med væske og kost.
+K: 1, 2, 3, 4
+F: Glemmer at feber ved tett urinvei krever akutt avlastning.
+F: Glemmer NSAIDs som førstevalg ved nyrekolikk.
+
+## - | SL-H25 Del 6 oppg. 2 (10 p)
+ID: x-nyre-755e12b
+X: Mange eldre menn får forstørret prostata. Hvilke vannlatingsplager gir det, og hvordan behandles det?
+P: Symptomer: hyppig vannlating, vannlating om natten, startvansker, svak og avbrutt stråle, etterdrypp, følelse av ufullstendig tømming, urinveisinfeksjon og urinretensjon.
+P: Legemidler: alfablokkere (tamsulosin, alfuzosin), 5-alfa-reduktasehemmere (finasterid, dutasterid) og eventuelt antikolinergika.
+P: Kirurgi: transuretral reseksjon av prostata (TURP), laser og prostataembolisering.
+P: Råd: drikke mindre om kvelden og unngå koffein og alkohol.
+K: 1, 2, 3
+F: Blander BPH med prostatakreft.
+F: Nevner bare kirurgi og glemmer legemidlene.
+
+@topic nevro
+
+## hjerneslag | 401-V26s oppg. 5–6 (5 p); 401-V26 oppg. 15; K-V26 oppg. 12 (8 p)
+X: Ved hjerneslag kan pasienten få afasi, apraksi, agnosi, neglekt, hemianopsi og dysfagi. Forklar begrepene.
+P: Afasi: språkforstyrrelse, med vansker med å uttrykke og/eller forstå tale, lese og skrive. Oftest venstre hjernehalvdel.
+P: Apraksi: klarer ikke å planlegge og utføre innlærte bevegelser selv om kraften er bevart, for eksempel å kle på seg.
+P: Agnosi: sansene virker, men hjernen tolker ikke det pasienten ser, hører eller kjenner.
+P: Neglekt: overser den ene siden av kroppen og rommet, oftest venstre side etter skade i høyre hjernehalvdel.
+P: Hemianopsi: utfall av halve synsfeltet. Dysfagi: svelgvansker med fare for aspirasjon, lungebetennelse, underernæring og dehydrering.
+K: 1, 2, 3, 4, 5
+F: Blander afasi, som gjelder språk, med dysartri, som gjelder uttale.
+F: Blander apraksi, som gjelder handling, med agnosi, som gjelder gjenkjenning.
+
+## hjerneslag | K-V26 oppg. 7 (10 p, s. 324–327)
+ID: x-nevro-686d9ad
+X: Hva skiller et drypp (TIA) fra et hjerneslag? Sammenlign hva som skjer i hjernen, hvor lenge symptomene varer, og om det blir varig skade.
+P: TIA: forbigående iskemi med nevrologiske symptomer som går helt tilbake, oftest innen en time, uten varig infarkt.
+P: Hjerneslag: hjerneinfarkt (vedvarende iskemi ved trombose eller emboli) eller hjerneblødning, med varig skade.
+P: Bildediagnostikk viser infarkt eller blødning ved slag.
+P: TIA er et varsel om høy risiko for slag og krever rask utredning og forebygging.
+K: 1, 2, 4
+F: Sier at TIA er ufarlig – det er et varsel om høy risiko for slag.
+F: Bruker bare 24-timersgrensen uten å nevne at TIA ikke gir varig infarkt.
+
+## parkinson | 401-V26s oppg. 7 (10 p, s. 332–333); 401-V26 oppg. 7; K-V26 oppg. 10 (4 p)
+ID: x-nevro-ea7fa17
+X: Beskriv Parkinsons sykdom fra årsak til behandling: hva skjer i hjernen, hvilke symptomer og følger gir den, og hvordan skiller du den fra parkinsonisme?
+P: Tap av dopaminproduserende celler i substantia nigra gir dopaminmangel i det ekstrapyramidale systemet og færre bevegelsesimpulser.
+P: Motorisk: hviletremor, rigiditet, langsomme bevegelser og ustø balanse, ofte ensidig start. Ikke-motorisk: depresjon, søvnforstyrrelser og autonom svikt.
+P: Behandling: symptomlindrende med levodopa og andre dopaminerge legemidler, og fysioterapi.
+P: Konsekvenser: økende funksjonstap, fall og svelgvansker.
+P: Parkinsonisme: samme symptombilde med annen årsak (legemidler, karsykdom). Skilles på debut, symmetri, type skjelving, utvikling og effekt av levodopa.
+K: 1, 2, 3, 5
+F: Sier at levodopa kurerer sykdommen – den lindrer bare symptomene.
+F: Glemmer de ikke-motoriske symptomene.
+
+## parkinson | 401-V26 oppg. 8
+ID: x-nevro-f314fc5
+X: Hvilke uønskede virkninger kan levodopa gi, særlig etter flere års bruk?
+P: Kvalme og blodtrykksfall når man reiser seg.
+P: Ufrivillige bevegelser (dyskinesier).
+P: Svingende effekt: effekten avtar før neste dose og skifter brått mellom «on» og «off».
+P: Hallusinasjoner, forvirring og søvnforstyrrelser.
+K: 1, 2, 3
+F: Nevner bare kvalme og glemmer dyskinesier og on-off-svingninger.
+F: Blander bivirkningene med symptomene på selve sykdommen.
+
+## - | K-V26 oppg. 9 (4 p, s. 320–322)
+ID: x-nevro-91db1a7
+X: Hva skjer i nervesystemet ved MS, og hvilke symptomer gir det oftest?
+P: Kronisk autoimmun betennelse med tap av myelin i sentralnervesystemet.
+P: Forstyrret nerveledning med attakkvist eller jevnt forverrende forløp.
+P: Symptomer: synsforstyrrelser, nummenhet og prikking, kraftsvikt, spastisitet, balanseproblemer, utmattelse og blære- og tarmforstyrrelser.
+K: 1, 3
+F: Sier at MS rammer perifere nerver – det er sentralnervesystemet.
+F: Glemmer at forløpet ofte er attakkvist.
+
+## - | K-V26 oppg. 6 (8 p, s. 322–323)
+ID: x-nevro-f05ce83
+X: Både hjernehinnebetennelse og hjernebetennelse kan gi feber og hodepine. Hva skiller dem når det gjelder hvor betennelsen sitter, vanlige årsaker og symptomer?
+P: Meningitt: betennelse i hjernehinnene, bakteriell (meningokokker, pneumokokker) eller viral.
+P: Meningitt: høy feber, kraftig hodepine, stiv nakke, lysskyhet, kvalme og oppkast.
+P: Encefalitt: betennelse i selve hjernevevet, oftest virus (herpes simplex, skogflåttencefalitt).
+P: Encefalitt gir oftere endret bevissthet, kramper og nevrologiske utfall.
+K: 1, 2, 3, 4
+F: Blander lokalisasjonen: meningitt er i hjernehinnene, encefalitt i hjernevevet.
+F: Glemmer at encefalitt oftere gir bevissthetsendring, kramper og utfall.
+
+## - | 401-V26s oppg. 10 (3 p, s. 334)
+ID: x-nevro-714211c
+X: Når regnes et krampeanfall som status epilepticus, og hvorfor kan det bli livstruende?
+P: Et anfall som varer over fem minutter, eller gjentatte anfall uten at pasienten våkner mellom dem.
+P: Livstruende fordi det gir oksygenmangel, respirasjonssvikt, metabolske forstyrrelser, arytmier og hjerneskade.
+P: Behandles raskt med benzodiazepiner.
+K: 1, 2
+F: Bruker 30 minutter som grense – behandlingen skal starte etter fem minutter.
+F: Forklarer ikke hvorfor tilstanden er livstruende.
+
+## - | 401-V26s oppg. 12 (2 p, s. 331–332)
+ID: x-nevro-8190ec1
+X: Pasienter med langvarig høyt alkoholforbruk mangler ofte et bestemt vitamin. Hvilket, og hvilken alvorlig hjernesykdom kan mangelen gi?
+P: Tiaminmangel (vitamin B1).
+P: Wernickes encefalopati (forvirring, ustø gange, øyebevegelsesforstyrrelser) og Korsakoffs syndrom med varig hukommelsessvikt.
+K: 1, 2
+F: Svarer B12- eller folatmangel – det er tiamin (B1).
+F: Glemmer Wernickes encefalopati.
+
+@topic bevegelse
+
+## - | 401-V26s oppg. 13 (8 p, s. 483)
+ID: x-bevegelse-a1c8d2d
+X: Hva skjer i beinet fra et brudd oppstår til det er grodd? Beskriv fasene i tilhelingen.
+P: Betennelsesfase: blodansamling (hematom), betennelse og innvekst av kar.
+P: Reparasjonsfase: bløt kallus av brusk og bindevev blir til hard kallus av vevd bein.
+P: Remodelleringsfase: omdanning til lamellært bein etter belastning.
+P: Osteoblaster bygger og osteoklaster bryter ned. Beinhinnen (periost) er sentral. Stabilitet og god blodforsyning er avgjørende.
+K: 1, 2, 3
+F: Glemmer en av fasene, oftest remodelleringen.
+F: Glemmer at stabilitet og blodforsyning avgjør tilhelingen.
+
+## - | 401-V26s oppg. 14 (3 p, s. 487–488)
+X: Nevn de tre viktigste prinsippene for smertelindring ved brudd.
+P: Rette opp feilstilling.
+P: Stabilisere bruddet, eventuelt med lett komprimerende bandasje som ikke er for stram.
+P: Smertestillende: paracetamol, ofte sammen med opioider i akuttfasen.
+K: 1, 2, 3
+F: Nevner bare smertestillende og glemmer reponering og stabilisering.
+F: Legger en stram bandasje, som kan gi sirkulasjonssvikt.
+
+## - | K-V26 oppg. 3 (10 p, s. 476)
+X: Gjør rede for osteomyelitt: årsaker og smitteveier, symptomer, kliniske funn, behandling og komplikasjoner.
+P: Infeksjon i beinvev, oftest Staphylococcus aureus.
+P: Smitteveier: via blodet (barn, metafysen), direkte ved åpne brudd og operasjoner, eller fra sår i nærheten (diabetisk fot).
+P: Symptomer og funn: lokal smerte, hevelse, varme, rødme, nedsatt funksjon og feber. Høy CRP og leukocytter, blodkultur og bildediagnostikk.
+P: Behandling: langvarig antibiotika etter dyrkning, drenasje eller kirurgisk opprydding og fjerning av fremmedlegemer.
+P: Komplikasjoner: kronisk infeksjon, beinødeleggelse, sepsis, brudd og vekstforstyrrelser hos barn.
+K: 1, 2, 3, 4, 5
+F: Glemmer at barn oftest smittes via blodet.
+F: Glemmer at behandlingen er langvarig og ofte krever kirurgi.
+
+## - | 401-V26s oppg. 17 (2 p)
+X: Hva skyldes rakitt?
+P: Mangel på vitamin D hos barn, som gir dårlig mineralisering av skjelettet.
+P: Sollys danner vitamin D i huden, og morsmelk inneholder lite. Spedbarn anbefales tilskudd.
+K: 1
+F: Svarer kalsiummangel – den vanligste årsaken er mangel på vitamin D.
+F: Forklarer ikke hvorfor spedbarn får tilskudd: morsmelk har lite vitamin D.
+
+@topic hud
+
+## - | SL-H25 Del 7 oppg. 1 (10 p); SL-H25 kortsvar 10
+ID: x-hud-0dde2f5
+X: Hva kan gi eksem, og hvordan behandles det? Beskriv også hvordan atopisk eksem typisk arter seg, og hvem som får det.
+P: Årsaker: arvelig disposisjon og svekket hudbarriere, allergener, irriterende stoffer som såpe og vann, og kontaktallergi (type IV, for eksempel nikkel).
+P: Atopisk eksem: kløe, tørr hud, typisk i albuebøyer og knehaser, og ofte sammen med astma og høysnue.
+P: Behandling: fuktighetskrem, steroidkrem ved oppbluss, unngå utløsende faktorer, eventuelt lysbehandling eller systemisk behandling.
+K: 1, 2, 3
+F: Glemmer fuktighetskrem som grunnbehandling.
+F: Blander kontaktallergi (type IV, forsinket) med type I-allergi.
+
+## - | SL-H25 Del 7 oppg. 2 (10 p)
+X: Beskriv patofysiologien ved psoriasis.
+P: Arvelig disposisjon og en T-cellemediert immunrespons.
+P: Betennelsen drives av cytokiner, særlig TNF-α, IL-23 og IL-17.
+P: Hudcellene deler seg for raskt og gir tykke, skjellende plakk. Nye blodkar gir rødhet.
+P: Utløsere: infeksjoner, stress, hudskader (Köbners fenomen) og legemidler.
+P: Behandling: kremer, lysbehandling og systemiske eller biologiske legemidler.
+K: 1, 2, 3
+F: Sier at psoriasis smitter – det er en immunmediert sykdom.
+F: Beskriver bare utseendet, ikke mekanismen.
+
+## - | 301-H25 oppg. 13 (5 %, s. 516–518)
+X: Hva er urticaria?
+P: Elveblest: mastceller frigjør histamin, som gir vasodilatasjon og lekkasje fra kapillærene.
+P: Kløende vabler som forsvinner i løpet av 24 timer. Akutt under seks uker, kronisk over seks uker.
+P: Ofte IgE-mediert (mat, legemidler, insektstikk), men også kulde, varme, trykk, infeksjoner og stress.
+P: Behandling: antihistamin, og adrenalin ved anafylaksi.
+K: 1, 2, 3
+F: Glemmer at elveblest kan være del av anafylaksi – vurder luftvei og sirkulasjon.
+F: Sier at urticaria alltid er allergisk – kulde, trykk, infeksjon og stress kan også utløse det.
+
+@topic onh
+
+## barneluftveier | 401-V26s oppg. 16 (3 p, s. 362)
+ID: x-onh-bcdb88d
+X: En pasient har fått betennelse i strupehodet. Hvilke plager gir det vanligvis?
+P: Gjøende hoste og inspiratorisk stridor.
+P: Heshet og tung eller anstrengt pust, ofte om natten.
+P: Rammer særlig barn mellom et halvt og tre år og skyldes oftest virus.
+K: 1, 2
+F: Blander med epiglottitt, som gir sikling, høy feber og sittende stilling.
+F: Glemmer at det oftest rammer små barn, gjerne om natten.
+
+## barneluftveier | K-V26 oppg. 1 (10 p, s. 362)
+X: Hva er epiglottitt? Forklar hvordan årsaken fører til de typiske symptomene.
+P: Akutt bakteriell infeksjon i strupelokket, klassisk Haemophilus influenzae type b.
+P: Betennelse gir hevelse som trenger inn den øvre luftveien.
+P: Symptomer: høy feber, sterke svelgsmerter, sikling, inspiratorisk stridor og sittende, foroverlent stilling. Rask forverring.
+P: Livstruende luftveisobstruksjon: ikke undersøk svelget, hold barnet rolig og transporter raskt.
+K: 1, 2, 3, 4
+F: Vil undersøke svelget med spatel – det kan utløse total obstruksjon.
+F: Blander med laryngitt, som gir gjøende hoste og mindre allmennpåvirkning.
+
+## - | K-V26 oppg. 14 (3 p, s. 347)
+X: Hva er retinal ablasjon? Nevn de fire vanligste symptomene.
+P: Netthinneløsning.
+P: Lysglimt, flytende prikker, skygge eller gardin i synsfeltet og synstap.
+P: Akutt øyetilstand som krever rask vurdering.
+K: 1, 2
+F: Nevner smerte som symptom – netthinneløsning er smertefri.
+F: Glemmer at tilstanden haster på grunn av fare for varig synstap.
+
+@topic kvinne
+
+## fodsel | 401-V26 oppg. 1 (6 p); 401-V26s oppg. 15 (6 p, s. 432); K-V26 oppg. 13 (6 p)
+ID: x-kvinne-976b0da
+X: Hva skjer i hver av fødselens faser, fra de første riene til morkaken er ute?
+P: Åpningsfasen: livmorhalsen modnes, forkortes og åpner seg ved regelmessige rier. Deles i latensfase og aktiv fase.
+P: Utdrivningsfasen: fra livmorhalsen er helt åpen til barnet er født. Barnet presses ned, og hodet roterer i bekkenet.
+P: Etterbyrdsfasen: morkaken og hinnene løsner og kommer ut, og livmoren trekker seg sammen og kontrollerer blødningen.
+K: 1, 2, 3
+F: Glemmer etterbyrdsfasen.
+F: Er uklar på når utdrivningsfasen starter: når livmorhalsen er helt åpen.
+
+## - | 401-V26 oppg. 2 (4 p)
+ID: x-kvinne-9e7fd4f
+X: Preeklampsi kan utvikle seg til HELLP-syndrom. Hva står forkortelsen for, hva skjer i kroppen, og hvordan behandles det?
+P: Hemolyse.
+P: Forhøyede leverenzymer.
+P: Lave blodplater.
+P: Behandling: forløse barnet, fordi morkaken antas å være årsaken.
+K: 1, 2, 3, 4
+F: Sier at blodtrykksmedisin er behandlingen – forløsning er den egentlige behandlingen.
+F: Blander HELLP med eklampsi, som gir kramper.
+
+## - | K-V26 oppg. 4 (4 p, s. 427)
+X: Hva er hyperemesis?
+P: Hyperemesis gravidarum: alvorlig svangerskapskvalme og oppkast.
+P: Årsaken er ofte hormonell (hCG).
+P: Kan gi dehydrering, vekttap og elektrolyttforstyrrelser.
+K: 1, 3
+F: Beskriver vanlig svangerskapskvalme uten dehydrering, vekttap og elektrolyttforstyrrelser.
+
+## - | K-V26 oppg. 16 (1 p, s. 428)
+X: Hva er en ekstrauterin graviditet?
+P: Et svangerskap utenfor livmoren, oftest i egglederen.
+P: Kan sprekke og gi livstruende indre blødning.
+K: 1, 2
+F: Glemmer at ruptur gir livstruende indre blødning.
+F: Tenker ikke på tilstanden hos kvinner i fertil alder med magesmerter og sjokk.
+
+@topic barn
+
+## barneluftveier | 401-V26 oppg. 9
+ID: x-barn-3ea6273
+X: Hvilke luftveissykdommer ser vi ofte hos barn, og hvorfor gir hevelse og slim mer pustebesvær hos et barn enn hos en voksen?
+P: Sykdommer: forkjølelse, ørebetennelse, laryngitt (falsk krupp), epiglottitt, bronkiolitt (RS-virus), lungebetennelse, astma og kikhoste.
+P: Barns luftveier er trange, og motstanden øker kraftig når diameteren minker litt.
+P: Bløt brystkasse, svakere hjelpemuskulatur, høyt oksygenforbruk og små reserver. Spedbarn puster gjennom nesen.
+K: 1, 2
+F: Lister sykdommer uten å forklare hvorfor barn får mer symptomer.
+F: Glemmer at spedbarn puster gjennom nesen, så tett nese gir pustebesvær.
+
+## - | 401-V26 oppg. 10
+ID: x-barn-67860b1
+X: Et sykt barn har utslett. Hvordan ser utslettet ut som skal få deg til å mistenke sepsis, og hvordan kan du teste det på stedet?
+P: Petekkier og purpura som ikke blekner ved trykk (glassprøven).
+P: Gir mistanke om meningokokksepsis, som kan utvikle seg svært raskt, særlig sammen med feber, slapphet og kalde hender og føtter.
+P: Tiltak: akutt transport og tidlig antibiotika.
+K: 1, 2, 3
+F: Glemmer glassprøven: utslett som ikke blekner ved trykk.
+F: Venter på flere symptomer før transport – meningokokksepsis kan utvikle seg på timer.
+
+@topic geriatri
+
+## eldre | 401-V26s oppg. 9 (10 p, s. 514–515); 401-V26 oppg. 13
+X: Hva innebærer akutt funksjonssvikt hos eldre, hva skyldes det, og hvilke utfordringer kan det føre til?
+P: Brått tap av evnen til å klare dagliglivets aktiviteter, utviklet over kort tid (opptil omtrent to uker). Kan være motorisk, kognitiv eller sosial.
+P: Reduserte organreserver gir lav terskel for symptomer, og svikt i ett organ kan utløse svikt i et annet.
+P: Oftest utløst av akutt sykdom: infeksjon, dehydrering, elektrolyttforstyrrelser og legemidler.
+P: Organet som svikter er ofte ikke det som er sykt, for eksempel delirium ved lungebetennelse. Tett knyttet til skrøpelighet.
+P: Utfordringer: atypisk bilde gir forsinket diagnose, fall og brudd, delirium, sengeleie, tap av selvstendighet og behov for sykehjem.
+K: 1, 3, 4, 5
+F: Tilskriver funksjonssvikten alderdom – den skyldes nesten alltid en akutt sykdom.
+F: Glemmer at symptomene ofte kommer fra et annet organ enn det som er sykt.
+
+## eldre | K-V26 oppg. 11 (6 p)
+ID: x-geriatri-de676e7
+X: Hvorfor ser sykdom ofte annerledes ut hos små barn og hos de eldste enn hos voksne, og hvilke uvanlige tegn må du se etter i hver gruppe?
+P: Eldre har mindre reserver og et svakere immunforsvar. Sykdom viser seg ofte som forvirring, fall eller at de klarer seg dårligere, gjerne uten feber, og mange faste legemidler gir mer bivirkninger.
+P: Barn: uspesifikke symptomer som irritabilitet, dårlig matlyst og slapphet. Barn kompenserer lenge og forverres så raskt.
+P: Voksne: mer typisk og forutsigbart sykdomsbilde og bedre evne til å kompensere.
+K: 1, 2
+F: Glemmer at eldre ofte mangler feber ved infeksjon.
+F: Glemmer at barn kompenserer lenge og så forverres brått.
+
+## delirium | K-V26 oppg. 2 (5 p, s. 526); 401-V26 oppg. 14
+X: Beskriv tilstanden delirium, med risikofaktorer og utløsende årsaker.
+P: Akutt forvirringstilstand med sviktende oppmerksomhet, endret bevissthet og desorientering, og et svingende forløp gjennom døgnet. Kan være hyperaktivt eller hypoaktivt.
+P: Risikofaktorer: høy alder, demens, skrøpelighet, sansesvikt, alvorlig sykdom og alkohol.
+P: Utløsere: infeksjon, dehydrering, smerter, oksygenmangel, operasjoner, legemidler (antikolinerge, opioider, benzodiazepiner), urinretensjon og forstoppelse.
+K: 1, 2, 3
+F: Blander delirium og demens: delirium er akutt og svingende, demens utvikler seg langsomt.
+F: Glemmer den hypoaktive formen, som er lett å overse.
+
+## - | 401-V26s oppg. 8 (3 p)
+ID: x-geriatri-065b645
+X: Demens deles ofte i tre hovedgrupper etter årsak. Hvilke er det, med eksempler?
+P: Degenerative former: Alzheimers sykdom, lewylegemedemens og frontotemporal demens.
+P: Vaskulær demens.
+P: Sekundær demens, for eksempel ved alkohol, B12-mangel eller lavt stoffskifte.
+K: 1, 2, 3
+F: Nevner bare Alzheimer.
+F: Glemmer sekundær demens, som kan være behandlbar.
+
+
+@topic infeksjon
+## vaeskebalanse | QZ case 1
+ID: x-infeksjon-3853d4e
+X: Kari (79) har hatt oppkast og diaré siden i går og blir innlagt. Du måler puls 118, BT 108/62, SpO2 96 %, RF 22 og temperatur 38,2. Hvordan tolker du funnene, og hva må du følge med på?
+P: Høy puls og relativt lavt blodtrykk for alderen tyder på dehydrering og begynnende sirkulasjonssvikt; flere parametere gir NEWS-poeng, så målingene må gjentas ofte.
+P: Vurder væskestatus: urinproduksjon, slimhinner, hudturgor, bevissthet og blodtrykk ved stillingsendring. Ta elektrolytter (natrium, kalium), kreatinin og CRP.
+P: Gi og følg væskebehandling (væskebalanse, diurese); vurder om blodtrykksmidler og vanndrivende skal pauses.
+P: Smittevern: kontaktsmitteregime på enerom med eget toalett ved mistanke om norovirus, håndvask med såpe og vann, ta avføringsprøve.
+P: Høy risiko for fall (svimmel), delirium og trykksår: følg ved mobilisering, observer bevissthet og hud, dokumenter observasjoner og tiltak.
+K: 1, 2, 3, 4
+F: Tolker BT 110/60 som normalt – hos en 82-åring med puls 120 tyder det på sirkulasjonssvikt.
+F: Glemmer smittevern ved mistanke om norovirus: håndsprit virker dårlig, bruk såpe og vann.
+
+@topic infeksjon
+## delirium; eldre | QZ case 2
+X: Anne (87) er innlagt med økende forvirring, vekttap og fall. Hun er rastløs, vet ikke hvor hun er og har ikke latt vannet. Bandasjen på et leggsår er gjennomtrukket og lukter. Hva tenker du, og hvilke tiltak er aktuelle?
+P: Akutt forvirring med svingende forløp og uoppmerksomhet tyder på delirium; kartlegg med CAM og let etter utløsende årsaker.
+P: Mulig urinretensjon: blæreskanning og eventuelt kateterisering; retensjon kan både utløse og forverre delirium.
+P: Mulig sårinfeksjon: observer sår og hud rundt, ta sårprøve til dyrkning, i tillegg til temperatur, CRP, urinprøve og eventuelt blodkultur.
+P: Ikke-medikamentelle tiltak: rolig miljø, orientering, briller og høreapparat, væske, ernæring, smertelindring, mobilisering og god søvn.
+P: Påvist MRSA i såret: kontaktsmitteisolering på enerom, frakk og hansker, god håndhygiene og varsling etter lokale rutiner.
+K: 1, 2, 3, 4
+F: Tolker forvirringen som demens og leter ikke etter utløsende årsak.
+F: Glemmer urinretensjon som årsak til delirium.
+
+@topic infeksjon
+## - | QZ case 3
+ID: x-infeksjon-5ad63ac
+X: Arne (71) har diabetes type 2 og røyker. Han blir innlagt med hoste og er tydelig redusert. Du måler RF 28, SpO2 91 %, puls 118, BT 108/68 og temperatur 39,4, og han er sløv. Hvordan tolker du dette, og hva gjør du?
+P: Alvorlig infeksjon, sannsynlig pneumoni, med fare for sepsis: høy respirasjonsfrekvens, lav metning, takykardi og endret bevissthet (qSOFA ≥ 2, høy NEWS).
+P: Varsle lege straks, gi oksygen etter målmetning og leie pasienten med hevet hodeende.
+P: Ta blodkulturer, ekspektorat og urin før antibiotika, men uten å forsinke behandlingen; legg venekanyle og gi væske etter ordinasjon.
+P: Gi antibiotika raskt når det er ordinert (f.eks. penicillin og gentamicin): sjekk allergi, følg nyrefunksjon og gentamicin-konsentrasjon.
+P: Overvåk vitale tegn, bevissthet, diurese og blodsukker tett; forebygg helsetjenesteassosierte infeksjoner med mobilisering, pusteøvelser og at urinkateteret fjernes så snart som mulig.
+K: 1, 2, 3, 4
+F: Utsetter antibiotika for å vente på prøvesvar.
+F: Glemmer å varsle lege straks ved tegn på sepsis.
+
+@topic infeksjon
+## - | QZ spm. 17; QZ spm. 18
+X: Beskriv smittekjedens seks ledd, og gi minst ett smitteverntiltak som bryter hvert ledd.
+P: Smittestoff (mikroben): rask diagnostikk og riktig behandling.
+P: Smittekilde/smittebærer: isolering, behandling, renhold og desinfeksjon.
+P: Utgangsport: hostehygiene, tildekking av sår, riktig håndtering av kroppsvæsker.
+P: Smittemåte (kontakt, dråpe, luft, blod): håndhygiene, hansker, frakk, munnbind og åndedrettsvern.
+P: Inngangsport: aseptisk teknikk ved kateter, sår og inngrep, og intakt hud og slimhinner.
+P: Mottakelig vert: vaksinasjon, god ernæring, mobilisering og behandling av grunnsykdom.
+K: 1, 2, 3, 4, 5, 6
+F: Mangler ett eller flere ledd.
+F: Nevner leddene uten et tiltak som bryter hvert av dem.
+
+@topic patologi
+## - | PS oppg. 3
+ID: x-patologi-3c81c6e
+X: Hva skjer i vevet ved en akutt betennelse? Forklar hva som kan utløse den, hvilke tegn den gir, og hvilken nytte kroppen har av den.
+P: Årsaker: infeksjon, vevsskade (traume, brannskade, iskemi), fremmedlegemer, kjemikalier og immunreaksjoner.
+P: Karreaksjon: utvidede blodårer og økt gjennomtrengelighet gir rødme, varme og hevelse (eksudat).
+P: Cellereaksjon: nøytrofile granulocytter vandrer ut av blodårene, trekkes mot skadestedet og fagocytterer.
+P: Kardinaltegn: rødme, varme, hevelse, smerte og nedsatt funksjon.
+P: Nytte: fortynner og uskadeliggjør skadelige stoffer, avgrenser skaden, fjerner dødt vev og starter reparasjon.
+K: 1, 2, 3, 4, 5
+F: Forklarer ikke karreaksjonen bak kardinaltegnene.
+F: Beskriver bare betennelse som skadelig og glemmer nytteeffekten.
+
+@topic patologi
+## - | PS oppg. 3
+X: Hvilke faktorer hemmer sårheling, og hvorfor?
+P: Dårlig blodforsyning (aterosklerose, røyking, diabetes) gir for lite oksygen og næring til vevet.
+P: Infeksjon og fremmedlegemer holder betennelsen ved like.
+P: Underernæring, særlig mangel på protein, vitamin C og sink, svekker dannelsen av nytt vev.
+P: Høy alder, kortison og cellegift demper betennelse og celledeling.
+P: Ødem, trykk og bevegelse i såret skader nytt vev.
+K: 1, 2, 3, 4
+F: Lister faktorer uten å forklare hvorfor de hemmer tilhelingen.
+F: Glemmer røyking og diabetes, som gir dårlig blodforsyning.
+
+@topic patologi
+## - | PS oppg. 5; FV del 2
+X: Forklar autosomalt dominant, autosomalt recessiv og X-bundet recessiv arvegang, og gi eksempler på sykdommer.
+P: Autosomalt dominant: ett sykt gen er nok, begge kjønn rammes, 50 % risiko for hvert barn. Eksempler: Huntingtons sykdom, familiær hyperkolesterolemi, von Willebrands sykdom.
+P: Autosomalt recessiv: begge gener må være syke, foreldrene er oftest friske bærere, 25 % risiko når begge er bærere. Eksempler: cystisk fibrose, fenylketonuri, sigdcelleanemi.
+P: X-bundet recessiv: gutter med ett sykt X-kromosom blir syke, mødre er oftest friske bærere. Eksempler: hemofili A og B, Duchennes muskeldystrofi.
+P: Kromosomfeil er noe annet: endret antall eller struktur av kromosomer, for eksempel trisomi 21 (Downs syndrom).
+K: 1, 2, 3
+F: Bytter om risikoen: 50 % ved dominant, 25 % ved recessiv når begge foreldre er bærere.
+F: Blander arvegang med kromosomfeil som trisomi 21.
+
+@topic barn
+## - | FV del 2
+X: Sammenlign glomerulonefritt og nefrotisk syndrom hos barn: funn, årsak og behandling.
+P: Glomerulonefritt: ofte 1–3 uker etter streptokokkinfeksjon; blod i urinen (rosa eller brun urin), noe protein, ødem rundt øyne og ankler og ofte høyt blodtrykk.
+P: Behandling av glomerulonefritt: vanligvis vente og se, saltfattig kost, væskerestriksjon og behandling av høyt blodtrykk.
+P: Nefrotisk syndrom: stor proteinuri (stiks ≥ 3+), lavt albumin (< 25 g/l) og uttalte ødemer, også økt bukomfang.
+P: Årsak til nefrotisk syndrom er oftest «minimal change» (ca. 90 %); behandlingen er prednisolon i fire uker og saltfattig kost.
+K: 1, 3, 4
+F: Bytter om funnene: blod i urinen og høyt blodtrykk ved glomerulonefritt, stor proteinuri og lavt albumin ved nefrotisk syndrom.
+F: Glemmer koblingen til en nylig streptokokkinfeksjon.
+
+@topic barn
+## - | FV del 2; SP tema 2
+X: Urinveisinfeksjon hos små barn: Når skal det tas urinprøve, hvordan tas den, og hvilke funn tyder på UVI?
+P: Urinprøve tas ved feber uten kjent fokus, gjentatte feberepisoder uten luftveissymptomer og ved mistanke om nyresykdom, metabolsk sykdom eller diabetes.
+P: Ren midtstrømsprøve, gjerne med Quick-Wee hos spedbarn; posestiks kan utelukke UVI («negativ er negativ»), men ikke påvise den. Kateter eller blærepunksjon ved behov.
+P: Stiks: leukocytter ≥ 1+ mulig og ≥ 3+ sannsynlig UVI; positiv nitritt gjør UVI svært sannsynlig. Dyrkning av en god prøve gir sikker diagnose.
+P: Spedbarn kan mangle feber og ha oppkast, mistrivsel, irritabilitet og sepsis; større barn med pyelonefritt har oftest feber over 38,5 °C.
+P: Ultralyd av urinveiene ved gjentatte eller alvorlige infeksjoner (sepsis, sykehusinnleggelse).
+K: 1, 2, 3
+F: Tror positiv posestiks bekrefter UVI – den kan bare utelukke.
+F: Glemmer at spedbarn ofte mangler feber og har uspesifikke symptomer.
+
+@topic geriatri
+## eldre; delirium | SP tema 8
+ID: x-geriatri-ac82dfa
+X: Du blir sendt hjem til Ruth (86), som får legemidlene sine i dosett. Hun ligger på gulvet, svarer når du snakker til henne, men er forvirret og husker ikke hva som skjedde. Hvordan undersøker og vurderer du henne, og hva gjør du videre?
+P: Vurder ABCDE og vitale tegn (NEWS), blodsukker og temperatur (nedkjøling).
+P: Se etter skader før hun flyttes: hoftebrudd (forkortet og utoverrotert bein), hodeskade, smerter.
+P: Vurder liggetid: trykksår, dehydrering og muskelnedbrytning (rabdomyolyse).
+P: Akutt forvirring er akutt funksjonssvikt eller delirium: tenk infeksjon, hjerneslag, hypoglykemi, legemidler og dehydrering.
+P: Kontakt legevakt eller AMK etter funn, hold henne varm, informer pårørende og dokumenter observasjoner og tiltak.
+K: 1, 2, 3, 4, 5
+F: Flytter pasienten før skader er vurdert.
+F: Tolker forvirringen som kjent demens uten å lete etter en akutt årsak.
+
+@topic vaeske
+## vaeskebalanse; kalium | SP tema 1
+ID: x-vaeske-4f135b3
+X: Du kommer til en pasient som har kastet opp i flere dager. Blodtrykket er lavt og pulsen rask. Hvilken væske- og elektrolyttforstyrrelse tenker du på, hva vil du ta prøver av, og hva starter du med?
+P: Hypovolemi på grunn av væske- og salttap (dehydrering), ofte med metabolsk alkalose ved mye oppkast.
+P: Prøver: natrium, kalium, klorid, kreatinin, glukose og eventuelt blodgass.
+P: Første behandling: intravenøs isoton krystalloid (Ringer-acetat eller NaCl 9 mg/ml) og korrigering av kalium.
+P: Overvåk blodtrykk, puls, urinproduksjon og bevissthet, og behandle årsaken til oppkastet.
+K: 1, 2, 3
+F: Gir glukose 5 % som volumerstatning – den fordeles i hele kroppen og hever blodvolumet lite.
+F: Glemmer kalium – langvarig oppkast gir lavt kalium.

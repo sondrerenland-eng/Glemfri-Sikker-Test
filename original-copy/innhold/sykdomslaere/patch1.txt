@@ -1,0 +1,467 @@
+## Hvilket kjennetegn skiller en malign svulst
+D: Den er omgitt av en tydelig kapsel og vokser langsomt og avgrenset
+D: Cellene ligner normale celler, har lite atypi og få celledelinger
+D: Den gir alltid tidlige symptomer fordi den trykker på nerver
+
+## Hva beskriver TNM-klassifikasjonen
+A: Svulstens utbredelse, spredning til lymfeknuter og fjernmetastaser
+D: Hvor differensierte og atypiske kreftcellene er under mikroskopet
+D: Hvilken vevstype svulsten kommer fra, for eksempel epitel eller bindevev
+D: Hvor raskt svulsten vokser, målt i millimeter per måned
+
+## Hvilken kombinasjon av risikofaktor og kreftform
+D: Asbest og føflekkreft (malignt melanom)
+D: UV-stråling og primær leverkreft
+D: Hepatitt B-infeksjon og lungekreft
+
+## Hvordan oppstår kreft på cellenivå?
+A: Flere mutasjoner aktiverer onkogener og slår ut tumorsuppressorgener
+D: Én enkelt mutasjon i én celle er alltid nok til å gi kreft
+D: Cellene mister evnen til å dele seg og samles i klumper
+D: Immunforsvaret angriper friske celler så de blir ondartede
+
+## Hva skjer med cellen ved nekrose?
+A: Den sveller, membranen brister og innholdet lekker ut og gir betennelse
+D: Den skrumper kontrollert, pakkes i små legemer og fjernes uten betennelse
+D: Den deler seg raskere enn normalt og danner en godartet svulst
+D: Den omdannes gradvis til en annen, mer robust celletype
+
+## Hva skiller apoptose fra nekrose?
+A: Apoptose er kontrollert celledød uten betennelse, nekrose gir betennelse
+D: Apoptose skyldes alltid ytre skade, mens nekrose er programmert
+D: Nekrose rammer bare enkeltceller, apoptose store vevsområder
+D: Apoptose gir kraftig betennelse fordi cellene sprekker
+
+## Hva er metaplasi?
+D: At antall celler i et vev øker, for eksempel i prostata
+D: At hver celle blir større fordi belastningen øker
+D: At atypiske celler vokser ukontrollert og invaderer vevet
+
+## Hva er et eksempel på hyperplasi?
+A: Forstørret prostata hos eldre menn
+D: Muskelsvinn i et ben som har vært i gips
+D: Plateepitel i bronkiene hos røykere
+D: Arrvev i hjertet etter et infarkt
+
+## Hva er atrofi?
+A: At et vev eller organ skrumper fordi cellene blir mindre eller færre
+D: At cellene blir større fordi belastningen på vevet øker
+D: At én moden celletype erstattes av en annen celletype
+D: At atypiske celler vokser ukontrollert og danner en svulst
+
+## Hva er dysplasi?
+A: Atypiske celler og forstyrret vevsarkitektur, mulig forstadium til kreft
+D: En godartet svulst som er omgitt av en tydelig kapsel
+D: Svinn av vev og muskler på grunn av inaktivitet
+D: Normal tilpasning der cellene blir større ved økt belastning
+
+## Hvilke er de klassiske tegnene på akutt betennelse?
+D: Feber, kvalme, blekhet, kaldsvette og lavt blodtrykk
+D: Kløe, vabler, hoste og tetthet i brystet
+D: Kramper, nakkestivhet, lysskyhet og hodepine
+
+## Hvilke celler preger en kronisk betennelse?
+D: Nesten bare nøytrofile granulocytter
+D: Røde blodceller, blodplater og fibrin
+D: Osteoblaster, osteoklaster og kondrocytter
+
+## Hva er CRP?
+A: Et akuttfaseprotein fra leveren som stiger ved betennelse og infeksjon
+D: Et enzym som lekker ut fra skadet hjertemuskel ved infarkt
+D: Et hormon fra nyrene som øker blodtrykket ved lavt volum
+D: Et antistoff som dannes mot virus de første dagene
+
+## Hvordan oppstår feber?
+A: Betennelsesstoffer hever settpunktet for temperatur i hypothalamus
+D: Huden og musklene produserer mer varme når de er infisert
+D: Bakteriene produserer selv varme som spres med blodet
+D: Svettekjertlene slutter å fungere når man er infisert
+
+## Hva skiller primær fra sekundær sårtilheling?
+A: Ved sekundær tilheling må såret fylles opp med granulasjonsvev
+D: Ved primær tilheling er det alltid infeksjon i såret
+D: Ved sekundær tilheling blir arret mindre enn ved primær
+D: Primær tilheling skjer bare hos barn og unge voksne
+
+## Hva er forskjellen på insidens og prevalens?
+A: Insidens: nye tilfeller i en periode. Prevalens: alle som har sykdommen nå
+D: Insidens: alle som har sykdommen nå. Prevalens: nye tilfeller per år
+D: Insidens og prevalens er to navn på det samme målet
+D: Prevalens: antall som dør av sykdommen i løpet av ett år
+
+## En sykdom med kort varighet, som forkjølelse
+A: høy insidens, men lav prevalens
+D: lav insidens, men høy prevalens
+D: lik insidens og prevalens hele året
+D: prevalens som alltid er høyere enn insidensen
+
+## Hva betyr etiologi og patogenese?
+A: Etiologi er årsaken; patogenese er hvordan sykdommen utvikler seg
+D: Etiologi er symptomene; patogenese er behandlingen som gis
+D: Etiologi er sykdomsforløpet; patogenese er prognosen
+D: Begge ordene betyr det samme som diagnose
+
+## Hva betyr det at en sykdom er multifaktoriell?
+D: Den skyldes alltid én enkelt genfeil som arves dominant
+D: Den smitter fra flere personer samtidig, for eksempel i familier
+D: Den rammer flere organer samtidig, for eksempel ved sepsis
+
+## Hva er forskjellen på symptom og tegn?
+A: Symptom: det pasienten selv kjenner. Tegn: det andre kan se eller måle
+D: Symptom: det som kan måles. Tegn: det pasienten selv kjenner
+D: Symptomer finnes bare ved kroniske sykdommer, tegn ved akutte
+D: Det er ingen forskjell, ordene brukes om hverandre
+
+## Hva kjennetegner det ervervede immunforsvaret?
+D: Det reagerer i løpet av sekunder, men er helt uspesifikt
+D: Det består av hud, slimhinner, magesyre og komplement
+D: Det mangler hukommelse og må lære på nytt ved hver infeksjon
+
+## Hvilke celler står for den humorale
+D: Cytotoksiske T-celler (CD8+), som dreper
+D: Nøytrofile granulocytter, som fagocyterer
+D: NK-celler, som angriper virusinfiserte celler
+
+## Hva skjer ved en type I-hypersensitivitetsreaksjon
+D: IgG-antistoffer binder seg til kroppens egne røde blodceller
+D: Immunkomplekser avleires i små kar i nyrer og ledd
+D: Sensibiliserte T-celler gir en forsinket reaksjon etter 2–3 døgn
+
+## Hva er en viktig forskjell mellom bakterier og virus?
+A: Bakterier formerer seg selv; virus trenger en vertscelle for å formere seg
+D: Virus er større enn bakterier og kan ses i vanlig mikroskop
+D: Både bakterier og virus kan behandles effektivt med antibiotika
+D: Virus har eget stoffskifte og cellevegg som antibiotika angriper
+
+## Hvorfor skal ikke en vanlig forkjølelse behandles
+D: Antibiotika virker for sterkt mot virus og skader slimhinnene
+D: Forkjølelse skyldes sopp, som antibiotika ikke virker på
+D: Antibiotika er ikke godkjent for bruk mot luftveisplager
+
+## Hvilken komplikasjon kan følge en ubehandlet streptokokkinfeksjon
+A: Revmatisk feber eller glomerulonefritt
+D: Diabetes type 2 og høyt kolesterol i blodet
+D: Multippel sklerose eller myasthenia gravis
+D: Parkinsons sykdom eller Alzheimers sykdom
+
+## Hvilken bakterie er den vanligste årsaken til lungebetennelse
+D: Escherichia coli (tarmbakterie)
+D: Clostridioides difficile (sporedanner)
+D: Neisseria meningitidis (meningokokker)
+
+## Hvordan gjør β-laktamase bakterier resistente?
+D: Det pumper antibiotika aktivt ut av bakterien gjennom membranen
+D: Det endrer bakteriens ribosomer så antibiotika ikke binder
+D: Det gjør cellemembranen tett slik at ingen stoffer slipper inn
+
+## Hva er en effluxpumpe?
+D: Et enzym som bryter ned penicillin før det når målet sitt
+D: En pumpe som henter næring inn i bakterien fra omgivelsene
+D: Et antistoff som binder bakterier og merker dem for fagocytose
+
+## Hva er MRSA?
+A: Staphylococcus aureus som er resistent mot meticillin og andre β-laktamer
+D: En virusvariant av influensa som ikke svarer på vaksine
+D: En gruppe A-streptokokk som gir halsbetennelse og skarlagensfeber
+D: En sopp som vokser på huden hos pasienter på sykehus
+
+## Hva betyr det at en bakterie er ESBL-produserende?
+A: Den lager enzymer som bryter ned penicilliner og cefalosporiner
+D: Den er resistent mot alle vanlige desinfeksjonsmidler
+D: Den lager toksiner som gir alvorlig, blodig diaré
+D: Den mangler cellevegg og påvirkes derfor ikke av penicillin
+
+## Hva skiller en abscess fra cellulitt?
+A: Abscess er en avgrenset pussansamling; cellulitt er en diffus infeksjon i huden
+D: Cellulitt skyldes alltid virus, mens abscesser alltid skyldes sopp
+D: Abscess behandles bare med antibiotika, cellulitt bare med drenasje
+D: Cellulitt er en betennelse i fettvevet uten at det er infeksjon
+
+## Hva er den viktigste behandlingen av en abscess?
+D: Kalde omslag og hvile til den går over
+D: Antivirale midler i en til to uker
+D: Antihistamin og steroidkrem på huden
+
+## Hva er en opportunistisk infeksjon?
+A: En infeksjon som sjelden rammer friske, men gir sykdom ved svekket immunforsvar
+D: En infeksjon som bare kan smitte via blod og sprøyter
+D: En infeksjon som alltid oppstår etter innleggelse på sykehus
+D: En infeksjon som bare rammer små barn med umodent immunforsvar
+
+## Hvilken pasient er mest utsatt for opportunistiske
+D: En frisk 25-åring som trener mye og sover lite
+D: En gravid kvinne med et normalt og ukomplisert svangerskap
+D: En pasient med velregulert høyt blodtrykk på ACE-hemmer
+
+## Hva er sepsis?
+A: Livstruende organsvikt forårsaket av kroppens respons på en infeksjon
+D: Bakterier i blodet hos en pasient uten noen symptomer
+D: En lokal infeksjon i huden med rødme, varme og hevelse
+D: En allergisk reaksjon på antibiotika med utslett og feber
+
+## Hvorfor kan infeksjon med gramnegative bakterier
+A: Celleveggen inneholder endotoksin som utløser en kraftig betennelsesreaksjon
+D: Gramnegative bakterier er alltid resistente mot alle antibiotika
+D: Gramnegative bakterier kan bare formere seg inne i blodbanen
+D: Gramnegative bakterier produserer store mengder histamin
+
+## Hvilken beskrivelse av smitteveier er riktig?
+A: Norovirus smitter fekalt-oralt; hepatitt B via blod og seksuell kontakt
+D: Tuberkulose smitter via mat; HIV smitter via hoste og nysing
+D: Influensa smitter først og fremst via blodoverføring
+D: Hepatitt A smitter via blod; norovirus via myggstikk
+
+## Hva er typisk for infeksjon med Clostridioides difficile?
+A: Diaré etter antibiotikabruk, med sporer som tåler sprit
+D: Lungebetennelse hos unge, som smitter med dråper og hoste
+D: Urinveisinfeksjon hos kvinner, oftest etter samleie
+D: Halsbetennelse med høy feber og belegg på mandlene
+
+## Hva er normalfloraens viktigste funksjon?
+A: Den beskytter mot farlige mikrober ved å konkurrere om plass og næring
+D: Den produserer antistoffer som beskytter slimhinnene
+D: Den gir alltid sykdom når immunforsvaret er normalt
+D: Den finnes bare i tarmen og bryter ned maten der
+
+## Hva kjennetegner tuberkulose?
+A: Luftsmitte, granulomer og langvarig behandling med flere antibiotika
+D: Rask virusinfeksjon som går over av seg selv på en uke
+D: Smitte via mat, og behandling med én kort antibiotikakur
+D: En autoimmun lungesykdom som behandles med kortison
+
+## Hvilket utsagn om hepatitt er riktig?
+A: Hepatitt B og C kan bli kroniske og gi cirrhose og leverkreft
+D: Hepatitt A blir oftest kronisk og gir levercirrhose etter få år
+D: Hepatitt C smitter først og fremst via mat og vann
+D: Det finnes ingen vaksine mot hepatitt B i Norge
+
+## Hvorfor gir vaksiner beskyttelse?
+D: De dreper virus og bakterier direkte i blodet
+D: De virker som antibiotika og hindrer at bakterier formerer seg
+D: De gir antistoffer som varer livet ut fra første dag
+
+## Hva er forskjellen på aktiv og passiv immunisering?
+A: Aktiv: kroppen lager selv antistoffer. Passiv: man får ferdige antistoffer
+D: Passiv immunisering gir livslang beskyttelse, aktiv bare noen uker
+D: Aktiv immunisering virker umiddelbart, passiv først etter uker
+D: Det er ingen forskjell, begge gir immunologisk hukommelse
+
+## Hvem får lettest soppinfeksjon med Candida
+A: Pasienter på antibiotika eller inhalasjonssteroider, og immunsvekkede
+D: Friske unge idrettsutøvere som trener og svetter mye hver dag
+D: Pasienter med høyt blodtrykk som bruker ACE-hemmer daglig
+D: Pasienter med nyrestein som drikker lite vann
+
+## Hva utløser frigjøring av renin fra nyrene?
+D: Høyt blodtrykk og økt gjennomblødning av nyrene
+D: Høyt natrium i blodet etter et saltrikt måltid
+D: Høyt blodsukker etter et karbohydratrikt måltid
+
+## Hva er effekten av natriuretiske peptider
+D: De øker reabsorpsjonen av natrium og vann i nyrene
+D: De stimulerer frigjøring av ADH fra hypofysen
+D: De gir vasokonstriksjon og øker blodtrykket
+
+## Hva er diabetes insipidus?
+A: Mangel på ADH eller manglende ADH-virkning, som gir mye fortynnet urin
+D: Høyt blodsukker på grunn av insulinresistens i musklene
+D: Autoimmun ødeleggelse av de insulinproduserende betacellene
+D: For mye ADH, som gir væskeretensjon og lavt natrium
+
+## Hvordan skiller diabetes insipidus seg fra diabetes mellitus?
+A: Ved diabetes insipidus er blodsukkeret normalt og urinen sukkerfri
+D: Begge skyldes mangel på insulin, men insipidus er en mildere form
+D: Diabetes insipidus gir alltid ketoacidose og høyt blodsukker
+D: Diabetes mellitus gir fortynnet urin helt uten sukker
+
+## Hva er SIADH, og hva fører det til?
+D: For lite ADH, som gir store mengder fortynnet urin
+D: For mye aldosteron, som gir høyt blodtrykk og lavt kalium
+D: For lite insulin, som gir høyt blodsukker og tørste
+
+## Hva er typiske symptomer ved uttalt, akutt hyponatremi?
+A: Kvalme, hodepine, forvirring og i alvorlige tilfeller kramper
+D: Høyt blodtrykk, neseblødning og rødme i ansiktet
+D: Utslett, kløe og høy feber som kommer og går i anfall
+D: Muskelkramper i leggene om natten som eneste symptom
+
+## Hvorfor kan alvorlig diaré gi metabolsk acidose?
+D: Man mister mye saltsyre fra magesekken med diaréen
+D: Diaré gir hypoventilering og opphopning av CO2
+D: Diaré øker utskillelsen av CO2 gjennom lungene
+
+## Hvorfor gir sjokk og hjertestans metabolsk acidose?
+A: For lite oksygen gir anaerob metabolisme og opphopning av laktat
+D: Leveren produserer for mye bikarbonat når blodtrykket faller
+D: Nyrene skiller ut for mye syre når blodtrykket faller
+D: Kroppen mister store mengder bikarbonat i kaldsvetten
+
+## Hva er hovedprinsippet i behandlingen av metabolsk acidose?
+A: Behandle årsaken, for eksempel insulin og væske ved ketoacidose
+D: Alltid gi natriumbikarbonat intravenøst før noe annet
+D: La pasienten puste i en pose for å holde på CO2
+D: Gi vanndrivende for å skille ut syren gjennom nyrene
+
+## En pasient med panikkanfall hyperventilerer
+A: Respiratorisk alkalose gir mindre fritt kalsium og økt nerveirritabilitet
+D: Respiratorisk acidose gir høyt kalium og økt nerveirritabilitet
+D: Metabolsk acidose gir lavt blodsukker og prikking i huden
+D: For mye oksygen i hjernen irriterer nervene i ansiktet
+
+## Hva er den vanligste årsaken til hyperkalemi?
+D: Slyngediuretika, fordi de holder tilbake kalium
+D: Gjentatte oppkast, fordi magesaften er kaliumfattig
+D: Insulinbehandling, fordi insulin flytter kalium ut
+
+## Hvorfor er alvorlig hyperkalemi livstruende?
+D: Den gir alltid hjerneødem og kramper i løpet av timer
+D: Den gir massiv blødning fordi blodet ikke koagulerer
+D: Den gir akutt leversvikt og gulsott i løpet av få dager
+
+## Hva inngår i akuttbehandlingen av alvorlig hyperkalemi?
+A: Kalsium intravenøst for å beskytte hjertet, og insulin med glukose
+D: Kaliumtilskudd intravenøst for å stabilisere membranene
+D: Tiaziddiuretika som eneste behandling i første omgang
+D: ACE-hemmer for å senke aldosteron og øke utskillelsen
+
+## Hva er den hyppigste årsaken til hypokalemi?
+A: Vanndrivende (tiazider og slyngediuretika)
+D: Nyresvikt med redusert kaliumutskillelse
+D: Behandling med ACE-hemmer eller ARB
+D: Metabolsk acidose ved ketoacidose
+
+## Hvilke symptomer er typiske ved hypokalemi?
+A: Muskelsvakhet, lammelser, respirasjonssvikt og hjertearytmier
+D: Tetani og prikking rundt munnen som eneste symptom
+D: Stor urinmengde med sukker i urinen og tørste
+D: Kløende utslett og hevelse i lepper og ansikt
+
+## Hvordan påvirker insulin kalium i blodet?
+D: Insulin øker utskillelsen av kalium i svette og urin
+D: Insulin flytter kalium ut av cellene og øker plasma-kalium
+D: Insulin har ingen effekt på kalium, bare på glukose
+
+## Hvilken type dehydrering får en pasient
+D: Rent vanntap uten salttap, med økt natrium i blodet
+D: Økt ekstracellulært volum, med ødemer i bena
+D: Bare tap av intracellulær væske, mens blodvolumet er normalt
+
+## Hva er felles for alle typer sjokk?
+A: For lite blodgjennomstrømning og oksygen til vevet
+D: Alltid høy puls og høyt blodtrykk i starten
+D: Alltid en blødning, enten ytre eller indre
+D: Alltid høy feber og tegn på infeksjon
+
+## Hvilke tilstander gir obstruktivt sjokk?
+D: Sepsis, anafylaksi og ryggmargsskade
+D: Blødning, brannskade og dehydrering
+D: Hjerteinfarkt, arytmi og hjertemuskelbetennelse
+
+## Hvorfor har en pasient i nevrogent sjokk
+A: Sympatikus faller bort, så takykardi og vasokonstriksjon uteblir
+D: Pasienten har for stort blodvolum etter væskebehandling
+D: Hjertet er skadet av traumet og slår derfor langsomt
+D: Pasienten har feber, som gir vasodilatasjon og varm hud
+
+## Hva skjer i kroppen ved anafylaktisk sjokk?
+A: Histamin gir vasodilatasjon, kapillærlekkasje og bronkospasme
+D: Hjertet slutter å pumpe effektivt på grunn av et infarkt
+D: Pasienten mister store mengder blod til bukhulen
+D: En blodpropp hindrer blodstrømmen gjennom lungene
+
+## Hvilken kompensasjonsmekanisme aktiveres først ved hypovolemi?
+A: Sympatikus: takykardi og vasokonstriksjon via baroreseptorene
+D: Økt produksjon av røde blodceller i beinmargen via EPO
+D: Økt tørste og drikkelyst, styrt fra osmoreseptorene i hypothalamus
+D: Økt frigjøring av ANP fra hjertets forkamre
+
+## Hvilke kliniske tegn passer med hypovolemi?
+A: Takykardi, kald og klam hud, forlenget kapillærfylning og lite urin
+D: Bradykardi, varm og tørr hud og stor urinproduksjon
+D: Høyt blodtrykk, utspilte halsvener og kraftig hodepine
+D: Ødemer i bena, vektøkning og knatrelyder over lungene
+
+## Hvilken mekanisme gir ødemer ved hjertesvikt?
+D: Redusert hydrostatisk trykk i kapillærene på grunn av lavt blodtrykk
+D: Økt albumin i blodet som trekker væske ut i vevet
+D: Økt lymfedrenasje som fører væske tilbake til vevet
+
+## Hvorfor kan leversvikt gi ødemer og ascites?
+D: Leveren skiller ut for mye natrium, så blodvolumet faller
+D: Leveren produserer for mye ADH, så kroppen holder på vann
+D: Leveren bryter ned røde blodceller, som lekker ut i vevet
+
+## Hvilke faktorer inngår i Virchows triade
+A: Karskade, endret blodstrøm (staser) og økt koagulabilitet
+D: Feber, takykardi og lavt blodtrykk ved alvorlig infeksjon
+D: Smerte, rødme, varme og hevelse i den ene leggen
+D: Oksygenmangel, høy CO2 og acidose i blodet
+
+## Hva er et infarkt?
+A: Vevsdød på grunn av stoppet blodtilførsel (iskemi)
+D: En betennelse i et organ forårsaket av bakterier
+D: En godartet svulst som utgår fra et blodkar
+D: En blødning i vevet etter et slag eller fall
+
+## Hva er riktig rekkefølge i stansingen av en blødning
+D: Fibrinolyse, karkontraksjon, koagulasjon med fibrin og til slutt plateplugg
+D: Koagulasjon med fibrin, karkontraksjon, plateplugg og til slutt fibrinolyse
+D: Blodplateplugg, fibrinolyse, karkontraksjon og til slutt koagulasjon
+
+## Hvordan skiller en arteriell blødning seg fra en venøs?
+A: Arteriell er pulserende og lysrød; venøs er jevn og mørkere rød
+D: Arteriell er jevn og mørkerød; venøs er pulserende og lysrød
+D: Arteriell blødning er alltid mindre enn venøs blødning
+D: Det er ingen forskjell i farge eller hvordan det blør
+
+## Hvorfor kan DIC gi både blodpropper og blødning samtidig?
+A: Koagulasjonen aktiveres overalt, og blodplater og faktorer brukes opp
+D: Leveren slutter å produsere fibrin, så propper løses opp
+D: Pasienten får alltid heparin, som både gir propp og blødning
+D: Blodplatene blir for mange og klumper seg, men virker ikke
+
+## Hvilke tilstander kan utløse DIC?
+D: Forkjølelse, influensa og lette virusinfeksjoner
+D: Hypotyreose, hypertensjon og høyt kolesterol
+D: Stabil angina, astma og ukomplisert KOLS
+
+## Hvilken type blødning er typisk ved trombocytopeni?
+A: Petekkier, blåmerker og slimhinneblødninger
+D: Isolerte, dype blødninger i store ledd
+D: Blødning bare etter store operasjoner
+D: Blod i urinen som eneste blødningstegn
+
+## Hva kjennetegner hemofili?
+A: Arvelig mangel på faktor VIII eller IX med blødninger i ledd og muskler
+D: For få blodplater på grunn av autoantistoffer mot plateoverflaten
+D: For mange røde blodceller som gjør blodet tyktflytende
+D: Mangel på vitamin B12 som gir blødning fra slimhinner
+
+## Hvordan påvirker anemi blodets evne
+A: Mindre hemoglobin gir mindre oksygen i blodet og til vevet
+D: Anemi gjør at hemoglobinet binder mer oksygen enn normalt
+D: Anemi påvirker bare transporten av CO2, ikke oksygen
+D: Anemi gir alltid lav oksygenmetning på pulsoksymeter
+
+## Hvordan ser de røde blodcellene ut ved jernmangelanemi?
+A: Små og blekfargede (mikrocytære)
+D: Store og mørkt fargede (makrocytære)
+D: Sigdformede og stive (sigdceller)
+D: Normale i størrelse, men for mange
+
+## Hva er riktig behandlingsprinsipp ved jernmangelanemi?
+A: Finne og behandle årsaken, og gi jerntilskudd
+D: Gi vitamin B12-injeksjoner hver tredje måned
+D: Gi blodfortynnende legemidler for å bedre sirkulasjonen
+D: Bare øke væskeinntaket til to liter per dag
+
+## Hva er typisk for perniciøs anemi?
+A: B12-mangel fordi magesekken mangler intrinsic factor (autoimmunt)
+D: Jernmangel etter langvarig blødning fra tarmen
+D: Arvelig feil i hemoglobinet som gir sigdformede celler
+D: Mangel på erytropoietin fra nyrene ved nyresvikt
+
+## Hvorfor får pasienter med akutt leukemi
+D: Leukemi gir alvorlig jernmangel og B12-mangel
+D: Milten bryter ned alle blodcellene raskere enn normalt
+D: Pasienten får for mange blodplater som tetter karene

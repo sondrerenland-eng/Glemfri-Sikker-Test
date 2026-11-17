@@ -1,0 +1,167 @@
+## blod-127cf1c
+V: I hvilken rekkefølge skjer trinnene når kroppen stopper en blødning?
+D+: Blodplateplugg, karkontraksjon, fibrinolyse og til slutt koagulasjon
+
+## blod-e228a47
+V: En gutt får store blødninger i kneleddet etter små støt. Hva er sannsynlig årsak?
+D+: Leukemi som har spredt seg til leddene
+
+## blod-f977c71
+V: Hva er årsaken til perniciøs anemi?
+D+: Folatmangel hos personer som spiser lite grønnsaker
+
+## blod-6bb940c
+V: Hvorfor blir en pasient med akutt leukemi blek, får infeksjoner og blåmerker?
+D+: Leukemicellene lager giftstoffer som ødelegger huden
+
+## blod-68e91a7
+V: Hva bør få deg til å tenke på lymfom?
+D+: Hovne, røde og varme ledd i hendene
+
+## blod-f557431
+V: Hvorfor er feber hos en pasient som får cellegift et hastetilfelle?
+D+: Fordi feber gjør at cellegiften må stoppes for godt
+
+## blod-25b9218
+V: Hvorfor får pasienter med hemolytisk anemi ofte gulsott?
+D+: Fordi leveren slutter å lage galle
+
+## blod-22bdde4
+V: Hva betyr polycytemi, og hva er faren?
+D+: For mye jern i leveren, med fare for cirrhose
+
+## blod-2f7aae6
+V: Hva skjer i blodet ved DIC?
+D+: Blodplatene klumper seg bare i lungene
+
+## blod-93874e5
+V: Hvilke årsaker kan gi beinmargssvikt?
+D+: Mye kaffe og lite søvn
+
+## blod-7aa6d8f
+V: Hvordan skiller akutt og kronisk leukemi seg fra hverandre?
+D+: Kronisk leukemi går alltid over til akutt leukemi etter ett år
+
+## blod-9464dec
+V: Hva kjennetegner myelomatose?
+D+: Mangel på blodplater og petekkier hos barn etter en virusinfeksjon
+
+## blod-f720b21
+V: Hvordan bør jerntabletter tas for at jernet skal tas best opp?
+D+: Sammen med kaffe til frokost
+
+## blod-4afa68e
+V: Hvorfor rammer hemofili nesten bare gutter?
+D+: Fordi testosteron hemmer koagulasjonen
+
+## blod-3425e7d
+V: Hva kjennetegner von Willebrands sykdom?
+D+: Mangel på vitamin K hos nyfødte
+
+## blod-5c7e52c
+V: Hvilken hormonbehandling bør en kvinne med arvelig økt blodproppfare unngå?
+D+: Kobberspiral
+
+## blod-71dbb57
+V: Hvilken gruppe gis rutinemessig vitamin K i Norge?
+D+: Alle som får antibiotika
+
+## hjerte-eea4c2e
+V: Hvorfor kalles LDL ofte det «farlige» og HDL det «gode» kolesterolet?
+D+: Fordi LDL bare finnes hos personer som spiser mye fett
+
+## hjerte-a5c6083
+V: Hvorfor blir en pasient med hjertesvikt mer tungpusten når hun ligger flatt?
+D+: Fordi hjertet slår raskere når man ligger
+
+## hjerte-c210408
+V: Hva kjennetegner atrieflimmer?
+D+: Helt regelmessig puls på over 150 med tydelige P-bølger
+
+## hjerte-d6fb72c
+V: Hvilke funn tyder på at et abdominalt aortaaneurisme har sprukket?
+D+: Brennende smerter ved vannlating
+
+## hjerte-e55174b
+V: Hvordan beskriver pasienten typisk smerten ved aortadisseksjon?
+D+: Stikkende smerte som bare kommer når man hoster
+
+## hjerte-b47d714
+V: Hva er typisk for røykebein (claudicatio intermittens)?
+D+: Smerter i leggen bare om morgenen, uavhengig av aktivitet
+
+## hjerte-bda9dc2
+V: Hvordan ser et ben med akutt tett arterie typisk ut?
+D+: Mørkerødt og varmt, med god puls i foten
+
+## hjerte-2da79c5
+V: Hvordan kjenner du igjen smerten ved perikarditt?
+D+: Smerte som bare kommer når man ligger på magen
+
+## hjerte-e9ac6d9
+V: Hvilke pasienter har høyest risiko for infeksjon på hjerteklaffene (endokarditt)?
+D+: Personer som nylig har hatt forkjølelse
+
+## hjerte-a4a62d6
+V: Hvilke funn bør gi mistanke om infeksiøs endokarditt?
+D+: Kortvarig feber i én dag etter en vaksine
+
+## hjerte-148db2f
+V: Hvordan beskriver en pasient med akutt perikarditt vanligvis smerten?
+D+: Brennende smerte i halsen som lindres av melk
+
+## hjerte-85c237f
+V: Hvorfor utløser kald luft lettere angina pectoris?
+D+: Fordi kulde gir lavere puls og lavere blodtrykk
+
+## hjerte-40e8f79
+V: Hvordan kan et hjerteinfarkt vise seg hos kvinner?
+D+: Med kløe og utslett på brystet
+
+## hjerte-d3897fa
+V: Hva gjør at et stort hjerteinfarkt kan gi lungeødem?
+D+: At lungene får for lite blod og trekker seg sammen
+
+## hjerte-f8437c1
+V: Hva er den største akutte faren de første timene etter et hjerteinfarkt?
+D+: Høyt blodsukker
+
+## hjerte-75bc3e9
+V: Hvilken operasjon gjøres når trange kransårer ikke kan blokkes ut?
+D+: Ballongutvidelse av aortaklaffen
+
+## hjerte-1b81906
+V: Hvorfor må ventrikkelflimmer behandles med støt så raskt som mulig?
+D+: Fordi pasienten ellers får farlig høyt blodtrykk
+
+## hjerte-71f28da
+V: Hvorfor får mange eldre en trang aortaklaff?
+D+: Høyt kolesterol i blodet gir alltid stenose
+
+## hjerte-7ba4e17
+V: Hva er de to hovedformene for klaffefeil?
+D+: Akutt og kronisk iskemi
+
+## hjerte-513271d
+V: Hva kjennetegner sekundær hypertensjon?
+D+: Den skyldes alltid for mye salt i kosten
+
+## hjerte-e4c0bd3
+V: Hva øker risikoen for at et barn fødes med hjertefeil?
+D+: At mor trener mye i svangerskapet
+
+## hjerte-8aaeae4
+V: Hvilket enkelt tiltak avslører best om en pasient med hjertesvikt samler på væske?
+D+: Måle temperaturen hver kveld
+
+## hjerte-10620e0
+V: En pasient med akutt lungeødem har høyt blodtrykk. Hvilken behandling er riktig?
+D+: Flatt leie og antibiotika
+
+## hjerte-4d6eb33
+V: Hva kjennetegner et abdominalt aortaaneurisme?
+D+: Det gir alltid en synlig, pulserende kul i lysken
+
+## hjerte-6c7fe8b
+V: Hvorfor skal en pasient som har tatt Viagra, ikke få nitroglyserin?
+D+: Fordi nitroglyserin da gir svært høy puls og blodtrykk

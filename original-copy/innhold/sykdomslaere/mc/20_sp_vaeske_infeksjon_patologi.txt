@@ -1,0 +1,400 @@
+@topic vaeske
+## vaeskebalanse | SP tema 1 | -
+Q: Hva skiller osmose fra diffusjon?
+V: Hvordan beveger vann seg ved osmose?
+A: Ved osmose flytter vann seg mot siden med flest oppløste partikler
+D: Ved osmose flytter oppløste stoffer seg aktivt mot høy konsentrasjon
+D: Ved diffusjon flytter vann seg gjennom ionekanaler ved hjelp av ATP
+D: Ved diffusjon flytter stoffer seg fra lav mot høy konsentrasjon
+D: Mot den siden som har færrest oppløste partikler
+E: Ved diffusjon sprer oppløste stoffer seg fra der det er mye til der det er lite, som en dråpe saft i et glass vann. Ved osmose er det vannet som flytter seg gjennom en membran, mot siden med flest oppløste partikler.
+H: Diffusjon = stoffet flytter seg. Osmose = vannet flytter seg.
+M: Osmose er passiv bevegelse av vann over en semipermeabel membran mot høyere osmolalitet. Diffusjon er passiv bevegelse av oppløste stoffer fra høy mot lav konsentrasjon.
+
+## vaeskebalanse | SP tema 1 | -
+Q: Hva kjennetegner en isoton infusjonsvæske, for eksempel NaCl 9 mg/ml?
+V: Hvorfor kalles NaCl 9 mg/ml en isoton væske?
+A: Den har omtrent samme osmolalitet som plasma, så cellene verken krymper eller sveller
+D: Den har lavere osmolalitet enn plasma og trekker derfor vann inn i cellene, så de sveller opp
+D: Den har høyere osmolalitet enn plasma og trekker vann ut av cellene
+D: Den inneholder glukose som gir energi uten å påvirke væskebalansen
+D: Fordi den trekker vann ut av cellene og inn i blodet
+E: Isoton betyr samme konsentrasjon som blodet. Da trekker væsken verken vann ut av eller inn i cellene. NaCl 9 mg/ml og Ringer-acetat blir derfor værende i blodbanen og vevet rundt.
+H: Isoton = samme som plasma, cellene påvirkes ikke.
+M: Isotone krystalloider (NaCl 9 mg/ml, Ringer-acetat) blir værende ekstracellulært og fyller opp blodbanen. Glukose 50 mg/ml blir i praksis «fritt vann» når glukosen er forbrent og fordeler seg i alle væskerom.
+
+## vaeskebalanse | SP tema 1; QZ case 1 | -
+Q: En pasient har kastet opp i et døgn og har lavt blodtrykk og høy puls. Hva er riktig første behandling?
+V: Hva gir du først til en pasient med lavt blodtrykk og høy puls etter et døgn med oppkast?
+A: Intravenøs isoton krystalloid, for eksempel Ringer-acetat
+D: Glukose 50 mg/ml intravenøst for å gi både væske og energi
+D: Furosemid for å få i gang urinproduksjonen raskt
+D: Rikelig med vann i små slurker før andre tiltak vurderes
+D: Albumin som første valg
+E: Pasienten har mistet væske, og blodbanen er for tom. En isoton krystalloid som Ringer-acetat fyller blodbanen raskest, fordi den blir værende utenfor cellene.
+H: Hypovolemi: gi isoton krystalloid som Ringer-acetat.
+M: Lavt blodtrykk og takykardi etter væsketap tyder på hypovolemi. Isoton krystalloid fyller blodbanen best. Mål samtidig elektrolytter og nyrefunksjon, og følg blodtrykk, puls og diurese.
+
+## kalium; vaeskebalanse | SP tema 1 | -
+Q: Hvilke blodprøver er viktigst å ta hos en pasient med langvarig oppkast?
+V: Hvilke blodprøver gir mest informasjon etter mange dager med oppkast?
+A: Natrium, kalium, klorid og kreatinin
+D: Jern, ferritin og vitamin B12
+D: Kalsium, fosfat og parathyreoideahormon
+D: Troponin, kreatinkinase og laktat
+D: CRP, leukocytter og senkning
+E: Oppkast tømmer kroppen for vann, natrium, kalium og saltsyre (klorid). Disse må måles, og kreatinin viser om nyrene har tatt skade av dehydreringen.
+H: Oppkast: mål natrium, kalium, klorid og kreatinin.
+
+## vaeskebalanse | SP tema 1 | -
+Q: En eldre pasient har drukket lite i mange dager og har høyt natrium i blodet. Hvilken type dehydrering er dette?
+V: En gammel dame har nesten ikke drukket på en uke, og natrium er 152 mmol/l. Hvilken type dehydrering har hun?
+A: Hyperton dehydrering, fordi det er tapt relativt mer vann enn salt
+D: Hypoton dehydrering, fordi det er tapt relativt mer salt enn vann gjennom urinen
+D: Isoton dehydrering, fordi vann og salt er tapt i samme forhold
+D: Overhydrering, fordi høyt natrium holder på vann i blodbanen
+D: Hypoton dehydrering, fordi det er tapt relativt mer vann enn salt
+E: Når en eldre drikker for lite, mister kroppen mer vann enn salt. Natrium i blodet blir da for høyt. Det kalles hyperton dehydrering, og cellene skrumper, særlig i hjernen.
+H: Drikker for lite → høyt natrium → hyperton dehydrering.
+M: Ved for lite vanninntak, feber og svetting tapes mest vann, og serum-natrium stiger. Cellene skrumper, noe som særlig rammer hjernen (forvirring). Eldre har svekket tørstefølelse.
+
+@topic infeksjon
+## infeksjon | QZ spm. 1 | -
+Q: Hva kalles kuleformede bakterier?
+V: Hva kalles bakterier som er runde?
+A: Kokker
+D: Staver
+D: Spiriller
+D: Spiroketer
+D: Vibrioner
+E: Kuleformede bakterier kalles kokker. Ligger de i kjeder, er det streptokokker, og i klaser er det stafylokokker.
+H: Kule = kokk. Kjede = strepto. Klase = stafylo.
+M: Kokker kan ligge i par (diplokokker), kjeder (streptokokker) eller klaser (stafylokokker). Stavformede bakterier kalles staver (basiller), spiralformede kalles spiriller eller spiroketer.
+
+## infeksjon | QZ spm. 2 | -
+ID: infeksjon-b6b6ac6
+Q: Er betennelse og infeksjon det samme? Hva skiller dem?
+V: Hvordan skiller infeksjon seg fra inflammasjon?
+A: Infeksjon er mikrober som formerer seg; inflammasjon er betennelsesreaksjonen, som også har andre årsaker
+D: Inflammasjon skyldes alltid bakterier, mens infeksjon alltid skyldes virus
+D: Infeksjon er den kroniske formen og inflammasjon den akutte formen av en og samme sykdomsprosess i vevet
+D: Ordene betyr det samme og brukes om hverandre i medisinsk språk
+D: Infeksjon gir aldri feber, inflammasjon gir alltid feber
+E: Infeksjon betyr at mikrober har trengt inn og formerer seg. Inflammasjon er kroppens betennelsesreaksjon, og den kan også komme uten mikrober, for eksempel etter et slag, en brannskade eller ved autoimmun sykdom.
+H: Infeksjon = mikrober. Inflammasjon = kroppens reaksjon.
+M: En infeksjon gir som regel inflammasjon, men inflammasjon kan også skyldes skade, brannskade, iskemi, fremmedlegemer eller autoimmune reaksjoner, uten mikrober.
+
+## - | QZ spm. 3 | -
+Q: Hva betyr virulens?
+V: Hva beskriver begrepet virulens?
+A: Hvor stor evne en mikrobe har til å gi sykdom
+D: At mikroben smitter gjennom luften
+D: At mikroben er motstandsdyktig mot antibiotika
+D: At mikroben tilhører kroppens normalflora
+D: Hvor lenge mikroben overlever på overflater
+E: Virulens sier hvor farlig en mikrobe er, altså hvor lett den gir sykdom og hvor alvorlig. En svært virulent bakterie kan gjøre friske folk alvorlig syke.
+H: Virulens = hvor sykdomsfremkallende mikroben er.
+M: Patogen betyr sykdomsfremkallende, virulens er graden av sykdomsfremkallende evne. Normalfloraen er mikrober som lever på og i oss uten å gi sykdom, og som beskytter mot fremmede mikrober.
+
+## - | QZ spm. 3 | -
+Q: Hva er petekkier?
+V: Hva kjennetegner petekkier?
+A: Små punktformede blødninger i huden som ikke blekner ved trykk
+D: Små blemmer fylt med puss rundt hårsekkene
+D: Kløende, hevede hvaler i huden som kommer og går i løpet av noen timer
+D: Små brune pigmentflekker etter solbrenthet
+D: Store blå flekker etter slag mot huden
+E: Petekkier er små røde eller lilla prikker i huden fra små blødninger. Fordi blodet ligger utenfor blodårene, forsvinner de ikke når du trykker. Sammen med feber kan det være meningokokksepsis.
+H: Petekkier blekner ikke ved trykk.
+M: Petekkier skyldes blødning fra små kar, ved lave blodplater, vaskulitt eller sepsis. Feber og petekkier skal gi mistanke om meningokokksykdom.
+
+## - | QZ spm. 3 | -
+Q: Hva betyr MIC når et laboratorium tester antibiotika mot en bakterie?
+V: Hva forteller MIC-verdien på et resistensskjema?
+A: Den laveste konsentrasjonen av antibiotikumet som hemmer veksten av bakterien
+D: Antall bakterier per milliliter urin eller blod i prøven
+D: Tiden det tar før bakterien deler seg og dobler antallet
+D: Den høyeste dosen av antibiotikumet som pasienten tåler uten å få alvorlige bivirkninger
+D: Hvor mange dager behandlingen bør vare
+E: MIC er den laveste konsentrasjonen av et antibiotikum som stopper veksten av bakterien. Lav MIC betyr at bakterien er følsom, høy MIC at den tåler mye og kan være resistent.
+H: MIC = minste konsentrasjon som stopper veksten.
+M: MIC (minste hemmende konsentrasjon) brukes til å vurdere om bakterien er følsom eller resistent, og dermed hvilket antibiotikum som vil virke.
+
+## - | QZ spm. 5 | -
+Q: Hvorfor er organtransplanterte mer utsatt for virusinfeksjoner og kreft enn andre?
+V: Hvorfor får pasienter med et transplantert organ lettere virusinfeksjoner og noen kreftformer?
+A: Immunsupprimerende legemidler svekker T-cellenes forsvar mot virusinfiserte celler og kreftceller
+D: Det transplanterte organet produserer stoffer som gjør virus mer smittsomme
+D: Operasjonen gjør at virus fra donor alltid spres til alle organer
+D: Antibiotika som gis rutinemessig etter operasjonen fjerner store deler av immunforsvaret i mange år
+D: Fordi det nye organet har sitt eget immunforsvar som angriper pasienten
+E: Transplanterte må bruke medisiner som demper immunforsvaret, så det nye organet ikke avstøtes. Men det er T-cellene som holder virus og kreftceller i sjakk, så risikoen for virusinfeksjoner og noen krefttyper øker.
+H: Dempede T-celler gir mer virus og kreft.
+M: Transplanterte må bruke immundempende legemidler livslangt for å hindre avstøtning. Cellemediert immunitet holder virus og kreftceller i sjakk, så risikoen for virusinfeksjoner og enkelte kreftformer (f.eks. hudkreft og lymfom) øker.
+
+## - | QZ spm. 6 | -
+ID: infeksjon-40d6515
+Q: Hvordan henger basale smitteverntiltak og isolering sammen?
+V: Når brukes basale smitteverntiltak, og når brukes isolering?
+A: Basale tiltak brukes overfor alle pasienter, mens isolering er et tillegg ved kjent eller mistenkt smitte
+D: Basale smitteverntiltak brukes på sykehus, mens isolering brukes i hjemmetjenesten og på sykehjem
+D: Isolering brukes overfor alle innlagte pasienter, mens basale smitteverntiltak brukes når smitte er påvist
+D: Basale smitteverntiltak er en mildere form for isolering, med færre krav til utstyr og rom
+D: Isolering brukes bare ved luftsmitte, og basale tiltak bare ved kontaktsmitte
+E: Basale smitteverntiltak, som håndhygiene og hostehygiene, bruker du hos alle pasienter, hele tiden. Isolering kommer i tillegg når en pasient har eller kan ha en smitte som må holdes inne.
+H: Basale tiltak: alltid og for alle. Isolering: i tillegg ved smitte.
+M: Basale smitteverntiltak er håndhygiene, hostehygiene, riktig bruk av hansker og frakk, renhold og avfallshåndtering. Isolering velges ut fra smittemåte: kontakt-, dråpe- eller luftsmitte.
+
+## - | QZ spm. 16 | -
+Q: Hva avgjør hvilket smitteregime (type isolering) en pasient skal ha?
+V: Hva legger man vekt på når man velger hvilken type isolering en smittet pasient skal ha?
+A: Smittemåten til mikroben, for eksempel kontakt-, dråpe- eller luftsmitte
+D: Hvor syk pasienten er, hvor høy feberen er og hvor høy CRP-verdien er ved innleggelse
+D: Pasientens alder og om pasienten har andre sykdommer
+D: Hvor lenge pasienten er forventet å bli liggende innlagt
+D: Hvilken avdeling pasienten ligger på
+E: Hvordan mikroben smitter, bestemmer beskyttelsen. Kontaktsmitte krever frakk og hansker, dråpesmitte krever i tillegg munnbind nær pasienten, og luftsmitte krever undertrykksrom og åndedrettsvern.
+H: Smittemåten bestemmer isoleringen.
+M: Kontaktsmitte (f.eks. MRSA, norovirus, C. difficile) krever enerom, frakk og hansker. Dråpesmitte (influensa) krever i tillegg munnbind nær pasienten. Luftsmitte (tuberkulose, meslinger) krever undertrykksrom og åndedrettsvern.
+
+## - | QZ spm. 7 | -
+ID: infeksjon-3bac354
+Q: Hva slags stoff er CRP, og hvilket organ lager det?
+V: Hvor lages CRP, og når stiger det?
+A: Et akuttfaseprotein som dannes i leveren ved betennelse og infeksjon
+D: Et antistoff som dannes i milten og lymfeknutene ved virusinfeksjoner
+D: Et hormon som skilles ut fra binyrene ved stress
+D: Et enzym som frigjøres fra hvite blodceller ved allergi
+D: Et protein fra nyrene som stiger ved dehydrering
+E: CRP lages i leveren når kroppen har en betennelse eller infeksjon, og stiger etter 6–12 timer. CRP viser at noe er galt, men ikke hva, så det må tolkes sammen med pasienten.
+H: CRP fra leveren viser betennelse, ikke årsaken.
+M: CRP begynner å stige 6–12 timer etter at betennelsen starter og topper etter 1–2 døgn. Svært høy CRP taler for bakteriell infeksjon, men CRP er uspesifikk og må tolkes sammen med klinikken.
+
+## - | QZ spm. 8 | -
+Q: Hva er tetanus (stivkrampe)?
+V: En bonde tråkker på en rusten spiker og får stive kjevemuskler og kramper en uke senere. Hva er dette?
+A: Kramper i musklene som skyldes toksin fra Clostridium tetani, ofte etter sår forurenset med jord
+D: En virusinfeksjon som overføres med flått og gir lammelser i ansiktet og i armer og bein
+D: En allergisk reaksjon på vaksiner som gir stive muskler i noen dager
+D: En bakteriell lungebetennelse hos spedbarn som gir krampaktige hosteanfall med kiking og oppkast
+D: Hjernehinnebetennelse som skyldes pneumokokker
+E: Stivkrampebakterien finnes i jord og kommer inn gjennom skitne sår. Den lager et giftstoff som gir stive, smertefulle kramper, først i kjeven. Vaksine beskytter, så sjekk vaksinestatus ved skitne sår.
+H: Skittent sår: sjekk stivkrampevaksinen.
+M: Bakteriesporer i jord kommer inn gjennom sår. Toksinet gir stivhet i kjeven (trismus) og smertefulle kramper. Vaksine i barnevaksinasjonsprogrammet og oppfrisking hvert tiende år beskytter. Ved skitne sår vurderes vaksine og immunglobulin.
+
+## - | QZ spm. 9; QZ spm. 10 | -
+Q: Hva betyr antibiotikastyring?
+V: Hva er målet med antibiotikastyring i helsetjenesten?
+A: Systematisk arbeid for riktig valg, dose og varighet av antibiotika, for å begrense resistens
+D: At bare infeksjonsleger har lov til å forskrive antibiotika på sykehus
+D: At alle pasienter med feber får bredspektret antibiotika med en gang for sikkerhets skyld, før prøvesvar
+D: At antibiotika gis forebyggende til alle som skal opereres eller kateteriseres
+D: Å bruke bredspektret antibiotika oftere for å være på den sikre siden
+E: Antibiotikastyring betyr å bruke antibiotika riktig: riktig middel, riktig dose og så kort tid som mulig. Målet er å behandle pasienten godt uten å skape mer resistens.
+H: Riktig middel, riktig dose, kortest mulig.
+M: Tiltak er smalspektret behandling når det er mulig, prøver til dyrking før oppstart, revurdering etter 48–72 timer og kortest mulig kur. Godt smittevern hindrer spredning av resistente bakterier.
+
+## - | QZ spm. 11 | -
+Q: Hvilken påstand er riktig?
+V: Hvilke mikrober mangler cellekjerne (er prokaryote)?
+A: Bakterier er prokaryote
+D: Sopp er prokaryote
+D: Virus er prokaryote
+D: Parasitter er prokaryote
+D: Både bakterier og sopp er prokaryote
+E: Bakterier er prokaryote: enkle celler uten cellekjerne. Sopp og parasitter er eukaryote med cellekjerne, som våre egne celler. Virus er ikke celler i det hele tatt.
+H: Bakterie = prokaryot, uten cellekjerne.
+M: Prokaryote celler mangler cellekjerne og organeller med membran. Sopp og parasitter er eukaryote. Virus er ikke celler, men trenger en vertscelle for å formere seg.
+
+## - | QZ spm. 15 | -
+ID: infeksjon-62e3777
+Q: Hva skiller bruken av NEWS fra bruken av qSOFA?
+V: Hva brukes NEWS til, og hva brukes qSOFA til?
+A: NEWS fanger opp forverring hos alle pasienter, mens qSOFA vurderer risiko ved mistenkt infeksjon og sepsis
+D: qSOFA brukes på intensivavdelinger, mens NEWS er laget for hjemmesykepleien
+D: NEWS måler organskade ved hjelp av blodprøver, mens qSOFA bruker kroppstemperatur og puls hos pasienten
+D: qSOFA er laget for barn, mens NEWS er laget for pasienter over 65 år
+D: Begge brukes bare til barn med feber
+E: NEWS er et skåringssystem for alle pasienter som fanger opp når noen blir dårligere. qSOFA brukes når du mistenker infeksjon, for å se om pasienten har høy risiko for sepsis.
+H: NEWS = alle pasienter. qSOFA = mistenkt infeksjon.
+M: qSOFA: respirasjonsfrekvens ≥ 22, systolisk blodtrykk ≤ 100 og endret mental status. To eller flere gir høy risiko. NEWS2 bruker respirasjon, metning, oksygentilførsel, blodtrykk, puls, bevissthet og temperatur.
+
+## - | QZ spm. 17; QZ spm. 18 | -
+Q: Hvilket tiltak bryter smittekjeden ved leddet «smittemåte»?
+V: Hvordan bryter du smittekjeden der mikrober overføres fra én pasient til en annen?
+A: God håndhygiene og riktig bruk av hansker og frakk
+D: Vaksinasjon av pasienter og helsepersonell i risikogrupper
+D: Antibiotikabehandling av den som er syk
+D: God ernæring og tidlig mobilisering
+D: Å gi alle pasienter vitamintilskudd
+E: Smittemåten er hvordan smitten flytter seg fra én til en annen, ofte via hender. God håndhygiene og riktig bruk av hansker og frakk bryter kjeden akkurat der.
+H: Håndhygiene bryter smittemåten i smittekjeden.
+M: Smittekjeden: smittestoff, smittekilde, utgangsport, smittemåte, inngangsport og mottakelig vert. Håndhygiene hindrer overføring. Vaksine og god ernæring styrker verten, behandling fjerner smittestoffet.
+
+## - | QZ case 3 | -
+Q: En 70-åring med diabetes har hoste, temperatur 39,2 °C, respirasjonsfrekvens 26, SpO2 92 %, puls 120 og virker sløv. Hva er riktig vurdering?
+V: En eldre mann med diabetes hoster, har temperatur 39,2 °C, RF 26, SpO2 92 % og puls 120, og han er sløv. Hvordan vurderer du ham?
+A: Han har høy risiko for sepsis og bør få antibiotika raskt, etter at blodkulturer er tatt
+D: Dette er en vanlig virusinfeksjon, og det er riktig å se an utviklingen i et døgn
+D: Funnene tyder på lungeødem, og han trenger først og fremst vanndrivende
+D: Funnene tyder på et astmaanfall, og inhalasjonsmedisin er nok behandling
+D: Han kan få febernedsettende og bli hjemme til i morgen
+E: Høy respirasjonsfrekvens, lav metning, høy puls og sløvhet sammen med infeksjon betyr høy risiko for sepsis. Han trenger oksygen, blodkulturer og antibiotika raskt.
+H: Infeksjon + rask pust + sløvhet = sepsisfare. Antibiotika raskt.
+M: Høy respirasjonsfrekvens og endret bevissthet gir qSOFA ≥ 2, og NEWS er høy. Varsle lege straks, gi oksygen, ta blodkulturer og andre prøver før antibiotika, men uten å forsinke behandlingen. Følg blodtrykk, diurese og blodsukker.
+
+## - | QZ case 3 | -
+Q: Hvilken bivirkning er særlig viktig å følge med på ved behandling med gentamicin?
+V: Hvorfor måles kreatinin og serumkonsentrasjon hos pasienter som får gentamicin?
+A: Nyreskade og hørselsskade, derfor følges serumkonsentrasjon og kreatinin
+D: Rødfarget urin og misfargede tenner, særlig hos eldre og hos barn
+D: Lavt blodsukker de første timene etter hver dose, særlig hos diabetikere
+D: Kraftig vektøkning på grunn av væskeansamling
+D: For å se om pasienten får allergisk utslett
+E: Gentamicin kan skade nyrene og hørselen hvis nivået i blodet blir for høyt. Derfor måles konsentrasjonen i blodet og kreatinin under behandlingen.
+H: Gentamicin: følg med på nyrer og hørsel.
+M: Gentamicin er et baktericid aminoglykosid som er nefro- og ototoksisk. Benzylpenicillin er også baktericid; viktigste bivirkning er allergi, og penicillinallergi er kontraindikasjon.
+
+## - | QZ case 3 | -
+Q: Hvilke helsetjenesteassosierte infeksjoner er en sengeliggende pasient med urinkateter særlig utsatt for?
+V: Hvilke infeksjoner får en sengeliggende pasient med urinkateter oftest på sykehus?
+A: Urinveisinfeksjon, lungebetennelse og infiserte trykksår
+D: Hepatitt A, meslinger og vannkopper
+D: Borreliose, tetanus og skabb
+D: Malaria, tuberkulose og kikhoste fra andre pasienter på posten
+D: Influensa, borreliose og soppinfeksjon i neglene
+E: Kateteret er en motorvei for bakterier inn i blæra. Sengeleie gir også dårlig ventilasjon av lungene (lungebetennelse) og trykk på huden (trykksår). Fjern kateteret tidlig og mobiliser pasienten.
+H: Kateter og sengeleie: urinveier, lunger og trykksår.
+M: Kateteret er inngangsport for bakterier, og sengeleie gir dårlig ventilasjon og trykkbelastning. Forebygging: fjern kateteret så snart som mulig, mobilisering, pusteøvelser, trykkavlastning, ernæring og håndhygiene.
+
+## - | QZ case 2 | -
+Q: En inneliggende pasient får påvist MRSA i et leggsår. Hvilke tiltak er riktige?
+V: Hvordan skal en innlagt pasient med MRSA i et sår håndteres?
+A: Kontaktsmitteisolering på enerom, god håndhygiene og bruk av frakk og hansker
+D: Luftsmitteisolering i undertrykksrom og åndedrettsvern for alle som går inn
+D: Ingen særlige tiltak, fordi MRSA bare smitter mellom helsepersonell
+D: Forebyggende antibiotika til alle pasientene på samme post
+D: Pasienten skrives ut med en gang for å beskytte de andre
+E: MRSA smitter mest via kontakt med hender, utstyr og flater. Pasienten skal derfor ha enerom med kontaktsmitteregime, og personalet bruker frakk og hansker og har god håndhygiene.
+H: MRSA = kontaktsmitte: enerom, frakk, hansker og håndhygiene.
+M: MRSA smitter hovedsakelig ved direkte og indirekte kontakt. Følg lokale retningslinjer for isolering, varsling og smitteoppsporing. Pasienten kan få sanering etter behandling av såret.
+
+@topic patologi
+## - | PS oppg. 1 | -
+Q: Hvilke celler regnes som permanente og kan i liten grad dele seg etter fødselen?
+V: Hvilke celler har nesten ingen evne til å dele seg og erstattes derfor dårlig etter skade?
+A: Nerveceller og hjertemuskelceller
+D: Hudceller og tarmepitel
+D: Leverceller og nyreceller
+D: Bloddannende celler i beinmargen
+D: Benmargsceller og slimhinneceller
+E: Nerveceller og hjertemuskelceller deler seg nesten ikke etter fødselen. Dør de, kan de ikke erstattes, så skaden heler med arrvev, for eksempel etter hjerteinfarkt.
+H: Nerveceller og hjertemuskelceller er permanente.
+M: Labile celler deler seg hele livet (hud, slimhinner, beinmarg). Stabile celler deler seg ved behov (lever, nyre). Permanente celler kan ikke erstattes, så skader heler med arrvev, for eksempel etter hjerteinfarkt.
+
+## - | PS oppg. 4 | -
+Q: Hvilke kreftformer er vanligst hos henholdsvis menn og kvinner i Norge?
+V: Hvilken kreftform er vanligst hos menn, og hvilken er vanligst hos kvinner i Norge?
+A: Prostatakreft hos menn og brystkreft hos kvinner
+D: Lungekreft hos menn og livmorhalskreft hos kvinner
+D: Tykktarmskreft hos menn og eggstokkreft hos kvinner
+D: Hudkreft hos menn og livmorkreft hos kvinner
+D: Blærekreft hos menn og hudkreft hos kvinner
+E: Prostatakreft er den vanligste kreftformen hos menn i Norge, og brystkreft hos kvinner.
+H: Menn: prostata. Kvinner: bryst.
+M: Tykktarmskreft, lungekreft og føflekkreft er også vanlige hos begge kjønn. Hos barn er leukemi og svulster i sentralnervesystemet vanligst.
+
+## - | PS oppg. 4 | -
+Q: Hva betyr det at kreft er en multifaktoriell sykdom?
+V: Hvorfor sier man at kreft er multifaktoriell?
+A: Den oppstår gjennom et samspill mellom arv og flere miljøfaktorer over lang tid
+D: Den skyldes alltid én bestemt arvelig genfeil som går direkte fra foreldre til barn
+D: Den kan smitte mellom mennesker gjennom flere ulike smitteveier
+D: Den rammer alltid flere organer samtidig allerede fra starten
+D: Fordi én bestemt bakterie alltid må være til stede
+E: Kreft oppstår sjelden av én årsak. Flere genskader hoper seg opp over tid, og både arv, alder, røyking, stråling og andre miljøfaktorer bidrar.
+H: Kreft = mange skader over tid, arv og miljø sammen.
+M: Kreft krever vanligvis flere genskader som hoper seg opp. Arvelig disposisjon, alder, røyking, stråling, kjemikalier, virus, kosthold og hormoner bidrar sammen.
+
+## - | PS oppg. 4 | -
+Q: Hvilke typer gener er ofte skadet ved kreft?
+V: Hvilke gentyper er ofte rammet av mutasjoner ved kreft?
+A: Onkogener, tumorsuppressorgener og gener for DNA-reparasjon
+D: Gener som bestemmer blodtype, øyefarge, hårfarge og kroppshøyde
+D: Gener som bare finnes på Y-kromosomet
+D: Gener i mitokondriene som styrer energiproduksjon
+D: Gener for hemoglobin og blodplater
+E: Tre typer gener rammes: onkogener som gir gass til celledeling, tumorsuppressorgener som skulle bremset, og reparasjonsgener som skulle rettet opp feil i arvestoffet.
+H: Gassen står fast, bremsen og reparasjonen svikter.
+M: Aktiverte onkogener driver celledeling, inaktiverte tumorsuppressorgener (f.eks. p53) slutter å bremse, og sviktende DNA-reparasjon gir flere mutasjoner.
+
+## - | PS oppg. 4 | -
+Q: Hvorfor har personer som har hatt kreft økt risiko for å få ny kreft?
+V: Hvorfor bør tidligere kreftpasienter følges opp med tanke på ny kreft?
+A: De har ofte de samme risikofaktorene, kan ha arvelig disposisjon, og cellegift og stråling kan selv gi nye genskader
+D: Kreftceller blir alltid liggende igjen i blodet og danner nye svulster i andre organer etter noen år
+D: Immunforsvaret blir varig slått av etter kreftbehandling, så alle celler kan bli kreftceller
+D: Kroppen lager antistoffer mot friske celler etter behandlingen, og de blir til kreftceller
+D: Fordi kreft alltid kommer tilbake i samme organ etter fem år
+E: De som har hatt kreft, har ofte fortsatt de samme risikofaktorene, som røyking eller arvelige genfeil. I tillegg kan cellegift og stråling selv skade arvestoffet og gi ny kreft.
+H: Samme risikofaktorer, og behandlingen kan gi ny kreft.
+M: Livsstil (f.eks. røyking) varer ofte ved, noen har arvelige genfeil, og behandling med cytostatika og stråling er i seg selv kreftfremkallende. Derfor følges tidligere kreftpasienter opp over tid.
+
+## - | PS oppg. 5 | -
+Q: Hva er Downs syndrom et eksempel på?
+V: Hva er årsaken til Downs syndrom?
+A: En kromosomfeil med tre kopier av kromosom 21
+D: En autosomalt recessiv sykdom med to syke gener
+D: En X-bundet sykdom som bare rammer gutter
+D: En fosterskade etter infeksjon i svangerskapet
+D: Mangel på folsyre i svangerskapet
+E: Ved Downs syndrom har personen tre kopier av kromosom 21 i stedet for to (trisomi 21). Det er en kromosomfeil, og risikoen øker med mors alder.
+H: Downs syndrom = trisomi 21.
+
+## - | PS oppg. 5; FV del 2 | -
+Q: Hva betyr autosomalt recessiv arvegang?
+V: To friske foreldre får et barn med cystisk fibrose. Hvilken arvegang passer?
+A: Barnet må arve sykdomsgenet fra begge foreldrene, som oftest selv er friske bærere
+D: Ett sykdomsgen fra én av foreldrene er nok til at barnet blir sykt
+D: Sykdommen rammer nesten bare gutter, fordi det syke genet sitter på X-kromosomet til mor
+D: Sykdommen arves bare fra mor, fordi genet sitter i mitokondriene
+D: Sykdommen skyldes et ekstra kromosom som barnet har fått fra mor
+E: Ved recessiv arv må barnet få det syke genet fra både mor og far for å bli sykt. Foreldrene er som regel friske bærere, og hvert barn har 25 % risiko.
+H: Recessiv = trenger to syke gener. To bærere gir 25 % risiko.
+M: Når begge foreldre er bærere, er risikoen 25 % for hvert barn. Eksempler: cystisk fibrose og fenylketonuri. Autosomalt dominant: ett gen er nok (Huntingtons sykdom). X-bundet recessiv: hemofili og Duchennes muskeldystrofi.
+
+## - | PS oppg. 3 | -
+Q: Hvilken faktor hemmer sårtilheling mest?
+V: Hva er den største hemmende faktoren for at et sår skal gro?
+A: Dårlig blodsirkulasjon, for eksempel ved røyking eller diabetes
+D: Proteinrik kost med nok vitamin C
+D: Fuktig sårmiljø under en tett bandasje som bare skiftes ved behov
+D: Ro og avlastning av området rundt såret
+D: At såret holdes rent og tildekket
+E: Et sår trenger blod for å få oksygen, næring og forsvarsceller. Dårlig sirkulasjon, for eksempel hos røykere og diabetikere, er derfor det som hemmer tilhelingen mest.
+H: Et sår trenger blod for å gro.
+M: Andre hemmende faktorer er infeksjon, fremmedlegemer, underernæring, høy alder, kortison og cellegift, ødem og bevegelse eller trykk i såret.
+
+## - | PS oppg. 3 | -
+Q: Hva betyr fullstendig heling (restitusjon) etter en vevsskade?
+V: Hva er restitusjon etter en vevsskade?
+A: Skadet vev erstattes av samme type vev, så funksjonen blir normal
+D: Skadet vev erstattes av arrvev som er sterkere enn det opprinnelige
+D: Betennelsen går over i en kronisk fase som varer livet ut
+D: Skadet vev må fjernes kirurgisk for at området skal fungere
+D: At vevet heles med arr som gir varig nedsatt funksjon
+E: Fullstendig heling betyr at skadet vev erstattes av det samme vevet, så det blir som før. Det skjer når cellene kan dele seg og skaden er liten, som ved et lite kutt.
+H: Restitusjon = som før. Arr = reparasjon med bindevev.
+M: Fullstendig heling forutsetter at cellene kan dele seg og at grunnstrukturen er bevart, som ved et lite hudsår. Ved store skader eller permanente celler blir det bindevevsdannelse (arr) med tap av funksjon.
+
+## - | PS oppg. 3 | -
+Q: Hva kjennetegner kronisk betennelse sammenlignet med akutt betennelse?
+V: Hvordan skiller kronisk betennelse seg fra akutt betennelse?
+A: Den varer lenge, domineres av lymfocytter og makrofager og gir vevsødeleggelse og arrdannelse
+D: Den varer noen timer, domineres av nøytrofile granulocytter og gir mye puss, rødme og feber
+D: Den gir høy feber og går over av seg selv i løpet av et par dager
+D: Den skyldes bakterier og kureres derfor med antibiotika
+D: Den gir aldri arr og går alltid helt tilbake
+E: Kronisk betennelse varer i uker til år fordi årsaken ikke forsvinner. Den drives av lymfocytter og makrofager, ødelegger vev og gir arr.
+H: Kronisk betennelse: varer lenge, lymfocytter og makrofager, arr.
+M: Kronisk betennelse skyldes vedvarende skade eller agens (f.eks. tuberkulose, autoimmun sykdom, fremmedlegemer). Akutt betennelse gir rødme, varme, hevelse, smerte og nedsatt funksjon, med nøytrofile granulocytter.

@@ -1,0 +1,228 @@
+## patologi-73731f4
+V: Hva sier T, N og M i TNM-klassifikasjonen noe om?
+D+: Hvilke gener som er skadet, og om kreften er arvelig
+D+: Hvor mange behandlinger pasienten trenger før kreften er borte
+
+## patologi-7eeddcf
+V: Hvilke plager er vanlige hos en pasient med kreft som har spredt seg?
+D+: Høy feber over 40 °C og frostanfall som eneste symptom
+
+## patologi-a19eea1
+V: Hvilken infeksjon er en kjent årsak til en bestemt kreftform?
+D+: Influensavirus og brystkreft
+
+## patologi-631bf00
+V: Hva skjer i cellene når kreft utvikler seg?
+D+: Cellene blir mindre og dør raskere enn normalt
+
+## patologi-601913b
+V: Hvordan skiller programmert celledød seg fra nekrose?
+D+: Begge gir like mye betennelse, men apoptose skjer raskere
+
+## patologi-f336eeb
+V: Hvilken form for celledød dominerer i hjertemuskelen etter et hjerteinfarkt?
+D+: Apoptose uten noen form for vevsdød
+
+## patologi-c1fe938
+V: Hva skjer ved metaplasi, for eksempel i bronkiene hos røykere?
+D+: At cellene blir atypiske og mister den normale vevsstrukturen
+
+## patologi-4a64e44
+V: Hva kalles det når et organ blir større fordi hver enkelt celle blir større?
+D+: Metaplasi
+
+## patologi-fac1020
+V: Hvilken tilstand skyldes at antallet celler i et organ øker?
+D+: Fettlever hos en person som drikker mye alkohol
+
+## patologi-40c92b9
+V: Hva skjer i vevet ved atrofi, for eksempel i et ben som har ligget i gips?
+D+: At cellene fylles med fett og blir lyse i mikroskopet
+
+## patologi-50ac754
+V: Hva kjennetegner dysplasi i en celleprøve?
+D+: Normale celler som er blitt større fordi vevet belastes mer
+
+## patologi-46d4d2c
+V: Hvilke tegn ser og kjenner du typisk ved en akutt betennelse i et sår?
+D+: Blekhet, kulde, nummenhet og manglende puls
+
+## patologi-0a563df
+V: Hvilke hvite blodceller kommer først til stedet ved en akutt bakteriell infeksjon?
+D+: Lymfocytter
+
+## patologi-7efce1f
+V: Hvilke celler finner man mest av i vevet ved langvarig betennelse?
+D+: Mest eosinofile granulocytter og mastceller
+
+## patologi-5158609
+V: Hva er C-reaktivt protein (CRP)?
+D+: En blodplatefaktor som stopper blødninger
+
+## patologi-d774713
+V: Hvorfor får man feber ved infeksjon?
+D+: Fordi blodet blir tykkere og sirkulerer saktere
+
+## patologi-3f51b72
+V: Hva kjennetegner sekundær sårtilheling sammenlignet med primær?
+D+: Ved sekundær tilheling syes sårkantene alltid sammen
+
+## patologi-ad6a148
+V: Hva er forskjellen på etiologi og patogenese?
+D+: Etiologi er behandlingen; patogenese er årsaken
+
+## patologi-a367dcb
+V: Hva menes med at for eksempel diabetes type 2 er multifaktoriell?
+D+: Den skyldes alltid bare livsstil og aldri arv
+
+## patologi-984f57f
+V: Hva er et symptom, og hva er et tegn?
+D+: Symptom er alltid alvorlig, tegn er alltid ufarlig
+
+## patologi-1c9c702
+V: Hvilke celler har nesten ingen evne til å dele seg og erstattes derfor dårlig etter skade?
+D+: Benmargsceller og slimhinneceller
+
+## patologi-7e23782
+V: Hvilken kreftform er vanligst hos menn, og hvilken er vanligst hos kvinner i Norge?
+D+: Blærekreft hos menn og hudkreft hos kvinner
+
+## patologi-5f2502a
+V: Hvorfor sier man at kreft er multifaktoriell?
+D+: Fordi én bestemt bakterie alltid må være til stede
+
+## patologi-54fcf28
+V: Hvilke gentyper er ofte rammet av mutasjoner ved kreft?
+D+: Gener for hemoglobin og blodplater
+
+## patologi-a6da1d1
+V: Hvorfor bør tidligere kreftpasienter følges opp med tanke på ny kreft?
+D+: Fordi kreft alltid kommer tilbake i samme organ etter fem år
+
+## patologi-db3b606
+V: Hva er årsaken til Downs syndrom?
+D+: Mangel på folsyre i svangerskapet
+
+## patologi-fbc7d46
+V: To friske foreldre får et barn med cystisk fibrose. Hvilken arvegang passer?
+D+: Sykdommen skyldes et ekstra kromosom som barnet har fått fra mor
+
+## patologi-2b7fa56
+V: Hva er den største hemmende faktoren for at et sår skal gro?
+D+: At såret holdes rent og tildekket
+
+## patologi-849c20d
+V: Hva er restitusjon etter en vevsskade?
+D+: At vevet heles med arr som gir varig nedsatt funksjon
+
+## patologi-93533b4
+V: Hvordan skiller kronisk betennelse seg fra akutt betennelse?
+D+: Den gir aldri arr og går alltid helt tilbake
+
+## sirk-e5665bc
+V: Hvorfor får pasienter med hjertesvikt ødemer i bena?
+D+: Fordi nyrene skiller ut for mye vann og salt
+
+## sirk-c9ce1d0
+V: En pasient med levercirrhose har væske i buken og hovne ben. Hva er en viktig årsak?
+D+: Leveren lager for mye albumin som trekker væske ut av blodet
+
+## sirk-3fbf6dd
+V: Hvilke tre forhold øker risikoen for at det dannes en blodpropp (Virchows triade)?
+D+: Lavt blodsukker, høyt kolesterol og røyking
+
+## sirk-8c73c72
+V: Hva er typiske funn ved en blodpropp i en dyp vene i leggen?
+D+: Blek, kald fot uten puls
+
+## sirk-188e412
+V: Hvor setter en løsrevet blodpropp fra en dyp vene i benet seg vanligvis fast?
+D+: I milten
+
+## sirk-ef18d2f
+V: Hvilken hjerterytmeforstyrrelse gir økt risiko for blodpropp til hjernen?
+D+: Sinusbradykardi
+
+## sirk-ea8b0cc
+V: En ung mann får tungpust og forvirring et døgn etter et lårbeinsbrudd. Hvilken emboli bør du mistenke?
+D+: Blodpropp fra venstre hjertekammer
+
+## sirk-f179ddf
+V: Hva skjer i vevet ved et infarkt, for eksempel i hjertet?
+D+: Det dannes en opphopning av puss i et lukket hulrom
+
+## sirk-9511824
+V: Hvordan kjenner du igjen en blødning fra en arterie?
+D+: Den er mørkerød og siver jevnt ut
+
+## vaeske-bcd2351
+V: Hvor finnes det meste av kroppsvannet hos en voksen?
+D+: Omtrent tre firedeler i blodbanen
+
+## vaeske-c6023fe
+V: Hvor er kaliumkonsentrasjonen høyest i kroppen?
+D+: I magesaften
+
+## vaeske-8050f1f
+V: Hva skjer ved syndrom med uhensiktsmessig ADH-sekresjon (SIADH)?
+D+: For lite kortisol, som gir lavt blodtrykk og høyt kalium
+
+## vaeske-8b7a1c8
+V: Hvilke symptomer gir et raskt fall i natrium i blodet?
+D+: Tørr hud, tørste og stor urinmengde
+
+## vaeske-0233829
+V: Hvilket legemiddel bør du tenke på hos en eldre pasient med lavt natrium?
+D+: Antibiotika av typen penicillin
+
+## vaeske-0a465f6
+V: Hvilken syre-base-forstyrrelse får en pasient som puster svært langsomt og overfladisk?
+D+: Laktacidose
+
+## vaeske-df2d8fb
+V: Hvorfor kan hyperventilering gi kribling i fingrene og rundt munnen?
+D+: Fordi blodsukkeret faller kraftig når man puster fort
+
+## vaeske-dcaa57c
+V: Innenfor hvilket område ligger pH i arterieblod normalt?
+D+: 7,20–7,30
+
+## vaeske-288994a
+V: pH er lav, bikarbonat er lav og pCO2 er lav. Hvordan tolker du blodgassen?
+D+: Respiratorisk acidose uten kompensasjon
+
+## vaeske-fab21b4
+V: Hvilken tilstand fører typisk til at blodet blir basisk av metabolsk årsak?
+D+: Hyperventilering
+
+## vaeske-cf25db5
+V: Hvordan behandles livstruende høyt kalium akutt?
+D+: Rask infusjon av NaCl 9 mg/ml alene
+
+## vaeske-7a7995b
+V: Hva skjer med kalium i blodet når en pasient får insulin?
+D+: Kalium stiger fordi cellene slipper det ut
+
+## vaeske-fecc40a
+V: Hvilken type væsketap gir diaré og oppkast?
+D+: Bare tap av natrium, mens vannet holdes igjen
+
+## vaeske-3a30301
+V: Hvordan beveger vann seg ved osmose?
+D+: Mot den siden som har færrest oppløste partikler
+
+## vaeske-0052ec0
+V: Hvorfor kalles NaCl 9 mg/ml en isoton væske?
+D+: Fordi den trekker vann ut av cellene og inn i blodet
+
+## vaeske-bbe19e0
+V: Hva gir du først til en pasient med lavt blodtrykk og høy puls etter et døgn med oppkast?
+D+: Albumin som første valg
+
+## vaeske-138bc54
+V: Hvilke blodprøver gir mest informasjon etter mange dager med oppkast?
+D+: CRP, leukocytter og senkning
+
+## vaeske-71a8930
+V: En gammel dame har nesten ikke drukket på en uke, og natrium er 152 mmol/l. Hvilken type dehydrering har hun?
+D+: Hypoton dehydrering, fordi det er tapt relativt mer vann enn salt

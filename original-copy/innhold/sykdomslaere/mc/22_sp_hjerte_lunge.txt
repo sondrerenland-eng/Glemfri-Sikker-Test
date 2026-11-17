@@ -1,0 +1,398 @@
+@topic hjerte
+## - | SP tema 3 | -
+Q: Hva er typiske tegn på infeksiøs endokarditt?
+V: Hvilke funn bør gi mistanke om infeksiøs endokarditt?
+A: Langvarig feber, ny bilyd over hjertet og små blødninger i hud og under negler
+D: Stikkende brystsmerte som lindres når pasienten lener seg forover
+D: Plutselig sterk hodepine og nakkestivhet etter fysisk anstrengelse
+D: Hoste med rosa, skummende oppspytt og knatrelyder over begge lungene ved lytting
+D: Kortvarig feber i én dag etter en vaksine
+E: Ved endokarditt vokser bakterier på en hjerteklaff. Det gir feber som varer, klaffen blir skadet så det kommer en ny bilyd, og små klumper som løsner, kan gi små blødninger i huden og under neglene.
+H: Langvarig feber + ny bilyd: tenk endokarditt.
+M: Endokarditt er infeksjon på hjerteklaffene. Diagnosen stilles med blodkulturer og ekkokardiografi, og behandlingen er langvarig intravenøs antibiotika. Komplikasjoner er klaffeskade, hjertesvikt og emboli, for eksempel hjerneslag.
+
+## - | SP tema 3 | -
+Q: Hvilken brystsmerte passer best med akutt perikarditt?
+V: Hvordan beskriver en pasient med akutt perikarditt vanligvis smerten?
+A: Stikkende smerte som forverres liggende og lindres sittende foroverlent
+D: Trykkende smerte ved anstrengelse som går over i løpet av minutter i hvile
+D: Plutselig rivende smerte som stråler bak mellom skulderbladene
+D: Smerte etter fete måltider som stråler mot høyre skulderblad
+D: Brennende smerte i halsen som lindres av melk
+E: Ved perikarditt gnisser de betente hinnene rundt hjertet mot hverandre. Smerten er stikkende, blir verre når pasienten ligger flatt og bedre når han sitter og lener seg fram.
+H: Brystsmerte som lindres foroverlent: perikarditt.
+M: Perikarditt er betennelse i hjerteposen, ofte etter virusinfeksjon. Det kan høres gnidningslyd, og EKG viser utbredte ST-hevninger. Myokarditt er betennelse i hjertemuskelen, endokarditt i hjertets innerste lag og klaffene.
+
+## infarkt | SP tema 3 | -
+Q: Hvorfor får mange med angina pectoris mer smerter i kaldt vær?
+V: Hvorfor utløser kald luft lettere angina pectoris?
+A: Kulde gir sammentrekning av blodårer og høyere blodtrykk, så hjertet må arbeide mer
+D: Kulde senker hjertefrekvensen så mye at hjertet får for lite blod
+D: Kulde gjør blodet tynnere og mer lettflytende, slik at oksygentransporten til hjertet blir dårligere
+D: Kulde gir krampe i lungene og dermed lavere oksygen i blodet
+D: Fordi kulde gir lavere puls og lavere blodtrykk
+E: Kulde trekker sammen blodårene i huden og øker blodtrykket, så hjertet må pumpe hardere. Når kransårene allerede er trange, får hjertet for lite oksygen, og smerten kommer.
+H: Kulde + anstrengelse, som snømåking, utløser angina.
+M: Perifer karsammentrekning øker hjertets arbeid og oksygenbehov, og koronarkarene kan også trekke seg sammen. Snømåking i kulde er en klassisk utløser av angina.
+
+## infarkt | SP tema 3 | -
+Q: Hvordan arter hjerteinfarkt seg oftere hos kvinner enn hos menn?
+V: Hvordan kan et hjerteinfarkt vise seg hos kvinner?
+A: Med mer diffuse symptomer som tungpust, kvalme, slapphet og smerter i rygg eller kjeve
+D: Med kraftigere og mer typisk trykkende smerte midt i brystet som stråler ut i venstre arm
+D: Nesten alltid med plutselig bevisstløshet og hjertestans
+D: Med høy feber og hoste i dagene før infarktet
+D: Med kløe og utslett på brystet
+E: Kvinner har oftere uklare symptomer ved hjerteinfarkt, som tungpust, kvalme, slapphet eller smerter i rygg og kjeve, i stedet for klassisk trykk i brystet. Derfor bør terskelen for EKG være lav.
+H: Kvinner, eldre og diabetikere: infarkt uten typiske brystsmerter.
+M: Kvinner (og eldre og personer med diabetes) har oftere atypiske symptomer, noe som kan forsinke diagnosen. Lav terskel for EKG og troponin er derfor viktig.
+
+## infarkt; hjertesvikt | SP tema 3 | -
+Q: Hvorfor kan en pasient med akutt hjerteinfarkt bli svært tungpusten?
+V: Hva gjør at et stort hjerteinfarkt kan gi lungeødem?
+A: Svekket venstre ventrikkel gir stuvning av blod og væske i lungene
+D: Smertene gjør at pasienten hyperventilerer og får respiratorisk acidose
+D: Blodpropp i lungene oppstår alltid samtidig med et hjerteinfarkt
+D: Morfin som er gitt før ankomst, lammer pustemuskulaturen
+D: At lungene får for lite blod og trekker seg sammen
+E: Når infarktet svekker venstre ventrikkel, klarer den ikke å pumpe ut alt blodet. Blodet hoper seg opp bakover i lungene, og væske siver ut i lungevevet.
+H: Svak venstre ventrikkel gir væske i lungene.
+M: Når venstre ventrikkel pumper dårlig, stiger trykket bakover i lungekretsløpet, og væske lekker ut i lungevevet (lungestuvning, i verste fall lungeødem). Angst og smerter kan forsterke tungpusten.
+
+## infarkt | SP tema 3 | -
+Q: Hvilken komplikasjon er mest fryktet de første timene etter et hjerteinfarkt?
+V: Hva er den største akutte faren de første timene etter et hjerteinfarkt?
+A: Ventrikkelflimmer og andre alvorlige rytmeforstyrrelser
+D: Betennelse i hjerteklaffene med feber og ny bilyd
+D: Lungebetennelse på grunn av sengeleie og nedsatt hoste
+D: Blodpropp i beina på grunn av immobilisering de første døgnene
+D: Høyt blodsukker
+E: Hjertemuskel som mangler oksygen, blir elektrisk ustabil og kan gå over i ventrikkelflimmer. Det er den vanligste årsaken til at infarktpasienter dør før de når sykehus.
+H: Ferskt infarkt: overvåk rytmen og ha hjertestarteren klar.
+M: Iskemisk hjertemuskel er elektrisk ustabil, og ventrikkelflimmer er den vanligste årsaken til død før pasienten når sykehus. Andre tidlige komplikasjoner er hjertesvikt, kardiogent sjokk og ruptur.
+
+## infarkt | SP tema 3 | -
+Q: Hvilken behandling er aktuell ved alvorlig koronarsykdom som ikke egner seg for utblokking (PCI)?
+V: Hvilken operasjon gjøres når trange kransårer ikke kan blokkes ut?
+A: Koronar bypassoperasjon
+D: Trombolyse én gang i måneden
+D: Hjertetransplantasjon som førstevalg
+D: Innsetting av pacemaker
+D: Ballongutvidelse av aortaklaffen
+E: Når kransårene er trange på for mange steder til å blokkes, kan kirurgen lage en omkjøringsvei. Et blodkar fra leggen eller brystveggen sys på forbi forsnevringene.
+H: Bypass = ny vei forbi de trange kransårene.
+M: Ved bypassoperasjon (CABG) brukes en vene fra leggen eller en arterie (f.eks. a. thoracica interna) til å lede blodet forbi forsnevringene i koronarkarene.
+
+## - | SP tema 3 | -
+Q: Hvorfor er ventrikkelflimmer særlig fryktet?
+V: Hvorfor må ventrikkelflimmer behandles med støt så raskt som mulig?
+A: Hjertet slutter å pumpe, så det blir hjertestans som krever rask defibrillering
+D: Det gir alltid et stort hjerneslag i løpet av minutter
+D: Det kan ikke behandles med elektrisk støt, bare med legemidler
+D: Det gir et langsomt blodtrykksfall som utvikler seg over flere dager og er vanskelig å oppdage
+D: Fordi pasienten ellers får farlig høyt blodtrykk
+E: Ved ventrikkelflimmer dirrer hjertekamrene kaotisk og pumper ikke noe blod. Det er hjertestans. Bare rask HLR og elektrisk støt (defibrillering) kan få rytmen tilbake.
+H: Ventrikkelflimmer = hjertestans. HLR og støt raskt.
+M: Ved ventrikkelflimmer er det kaotisk elektrisk aktivitet uten effektiv sammentrekning. Hjerte-lunge-redning og tidlig defibrillering er avgjørende for overlevelse.
+
+## - | SP tema 3 | -
+ID: hjerte-71f28da
+Q: Hva ligger oftest bak en trang aortaklaff hos en 80-åring?
+V: Hvorfor får mange eldre en trang aortaklaff?
+A: Degenerativ forkalkning av aortaklaffen
+D: Giktfeber i barndommen
+D: Medfødt hull i hjertets skillevegg
+D: Endokarditt hos sprøytebrukere
+D: Høyt kolesterol i blodet gir alltid stenose
+E: Med alderen avleires kalk på aortaklaffen, så den blir stiv og trang. Hjertet må presse blodet gjennom en for liten åpning, og pasienten kan bli tungpust, få brystsmerter og besvime.
+H: Aortastenose hos eldre = forkalket klaff.
+M: Aortastenose gir tungpust ved anstrengelse, angina og besvimelse (synkope), og en typisk bilyd. Diagnosen stilles med ekkokardiografi, og behandlingen er klaffeprotese ved åpen kirurgi eller kateterbasert (TAVI).
+
+## - | SP tema 3 | -
+Q: Hvilke to hovedtyper deles klaffefeil inn i?
+V: Hva er de to hovedformene for klaffefeil?
+A: Stenose (trang klaff) og insuffisiens (lekk klaff)
+D: Systolisk svikt (svak pumpe) og diastolisk svikt (stivt hjerte)
+D: Venstresidig og høyresidig hjertesvikt
+D: Iskemisk og inflammatorisk hjertesykdom
+D: Akutt og kronisk iskemi
+E: En klaff kan enten være for trang, så den ikke åpner seg nok (stenose), eller lekk, så den ikke lukker tett (insuffisiens). Begge gir ekstra arbeid for hjertet.
+H: Stenose = trang. Insuffisiens = lekk.
+M: Ervervede klaffefeil rammer oftest mitral- og aortaklaffen. Vanlige årsaker er degenerative forandringer, tidligere giktfeber, endokarditt og utvidelse av hjertet etter infarkt.
+
+## - | SP tema 3 | -
+Q: Hva er riktig om sekundær hypertensjon?
+V: Hva kjennetegner sekundær hypertensjon?
+A: Den utgjør en liten andel og skyldes en påvisbar sykdom, for eksempel i nyrene eller hormonsystemet
+D: Den utgjør de fleste tilfellene og skyldes en kombinasjon av arv, overvekt, salt og lite fysisk aktivitet
+D: Den skyldes alltid stress og går over uten behandling i løpet av noen uker
+D: Den oppstår bare hos barn og gravide og aldri hos andre voksne
+D: Den skyldes alltid for mye salt i kosten
+E: Hos bare noen få prosent skyldes det høye blodtrykket en annen sykdom, for eksempel i nyrene eller hormonsystemet. Det kalles sekundær hypertensjon, og da behandler man årsaken.
+H: Sekundær hypertensjon = påvisbar årsak, men sjelden.
+M: Rundt 90–95 % har essensiell hypertensjon uten én bestemt årsak. Ved sekundær hypertensjon (f.eks. nyrearteriestenose, nyresykdom, primær aldosteronisme, Cushing) behandles årsaken.
+
+## - | SP tema 3 | -
+Q: Hvilken faktor gir økt risiko for medfødt hjertefeil?
+V: Hva øker risikoen for at et barn fødes med hjertefeil?
+A: Kromosomavvik som Downs syndrom og røde hunder hos mor tidlig i svangerskapet
+D: Høy fødselsvekt og fødsel med keisersnitt etter fullgått svangerskap
+D: Amming i mer enn seks måneder uten tilskudd av vitamin D og jern
+D: At navlesnoren klemmes for tidlig etter fødselen, før den har sluttet å pulsere
+D: At mor trener mye i svangerskapet
+E: Hjertet dannes tidlig i svangerskapet. Kromosomavvik som Downs syndrom og røde hunder hos mor i denne perioden kan forstyrre utviklingen og gi hjertefeil.
+H: Downs syndrom og røde hunder → medfødt hjertefeil.
+M: Omtrent 1 % av barn har medfødt hjertefeil. Andre risikofaktorer er diabetes, alkohol og enkelte legemidler hos mor. Vaksine mot røde hunder forebygger.
+
+## hjertesvikt | SP tema 3 | -
+Q: Hvordan følger man best med på væskeopphopning hos pasienter med hjertesvikt?
+V: Hvilket enkelt tiltak avslører best om en pasient med hjertesvikt samler på væske?
+A: Daglig vekt til samme tid, gjerne kombinert med væskebalanse
+D: Daglig måling av CRP, hvite blodceller og natrium i blodet
+D: Telling av respirasjonsfrekvensen én gang i uken
+D: Blodsukkermåling før hvert måltid
+D: Måle temperaturen hver kveld
+E: Væske som samles i kroppen, veier: én liter er ett kilo. Daglig veiing til samme tid avslører væskeopphopning før det blir synlige ødemer.
+H: Rask vektøkning ved hjertesvikt = væske.
+M: Vektøkning på mer enn ca. 2 kg i løpet av noen dager tyder på væskeopphopning, ofte før ødemene blir synlige. Pasienten bør veies om morgenen, etter vannlating, med like mye klær.
+
+## hjertesvikt | SP tema 3 | -
+Q: Hvilke tiltak er riktige ved akutt lungeødem?
+V: En pasient med akutt lungeødem har høyt blodtrykk. Hvilken behandling er riktig?
+A: Sittende stilling, oksygen, nitroglyserin og vanndrivende (furosemid)
+D: Flatt leie med hevede bein og rask væsketilførsel for å bedre blodtrykket
+D: Adrenalin intramuskulært og antihistamin
+D: Bronkodilaterende inhalasjon alene og beroligende samtale
+D: Flatt leie og antibiotika
+E: Pasienten skal sitte med beina ned, så mindre blod renner tilbake til hjertet. Oksygen hjelper pusten, nitroglyserin avlaster hjertet, og furosemid skiller ut væske.
+H: Lungeødem: sitt opp, oksygen, nitro og furosemid.
+M: Sittende stilling med beina ned reduserer blodtilbakestrømningen til hjertet. Nitroglyserin og furosemid avlaster hjertet. CPAP kan bedre oksygeneringen. Årsaken (f.eks. infarkt, arytmi) må behandles.
+
+## - | SP tema 3 | -
+Q: Hva er riktig om abdominalt aortaaneurisme?
+V: Hva kjennetegner et abdominalt aortaaneurisme?
+A: Det gir ofte ingen symptomer før det brister, og ruptur gir sjokk med smerter i buk eller rygg
+D: Det gir alltid sterke smerter i leggene ved gange, og smertene går over etter noen minutters hvile
+D: Det skyldes oftest en bakterieinfeksjon og behandles med antibiotika
+D: Det sitter vanligvis i hjernen og gir hodepine og synsforstyrrelser
+D: Det gir alltid en synlig, pulserende kul i lysken
+E: En utposning på hovedpulsåren i magen merkes sjelden før den sprekker. Da blør det kraftig inn i buken, og pasienten får plutselige smerter i magen eller ryggen og går i sjokk.
+H: Aortaaneurisme er ofte stille til det sprekker.
+M: Aneurismer oppdages ofte tilfeldig (pulserende kul, ultralyd). Store aneurismer opereres forebyggende med protese. Ruptur er livstruende og krever akutt operasjon.
+
+## - | SP tema 10 | -
+Q: Hvorfor er sildenafil (Viagra) farlig for pasienter som bruker nitroglyserin?
+V: Hvorfor skal en pasient som har tatt Viagra, ikke få nitroglyserin?
+A: Kombinasjonen kan gi et kraftig og livstruende blodtrykksfall
+D: Kombinasjonen gir høy risiko for blodpropp i beina
+D: Sildenafil opphever effekten av nitroglyserin fullstendig
+D: Kombinasjonen gir farlig høyt blodsukker
+D: Fordi nitroglyserin da gir svært høy puls og blodtrykk
+E: Både sildenafil og nitroglyserin utvider blodårene. Sammen kan de få blodtrykket til å falle så mye at pasienten besvimer eller får hjertestans.
+H: Aldri nitro etter potensmiddel.
+M: Begge forsterker effekten av nitrogenoksid og utvider blodårene. Nitrater skal ikke gis til pasienter som har tatt PDE5-hemmer siste døgn (lenger for tadalafil).
+
+@topic lunge
+## kols | SP tema 6 | -
+Q: Hva skjer i lungene ved emfysem?
+V: Hvilke forandringer i lungene kjennetegner emfysem?
+A: Veggene mellom alveolene brytes ned, så luftrommene blir store og gassutvekslingsflaten minker
+D: Alveolene fylles med væske og puss, slik at gassutvekslingen stopper
+D: Bronkiene får store slimkjertler som gir mye slim og hoste hver morgen
+D: Lungevevet blir stivt av bindevev, slik at lungene ikke kan utvide seg og lungevolumet blir mindre
+D: Små kalkknuter i lungetoppene etter tuberkulose
+E: Ved emfysem brytes veggene mellom lungeblærene ned, så mange små blærer blir til få store. Da blir flaten for gassutveksling mindre, og lungene mister spensten.
+H: Emfysem = ødelagte alveolevegger og mindre flate.
+M: Emfysem er en del av KOLS og skyldes oftest røyking, sjeldnere arvelig mangel på alfa-1-antitrypsin. Lungene mister elastisitet, og luft blir fanget ved utånding.
+
+## astma; kols | SP tema 6 | -
+Q: Hvilke bivirkninger er vanligst ved bruk av beta-2-agonister som salbutamol?
+V: Hvilke bivirkninger kan en pasient merke etter salbutamol?
+A: Skjelving, hjertebank og uro
+D: Munnsopp og heshet
+D: Forstoppelse og munntørrhet
+D: Vektøkning og høyt blodsukker
+D: Tørrhoste og hevelse i ansiktet
+E: Salbutamol virker ikke bare i lungene, men også litt på hjertet og musklene. Derfor kan det gi skjelving, hjertebank og uro, særlig ved høye doser.
+H: Salbutamol: skjelving og hjertebank.
+M: Beta-2-agonister utvider bronkiene ved å slappe av glatt muskulatur. Høye doser kan også gi hypokalemi. Vær forsiktig ved hjertesykdom med arytmier og ved hypertyreose. Munnsopp og heshet hører til inhalasjonssteroider.
+
+## astma | SP tema 6 | -
+Q: Hva skal pasienter som bruker inhalasjonssteroider informeres om?
+V: Hvilket råd bør pasienter som inhalerer steroider få?
+A: Å skylle munnen etter inhalasjon for å forebygge munnsopp og heshet
+D: Å bruke medisinen bare ved akutte anfall med tungpust
+D: Å ta medisinen rett før trening for å utvide luftveiene raskt
+D: Å slutte med medisinen så snart symptomene blir bedre, for å unngå bivirkninger
+D: Å ta inhalasjonen sammen med mat
+E: Litt av kortisonet blir liggende i munnen og svelget og kan gi soppinfeksjon og heshet. Skyll munnen og spytt ut etter hver dose.
+H: Skyll munnen etter inhalasjonssteroid.
+M: Inhalasjonssteroider demper betennelsen i luftveiene og må brukes fast. Effekten kommer gradvis over dager til uker, og de er ikke anfallsmedisin.
+
+## astma | SP tema 6; SP tema 17 | -
+Q: Hvilken legemiddelgruppe kan utløse alvorlig bronkospasme hos pasienter med astma?
+V: Hvilke legemidler kan gi kraftig sammentrekning av luftveiene hos en astmatiker?
+A: Ikke-selektive betablokkere
+D: Inhalasjonssteroider
+D: Antihistaminer
+D: Paracetamol
+D: ACE-hemmere
+E: Beta2-reseptorene holder bronkiene åpne. Ikke-selektive betablokkere blokkerer også disse, så hos astmatikere kan luftveiene trekke seg kraftig sammen.
+H: Astma + ikke-selektiv betablokker = fare for bronkospasme.
+M: Betablokkere hemmer beta-2-reseptorene som holder bronkiene åpne. Også betablokkerholdige øyedråper mot glaukom kan gi problemer. Hos noen kan NSAID og acetylsalisylsyre utløse astma.
+
+## astma | SP tema 6 | -
+Q: Hvordan behandles astma med normal lungefunksjon og sjeldne symptomer?
+V: Hvilken behandling får en pasient med lett astma som sjelden har plager?
+A: Med inhalasjonsmedisin ved behov, uten fast daglig behandling
+D: Med kortisontabletter hver morgen gjennom hele året
+D: Med antibiotika ved hvert anfall med pipelyder
+D: Med oksygenbehandling hjemme om natten
+D: Daglig antibiotika i vintermånedene
+E: Med sjeldne plager og normal lungefunksjon trengs ikke fast medisin hver dag. Pasienten bruker inhalator ved behov. Nyere retningslinjer anbefaler ofte en inhalator med både steroid og formoterol.
+H: Mild astma: inhalator ved behov.
+M: Klassisk behandling er korttidsvirkende beta-2-agonist ved behov. Nyere retningslinjer anbefaler ofte en kombinasjonsinhalator med steroid og formoterol ved behov, fordi steroid demper betennelsen.
+
+## astma | SP tema 6 | -
+Q: Hva brukes kromoglikat til?
+V: Hva er kromoglikat beregnet på?
+A: Forebygging av allergiske reaksjoner, for eksempel som øyedråper eller nesespray
+D: Akutt behandling av et astmaanfall med uttalt tungpust, gitt som inhalasjon på forstøver
+D: Behandling av bakteriell bronkitt med gult oppspytt
+D: Hostedemping om natten ved tørrhoste
+D: Å løse opp seigt slim ved cystisk fibrose
+E: Kromoglikat gjør mastcellene mer stabile, så de slipper ut mindre histamin. Det må brukes fast før man utsettes for allergenet og hjelper ikke ved et akutt anfall.
+H: Kromoglikat forebygger, men hjelper ikke akutt.
+M: Kromoglikat stabiliserer mastceller og må brukes regelmessig før eksponering. Det har ingen effekt ved akutte anfall.
+
+## - | SP tema 6 | -
+Q: Hvilken mikrobe gir typisk «atypisk» lungebetennelse hos unge voksne?
+V: Hvilken mikrobe er en vanlig årsak til lungebetennelse med tørrhoste hos ungdom og unge voksne?
+A: Mycoplasma pneumoniae
+D: Streptococcus pneumoniae
+D: Escherichia coli
+D: Candida albicans
+D: Staphylococcus aureus
+E: Mycoplasma gir en lungebetennelse som starter sakte med tørrhoste og hodepine hos unge. Bakterien har ingen cellevegg, så penicillin virker ikke. Den behandles med makrolid eller doksysyklin.
+H: Mykoplasma mangler cellevegg, så penicillin virker ikke.
+M: Atypisk pneumoni starter gradvis med tørrhoste, hodepine og lite funn ved lytting. Penicillin virker ikke fordi mykoplasma mangler cellevegg, så den behandles med makrolid eller doksysyklin.
+
+## - | SP tema 6 | -
+Q: Hvilke kriterier inngår i CRB-65 for å vurdere hvor alvorlig en lungebetennelse er?
+V: Hva står bokstavene i CRB-65 for?
+A: Forvirring, respirasjonsfrekvens ≥ 30, lavt blodtrykk og alder ≥ 65 år
+D: CRP over 65, feber, hoste og purulent oppspytt
+D: Røyking, KOLS, diabetes og hjertesvikt
+D: Puls over 65, metning under 95 %, temperatur over 38 °C og hoste med oppspytt
+D: CRP, røntgen, blodkultur og alder over 65 år
+E: CRB-65 er en enkel sjekk av hvor syk en pasient med lungebetennelse er: forvirring (C), respirasjonsfrekvens ≥ 30 (R), lavt blodtrykk (B) og alder ≥ 65. Flere poeng betyr mer alvorlig sykdom.
+H: Forvirring, rask pust, lavt blodtrykk og alder ≥ 65.
+M: Hvert kriterium gir ett poeng. Skår 0 kan ofte behandles hjemme, mens skår 2 eller mer tilsier innleggelse.
+
+## - | SP tema 6 | -
+Q: Hva skiller sentral cyanose fra perifer cyanose?
+V: Hva forteller blå lepper og tunge, sammenlignet med blå fingre og tær?
+A: Sentral cyanose (lepper, tunge) tyder på lav oksygenmetning, perifer (fingre, tær) på dårlig sirkulasjon
+D: Sentral cyanose skyldes kulde og nedsatt sirkulasjon, mens perifer cyanose alltid skyldes alvorlig lungesykdom
+D: Perifer cyanose er farligst fordi den viser at hjernen får for lite oksygen
+D: De to typene kan ikke skilles fra hverandre uten blodgass
+D: Blå lepper er alltid ufarlig, mens blå fingre alltid betyr lungesvikt
+E: Blå lepper og tunge betyr at blodet fra lungene har for lite oksygen (sentral cyanose). Blå fingre og tær betyr som regel at blodet flyter for sakte ut i armer og bein (perifer cyanose).
+H: Blå lepper = lav metning. Blå fingre = dårlig sirkulasjon.
+M: Perifer cyanose hos en pasient med pneumoni kan tyde på sviktende sirkulasjon og sepsis, mens sentral cyanose viser at oksygeneringen i lungene er utilstrekkelig.
+
+## - | SP tema 6 | -
+Q: Hvordan behandles pleuraempyem (puss i pleurahulen)?
+V: Hva er behandlingen ved puss i pleurahulen?
+A: Med drenasje av pussen og antibiotika
+D: Med antibiotikatabletter alene
+D: Med inhalasjonssteroider og fysioterapi
+D: Med vanndrivende og væskerestriksjon
+D: Hvile og hostedempende
+E: Empyem er puss i pleurahulen. Som i en abscess kommer antibiotika dårlig inn i pussen, så den må tappes ut med dren, i tillegg til antibiotika.
+H: Puss skal ut: empyem må dreneres.
+M: Empyem er en komplikasjon til lungebetennelse. Pussen må ut via dren eller kirurgi fordi antibiotika trenger dårlig inn i en avgrenset pusslomme. Lungeabscess behandles med langvarig antibiotika.
+
+## - | SP tema 6 | -
+Q: Hva er vanligste årsak til akutt bronkitt hos ellers friske voksne?
+V: Hvorfor trenger en frisk voksen med akutt bronkitt sjelden antibiotika?
+A: Virus, og antibiotika er vanligvis ikke nødvendig
+D: Pneumokokker, som alltid må behandles med penicillin
+D: Sopp etter langvarig bruk av inhalasjonssteroider
+D: Allergi mot pollen om våren og sommeren
+D: Fordi bronkitt alltid går over av seg selv i løpet av én dag
+E: Akutt bronkitt skyldes nesten alltid virus, ofte etter en forkjølelse. Hosten kan vare i flere uker, men går over av seg selv, og antibiotika hjelper ikke.
+H: Akutt bronkitt = virus. Ikke antibiotika.
+M: Akutt bronkitt gir hoste i opptil flere uker, ofte etter forkjølelse. Behandlingen er symptomlindring. Antibiotika vurderes ved mistanke om lungebetennelse eller ved alvorlig grunnsykdom.
+
+## - | SP tema 6 | -
+Q: Hvordan smitter tuberkulose?
+V: Hvordan overføres lungetuberkulose fra person til person?
+A: Luftbårent, via dråpekjerner fra personer med smitteførende lungetuberkulose
+D: Via blod og kroppsvæsker, særlig ved stikkskader og deling av sprøyter
+D: Fekalt-oralt via forurenset mat og drikkevann, særlig upasteurisert melk
+D: Via flåttbitt ved opphold i skog og kratt
+D: Ved håndhilsning og berøring av dørhåndtak
+E: Tuberkulose smitter når en person med smittsom lungetuberkulose hoster, og bakteriene svever i luften i små dråper som andre puster inn.
+H: Tuberkulose = luftsmitte fra hoste.
+M: Tuberkulose gir langvarig hoste, nattesvette, feber og vekttap. Behandlingen er flere antibiotika samtidig i minst seks måneder. Personer fra land med høy forekomst og enkelte helsearbeidere har plikt til tuberkuloseundersøkelse.
+
+## - | SP tema 6 | -
+Q: Hvilket symptom hos en røyker over 40 år bør gi mistanke om lungekreft?
+V: Hvilke symptomer hos en eldre røyker bør utredes for lungekreft?
+A: Langvarig eller endret hoste, blod i oppspyttet og vekttap
+D: Kløende utslett på armer og bein om kvelden
+D: Hevelse i begge ankler som går over om natten når beina er i ro
+D: Stive og hovne fingerledd om morgenen
+D: Kortvarig forkjølelse med rennende nese
+E: Hos en røyker over 40 år kan ny eller forandret hoste, blod i oppspyttet og vekttap være tegn på lungekreft og skal utredes raskt.
+H: Røyker med ny hoste eller blod i oppspyttet: utred lungene.
+M: Røyking er den viktigste årsaken til lungekreft. Andre tegn er gjentatte lungebetennelser, heshet og brystsmerter. Prognosen avhenger av type og stadium; mange oppdages sent.
+
+## kols | SP tema 6 | -
+Q: Hvilke kliniske tegn kan tyde på hyperkapni (høyt CO2 i blodet)?
+V: Hvordan kan høyt CO2 i blodet vise seg hos pasienten?
+A: Hodepine, døsighet, forvirring og varm, rød hud
+D: Kalde, bleke hender og langsom puls
+D: Krampetrekninger i hender og føtter som ved hyperventilering
+D: Tørrhoste og senket kroppstemperatur
+D: Kraftig svetting og lavt blodsukker
+E: CO2 utvider blodårene, særlig i hjernen og huden, og gir hodepine og varm, rød hud. Høy CO2 virker også bedøvende, så pasienten blir døsig og forvirret.
+H: Høy CO2: hodepine, varm hud og døsighet.
+M: CO2 utvider blodårene (varm hud, hodepine) og gir etter hvert sløvhet og CO2-narkose. Ses særlig ved KOLS med respirasjonssvikt type 2 og ved for mye oksygen til pasienter med kronisk hyperkapni.
+
+## kols | SP tema 6 | -
+Q: Hva er hensikten med PEP-fløyte eller PEP-maske?
+V: Hvordan virker en PEP-fløyte?
+A: Motstand ved utånding holder småluftveiene åpne og letter slimmobilisering
+D: Den gir ekstra oksygen ved hver innånding, slik at metningen stiger raskt
+D: Den måler lungefunksjonen hjemme, slik at legen kan justere medisinene
+D: Den brukes til å gi inhalasjonsmedisin raskere
+D: Den suger slimet ut av lungene
+E: Når pasienten blåser mot en motstand, bygges det opp et trykk som holder de små luftveiene åpne under utpusten. Da kommer luft bak slimet, og slimet blir lettere å hoste opp.
+H: PEP holder luftveiene åpne og løsner slim.
+M: Positivt ekspiratorisk trykk hindrer at små luftveier faller sammen ved utånding. Det bedrer ventilasjonen og letter sekretmobilisering, gjerne sammen med huffing og hoste.
+
+## kols | SP tema 6 | -
+Q: Hva er den viktigste indikasjonen for maskeventilasjon (NIV) med BiPAP?
+V: Når er BiPAP-maske (NIV) særlig aktuelt?
+A: Akutt respirasjonssvikt med høyt CO2 ved forverring av KOLS
+D: Lungeemboli med lavt blodtrykk, sjokk og høy puls hos en tidligere frisk pasient
+D: Pneumotoraks etter brudd i ribbeina
+D: Lett astmaanfall hos barn som får inhalasjon
+D: Ved forkjølelse hos eldre
+E: BiPAP gir pustestøtte gjennom en tett maske. Det hjelper en sliten KOLS-pasient å puste dypere, så CO2 blåses ut, uten at pasienten må intuberes.
+H: Maskeventilasjon (BiPAP): KOLS med høy CO2.
+M: NIV gir pustestøtte gjennom en tettsittende maske uten intubasjon, reduserer pustearbeidet og senker CO2. CPAP brukes særlig ved lungeødem. Pasienten må være våken nok til å beskytte luftveiene.
+
+## - | SP tema 6 | -
+Q: Hva er viktig ved suging i trakealkanyle?
+V: Hvordan skal suging i en trakealkanyle gjøres?
+A: Steril teknikk, kort sugetid og observasjon av metning og puls
+D: Rutinemessig suging hver halvtime uansett behov
+D: Lengst mulig sugetid hver gang, for å få ut mest mulig sekret fra luftveiene
+D: Gjenbruk av samme sugekateter gjennom hele vakten
+D: Med usterile hansker og høyest mulig sugetrykk
+E: Ved suging fjerner du ikke bare slim, men også luft fra lungene, og du kan skade slimhinnen. Bruk steril teknikk, hold sugingen kort (10–15 sekunder) og følg med på metning og puls.
+H: Suging: sterilt, kort og med overvåking.
+M: Det suges ved behov (hørbart sekret, hoste, fall i metning). Sugetiden holdes til 10–15 sekunder, og pasienten kan trenge ekstra oksygen før og etter. Lang suging gir hypoksi og slimhinneskade.

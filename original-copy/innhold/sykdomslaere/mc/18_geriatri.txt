@@ -1,0 +1,220 @@
+@topic geriatri
+
+## eldre | K-V26 oppg. 11 | -
+Q: Hvordan viser sykdom seg ofte hos skrøpelige eldre?
+V: En skrøpelig 90-åring har lungebetennelse. Hvordan viser det seg ofte?
+A: Atypisk, med forvirring, fall og funksjonssvikt i stedet for høy feber
+D: Alltid med høy feber, frysninger og tydelige lokale symptomer
+D: Med raskere og tydeligere symptomer enn hos yngre voksne
+D: Uten noen endring i funksjonsnivå eller atferd
+D: Med kraftige brystsmerter og høy puls i hvile som eneste tegn
+E: Skrøpelige eldre har små reserver. Sykdom viser seg derfor ofte der kroppen er svakest: pasienten blir forvirret, faller eller klarer ikke lenger hverdagen, selv uten høy feber.
+H: Eldre: forvirring og fall kan være eneste tegn på sykdom.
+M: Nedsatte organreserver og svekket immunforsvar gjør at symptomene ofte kommer fra det svakeste organet. Mange legemidler øker også risikoen for bivirkninger.
+
+## eldre | 401-V26s oppg. 9; 401-V26 oppg. 13 | s. 514–515
+ID: geriatri-5b1c8f8
+Q: Hva ligger i begrepet akutt funksjonssvikt hos eldre?
+V: Hva betyr det når en eldre pasient har akutt funksjonssvikt?
+A: Brått tap av evnen til å klare seg i hverdagen, oftest utløst av akutt sykdom
+D: Gradvis aldersbetinget svekkelse over flere år uten utløsende årsak
+D: En egen diagnose som ikke trenger videre utredning
+D: Funksjonstap som alltid skyldes et nytt hjerneslag
+D: At pasienten har vært lite fysisk aktiv over flere år
+E: Akutt funksjonssvikt betyr at en eldre person i løpet av dager plutselig ikke klarer det hun klarte før, som å gå, spise eller stelle seg. Det er nesten alltid et tegn på ny sykdom.
+H: Klarer plutselig ikke hverdagen: let etter akutt sykdom.
+M: Funksjonssvikten utvikler seg over dager til et par uker. Vanlige utløsere er infeksjon, dehydrering, elektrolyttforstyrrelser og legemidler.
+
+## eldre | 401-V26s oppg. 9 | s. 514–515
+Q: Hvorfor rammer akutt funksjonssvikt ofte et annet organ enn det som er sykt?
+V: En eldre kvinne med urinveisinfeksjon blir forvirret. Hvorfor viser sykdommen seg i hjernen?
+A: Symptomene kommer fra organet med minst reserve, for eksempel hjernen
+D: Fordi eldre aldri får symptomer fra lungene eller urinveiene
+D: Fordi sykdommen alltid sprer seg via blodet til hjernen
+D: Fordi eldre har mistet smertesansen og ikke kjenner noe
+D: Fordi bakteriene vandrer fra blæren til hjernen
+E: Kjeden ryker der den er svakest. En urinveisinfeksjon hos en med lett demens gir forvirring, og hos en med svake muskler gir den fall, selv om sykdommen sitter i blæra.
+H: Symptomene kommer fra det svakeste organet.
+M: Hos en person med lett demens kan en urinveisinfeksjon vise seg som forvirring, og hos en med svake muskler som fall. Funksjonssvikten henger tett sammen med graden av skrøpelighet.
+
+## eldre | 401-V26s oppg. 9 | -
+Q: En 86-åring med lett demens blir plutselig sengeliggende og forvirret. Hva er riktig tilnærming?
+V: En eldre mann med lett demens er plutselig mye mer forvirret og klarer ikke å reise seg. Hva bør du gjøre?
+A: Lete etter akutt årsak: infeksjon, dehydrering eller legemidler
+D: Konkludere med at demensen har kommet i sluttfasen
+D: Gi sovemedisin og avvente utviklingen et par dager
+D: Vente noen uker for å se om det går over av seg selv
+D: Øke dosen av demensmedisinen og vurdere sykehjem
+E: Plutselig forverring er ikke vanlig aldring eller bare demens. Det skyldes oftest noe som kan behandles, som infeksjon, dehydrering eller en medisin. Finn og behandle årsaken.
+H: Akutt forverring hos eldre: let etter årsaken.
+M: Akutt funksjonssvikt er et symptom og ikke en diagnose. Rask utredning og behandling av årsaken gir ofte god bedring.
+
+## delirium | K-V26 oppg. 2; 401-V26 oppg. 14 | s. 526
+Q: Hva kjennetegner delirium?
+V: Hvilke trekk er typiske for delirium?
+A: Akutt forvirring med svikt i oppmerksomhet og svingende forløp
+D: Langsomt økende hukommelsessvikt over flere år
+D: Vedvarende tristhet og interesseløshet i minst to uker
+D: Hørselshallusinasjoner hos en ellers helt klar pasient
+D: Stabil forvirring som er lik hele døgnet over mange måneder
+E: Delirium er en akutt forvirring som kommer over timer til dager. Pasienten klarer ikke å holde oppmerksomheten, og tilstanden svinger, ofte verst om kvelden.
+H: Delirium = akutt, oppmerksomhetssvikt og svingende.
+M: Delirium utløses ofte av infeksjon, dehydrering, smerter, oksygenmangel, operasjoner, urinretensjon eller legemidler. Langsomt økende kognitiv svikt passer med demens.
+
+## delirium | K-V26 oppg. 2; 401-V26 oppg. 14 | s. 526
+Q: Hvilken pasient har høyest risiko for å utvikle delirium?
+V: Hvem av disse pasientene er mest utsatt for delirium?
+A: En 88-åring med demens som blir innlagt med hoftebrudd
+D: En 30-åring som får gips etter et ankelbrudd
+D: En 45-åring med kjent migrene som har hodepine
+D: En 20-åring med astma og en lett forkjølelse
+D: En 60-åring med velregulert diabetes som har lett feber
+E: Risikoen er størst når en sårbar hjerne (høy alder, demens) møter en stor påkjenning (hoftebrudd, operasjon, smerter og opioider). Den gamle med demens og hoftebrudd har begge deler.
+H: Sårbar hjerne + stor påkjenning = høy risiko for delirium.
+M: Disponerende faktorer som høy alder, demens, skrøpelighet og sansetap, sammen med utløsende faktorer som operasjon, smerter og opioider, gir høy risiko. Stille (hypoaktivt) delirium er lett å overse.
+
+## delirium | 401-V26 oppg. 14 | -
+Q: Hvilke legemidler øker særlig risikoen for delirium hos eldre?
+V: Hvilke legemidler bør man være forsiktig med hos eldre fordi de kan gi delirium?
+A: Antikolinerge legemidler, benzodiazepiner og opioider
+D: Paracetamol i vanlig dose, gitt fast mot smerter hver dag
+D: Vitamin D- og kalsiumtilskudd mot benskjørhet
+D: Fuktighetskrem, øyedråper og andre lokale midler
+D: Blodtrykksmedisiner i lav dose
+E: Antikolinerge midler, benzodiazepiner og opioider demper eller forstyrrer signalene i hjernen. Hos eldre er hjernen ekstra følsom, så disse kan lett utløse forvirring.
+H: Ved delirium: gå gjennom medisinlisten.
+M: Mange legemidler påvirker hjernen hos eldre. En gjennomgang av legemiddellisten er en viktig del av utredningen av delirium.
+
+## - | - | -
+Q: Hvorfor blir eldre lettere dehydrert?
+V: Hva gjør at eldre lettere blir dehydrert?
+A: Svekket tørstfølelse, svakere nyrer og ofte vanndrivende
+D: Eldre har mer kroppsvann enn yngre og mister mer
+D: Eldre svetter mye mer enn yngre ved vanlig daglig aktivitet
+D: Eldre drikker mer kaffe, som alltid gir dehydrering
+D: Eldre har mer fettvev som suger opp vann
+E: Eldre kjenner tørsten dårligere, nyrene sparer dårligere på vannet, og mange bruker vanndrivende. Kroppen har også mindre vann i utgangspunktet, så reservene tømmes raskt.
+H: Eldre tørster mindre og tørker raskere ut.
+M: Lavere andel kroppsvann gir mindre reserver. Dehydrering hos eldre kan raskt gi delirium, fall, nyresvikt og elektrolyttforstyrrelser.
+
+## - | - | -
+Q: Hvorfor er eldre mer utsatt for bivirkninger av legemidler?
+V: Hvorfor får eldre oftere bivirkninger av legemidler enn yngre?
+A: Nedsatt nyre- og leverfunksjon og ofte mange legemidler samtidig
+D: Eldre bryter ned legemidler raskere og trenger derfor høyere doser
+D: Eldre har mer muskelmasse som binder opp legemidlene
+D: Eldre tar sjelden legemidler og er derfor uvant med dem
+D: Fordi eldre har høyere puls
+E: Nyrer og lever bryter ned og skiller ut medisiner saktere hos eldre, så de blir liggende lenger i kroppen. Mange bruker også mange medisiner samtidig, som kan påvirke hverandre.
+H: Treg utskillelse + mange medisiner = flere bivirkninger.
+M: Langsommere eliminasjon gir høyere konsentrasjoner. Typiske problemlegemidler hos eldre er benzodiazepiner, legemidler med antikolinerg effekt, NSAIDs og opioider.
+
+## - | - | -
+Q: Hva er sarkopeni?
+V: Hva menes med sarkopeni hos eldre?
+A: Aldersrelatert tap av muskelmasse og muskelstyrke
+D: Betennelse i musklene som kommer etter en virusinfeksjon
+D: Muskelkramper ved lavt kalium og magnesium
+D: Økt muskelmasse hos eldre som trener styrke
+D: Tap av beinmasse i ryggen
+E: Sarkopeni er tap av muskelmasse og styrke med alderen. Svake muskler gjør det lettere å falle og vanskeligere å komme seg etter sykdom. Styrketrening og nok protein motvirker det.
+H: Sarkopeni = muskelsvinn med alderen.
+M: Sarkopeni bidrar til skrøpelighet, fall og akutt funksjonssvikt ved sykdom. Styrketrening og god ernæring forebygger.
+
+## - | - | -
+Q: Hva er ortostatisk hypotensjon?
+V: Hva skjer ved ortostatisk hypotensjon?
+A: Blodtrykksfall når man reiser seg, som gir svimmelhet
+D: Høyt blodtrykk om natten med hodepine og kvalme om morgenen
+D: Lavt blodtrykk bare under søvn, uten symptomer
+D: Forskjell i blodtrykk mellom høyre og venstre arm
+D: Pulsen faller når man legger seg ned
+E: Når vi reiser oss, samler blodet seg i beina. Normalt strammer kroppen blodårene raskt, men hos mange eldre går det for sakte, så blodtrykket faller og de blir svimle.
+H: Svimmel når man reiser seg = ortostatisk hypotensjon.
+M: Vanlige årsaker hos eldre er dehydrering, blodtrykksmedisiner, vanndrivende og autonom nevropati ved diabetes og Parkinsons sykdom.
+
+## - | - | -
+ID: geriatri-dd57e47
+Q: En 85-åring har falt hjemme for tredje gang i år. Hva er den mest sannsynlige forklaringen?
+V: Hvorfor faller eldre oftest?
+A: Flere faktorer samtidig: svake muskler, svimmelhet og legemidler
+D: Først og fremst glatt føre og dårlige sko om vinteren
+D: Først og fremst demens, fordi pasienten glemmer å se seg for
+D: Først og fremst høyt blodtrykk som gir hodepine og ustøhet
+D: Først og fremst at de går for fort
+E: Et fall hos en eldre skyldes sjelden én ting. Ofte virker flere faktorer sammen: svake muskler, svimmelhet, dårlig syn, medisiner og ny sykdom.
+H: Fall hos eldre har ofte flere årsaker samtidig.
+M: Et fall kan være første tegn på akutt sykdom, for eksempel infeksjon eller arytmi. Hoftebrudd etter fall gir høy dødelighet hos eldre.
+
+## - | 401-V26s oppg. 8 | -
+ID: geriatri-dbff6f1
+Q: Hvilken inndeling av demens etter årsak er riktig?
+V: Hvordan deles demenssykdommene inn etter årsak?
+A: Nevrodegenerativ, vaskulær og sekundær demens
+D: Akutt, subakutt og kronisk progredierende demens
+D: Medfødt, ervervet og arvelig betinget demens
+D: Lett, moderat og alvorlig grad av demens
+D: Alzheimer, Parkinson og MS
+E: Demens deles i tre: nevrodegenerativ (nervecellene går gradvis til grunne, som ved Alzheimer), vaskulær (skader fra blodårene, for eksempel små slag) og sekundær (skyldes en annen sykdom, som B12-mangel eller lavt stoffskifte).
+H: Demens: nevrodegenerativ, vaskulær og sekundær.
+
+## - | 401-V26s oppg. 8 | -
+ID: geriatri-e82478d
+Q: Hvilken sykdom står bak flest tilfeller av demens?
+V: Hvilken demenssykdom er klart vanligst?
+A: Alzheimers sykdom
+D: Frontotemporal demens
+D: B12-mangel
+D: Hjernesvulst
+D: Lewylegemedemens
+E: Alzheimers sykdom er den vanligste årsaken til demens. Den starter ofte med at pasienten glemmer nye ting, mens gamle minner holder seg lenger.
+H: Vanligste demens = Alzheimer.
+M: Alzheimer kjennetegnes av gradvis hukommelsessvikt, særlig for nye hendelser. Vaskulær demens er nest vanligst, og blandingsformer er vanlige.
+
+## - | - | -
+Q: Hva menes med skrøpelighet hos eldre?
+V: Hva kjennetegner en skrøpelig eldre person?
+A: Lite reserve i flere organer, så små påkjenninger gir funksjonsfall
+D: At personen er over 80 år, uansett helsetilstand
+D: At personen har minst én kronisk sykdom, for eksempel diabetes type 2
+D: At personen bor på sykehjem og får hjelp til alt
+D: At personen er tynn, men har god kondisjon
+E: En skrøpelig person har lite reserve i mange organer samtidig. Det skal lite til, for eksempel en infeksjon, før hun faller, blir forvirret eller ikke klarer seg selv.
+H: Skrøpelighet = lite reserve, tåler lite.
+M: Skrøpelige eldre har svakere muskler, langsommere gange, lav vekt og nedsatt utholdenhet. Ved akutt sykdom får de lett delirium, fall og akutt funksjonssvikt.
+
+## eldre | 401-V26s oppg. 9 | -
+Q: Hvorfor er det viktig å vite hvordan en eldre pasient fungerer til vanlig?
+V: Hvorfor spør du pårørende hvordan pasienten pleier å fungere?
+A: For å oppdage akutt funksjonsfall, som kan være eneste tegn på sykdom
+D: For å kunne planlegge sykehjemsplass etter utskrivelsen
+D: For å vite hvilke legemidler pasienten tåler
+D: Fordi eldre fungerer dårligere om kvelden og natten
+D: For å vurdere om pasienten kan reise hjem med drosje
+E: Du ser bare at noe er galt hvis du vet hvordan pasienten pleier å være. Spør pårørende eller hjemmetjenesten. En som vanligvis går selv, men nå ikke klarer det, er syk.
+H: Spør alltid: hvordan pleier pasienten å fungere?
+M: Pårørende og hjemmetjeneste kan fortelle om vanlig funksjon. En pasient som plutselig ikke klarer å gå eller er forvirret, skal utredes for akutt årsak.
+
+## - | - | -
+Q: Hva er et viktig tiltak når en skrøpelig eldre bruker mange legemidler?
+V: Hva bør gjøres når en skrøpelig eldre bruker mange legemidler?
+A: En systematisk legemiddelgjennomgang for å fjerne uheldige legemidler
+D: Å legge til et nytt legemiddel mot hver ny bivirkning
+D: Å doble dosene fordi eldre bryter ned legemidler raskere
+D: Å stoppe alle legemidler samtidig uten noen vurdering
+D: Å bytte alle tabletter til flytende form
+E: Mange legemidler samtidig gir større fare for bivirkninger, fall og forvirring. En systematisk gjennomgang finner medisiner som kan fjernes eller byttes.
+H: Mange medisiner: gå gjennom listen systematisk.
+M: Polyfarmasi gir risiko for interaksjoner, fall, delirium og nyresvikt. Legemidler med antikolinerg effekt, benzodiazepiner og NSAIDs er særlig uheldige hos eldre.
+
+## - | 401-V26s oppg. 8 | -
+Q: Hva skiller demens fra delirium?
+V: Hvordan skiller du delirium fra demens?
+A: Demens utvikler seg over måneder til år; delirium kommer akutt og svinger
+D: Demens kommer alltid akutt i løpet av timer etter en infeksjon
+D: Delirium er en varig tilstand som ikke går over igjen
+D: Det er ingen forskjell, begrepene betyr det samme
+D: Delirium rammer bare yngre, demens bare eldre
+E: Demens utvikler seg sakte over måneder til år. Delirium kommer plutselig over timer til dager og svinger. En person med demens kan også få delirium, og da skal du lete etter årsaken.
+H: Demens = sakte. Delirium = plutselig og svingende.
+M: Pasienter med demens har økt risiko for delirium. En akutt forverring hos en person med demens skal derfor utredes for utløsende årsak.
