@@ -13,8 +13,8 @@ from urllib.parse import urlparse
 import shutil
 
 branch = os.environ.get("BRANCH", "")
-if branch and branch != "glemfri-sikker-test":
-    raise SystemExit("SECURITY FAIL: only the dedicated secure-test branch may be published")
+if branch and branch != "main":
+    raise SystemExit("SECURITY FAIL: this standalone secure-test repository must deploy from its main branch")
 root = Path(__file__).resolve().parent.parent
 src = root / "site"
 dst = root / "dist"
@@ -58,7 +58,7 @@ files = {p.name for p in dst.iterdir() if p.is_file()}
 if files != allow or any(p.is_dir() for p in dst.iterdir()):
     raise SystemExit("Unexpected files in output – remove dist and build again")
 combined = "\n".join((dst / name).read_text(encoding="utf-8") for name in allow)
-for forbidden in ("service_role", "sb_secret_", "deck.json", "window.DECK", "function eModel(",
+for forbidden in ("service_role", "sb_secret_", "deck.json", "window.DECK", "function eModel(", "function fsrs(",
                   "const RH = [", "const LYN = {"):
     if forbidden in combined:
         raise SystemExit("SECURITY FAIL: public build contains forbidden material: " + forbidden)
