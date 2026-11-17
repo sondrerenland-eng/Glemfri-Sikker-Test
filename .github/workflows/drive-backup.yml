@@ -4,6 +4,12 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/drive-backup.yml"
+      - ".github/workflows/security-check.yml"
+      - "secure-test/**"
+      - "netlify.toml"
+      - "README.md"
+      - "DEPLOY.md"
+      - ".gitignore"
   workflow_dispatch:
 
 permissions:
