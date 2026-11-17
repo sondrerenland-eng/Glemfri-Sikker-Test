@@ -20,3 +20,26 @@ jobs:
         run: python3 -m py_compile secure-test/scripts/build_site.py secure-test/scripts/security_audit.py
       - name: Validate browser JavaScript syntax
         run: node --check --input-type=module < secure-test/site/app.js
+      - name: Build exact Netlify publication package
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, tomllib
+          with open("netlify.toml", "rb") as f:
+              config = tomllib.load(f)
+          env = os.environ.copy()
+          env.update(config["build"]["environment"])
+          subprocess.check_call(["python3", "secure-test/scripts/build_site.py"], env=env)
+          PY
+      - name: Verify generated publication files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          dist=Path("secure-test/dist")
+          files={p.name for p in dist.iterdir()}
+          expected={"index.html","app.js","style.css","config.js","_headers"}
+          assert files==expected,(files,expected)
+          payload="\n".join((dist/f).read_text(encoding="utf-8") for f in files)
+          for bad in ("sb_secret_","service_role","deck.json","window.DECK","function eModel(","function fsrs("):
+              assert bad not in payload,bad
+          print("Netlify package verified:",sorted(files))
+          PY
