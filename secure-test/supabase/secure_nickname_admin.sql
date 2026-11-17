@@ -53,14 +53,14 @@ declare
  navn text;
  first_tester boolean;
 begin
- nick := pg_catalog.lower(pg_catalog.split_part(pg_catalog.coalesce(new.email,''),'@',1));
+ nick := pg_catalog.lower(pg_catalog.split_part(coalesce(new.email,''),'@',1));
  if new.email is null or pg_catalog.split_part(new.email,'@',2) <> 'monumental-babka-239925.netlify.app' then
    return new;
  end if;
  if nick !~ '^[a-z0-9][a-z0-9._-]{2,29}$' then raise exception 'Ugyldig kallenavn'; end if;
  perform pg_catalog.pg_advisory_xact_lock(771119,2602);
  select not exists(select 1 from public.secure_profiles) into first_tester;
- navn := pg_catalog.left(pg_catalog.btrim(pg_catalog.coalesce(new.raw_user_meta_data ->> 'navn',nick)),60);
+ navn := pg_catalog.left(pg_catalog.btrim(coalesce(new.raw_user_meta_data ->> 'navn',nick)),60);
  if navn = '' then navn := nick; end if;
  insert into public.secure_profiles(user_id,username,display_name)
  values(new.id,nick,navn);
