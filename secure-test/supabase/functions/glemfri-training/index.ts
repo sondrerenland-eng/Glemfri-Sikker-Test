@@ -329,7 +329,12 @@ async function answer(user:string,id:string,index:unknown,submittedText?:unknown
      .eq("id",id).eq("user_id",user).is("answered_at",null).select("id").maybeSingle();
    if(saveErr)throw saveErr;
    if(!saved)return {error:"Besvarelsen er allerede registrert",status:409};
-   return {review:JSON.parse(s.explanation),message:"Sammenlign svaret ditt med sensorveiledningen."};
+   const review=JSON.parse(s.explanation);
+   const points=Array.isArray(review.rubric)?review.rubric.map((v:string,i:number)=>(i+1)+". "+v):[];
+   const common=Array.isArray(review.common_errors)?review.common_errors.map((v:string)=>"- "+v):[];
+   const feedbackText=["Sensorveiledning",...points,
+      ...(common.length?["Vanlige feil:",...common]:[])].join("\n");
+   return {feedbackText};
  }
  if(!Number.isInteger(index)||Number(index)<0||Number(index)>6)
    return {error:"Ugyldig svaralternativ",status:400};
@@ -339,7 +344,10 @@ async function answer(user:string,id:string,index:unknown,submittedText?:unknown
  if(err)throw err;if(!marked)return {error:"Allerede besvart",status:409};
  const correct=selected===s.answer_code;
  await trackProgress(user,s.kind,s.question_id||("ekg:"+s.answer_code),correct);
- return {correct,correctIndex:codes.indexOf(s.answer_code),explanation:s.explanation};
+ return {
+   correctIndex:codes.indexOf(s.answer_code),
+   feedbackText:(correct?"Riktig. ":"Ikke riktig. ")+s.explanation
+ };
 }
 
 // Case state is never held in the browser or exposed as a complete deck.
@@ -485,8 +493,12 @@ async function answerCase(user:string,id:string,input:unknown) {
  const correctOptions=mode==="tekst"?[]:
    mode==="rekke"?Array.from({length:a.length},(_x,i)=>ord.indexOf(i)):
    Array.from({length:a.length},(_x,i)=>ord.indexOf(i)).sort((x,y)=>x-y);
- return {correct,correctOptions,explanation:words(f.E)[0]||"",modelPoints:guide,
-   next:run.step_index+1<data.steps.length};
+ const label=correct===null?"Sammenlign med sensorpunktene":correct?"Riktig":"Ikke riktig";
+ const right=correct===false&&correctOptions.length?
+   "\nRiktige alternativer: "+correctOptions.map(i=>String.fromCharCode(65+i)).join(", "):"";
+ const points=guide.length?"\n\nSensorpunkter:\n"+guide.map((x,i)=>(i+1)+". "+x).join("\n"):"";
+ const feedbackText=label+". "+(words(f.E)[0]||"")+right+points;
+ return {feedbackText,next:run.step_index+1<data.steps.length};
 }
 async function nextCase(user:string,id:string) {
  const loaded=await loadCaseRun(user,id);

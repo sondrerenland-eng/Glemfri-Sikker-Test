@@ -91,7 +91,7 @@ async function answer(index) {
   const result=await call({action:"answer",session:current.session,answer:index});
   const buttons=[...$("options").querySelectorAll("button")];
   if(buttons[result.correctIndex])buttons[result.correctIndex].classList.add("selected");
-  const f=$("feedback");f.textContent=(result.correct?"Riktig. ":"Ikke riktig. ")+result.explanation;
+  const f=$("feedback");f.textContent=String(result.feedbackText||"");
   f.classList.remove("hidden");current=null;
   $("next").textContent="Neste oppgave";$("next").classList.remove("hidden");
  }catch(err){message(err.message||"Kunne ikke registrere svar");}
@@ -108,10 +108,7 @@ $("written-submit").addEventListener("click",async()=>{
   const data=await call(isCase?{action:"case_answer",run:caseRun,answer:typed}:
     {action:"answer",session:current.session,text:typed});
   if(isCase){showCaseFeedback(data);return;}
-  const parts=["Sensorveiledning",...((data.review?.rubric)||[]).map((point,i)=>(i+1)+". "+point)];
-  if(Array.isArray(data.review?.common_errors)&&data.review.common_errors.length)
-   parts.push("Vanlige feil:",...data.review.common_errors.map(x=>"- "+x));
-  $("feedback").textContent=parts.join("\n");
+  $("feedback").textContent=String(data.feedbackText||"");
   $("feedback").classList.remove("hidden");
   $("written-input").classList.add("hidden");
   current=null;$("next").textContent="Neste oppgave";$("next").classList.remove("hidden");
@@ -179,14 +176,7 @@ function showCase(stage){
  }
 }
 function showCaseFeedback(res){
- const label=res.correct===null?"Sammenlign med sensorpunktene":
-   res.correct?"Riktig":"Ikke riktig";
- const right=res.correct===false&&res.correctOptions?.length?
-   "\nRiktige alternativer: "+
-    res.correctOptions.map(i=>String.fromCharCode(65+i)).join(", "):"";
- const points=(res.modelPoints||[]).length?
-   "\n\nSensorpunkter:\n"+res.modelPoints.map((x,i)=>(i+1)+". "+x).join("\n"):"";
- $("feedback").textContent=label+". "+(res.explanation||"")+right+points;
+ $("feedback").textContent=String(res.feedbackText||"");
  $("feedback").classList.remove("hidden");
  $("case-controls").classList.add("hidden");
  $("written-input").classList.add("hidden");

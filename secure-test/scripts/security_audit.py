@@ -45,6 +45,15 @@ for filename in public:
             errors.append(f"Forbidden client material in {filename}: {forbidden}")
 
 js_path = root / "secure-test/site/app.js"
+# The browser must not grade or assemble medical feedback.
+if js_path.exists():
+    browser = js_path.read_text(encoding="utf-8")
+    for bad in ("function eModel(", "function fsrs(", "createElementNS(",
+                "modelPoints", "correctOptions", "data.review", "review.rubric"):
+        if bad in browser:
+            errors.append("Proprietary teaching logic leaked to browser: " + bad)
+    if "feedbackText" not in browser or "data:image" not in browser:
+        errors.append("Client must show only server-provided feedback and ECG pixels")
 if js_path.exists() and "persistSession:false" not in js_path.read_text(encoding="utf-8"):
     errors.append("Secure browser client must not persist auth session to localStorage")
 script = root / "secure-test/scripts/build_site.py"
