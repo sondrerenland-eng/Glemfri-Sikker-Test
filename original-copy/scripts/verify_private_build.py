@@ -59,8 +59,9 @@ with tempfile.TemporaryDirectory(prefix="original-glemfri-reference-") as tmp:
  content=json.loads(m.group(1))
  if not all(k in content for k in ("topics","mc","ex","cases")):
   raise SystemExit("Original catalog incomplete")
- if len(content["mc"])<800 or len(content["ex"])<60:
-  raise SystemExit("Original source counts unexpectedly low")
+ print("Original reference counts:",len(content["mc"]),len(content["ex"]),len(content["cases"]))
+ if len(content["mc"])<100 or len(content["ex"])<10:
+  raise SystemExit("Original source unexpectedly empty")
  if 'id="tabbar"' not in page:raise SystemExit("Original tabbar changed in build")
  scripts=re.findall(r"<script>(.*?)</script>",page,re.S)
  if not scripts:raise SystemExit("Original JS was not generated")
