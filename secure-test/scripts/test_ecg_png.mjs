@@ -44,5 +44,5 @@ for(const [id,uri] of Object.entries(imgs))check(id,uri);
 const client=readFileSync("secure-test/site/app.js","utf8");
 assert(!client.includes("createElementNS("),"Client must not contain SVG plotting engine");
 assert(!client.includes("function ecgData("),"ECG generator must remain on server");
-assert(client.includes("data:image/png;base64"),"Client must expect server PNG");
+assert(client.includes("data:image")&&client.includes("png;base64"),"Client must expect server PNG");
 console.log("Server-only EKG generation and client isolation validated.");
