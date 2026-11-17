@@ -1,0 +1,25 @@
+name: Validate exact original Glemfri copy (private only)
+on:
+  push:
+    branches: [kopi-original-design]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify source hashes and run original's reference build in temp
+        run: python3 original-copy/scripts/verify_private_build.py
+      - name: Do not upload original deck or build artifact
+        run: |
+          test ! -e original-copy/output
+          test ! -e original-copy/deck.js
