@@ -1,0 +1,19 @@
+# Generated website; only deployed by the approved build command.
+secure-test/dist/
+dist/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.db
+**/deck.json
+**/deck.js
+**/.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+supabase/.temp/

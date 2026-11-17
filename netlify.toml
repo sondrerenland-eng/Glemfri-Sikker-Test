@@ -1,0 +1,12 @@
+# Only this private Glemfri-Sikker-Test repository.
+# The build script copies a minimal allowlisted frontend, never server code or questions.
+[build]
+  command = "python3 secure-test/scripts/build_site.py"
+  publish = "secure-test/dist"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+# These must be set on the NEW Netlify project (not in Git):
+# SUPABASE_URL=https://xeljauaqczmghlqjzfcq.supabase.co
+# SUPABASE_PUBLISHABLE_KEY=sb_publishable_... (public key from NEW project)

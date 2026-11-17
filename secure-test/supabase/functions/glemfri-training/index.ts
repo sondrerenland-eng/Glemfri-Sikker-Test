@@ -1,0 +1,500 @@
+// Secure Glemfri learning API; deploy only to an ISOLATED Supabase test project.
+// Never send the full bank, keys, algorithms, or correct answers before submission.
+import {createClient} from "npm:@supabase/supabase-js@2.95.0";
+const url=Deno.env.get("SUPABASE_URL")||"";
+const anon=Deno.env.get("SUPABASE_ANON_KEY")||"";
+const secret=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
+const STATIC_ORIGIN=Deno.env.get("APP_ORIGIN")||"";
+if(!url||!anon||!secret)throw Error("Missing mandatory secure config");
+const db=createClient(url,secret,{auth:{persistSession:false,autoRefreshToken:false}});
+const rhythms:Record<string,[string,string]> = {
+ sinus:["Sinusrytme","Regelmessig rytme med P foran hver QRS, 60–100/min."],
+ staky:["Sinustakykardi","Sinusrytme over 100/min."],
+ sbrady:["Sinusbradykardi","Sinusrytme under 60/min."],
+ af:["Atrieflimmer","Helt uregelmessige RR-avstander, ingen tydelige P-bølger."],
+ flutter:["Atrieflutter","Sagtakkede flutterbølger og ofte 2:1-overledning."],
+ svt:["Supraventrikulær takykardi","Regelmessig rask smalkomplekset takykardi."],
+ vt:["Ventrikkeltakykardi","Rask bredkomplekset takykardi."],
+ vf:["Ventrikkelflimmer","Kaotiske bølger uten organiserte QRS."],
+ asys:["Asystoli","Flat linje uten organiserte QRS. Kontroller elektroder."],
+ av1:["AV-blokk grad I","Forlenget PR-intervall, alle P ledes til QRS."],
+ av2a:["AV-blokk grad II type 1","PR forlenges gradvis til QRS faller bort."],
+ av2b:["AV-blokk grad II type 2","QRS faller bort uten gradvis PR-forlengelse."],
+ av3:["AV-blokk grad III","AV-dissosiasjon; P og QRS går uavhengig."],
+ ves:["Ventrikulære ekstrasystoler","Premature brede QRS med kompenserende pause."],
+};
+const rhythmKeys=Object.keys(rhythms);
+const FW = [0.40255, 1.18385, 3.173, 15.69105, 7.1949, 0.5345, 1.4604, 0.0046, 1.54575, 0.1192, 1.01925, 1.9395, 0.11, 0.29605, 2.2698, 0.2315, 2.9898, 0.51655, 0.6621];
+const FFACTOR = 19 / 81, FDECAY = -0.5;
+function fR(t, s) { return Math.pow(1 + FFACTOR * Math.max(0, t) / Math.max(0.01, s), FDECAY); }
+function fClampD(d) { return Math.min(10, Math.max(1, d)); }
+function fD0(g) { return fClampD(FW[4] - Math.exp(FW[5] * (g - 1)) + 1); }
+function fNextD(d, g) { const d1 = d - FW[6] * (g - 3) * (10 - d) / 9; return fClampD(FW[7] * fD0(4) + (1 - FW[7]) * d1); }
+function dayStart(ts) { const d = new Date(ts); d.setHours(0, 0, 0, 0); return d.getTime(); }
+function fsrs(card, g, now) {
+  if (!card || !(card.s > 0)) return { s: FW[g - 1], d: fD0(g) };
+  const t = Math.max(0, Math.round((dayStart(now) - dayStart(card.l || now)) / 86400000)), d = card.d || 5;
+  let s;
+  if (t < 1) {                       // samme dag: liten endring, og riktige svar senker aldri stabiliteten
+    let inc = Math.exp(FW[17] * (g - 3 + FW[18])) * Math.pow(card.s, -0.1542);
+    if (g >= 3) inc = Math.max(1, inc);
+    s = card.s * inc;
+  } else {
+    const r = fR(t, card.s);
+    s = g === 1 ? Math.min(card.s, FW[11] * Math.pow(d, -FW[12]) * (Math.pow(card.s + 1, FW[13]) - 1) * Math.exp(FW[14] * (1 - r)))
+      : card.s * (1 + Math.exp(FW[8]) * (11 - d) * Math.pow(card.s, -FW[9]) * (Math.exp(FW[10] * (1 - r)) - 1) * (g === 2 ? FW[15] : 1));
+  }
+  return { s: Math.min(3650, Math.max(0.1, s)), d: fNextD(d, g) };
+}
+
+const rand=(n:number)=>{if(n<1||n>4294967295)throw Error("bad range");const a=new Uint32Array(1);const limit=Math.floor(4294967296/n)*n;do{crypto.getRandomValues(a);}while(a[0]>=limit);return a[0]%n;};
+function shuffle<T>(data:T[]){const a=data.slice();for(let i=a.length-1;i>0;i--){const j=rand(i+1);[a[j],a[i]]=[a[i],a[j]];}return a;}
+function json(data:unknown,status:number,origin:string,allowedOrigin:string){
+ const cors=origin===allowedOrigin?{"Access-Control-Allow-Origin":allowedOrigin,"Vary":"Origin","Access-Control-Allow-Headers":"authorization,apikey,content-type,x-client-info","Access-Control-Allow-Methods":"POST,OPTIONS"}:{};
+ return new Response(JSON.stringify(data),{status,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store, private, max-age=0","Pragma":"no-cache","X-Content-Type-Options":"nosniff",...cors}});
+}
+const ECGFS = 200, ECGH = 26, ECGY0 = 16;
+function eRng(seed) { let x = (seed >>> 0) || 0x9e3779b9; return () => { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; return x / 4294967296; }; }
+function hashStr(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function eG(t, c, a, s) { const x = (t - c) / s; return x > 6 || x < -6 ? 0 : a * Math.exp(-0.5 * x * x); }
+// Ett hjerteslag (mV). n = smalt QRS, m = litt bredt, w = bredt ventrikulært slag. st = ST-heving.
+function eBeat(t, b) {
+  const d = t - b.t; if (d < -0.35 || d > 0.8) return 0;
+  const a = b.a;
+  if (b.k === "w") return eG(t, b.t, a, 0.032) + eG(t, b.t + 0.075, -0.55 * a, 0.038) + eG(t, b.t + 0.3, -0.42 * a, 0.075);
+  const tT = b.t + 0.13 + 0.16 * Math.sqrt(Math.min(1.6, b.rr));
+  let v = eG(t, b.t - 0.028, -0.09 * a, 0.009) + eG(t, b.t, a, b.k === "m" ? 0.017 : 0.011) + eG(t, b.t + 0.03, -0.2 * a, 0.011) + eG(t, tT, 0.27 * a, 0.048);
+  if (b.st) v += eG(t, b.t + 0.1, 0.2 * a, 0.045) * (d > 0.025 ? 1 : 0.3);
+  return v;
+}
+// Slag, P-bølger og grunnlinje for en rytme. Frekvens og form varierer litt med frøet.
+function eModel(id, R, rate, dur) {
+  const beats = [], ps = [], T = dur + 0.8, u = (a, b) => a + R() * (b - a); let base = () => 0;
+  const sinus = (r, pr, st) => { const rr = 60 / r; let t = u(0.15, 0.15 + rr); while (t < T) { const v = rr * (1 + (R() - 0.5) * 0.05); beats.push({ t, k: "n", a: u(1, 1.2), rr: v, st }); ps.push({ t: t - pr + 0.01, a: 0.13 }); t += v; } };
+  switch (id) {
+    case "stemi": sinus(rate || u(70, 95), 0.16, 1); break;
+    case "sinus": sinus(rate || u(64, 92), 0.16); break;
+    case "staky": sinus(rate || u(112, 145), 0.14); break;
+    case "sbrady": sinus(rate || u(40, 52), 0.17); break;
+    case "av1": sinus(rate || u(58, 84), u(0.28, 0.36)); break;
+    case "af": { let t = u(0.1, 0.5); const m = rate ? 60 / rate : u(0.45, 0.75); while (t < T) { const rr = m * u(0.62, 1.45); beats.push({ t, k: "n", a: u(0.95, 1.2), rr }); t += rr; } const f = [u(5.5, 6.5), u(7, 8), u(8.5, 9.8)], ph = [u(0, 6.3), u(0, 6.3), u(0, 6.3)], am = [u(0.04, 0.06), u(0.03, 0.045), u(0.02, 0.035)]; base = t => am[0] * Math.sin(2 * Math.PI * f[0] * t + ph[0]) + am[1] * Math.sin(2 * Math.PI * f[1] * t + ph[1]) + am[2] * Math.sin(2 * Math.PI * f[2] * t + ph[2]); break; }
+    case "flutter": { const per = 0.2, t0 = u(0, per), ratio = R() < 0.6 ? 2 : 4; base = t => { const x = (((t - t0) / per) % 1 + 1) % 1; return x < 0.8 ? 0.08 - 0.25 * x / 0.8 : -0.17 + 0.25 * (x - 0.8) / 0.2; }; for (let t = t0 + 0.12; t < T; t += per * ratio) beats.push({ t, k: "n", a: u(1, 1.2), rr: per * ratio }); break; }
+    case "svt": { const rr = 60 / (rate || u(165, 210)); for (let t = u(0.05, 0.3); t < T; t += rr) beats.push({ t, k: "n", a: u(0.95, 1.15), rr }); break; }
+    case "vt": { const rr = 60 / (rate || u(150, 195)); for (let t = u(0.05, 0.3); t < T; t += rr) beats.push({ t, k: "w", a: u(1.05, 1.3), rr }); break; }
+    case "vf": { const f1 = u(4.2, 5.8), f2 = u(2.8, 3.8), p1 = u(0, 6.3), p2 = u(0, 6.3), p3 = u(0, 6.3); base = t => (0.36 + 0.2 * Math.sin(2 * Math.PI * 0.35 * t + p3)) * (0.65 * Math.sin(2 * Math.PI * f1 * t + p1 + 0.8 * Math.sin(2 * Math.PI * 0.9 * t)) + 0.4 * Math.sin(2 * Math.PI * f2 * t + p2)); break; }
+    case "asys": { const p = u(0, 6.3); base = t => 0.025 * Math.sin(2 * Math.PI * 0.22 * t + p); break; }
+    case "av2a": { const pp = 60 / u(72, 86), prs = [0.2, 0.3, 0.37]; let t = u(0.1, 0.4), i = 0; while (t < T) { ps.push({ t, a: 0.13 }); const j = i % 4; if (j < 3) beats.push({ t: t + prs[j] - 0.01, k: "n", a: u(1, 1.2), rr: pp }); t += pp; i++; } break; }
+    case "av2b": { const pp = 60 / u(72, 90), drop = R() < 0.5 ? 3 : 4; let t = u(0.1, 0.4), i = 0; while (t < T) { ps.push({ t, a: 0.13 }); if (i % drop !== drop - 1) beats.push({ t: t + 0.17, k: "m", a: u(1, 1.2), rr: pp * 1.5 }); t += pp; i++; } break; }
+    case "av3": { const pp = 60 / u(72, 92), rr = 60 / (rate || u(32, 44)); for (let t = u(0, pp); t < T; t += pp) ps.push({ t, a: 0.13 }); for (let t = u(0.2, rr); t < T; t += rr) beats.push({ t, k: "w", a: u(1, 1.25), rr }); break; }
+    case "ves": { sinus(rate || u(64, 84), 0.16); const n = beats.length, k1 = 2 + Math.floor(R() * Math.max(1, n - 4)), picks = [k1]; if (n > 7 && R() < 0.5) picks.push(Math.min(n - 2, k1 + 3)); for (const k of picks) { if (k < 1 || k >= n) continue; const prev = beats[k - 1]; beats[k] = { t: prev.t + 0.58 * prev.rr, k: "w", a: u(1.05, 1.25), rr: prev.rr }; ps[k] = null; } break; }
+  }
+  return { beats, ps: ps.filter(Boolean), base };
+}
+const ECGC = new Map();
+function ecgData(id, seed, dur, rate) {
+  const key = id + "|" + seed + "|" + dur + "|" + (rate || ""); if (ECGC.has(key)) return ECGC.get(key);
+  const R = eRng(seed), M = eModel(id, R, rate, dur), N = Math.round(dur * ECGFS), nz = eRng((seed ^ 0x5bd1e995) >>> 0), v = new Float32Array(N + 1);
+  for (let i = 0; i <= N; i++) {
+    const t = i / ECGFS; let y = M.base(t) + (nz() - 0.5) * 0.012;
+    for (const p of M.ps) { const d = t - p.t; if (d > -0.09 && d < 0.09) y += eG(t, p.t, p.a, 0.022); }
+    for (const b of M.beats) y += eBeat(t, b);
+    v[i] = y;
+  }
+  const out = { v, nb: M.beats.filter(b => b.t >= 0 && b.t < dur).length };
+  if (ECGC.size > 60) ECGC.clear();
+  ECGC.set(key, out); return out;
+}
+function ecgD(v, i0, i1, y0, h) { let d = ""; for (let i = i0; i <= i1; i++) d += (i > i0 ? "L" : "M") + ((i - i0) * 25 / ECGFS).toFixed(2) + " " + Math.max(0.3, Math.min(h - 0.3, y0 - v[i] * 10)).toFixed(2); return d; }
+
+function waveform(id:string):string {
+ if(!rhythms[id])throw Error("Invalid rhythm");
+ const seed=crypto.getRandomValues(new Uint32Array(1))[0];
+ const strip=ecgData(id,seed,6);
+ return ecgD(strip.v,0,6*ECGFS,ECGY0,ECGH);
+}
+async function takeQuota(user:string,action:string){
+ const now=new Date().toISOString();
+ for(const [bucket,cap] of [["d:"+now.slice(0,10),400],["m:"+now.slice(0,16),120]] as [string,number][]) {
+  const {data,error}=await db.rpc("secure_claim_quota",{p_user:user,p_bucket:bucket,p_action:"all",p_limit:cap});
+  if(error)throw Error("Quota service unavailable");
+  if(!data)return false;
+ }
+ return true;
+}
+// Every distinct delivered content item consumes a daily, per-account allowance.
+async function claimContent(user:string,contentKey:string){
+ const {data,error}=await db.rpc("secure_claim_exposure",{
+   p_user:user,p_content_key:contentKey,p_limit:50
+ });
+ if(error)throw Error("Content allowance unavailable");
+ return data===true;
+}
+async function activeQuestion(user:string,mode:string){
+ const {data:active,error}=await db.from("secure_sessions")
+   .select("id,created_at,delivery").eq("user_id",user).eq("kind",mode)
+   .is("answered_at",null).is("abandoned_at",null).limit(1).maybeSingle();
+ if(error)throw error;
+ if(!active)return null;
+ if(Date.now()-Date.parse(active.created_at)<15*60*1000){
+   const d=active.delivery as Record<string,unknown>;
+   if(!d||typeof d.prompt!=="string"||!Array.isArray(d.options))
+     throw Error("Missing secure delivery record");
+   return {session:active.id,...d};
+ }
+ const {error:abandonError}=await db.from("secure_sessions")
+   .update({abandoned_at:new Date().toISOString()}).eq("id",active.id)
+   .eq("user_id",user).is("answered_at",null).is("abandoned_at",null);
+ if(abandonError)throw abandonError;
+ return null;
+}
+
+async function next(user:string,mode:string){
+ const old=await activeQuestion(user,mode);
+ if(old)return old;
+ let prompt:string,options:string[],codes:string[],right:string,expl:string,qid:string|null=null,wave:string|undefined,contentRef:string|null=null;
+ if(mode==="written"){
+  const {count,error:e}=await db.from("secure_written").select("id",{head:true,count:"exact"});
+  if(e)throw e;
+  if(!count)return {error:"Ingen fritekstoppgaver er importert",status:404};
+  const offset=rand(count);
+  const {data:q,error:qerr}=await db.from("secure_written")
+    .select("id,prompt,rubric,core_points,common_errors").order("id").range(offset,offset).single();
+  if(qerr||!q)throw qerr||Error("Written prompt missing");
+  qid=null;contentRef=q.id;prompt=q.prompt;options=[];codes=[];
+  right="written";
+  expl=JSON.stringify({rubric:q.rubric,core_points:q.core_points,common_errors:q.common_errors});
+ }else if(mode==="ekg"){
+  const {data:dueEkg,error:dueErr}=await db.from("secure_progress")
+    .select("content_id").eq("user_id",user).eq("kind","ekg")
+    .lte("due_at",new Date().toISOString()).limit(20).order("due_at");
+  if(dueErr)throw dueErr;
+  const repetition=dueEkg?.length?dueEkg[rand(dueEkg.length)].content_id.split(":")[1]:null;
+  right=repetition&&rhythms[repetition]?repetition:rhythmKeys[rand(rhythmKeys.length)];
+  codes=shuffle([right,...shuffle(rhythmKeys.filter(x=>x!==right)).slice(0,3)]);
+  options=codes.map(x=>rhythms[x][0]);prompt="Hvilken rytme vises på EKG-strimmelen?";
+  expl=rhythms[right][1];wave=waveform(right);
+ }else{
+  const {count,error:e}=await db.from("secure_questions").select("id",{head:true,count:"exact"}).eq("kind",mode);
+  if(e)throw e;
+  if(!count)return {error:"Ingen oppgaver er importert",status:404};
+  // All scheduling and question selection happens server-side.
+  const {data:due,error:dueErr}=await db.from("secure_progress")
+    .select("content_id").eq("user_id",user).eq("kind",mode).lte("due_at",new Date().toISOString())
+    .order("due_at",{ascending:true}).limit(40);
+  if(dueErr)throw dueErr;
+  const dueId=due?.length?due[rand(Math.min(20,due.length))].content_id:null;
+  let q:any=null,e2:any=null;
+  if(dueId) {
+    const result=await db.from("secure_questions")
+      .select("id,prompt,options,correct_code,explanation").eq("kind",mode).eq("id",dueId).maybeSingle();
+    if(result.error)throw result.error;
+    q=result.data;
+  }
+  if(!q) {
+    const {data:recent,error:recentErr}=await db.from("secure_sessions")
+      .select("question_id").eq("user_id",user).eq("kind",mode)
+      .gte("created_at",new Date(Date.now()-30*60*1000).toISOString()).limit(70);
+    if(recentErr)throw recentErr;
+    const exclude=new Set((recent||[]).map(x=>x.question_id));
+    for(let attempt=0;attempt<8;attempt++){
+      const offset=rand(count);
+      const result=await db.from("secure_questions")
+        .select("id,prompt,options,correct_code,explanation").eq("kind",mode)
+        .order("id").range(offset,offset).maybeSingle();
+      if(result.error)throw result.error;
+      if(result.data) {q=result.data;if(!exclude.has(q.id))break;}
+    }
+  }
+  if(e2||!q)throw e2||Error("Task unavailable");
+  qid=q.id;prompt=q.prompt;right=String(q.correct_code);expl=q.explanation;
+  const raw=q.options as string[];codes=shuffle(raw.map((_v,i)=>String(i)));options=codes.map(x=>raw[Number(x)]);
+ }
+ const key=mode==="ekg"?"ecg:"+right:
+   mode==="written"?"written:"+contentRef:String(qid);
+ if(!await claimContent(user,key))
+   return {error:"Dagens grense for nye oppgaver er nådd. Prøv igjen neste dag.",status:429};
+ const delivery={mode,prompt,options,wave};
+ const {data:s,error}=await db.from("secure_sessions").insert({
+   user_id:user,kind:mode,question_id:qid,content_ref:contentRef,
+   answer_code:right,chosen_codes:codes,explanation:expl,delivery
+ }).select("id").single();
+ if(error){
+   if(error.code==="23505"){
+     const existing=await activeQuestion(user,mode);
+     if(existing)return existing;
+   }
+   throw error;
+ }
+ return {session:s.id,...delivery};
+}
+
+// All spaced repetition state is stored privately in Postgres.
+async function trackProgress(user:string,kind:string,contentId:string,correct:boolean){
+ const {data:old,error:readErr}=await db.from("secure_progress")
+   .select("stability,difficulty,last_seen,correct_count,wrong_count")
+   .eq("user_id",user).eq("kind",kind).eq("content_id",contentId).maybeSingle();
+ if(readErr)throw readErr;
+ const now=Date.now();
+ const prev=old&&old.stability>0?{s:Number(old.stability),d:Number(old.difficulty),
+   l:Date.parse(old.last_seen||new Date(now).toISOString())}:null;
+ const rating=correct?3:1;
+ const updated=fsrs(prev,rating,now);
+ const interval=correct?Math.min(365,Math.max(1,Math.round(updated.s)))*86400000:10*60000;
+ const {error}=await db.from("secure_progress").upsert({
+   user_id:user,kind,content_id:contentId,stability:updated.s,
+   difficulty:updated.d,last_seen:new Date(now).toISOString(),
+   due_at:new Date(now+interval).toISOString(),
+   correct_count:Number(old?.correct_count||0)+(correct?1:0),
+   wrong_count:Number(old?.wrong_count||0)+(correct?0:1)
+ },{onConflict:"user_id,kind,content_id"});
+ if(error)throw error;
+}
+
+async function answer(user:string,id:string,index:unknown,submittedText?:unknown){
+ if(!/^[a-f0-9-]{36}$/i.test(id))return {error:"Ugyldig oppgave-ID",status:400};
+ const {data:s,error}=await db.from("secure_sessions").select("*").eq("id",id).eq("user_id",user).maybeSingle();
+ if(error)throw error;if(!s)return {error:"Oppgaven finnes ikke",status:404};
+ if(s.abandoned_at)return {error:"Oppgaven har utløpt",status:410};
+ if(s.answered_at)return {error:"Allerede besvart",status:409};
+ if(Date.now()-Date.parse(s.created_at)>15*60*1000)return {error:"Oppgaven er utløpt",status:410};
+ if(s.kind==="written"){
+   if(typeof submittedText!=="string"||submittedText.trim().length<3||submittedText.length>4000)
+     return {error:"Besvarelsen må være mellom 3 og 4000 tegn",status:400};
+   const {data:saved,error:saveErr}=await db.from("secure_sessions")
+     .update({answered_at:new Date().toISOString(),selected_code:submittedText.trim()})
+     .eq("id",id).eq("user_id",user).is("answered_at",null).select("id").maybeSingle();
+   if(saveErr)throw saveErr;
+   if(!saved)return {error:"Besvarelsen er allerede registrert",status:409};
+   return {review:JSON.parse(s.explanation),message:"Sammenlign svaret ditt med sensorveiledningen."};
+ }
+ if(!Number.isInteger(index)||Number(index)<0||Number(index)>6)
+   return {error:"Ugyldig svaralternativ",status:400};
+ const codes=s.chosen_codes as string[],selected=codes[Number(index)];
+ if(selected===undefined)return {error:"Ugyldig alternativ",status:400};
+ const {data:marked,error:err}=await db.from("secure_sessions").update({answered_at:new Date().toISOString(),selected_code:selected}).eq("id",id).eq("user_id",user).is("answered_at",null).select("id").maybeSingle();
+ if(err)throw err;if(!marked)return {error:"Allerede besvart",status:409};
+ const correct=selected===s.answer_code;
+ await trackProgress(user,s.kind,s.question_id||("ekg:"+s.answer_code),correct);
+ return {correct,correctIndex:codes.indexOf(s.answer_code),explanation:s.explanation};
+}
+
+// Case state is never held in the browser or exposed as a complete deck.
+// A case's hidden correct answers, reasons and clinical treatments live in private Postgres.
+type CaseFields=Record<string,string[]>;
+function words(v:unknown):string[]{
+ return Array.isArray(v)?v.map(x=>String(x)):[];
+}
+function caseModel(row:any) {
+ const body=row?.body;
+ if(!body||!Array.isArray(body.steps)||typeof body.metadata!=="object")
+   throw Error("Invalid case data");
+ return body as {metadata:CaseFields,steps:Array<{fields:CaseFields}>};
+}
+function orderOfOptions(runId:string,index:number,optionCount:number):number[]{
+ const hash=(text:string)=>{
+   let h=2166136261;
+   for(let i=0;i<text.length;i++){h^=text.charCodeAt(i);h=Math.imul(h,16777619);}
+   return h>>>0;
+ };
+ return Array.from({length:optionCount},(_x,i)=>i)
+   .sort((a,b)=>hash(runId+":"+index+":"+a)-hash(runId+":"+index+":"+b));
+}
+function caseCard(run:any,c:any) {
+ const data=caseModel(c);
+ const fields=data.steps[run.step_index]?.fields;
+ if(!fields)throw Error("Unknown case step");
+ const m=data.metadata;
+ const type=words(fields.Y)[0]||"valg";
+ const a=words(fields.A),d=words(fields.D);
+ const options=type==="tekst"?[]:(type==="rekke"?a:a.concat(d));
+ const ord=orderOfOptions(run.id,run.step_index,options.length);
+ const monitor=words(fields.M)[0]||words(m.M)[0]||"";
+ const mt=monitor.match(/(?:^|[·\s])EKG\s+([a-z0-9]+)/i);
+ let wave:string|undefined;
+ if(mt&&mt[1]&&((mt[1]==="stemi")||rhythms[mt[1]])){
+   const seed=crypto.getRandomValues(new Uint32Array(1))[0];
+   const E=ecgData(mt[1],seed,6);
+   wave=ecgD(E.v,0,6*ECGFS,ECGY0,ECGH);
+ }
+ return {
+   run:run.id,case_title:c.title,case_mode:type,
+   current_step:run.step_index+1,total_steps:data.steps.length,
+   intro:run.step_index===0?words(m.I).join("\n"):undefined,
+   event:words(fields.S)[0]||undefined,prompt:words(fields.Q)[0]||"",
+   options:ord.map(i=>options[i]),wave,answered:!!run.answered_at,monitor:monitor.replace(/\bEKG\s+[a-z0-9]+/gi,"EKG")
+ };
+}
+async function loadCaseRun(user:string,id:string) {
+ if(!/^[a-f0-9-]{36}$/i.test(id))return {error:"Ugyldig kasus-ID",status:400};
+ const {data:run,error:e}=await db.from("secure_case_runs")
+   .select("*").eq("id",id).eq("user_id",user).maybeSingle();
+ if(e)throw e;
+ if(!run)return {error:"Ingen slik kasusøkt",status:404};
+ if(run.abandoned_at||run.finished_at)return {error:"Kasusøkten er avsluttet",status:410};
+ if(Date.now()-Date.parse(run.created_at)>2*60*60*1000)
+   return {error:"Kasusøkten har utløpt",status:410};
+ const {data:c,error:ce}=await db.from("secure_cases")
+   .select("id,topic,title,body").eq("id",run.case_id).single();
+ if(ce||!c)throw ce||Error("Case missing");
+ return {run,c};
+}
+async function startCase(user:string) {
+ const {data:active,error:ae}=await db.from("secure_case_runs")
+  .select("id,created_at").eq("user_id",user).is("finished_at",null)
+  .is("abandoned_at",null).limit(1).maybeSingle();
+ if(ae)throw ae;
+ if(active){
+   if(Date.now()-Date.parse(active.created_at)<2*60*60*1000){
+     const resumed=await loadCaseRun(user,active.id);
+     if("error" in resumed)return resumed;
+     return caseCard(resumed.run,resumed.c);
+   }
+   const {error:expireErr}=await db.from("secure_case_runs")
+     .update({abandoned_at:new Date().toISOString()}).eq("id",active.id)
+     .eq("user_id",user).is("finished_at",null).is("abandoned_at",null);
+   if(expireErr)throw expireErr;
+ }
+ const {count,error:e}=await db.from("secure_cases")
+   .select("id",{head:true,count:"exact"});
+ if(e)throw e;
+ if(!count)return {error:"Ingen kasuser importert",status:404};
+ const offset=rand(count);
+ const {data:one,error:oe}=await db.from("secure_cases")
+   .select("id,topic,title,body").order("id").range(offset,offset).single();
+ if(oe||!one)throw oe||Error("Case unavailable");
+ if(!await claimContent(user,"case:"+one.id+":0"))
+   return {error:"Dagens grense for nytt kasusinnhold er nådd.",status:429};
+ const {data:run,error:re}=await db.from("secure_case_runs")
+   .insert({user_id:user,case_id:one.id}).select("*").single();
+ if(re){
+   if(re.code==="23505"){
+     const {data:other,error:otherError}=await db.from("secure_case_runs")
+       .select("id").eq("user_id",user).is("finished_at",null)
+       .is("abandoned_at",null).limit(1).maybeSingle();
+     if(otherError)throw otherError;
+     if(other){
+       const resumed=await loadCaseRun(user,other.id);
+       if("error" in resumed)return resumed;
+       return caseCard(resumed.run,resumed.c);
+     }
+   }
+   throw re;
+ }
+ return caseCard(run,one);
+}
+async function answerCase(user:string,id:string,input:unknown) {
+ const loaded=await loadCaseRun(user,id);
+ if("error" in loaded)return loaded;
+ const {run,c}=loaded;
+ if(run.answered_at)return {error:"Trinnet er allerede besvart",status:409};
+ const data=caseModel(c);
+ const f=data.steps[run.step_index].fields,mode=words(f.Y)[0]||"valg";
+ const a=words(f.A),d=words(f.D);
+ const all=mode==="rekke"?a:a.concat(d);
+ const ord=orderOfOptions(run.id,run.step_index,all.length);
+ let correct:boolean|null=null,submitted:unknown=input,guide:string[]=[];
+ const numeric=(x:unknown):x is number=>Number.isInteger(x)&&Number(x)>=0&&Number(x)<ord.length;
+ if(mode==="valg"){
+   if(!numeric(input))return {error:"Velg ett alternativ",status:400};
+   correct=ord[input]===0;
+ }else if(mode==="flere"){
+   if(!Array.isArray(input)||input.length<1||input.length>ord.length||
+      !input.every(numeric)||new Set(input).size!==input.length)
+     return {error:"Velg ett eller flere unike alternativer",status:400};
+   const submittedOriginal=input.map(x=>ord[x]).sort((a,b)=>a-b);
+   const expected=Array.from({length:a.length},(_x,i)=>i);
+   correct=JSON.stringify(submittedOriginal)===JSON.stringify(expected);
+ }else if(mode==="rekke"){
+   if(!Array.isArray(input)||input.length!==ord.length||
+      !input.every(numeric)||new Set(input).size!==ord.length)
+     return {error:"Oppgi alle alternativene i rekkefølge",status:400};
+   correct=input.every((x,i)=>ord[x]===i);
+ }else if(mode==="tekst"){
+   if(typeof input!=="string"||input.trim().length<3||input.length>4000)
+     return {error:"Skriv et svar på 3–4000 tegn",status:400};
+   submitted=input.trim();guide=words(f.P);
+ }else return {error:"Ukjent oppgavetype",status:400};
+ const {data:saved,error:e}=await db.from("secure_case_runs")
+   .update({answered_at:new Date().toISOString(),selected_answer:submitted,updated_at:new Date().toISOString()})
+   .eq("id",run.id).eq("user_id",user).eq("step_index",run.step_index)
+   .is("answered_at",null).select("id").maybeSingle();
+ if(e)throw e;
+ if(!saved)return {error:"Trinnet er allerede besvart",status:409};
+ const correctOptions=mode==="tekst"?[]:
+   mode==="rekke"?Array.from({length:a.length},(_x,i)=>ord.indexOf(i)):
+   Array.from({length:a.length},(_x,i)=>ord.indexOf(i)).sort((x,y)=>x-y);
+ return {correct,correctOptions,explanation:words(f.E)[0]||"",modelPoints:guide,
+   next:run.step_index+1<data.steps.length};
+}
+async function nextCase(user:string,id:string) {
+ const loaded=await loadCaseRun(user,id);
+ if("error" in loaded)return loaded;
+ const {run,c}=loaded;
+ if(!run.answered_at)return {error:"Svar på trinnet før du går videre",status:409};
+ const steps=caseModel(c).steps;
+ if(run.step_index+1>=steps.length){
+   const {data:marked,error:finishError}=await db.from("secure_case_runs")
+     .update({finished_at:new Date().toISOString()})
+     .eq("id",run.id).eq("user_id",user).is("finished_at",null)
+     .not("answered_at","is",null).select("id").maybeSingle();
+   if(finishError)throw finishError;
+   if(!marked)return {error:"Kasusøkten er allerede avsluttet",status:409};
+   return {done:true,completed:steps.length,case_title:c.title};
+ }
+ if(!await claimContent(user,"case:"+c.id+":"+(run.step_index+1)))
+   return {error:"Dagens grense for nytt kasusinnhold er nådd.",status:429};
+ const {data:updated,error:e}=await db.from("secure_case_runs")
+   .update({step_index:run.step_index+1,answered_at:null,selected_answer:null,updated_at:new Date().toISOString()})
+   .eq("id",run.id).eq("user_id",user).eq("step_index",run.step_index)
+   .not("answered_at","is",null).select("*").maybeSingle();
+ if(e)throw e;if(!updated)return {error:"Kasusøkten er allerede flyttet videre",status:409};
+ return caseCard(updated,c);
+}
+
+Deno.serve(async(req)=>{
+ const origin=req.headers.get("Origin")||"";
+ const {data:cfg,error:cfgErr}=STATIC_ORIGIN
+   ? {data:null,error:null}
+   : await db.from("secure_config").select("value").eq("key","allowed_origin").maybeSingle();
+ const allowedOrigin=STATIC_ORIGIN||(cfgErr?"":String(cfg?.value||""));
+ const respond=(payload:unknown,status:number,responseOrigin:string=origin)=>json(payload,status,responseOrigin,allowedOrigin);
+ if(!allowedOrigin||origin!==allowedOrigin)return respond({error:"Forbidden origin"},403,"");
+ if(req.method==="OPTIONS")return respond({},200,origin);
+ if(req.method!=="POST")return respond({error:"Only POST"},405,origin);
+ try{
+  const bearer=req.headers.get("Authorization")||"";
+  if(!bearer.startsWith("Bearer "))return respond({error:"Ingen sesjon"},401,origin);
+  const client=createClient(url,anon,{auth:{persistSession:false,autoRefreshToken:false}});
+  const {data:{user},error}=await client.auth.getUser(bearer.slice(7));
+  if(error||!user)return respond({error:"Ugyldig sesjon"},401,origin);
+  const {data:access,error:accessErr}=await db.from("secure_access").select("approved_until,revoked").eq("user_id",user.id).maybeSingle();
+  if(accessErr)throw accessErr;
+  if(!access||access.revoked||Date.parse(access.approved_until)<=Date.now())return respond({error:"Ingen godkjent tilgang"},403,origin);
+  const declared=Number(req.headers.get("content-length")||0);
+  if(declared>16000)return respond({error:"Forespørselen er for stor"},413,origin);
+  const payload=await req.text();
+  if(payload.length>16000)return respond({error:"Forespørselen er for stor"},413,origin);
+  let body:any;
+  try{body=JSON.parse(payload);}catch{return respond({error:"Ugyldig JSON"},400,origin);}
+  if(!body||typeof body!=="object")return respond({error:"Ugyldig forespørsel"},400,origin);
+  const action=body.action;
+  if(!["next","answer","case_start","case_answer","case_next"].includes(action))return respond({error:"Ukjent handling"},400,origin);
+  if(!await takeQuota(user.id,action))return respond({error:"Grense for forespørsler nådd"},429,origin);
+  if(action==="case_start"||action==="case_answer"||action==="case_next"){
+   const result=action==="case_start"?await startCase(user.id):
+     action==="case_answer"?await answerCase(user.id,String(body.run||""),body.answer):
+     await nextCase(user.id,String(body.run||""));
+   return respond(result,"status" in result?result.status:200,origin);
+  }
+  if(action==="next"){
+   if(!["mc","drill-normal","drill-farma","ekg","written"].includes(body.mode))return respond({error:"Ugyldig kategori"},400,origin);
+   const result=await next(user.id,body.mode);
+   return respond(result,"status" in result?result.status:200,origin);
+  }
+  const result=await answer(user.id,String(body.session||""),body.answer,body.text);
+  return respond(result,"status" in result?result.status:200,origin);
+ }catch(e){
+  console.error("Secure learning API error",e instanceof Error?e.message:"unknown");
+  return respond({error:"Serverfeil"},500,origin);
+ }
+});
