@@ -1,0 +1,26 @@
+name: Check exact original-copy reference (private only)
+on:
+  push:
+    branches: [kopi-original-design]
+    paths:
+      - 'original-copy/**'
+      - '.github/workflows/original-copy-reference.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+jobs:
+  verify-original-design:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and verify identical original UI without publishing
+        run: python3 original-copy/scripts/verify_reference.py
+      - name: Verify no production browser deployment from reference branch
+        run: |
+          ! grep -q 'original-copy' netlify.toml
+          test "${{ github.ref_name }}" = "kopi-original-design"
