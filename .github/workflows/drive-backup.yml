@@ -1,0 +1,37 @@
+name: Export secure test source for Drive backup
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/drive-backup.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create clean source snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p export
+          git archive --format=tar HEAD | tar -xf - -C export
+          printf 'Repository: sondrerenland-eng/Glemfri-Sikker-Test\nCommit: %s\n' "$GITHUB_SHA" > export/SNAPSHOT-REVISION.txt
+          if find export -type f | grep -Eq '/(\.env|deck\.json|deck\.js|\.pem|\.key)$'; then
+            echo "FAIL: potential sensitive file in snapshot" >&2
+            exit 1
+          fi
+          cd export
+          find . -type f ! -name SHA256SUMS.txt -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: glemfri-sikker-test-source
+          path: export/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
