@@ -1,0 +1,8 @@
+secure-test/dist/
+.env
+.env.*
+!.env.example
+*.zip
+*.bundle
+__pycache__/
+node_modules/

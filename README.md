@@ -1,30 +1,23 @@
-# Glemfri Sykdomslære – sikker testversjon
+# Glemfri Learning Lab — secure educational software pilot
 
-Separat privat repository. Kun denne utgaven skal brukes til Netlify-test. Original-Glemfri ligger i et annet repository og må ikke kobles til denne siden.
+Glemfri is an independent Norwegian educational technology initiative. This pilot explores how interactive learning, written responses, clinical case workflows, synthetic ECG signals and adaptive repetition can be combined with server-side content delivery. The aim is to support students, educators and healthcare professionals, with longer-term international ambitions.
 
-## Tilgang og oppsett
+## What is included
 
-- Eksterne testere får kun appens Netlify-URL og egne testkontoer.
-- Ingen tester skal ha GitHub-, Netlify-team- eller Supabase-dashboard-tilgang.
-- Netlify publiserer bare `secure-test/dist`, generert av `python3 secure-test/scripts/build_site.py`.
-- `SUPABASE_URL` og `SUPABASE_PUBLISHABLE_KEY` må komme fra **Glemfri Sykdomslære Sikker Test** (Supabase-prosjekt `xeljauaqczmghlqjzfcq`).
-- Hemmelige servernøkler skal aldri legges i GitHub eller Netlify frontend.
-- Serveren krever eksplisitt godkjent tester og eksakt Netlify-opprinnelse. Den er foreløpig avstengt for alle nettadresser.
-- Server-API: `glemfri-training`, autentiserte requests, svar og progresjon lagres server-side.
-- Innholdet er medisinsk læringsmateriale; ikke medisinsk beslutningsstøtte.
+- A responsive Norwegian-language web interface.
+- A server-side quiz, written-answer and case-session engine.
+- Synthetic ECG signal generation and PNG rendering.
+- Spaced repetition, progress tracking and access-control examples.
+- Database schemas and a smoke test for ECG image generation.
 
-## Publisering på en egen Netlify-side
+The original question bank, exam content, answer keys and patient case datasets are **not included**. The source is a development pilot, not a clinical decision-support tool, and is not clinically validated. It requires independently supplied learning content and a new backend. No live Glemfri services are bundled or authorized for use.
 
-1. I Netlify, velg **Add new project → Import an existing project → GitHub** og velg kun dette repositoryet.
-2. Branch: `main`. Bygginnstillinger kommer fra `netlify.toml`.
-3. Opprett miljøvariabler: `SUPABASE_URL=https://xeljauaqczmghlqjzfcq.supabase.co` og `SUPABASE_PUBLISHABLE_KEY` fra **den nye** Supabase-instansen (public publishable key).
-4. Deploy kun fra `secure-test/dist`. Ikke velg rotmappen eller `secure-test/site` som publish directory.
-5. Gi eieren den nye `*.netlify.app`-adressen slik at den kan godkjennes i `secure_config.allowed_origin`.
-6. Opprett testbruker i den nye Supabase Auth-instansen og godkjenn denne brukeren i `secure_access`.
-7. Utfør tilgangstester og API-sikkerhetstester før inviterte testere får tilgang.
+## Development
 
-## Avgrensninger
+See [setup instructions](secure-test/README.md). Run the existing ECG smoke test with Node.js 22+ from the repository root:
 
-Bare frontend er synlig for nettbrukere. Nettlesere kan fortsatt kopiere HTML/CSS/JavaScript, vist oppgaveinnhold og skjermer. Spørsmålsbank, fasit, EKG-generator og FSRS-logikk er derimot kun på serveren. Ingen fullstendig kopibeskyttelse kan garanteres.
+```sh
+node secure-test/scripts/test_ecg_png.mjs
+```
 
-Se `secure-test/README.md` for teknisk status og kjente mangler. Dette er en pilot og ennå ikke en komplett 1:1-kopi av originalens funksjoner.
+This branch is a staging snapshot for publication review. Licensing and full security/functional verification remain pending. Do not deploy it against an existing Glemfri database.

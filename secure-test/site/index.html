@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="nb">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex, nofollow, noarchive"><title>Glemfri Sykdomslære – sikker test</title>
+<link rel="stylesheet" href="./style.css"></head>
+<body>
+<main class="shell">
+ <header><div class="brand"><span class="mark">✳</span> Glemfri <small>Sykdomslære • sikker test</small></div><span class="state" id="status">Ikke innlogget</span></header>
+ <section class="card" id="login-panel">
+  <div class="auth-switch" role="group" aria-label="Velg innlogging eller registrering">
+    <button type="button" class="auth-choice selected" id="switch-login">Logg inn</button>
+    <button type="button" class="auth-choice" id="switch-register">Lag bruker</button>
+  </div>
+  <h1 id="auth-title">Logg inn</h1>
+  <p id="auth-info">Bruk kallenavn og passord, slik som i original-Glemfri.</p>
+  <form id="login">
+   <label>Kallenavn<input id="nickname" type="text" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="30" required placeholder="Ditt kallenavn"></label>
+   <label>Passord<input id="password" type="password" autocomplete="current-password" minlength="8" required></label>
+   <button type="submit">Logg inn</button>
+  </form>
+  <form id="register" class="hidden">
+   <label>Navn<input id="display-name" type="text" autocomplete="name" maxlength="60" required placeholder="Fornavn holder"></label>
+   <label>Kallenavn<input id="new-nickname" type="text" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="30" required placeholder="For eksempel kari23"></label>
+   <label>Passord<input id="new-password" type="password" autocomplete="new-password" minlength="8" required></label>
+   <p class="small-note">Du trenger ikke e-post. Administrator godkjenner kontoen før du får tilgang.</p>
+   <button type="submit">Lag bruker</button>
+  </form>
+ </section>
+ <section class="card hidden" id="access-panel">
+  <h1 id="access-title">Venter på godkjenning</h1>
+  <p id="access-message">Administrator må godkjenne deg før du kan begynne.</p>
+  <div class="controls">
+   <button type="button" id="recheck">Sjekk igjen</button>
+   <button type="button" id="access-logout" class="ghost">Logg ut</button>
+  </div>
+ </section>
+ <section class="card hidden" id="app-panel">
+  <div class="topline"><h1>Velg en øvelse</h1><button type="button" id="logout" class="ghost">Logg ut</button></div>
+  <div class="admin-shortcuts">
+   <button type="button" id="open-admin" class="ghost hidden">Admin</button>
+   <button type="button" id="open-report" class="ghost">Rapporter feil</button>
+   <button type="button" id="open-survey" class="ghost">Undersøkelse</button>
+  </div>
+  <section class="mini-panel hidden" id="report-panel">
+    <h2>Rapporter feil</h2>
+    <form id="report-form">
+      <label>Type
+       <select id="report-type"><option value="feil">Teknisk feil</option>
+        <option value="faglig">Faglig feil</option><option value="forslag">Forslag</option>
+        <option value="annet">Annet</option></select>
+      </label>
+      <label>Beskrivelse<textarea id="report-text" rows="4" maxlength="2000" required></textarea></label>
+      <button type="submit">Send rapport</button>
+      <button type="button" id="report-cancel" class="ghost">Lukk</button>
+    </form>
+  </section>
+  <section class="mini-panel hidden" id="survey-panel">
+    <h2>Undersøkelse</h2>
+    <form id="survey-form">
+      <label>Hvor sannsynlig er det at du vil anbefale Glemfri?
+       <select id="survey-score" required><option value="" selected disabled>Velg 0–10</option>
+        <option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option>
+       </select>
+      </label>
+      <label>Hva fungerer bra?<textarea id="survey-liked" rows="3" maxlength="1000"></textarea></label>
+      <label>Hva bør forbedres?<textarea id="survey-improve" rows="3" maxlength="1000"></textarea></label>
+      <button type="submit">Send inn</button>
+      <button type="button" id="survey-cancel" class="ghost">Lukk</button>
+    </form>
+  </section>
+  <div class="tiles">
+   <button type="button" data-mode="mc">Flervalg <small>Sykdomslære</small></button>
+   <button type="button" data-mode="written">Fritekst <small>Sensorveiledning fra server</small></button>
+   <button type="button" data-mode="case">Pasientkasuser <small>Ett serverstyrt trinn om gangen</small></button>
+   <button type="button" data-mode="drill-normal">Drill: Normalverdier <small>Serverstyrt</small></button>
+   <button type="button" data-mode="drill-farma">Drill: Legemidler <small>Serverstyrt</small></button>
+   <button type="button" data-mode="ekg">EKG-rytmer <small>Servergenerert strimmel</small></button>
+  </div>
+  <section id="exercise" class="exercise hidden" aria-live="polite">
+   <h2 id="mode-title"></h2><div id="ecg-area" class="hidden"></div>
+   <p id="prompt"></p><div id="options" class="choices"></div>
+   <div id="written-input" class="hidden">
+    <label for="written-answer">Ditt svar (maks 4000 tegn)</label>
+    <textarea id="written-answer" maxlength="4000" rows="7" placeholder="Skriv svaret før du åpner sensorveiledningen."></textarea>
+    <button id="written-submit" type="button">Lever svar og vis veiledning</button>
+   </div>
+   <div id="case-controls" class="hidden">
+    <p id="case-hint" class="hint"></p>
+    <div class="controls"><button type="button" id="case-submit">Lever svar</button>
+      <button type="button" id="case-reset" class="ghost">Nullstill valg</button></div>
+   </div>
+   <div id="feedback" class="feedback hidden"></div>
+   <button id="next" type="button" class="hidden">Neste oppgave</button>
+  </section>
+ </section>
+ <section class="card hidden" id="admin-panel">
+  <div class="topline"><h1>Admin</h1><button type="button" id="admin-close" class="ghost">Lukk</button></div>
+  <div class="admin-tabs" id="admin-tabs" role="tablist">
+    <button type="button" data-admin-tab="rapporter">Rapporter</button>
+    <button type="button" data-admin-tab="testere">Testere</button>
+    <button type="button" data-admin-tab="bruk">Bruk</button>
+    <button type="button" data-admin-tab="undersokelse">Undersøkelse</button>
+    <button type="button" data-admin-tab="innhold">Innhold</button>
+  </div>
+  <div id="admin-body" aria-live="polite">Velg en kategori.</div>
+ </section>
+ <p id="message" class="message" role="status"></p>
+ <footer>Testversjon. Krever internettilgang. Ikke beregnet som klinisk beslutningsstøtte.</footer>
+</main>
+<script type="module" src="./app.js"></script>
+</body></html>
